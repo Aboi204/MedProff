@@ -1,0 +1,10105 @@
+{
+ "terms": [
+  {
+   "term": "receptors",
+   "count": 80,
+   "sections": [
+    "ch02_s011",
+    "ch02_s013",
+    "ch02_s017",
+    "ch02_s028",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s033",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s038",
+    "ch02_s040",
+    "ch02_s041",
+    "ch02_s043",
+    "ch02_s046",
+    "ch02_s051",
+    "ch02_s055",
+    "ch02_s057",
+    "ch02_s060",
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s072",
+    "ch02_s073",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s083",
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s100",
+    "ch02_s105",
+    "ch02_s113",
+    "ch02_s115",
+    "ch02_s116",
+    "ch02_s118",
+    "ch02_s119",
+    "ch02_s122",
+    "ch02_s123",
+    "ch02_s129",
+    "ch02_s130",
+    "ch02_s132",
+    "ch02_s135",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "alpha1",
+   "count": 62,
+   "sections": [
+    "ch02_s012",
+    "ch02_s013",
+    "ch02_s014",
+    "ch02_s015",
+    "ch02_s016",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s037",
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s051",
+    "ch02_s052",
+    "ch02_s054",
+    "ch02_s055",
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s060",
+    "ch02_s061",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s129"
+   ]
+  },
+  {
+   "term": "beta2",
+   "count": 61,
+   "sections": [
+    "ch02_s013",
+    "ch02_s014",
+    "ch02_s015",
+    "ch02_s016",
+    "ch02_s017",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s038",
+    "ch02_s040",
+    "ch02_s041",
+    "ch02_s052",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Beta-blockers",
+   "count": 52,
+   "sections": [
+    "ch02_s059",
+    "ch02_s076",
+    "ch02_s077",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s127",
+    "ch02_s143",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "beta1",
+   "count": 42,
+   "sections": [
+    "ch02_s012",
+    "ch02_s015",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s038",
+    "ch02_s041",
+    "ch02_s052",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Muscarinic",
+   "count": 40,
+   "sections": [
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s096",
+    "ch02_s097",
+    "ch02_s098",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s116",
+    "ch02_s117",
+    "ch02_s118",
+    "ch02_s119",
+    "ch02_s123",
+    "ch02_s148",
+    "ch02_s149",
+    "ch02_s153",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "ACh",
+   "count": 36,
+   "sections": [
+    "ch02_s001",
+    "ch02_s003",
+    "ch02_s008",
+    "ch02_s009",
+    "ch02_s011",
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s095",
+    "ch02_s100",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s107",
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s113",
+    "ch02_s118",
+    "ch02_s122",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Alpha",
+   "count": 34,
+   "sections": [
+    "ch02_s014",
+    "ch02_s021",
+    "ch02_s022",
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s051",
+    "ch02_s053",
+    "ch02_s054",
+    "ch02_s055",
+    "ch02_s061",
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s135",
+    "ch02_s139",
+    "ch02_s141",
+    "ch02_s145",
+    "ch02_s146",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Dopamine",
+   "count": 33,
+   "sections": [
+    "ch02_s004",
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s028",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s046",
+    "ch02_s047",
+    "ch02_s050",
+    "ch02_s052",
+    "ch02_s063",
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s069",
+    "ch02_s084",
+    "ch02_s088",
+    "ch02_s090",
+    "ch02_s125",
+    "ch02_s128",
+    "ch02_s132",
+    "ch02_s134",
+    "ch02_s135",
+    "ch02_s138",
+    "ch02_s139",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Atropine",
+   "count": 29,
+   "sections": [
+    "ch02_s034",
+    "ch02_s097",
+    "ch02_s102",
+    "ch02_s105",
+    "ch02_s110",
+    "ch02_s111",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s114",
+    "ch02_s115",
+    "ch02_s117",
+    "ch02_s120",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s127",
+    "ch02_s148",
+    "ch02_s149",
+    "ch02_s153",
+    "ch02_s154",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "CNS",
+   "count": 28,
+   "sections": [
+    "ch02_s003",
+    "ch02_s009",
+    "ch02_s047",
+    "ch02_s048",
+    "ch02_s050",
+    "ch02_s051",
+    "ch02_s077",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s083",
+    "ch02_s091",
+    "ch02_s098",
+    "ch02_s101",
+    "ch02_s102",
+    "ch02_s103",
+    "ch02_s107",
+    "ch02_s108",
+    "ch02_s109",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s114",
+    "ch02_s118"
+   ]
+  },
+  {
+   "term": "enzyme",
+   "count": 28,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s008",
+    "ch02_s010",
+    "ch02_s014",
+    "ch02_s083",
+    "ch02_s088",
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s107",
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s123",
+    "ch02_s124",
+    "ch02_s148",
+    "ch02_s153",
+    "ch02_s157"
+   ]
+  },
+  {
+   "term": "AChE",
+   "count": 27,
+   "sections": [
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s107",
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s123",
+    "ch02_s148",
+    "ch02_s150",
+    "ch02_s151",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "block",
+   "count": 27,
+   "sections": [
+    "ch02_s057",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s098",
+    "ch02_s105",
+    "ch02_s110",
+    "ch02_s113",
+    "ch02_s123",
+    "ch02_s148",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "BLOCKERS",
+   "count": 27,
+   "sections": [
+    "ch02_s051",
+    "ch02_s054",
+    "ch02_s055",
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s061",
+    "ch02_s062",
+    "ch02_s075",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s105",
+    "ch02_s122",
+    "ch02_s123",
+    "ch02_s135",
+    "ch02_s141",
+    "ch02_s147",
+    "ch02_s148",
+    "ch02_s150",
+    "ch02_s152",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Norepinephrine",
+   "count": 26,
+   "sections": [
+    "ch02_s004",
+    "ch02_s005",
+    "ch02_s006",
+    "ch02_s028",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s047",
+    "ch02_s050",
+    "ch02_s051",
+    "ch02_s062",
+    "ch02_s063",
+    "ch02_s078",
+    "ch02_s084",
+    "ch02_s088",
+    "ch02_s090",
+    "ch02_s131",
+    "ch02_s134",
+    "ch02_s136",
+    "ch02_s139"
+   ]
+  },
+  {
+   "term": "Beta",
+   "count": 25,
+   "sections": [
+    "ch02_s017",
+    "ch02_s018",
+    "ch02_s019",
+    "ch02_s020",
+    "ch02_s030",
+    "ch02_s033",
+    "ch02_s041",
+    "ch02_s051",
+    "ch02_s076",
+    "ch02_s081",
+    "ch02_s106",
+    "ch02_s135",
+    "ch02_s147",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Neostigmine",
+   "count": 25,
+   "sections": [
+    "ch02_s092",
+    "ch02_s103",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s110",
+    "ch02_s111",
+    "ch02_s123",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s127",
+    "ch02_s148",
+    "ch02_s149",
+    "ch02_s150",
+    "ch02_s151",
+    "ch02_s152",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Urine",
+   "count": 25,
+   "sections": [
+    "ch02_s015",
+    "ch02_s029",
+    "ch02_s057",
+    "ch02_s060",
+    "ch02_s095",
+    "ch02_s104",
+    "ch02_s111",
+    "ch02_s113",
+    "ch02_s116",
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s128",
+    "ch02_s141",
+    "ch02_s142",
+    "ch02_s149",
+    "ch02_s154",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Bronchial",
+   "count": 24,
+   "sections": [
+    "ch02_s013",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s038",
+    "ch02_s039",
+    "ch02_s041",
+    "ch02_s052",
+    "ch02_s082",
+    "ch02_s093",
+    "ch02_s098",
+    "ch02_s109",
+    "ch02_s114",
+    "ch02_s124",
+    "ch02_s126",
+    "ch02_s137",
+    "ch02_s145",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Cardiac",
+   "count": 23,
+   "sections": [
+    "ch02_s012",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s034",
+    "ch02_s036",
+    "ch02_s052",
+    "ch02_s056",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s081",
+    "ch02_s095",
+    "ch02_s123",
+    "ch02_s132",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Contraction",
+   "count": 23,
+   "sections": [
+    "ch02_s013",
+    "ch02_s014",
+    "ch02_s015",
+    "ch02_s016",
+    "ch02_s030",
+    "ch02_s061",
+    "ch02_s066",
+    "ch02_s068",
+    "ch02_s070",
+    "ch02_s093",
+    "ch02_s095",
+    "ch02_s101",
+    "ch02_s113",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Duration",
+   "count": 23,
+   "sections": [
+    "ch02_s029",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s036",
+    "ch02_s038",
+    "ch02_s042",
+    "ch02_s044",
+    "ch02_s059",
+    "ch02_s061",
+    "ch02_s091",
+    "ch02_s095",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s106",
+    "ch02_s116",
+    "ch02_s117",
+    "ch02_s123",
+    "ch02_s130",
+    "ch02_s149",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Stimulation",
+   "count": 23,
+   "sections": [
+    "ch02_s030",
+    "ch02_s050",
+    "ch02_s051",
+    "ch02_s061",
+    "ch02_s070",
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s098",
+    "ch02_s100",
+    "ch02_s106",
+    "ch02_s114",
+    "ch02_s123",
+    "ch02_s128",
+    "ch02_s129",
+    "ch02_s130",
+    "ch02_s131",
+    "ch02_s132",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Eye",
+   "count": 22,
+   "sections": [
+    "ch02_s016",
+    "ch02_s030",
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s078",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s096",
+    "ch02_s102",
+    "ch02_s108",
+    "ch02_s109",
+    "ch02_s113",
+    "ch02_s117",
+    "ch02_s124",
+    "ch02_s136",
+    "ch02_s154",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "hypertension",
+   "count": 22,
+   "sections": [
+    "ch02_s033",
+    "ch02_s034",
+    "ch02_s044",
+    "ch02_s046",
+    "ch02_s049",
+    "ch02_s056",
+    "ch02_s059",
+    "ch02_s060",
+    "ch02_s074",
+    "ch02_s079",
+    "ch02_s084",
+    "ch02_s086",
+    "ch02_s087",
+    "ch02_s089",
+    "ch02_s098",
+    "ch02_s125",
+    "ch02_s135",
+    "ch02_s139",
+    "ch02_s143",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Release",
+   "count": 22,
+   "sections": [
+    "ch02_s001",
+    "ch02_s003",
+    "ch02_s005",
+    "ch02_s008",
+    "ch02_s012",
+    "ch02_s017",
+    "ch02_s028",
+    "ch02_s031",
+    "ch02_s047",
+    "ch02_s051",
+    "ch02_s062",
+    "ch02_s071",
+    "ch02_s073",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s093",
+    "ch02_s123",
+    "ch02_s134",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "retention",
+   "count": 21,
+   "sections": [
+    "ch02_s015",
+    "ch02_s061",
+    "ch02_s087",
+    "ch02_s095",
+    "ch02_s104",
+    "ch02_s111",
+    "ch02_s113",
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s126",
+    "ch02_s128",
+    "ch02_s141",
+    "ch02_s142",
+    "ch02_s149",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "secretion",
+   "count": 20,
+   "sections": [
+    "ch02_s013",
+    "ch02_s014",
+    "ch02_s015",
+    "ch02_s016",
+    "ch02_s069",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s093",
+    "ch02_s096",
+    "ch02_s098",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s115",
+    "ch02_s134",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Sympathetic",
+   "count": 20,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s011",
+    "ch02_s016",
+    "ch02_s033",
+    "ch02_s045",
+    "ch02_s051",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s083",
+    "ch02_s085",
+    "ch02_s091",
+    "ch02_s122",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Vascular",
+   "count": 20,
+   "sections": [
+    "ch02_s013",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s093",
+    "ch02_s106",
+    "ch02_s113",
+    "ch02_s130",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "Adverse",
+   "count": 19,
+   "sections": [
+    "ch02_s032",
+    "ch02_s040",
+    "ch02_s044",
+    "ch02_s049",
+    "ch02_s050",
+    "ch02_s057",
+    "ch02_s061",
+    "ch02_s070",
+    "ch02_s081",
+    "ch02_s084",
+    "ch02_s087",
+    "ch02_s089",
+    "ch02_s090",
+    "ch02_s097",
+    "ch02_s098",
+    "ch02_s099",
+    "ch02_s120",
+    "ch02_s122",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Epinephrine",
+   "count": 19,
+   "sections": [
+    "ch02_s004",
+    "ch02_s028",
+    "ch02_s029",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s052",
+    "ch02_s139",
+    "ch02_s142",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Therapeutic",
+   "count": 19,
+   "sections": [
+    "ch02_s030",
+    "ch02_s035",
+    "ch02_s039",
+    "ch02_s048",
+    "ch02_s051",
+    "ch02_s056",
+    "ch02_s060",
+    "ch02_s067",
+    "ch02_s079",
+    "ch02_s084",
+    "ch02_s086",
+    "ch02_s089",
+    "ch02_s098",
+    "ch02_s102",
+    "ch02_s104",
+    "ch02_s110",
+    "ch02_s114",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Agonist",
+   "count": 18,
+   "sections": [
+    "ch02_s036",
+    "ch02_s041",
+    "ch02_s045",
+    "ch02_s052",
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s069",
+    "ch02_s078",
+    "ch02_s085",
+    "ch02_s099",
+    "ch02_s135",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Bradycardia",
+   "count": 18,
+   "sections": [
+    "ch02_s034",
+    "ch02_s042",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s101",
+    "ch02_s109",
+    "ch02_s114",
+    "ch02_s123",
+    "ch02_s134",
+    "ch02_s137",
+    "ch02_s138",
+    "ch02_s145",
+    "ch02_s147",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Central",
+   "count": 18,
+   "sections": [
+    "ch02_s045",
+    "ch02_s078",
+    "ch02_s083",
+    "ch02_s084",
+    "ch02_s085",
+    "ch02_s087",
+    "ch02_s088",
+    "ch02_s090",
+    "ch02_s101",
+    "ch02_s102",
+    "ch02_s107",
+    "ch02_s130",
+    "ch02_s150"
+   ]
+  },
+  {
+   "term": "Hypotension",
+   "count": 18,
+   "sections": [
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s040",
+    "ch02_s042",
+    "ch02_s051",
+    "ch02_s052",
+    "ch02_s055",
+    "ch02_s057",
+    "ch02_s061",
+    "ch02_s097",
+    "ch02_s098",
+    "ch02_s101",
+    "ch02_s109",
+    "ch02_s123",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "Nerve",
+   "count": 18,
+   "sections": [
+    "ch02_s001",
+    "ch02_s003",
+    "ch02_s004",
+    "ch02_s005",
+    "ch02_s008",
+    "ch02_s011",
+    "ch02_s017",
+    "ch02_s051",
+    "ch02_s091",
+    "ch02_s108",
+    "ch02_s130",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Paralysis",
+   "count": 18,
+   "sections": [
+    "ch02_s008",
+    "ch02_s010",
+    "ch02_s105",
+    "ch02_s109",
+    "ch02_s113",
+    "ch02_s123",
+    "ch02_s124",
+    "ch02_s126",
+    "ch02_s151",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Peripheral",
+   "count": 18,
+   "sections": [
+    "ch02_s006",
+    "ch02_s038",
+    "ch02_s046",
+    "ch02_s051",
+    "ch02_s058",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s085",
+    "ch02_s088",
+    "ch02_s102",
+    "ch02_s130",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "agonists",
+   "count": 17,
+   "sections": [
+    "ch02_s017",
+    "ch02_s031",
+    "ch02_s036",
+    "ch02_s038",
+    "ch02_s042",
+    "ch02_s046",
+    "ch02_s051",
+    "ch02_s065",
+    "ch02_s072",
+    "ch02_s081",
+    "ch02_s092",
+    "ch02_s093",
+    "ch02_s096",
+    "ch02_s097",
+    "ch02_s098",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "disease",
+   "count": 17,
+   "sections": [
+    "ch02_s033",
+    "ch02_s069",
+    "ch02_s074",
+    "ch02_s079",
+    "ch02_s081",
+    "ch02_s086",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s107",
+    "ch02_s111",
+    "ch02_s114",
+    "ch02_s118",
+    "ch02_s137",
+    "ch02_s143",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "Nicotinic",
+   "count": 17,
+   "sections": [
+    "ch02_s091",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s096",
+    "ch02_s098",
+    "ch02_s099",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s105",
+    "ch02_s108",
+    "ch02_s122",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "produce",
+   "count": 17,
+   "sections": [
+    "ch02_s010",
+    "ch02_s031",
+    "ch02_s032",
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s044",
+    "ch02_s051",
+    "ch02_s078",
+    "ch02_s091",
+    "ch02_s102",
+    "ch02_s113",
+    "ch02_s117",
+    "ch02_s145",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Propranolol",
+   "count": 17,
+   "sections": [
+    "ch02_s058",
+    "ch02_s075",
+    "ch02_s076",
+    "ch02_s077",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s080",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s128",
+    "ch02_s144",
+    "ch02_s145",
+    "ch02_s147",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Selective",
+   "count": 17,
+   "sections": [
+    "ch02_s031",
+    "ch02_s036",
+    "ch02_s038",
+    "ch02_s054",
+    "ch02_s058",
+    "ch02_s062",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s106",
+    "ch02_s110",
+    "ch02_s131",
+    "ch02_s138",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "Shock",
+   "count": 17,
+   "sections": [
+    "ch02_s031",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s052",
+    "ch02_s125",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "Tachycardia",
+   "count": 17,
+   "sections": [
+    "ch02_s012",
+    "ch02_s033",
+    "ch02_s038",
+    "ch02_s040",
+    "ch02_s055",
+    "ch02_s057",
+    "ch02_s059",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s098",
+    "ch02_s120",
+    "ch02_s129",
+    "ch02_s137",
+    "ch02_s138",
+    "ch02_s140",
+    "ch02_s143",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Relaxation",
+   "count": 16,
+   "sections": [
+    "ch02_s010",
+    "ch02_s013",
+    "ch02_s014",
+    "ch02_s015",
+    "ch02_s016",
+    "ch02_s030",
+    "ch02_s038",
+    "ch02_s039",
+    "ch02_s093",
+    "ch02_s113",
+    "ch02_s123",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Respiratory",
+   "count": 16,
+   "sections": [
+    "ch02_s010",
+    "ch02_s030",
+    "ch02_s039",
+    "ch02_s078",
+    "ch02_s093",
+    "ch02_s109",
+    "ch02_s113",
+    "ch02_s114",
+    "ch02_s123",
+    "ch02_s146",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "alpha2",
+   "count": 15,
+   "sections": [
+    "ch02_s017",
+    "ch02_s043",
+    "ch02_s045",
+    "ch02_s054",
+    "ch02_s055",
+    "ch02_s062",
+    "ch02_s083",
+    "ch02_s085",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Cerebral",
+   "count": 15,
+   "sections": [
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s066",
+    "ch02_s067",
+    "ch02_s069",
+    "ch02_s071",
+    "ch02_s074",
+    "ch02_s106",
+    "ch02_s139",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "mainly",
+   "count": 15,
+   "sections": [
+    "ch02_s006",
+    "ch02_s034",
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s081",
+    "ch02_s086",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "Myasthenia",
+   "count": 15,
+   "sections": [
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s111",
+    "ch02_s124",
+    "ch02_s125",
+    "ch02_s127",
+    "ch02_s149",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "selectivity",
+   "count": 15,
+   "sections": [
+    "ch02_s028",
+    "ch02_s038",
+    "ch02_s040",
+    "ch02_s043",
+    "ch02_s076",
+    "ch02_s091",
+    "ch02_s102",
+    "ch02_s114",
+    "ch02_s115",
+    "ch02_s116",
+    "ch02_s118",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "Skeletal",
+   "count": 15,
+   "sections": [
+    "ch02_s003",
+    "ch02_s008",
+    "ch02_s013",
+    "ch02_s015",
+    "ch02_s030",
+    "ch02_s040",
+    "ch02_s045",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s091",
+    "ch02_s101",
+    "ch02_s105",
+    "ch02_s109",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Neuromuscular",
+   "count": 14,
+   "sections": [
+    "ch02_s003",
+    "ch02_s010",
+    "ch02_s015",
+    "ch02_s040",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s110",
+    "ch02_s123",
+    "ch02_s150",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "associated",
+   "count": 13,
+   "sections": [
+    "ch02_s007",
+    "ch02_s035",
+    "ch02_s048",
+    "ch02_s081",
+    "ch02_s085",
+    "ch02_s096",
+    "ch02_s107",
+    "ch02_s116",
+    "ch02_s138",
+    "ch02_s142",
+    "ch02_s144",
+    "ch02_s147",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "bladder",
+   "count": 13,
+   "sections": [
+    "ch02_s015",
+    "ch02_s060",
+    "ch02_s093",
+    "ch02_s095",
+    "ch02_s104",
+    "ch02_s113",
+    "ch02_s116",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "Catecholamines",
+   "count": 13,
+   "sections": [
+    "ch02_s004",
+    "ch02_s028",
+    "ch02_s051",
+    "ch02_s053",
+    "ch02_s056",
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "Ergotamine",
+   "count": 13,
+   "sections": [
+    "ch02_s064",
+    "ch02_s066",
+    "ch02_s067",
+    "ch02_s072",
+    "ch02_s074",
+    "ch02_s126",
+    "ch02_s127",
+    "ch02_s128",
+    "ch02_s140"
+   ]
+  },
+  {
+   "term": "Receptor",
+   "count": 13,
+   "sections": [
+    "ch02_s028",
+    "ch02_s046",
+    "ch02_s052",
+    "ch02_s053",
+    "ch02_s059",
+    "ch02_s061",
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s069",
+    "ch02_s099",
+    "ch02_s111",
+    "ch02_s123",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "alpha-",
+   "count": 12,
+   "sections": [
+    "ch02_s042",
+    "ch02_s053",
+    "ch02_s066",
+    "ch02_s080",
+    "ch02_s083",
+    "ch02_s125",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Asthma",
+   "count": 12,
+   "sections": [
+    "ch02_s039",
+    "ch02_s052",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s098",
+    "ch02_s114",
+    "ch02_s124",
+    "ch02_s126",
+    "ch02_s137",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "autonomic",
+   "count": 12,
+   "sections": [
+    "ch02_s001",
+    "ch02_s011",
+    "ch02_s017",
+    "ch02_s051",
+    "ch02_s091",
+    "ch02_s098",
+    "ch02_s133",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "drops",
+   "count": 12,
+   "sections": [
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s094",
+    "ch02_s096",
+    "ch02_s102",
+    "ch02_s108",
+    "ch02_s117",
+    "ch02_s136",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "flow",
+   "count": 12,
+   "sections": [
+    "ch02_s015",
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s060",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s133",
+    "ch02_s138",
+    "ch02_s142",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "Glaucoma",
+   "count": 12,
+   "sections": [
+    "ch02_s080",
+    "ch02_s094",
+    "ch02_s096",
+    "ch02_s102",
+    "ch02_s108",
+    "ch02_s111",
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s124",
+    "ch02_s126",
+    "ch02_s143",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "gravis",
+   "count": 12,
+   "sections": [
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s111",
+    "ch02_s124",
+    "ch02_s125",
+    "ch02_s127",
+    "ch02_s149",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "inhibitors",
+   "count": 12,
+   "sections": [
+    "ch02_s092",
+    "ch02_s093",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s107",
+    "ch02_s108",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Metabolism",
+   "count": 12,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s010",
+    "ch02_s077",
+    "ch02_s079",
+    "ch02_s123",
+    "ch02_s132",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "pain",
+   "count": 12,
+   "sections": [
+    "ch02_s032",
+    "ch02_s045",
+    "ch02_s049",
+    "ch02_s067",
+    "ch02_s070",
+    "ch02_s071",
+    "ch02_s072",
+    "ch02_s074",
+    "ch02_s123",
+    "ch02_s142",
+    "ch02_s152",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "secretions",
+   "count": 12,
+   "sections": [
+    "ch02_s003",
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s093",
+    "ch02_s109",
+    "ch02_s114",
+    "ch02_s115",
+    "ch02_s120",
+    "ch02_s145",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Stimulates",
+   "count": 12,
+   "sections": [
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s037",
+    "ch02_s041",
+    "ch02_s046",
+    "ch02_s047",
+    "ch02_s083",
+    "ch02_s094",
+    "ch02_s095"
+   ]
+  },
+  {
+   "term": "contractility",
+   "count": 11,
+   "sections": [
+    "ch02_s012",
+    "ch02_s033",
+    "ch02_s034",
+    "ch02_s041",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Depression",
+   "count": 11,
+   "sections": [
+    "ch02_s007",
+    "ch02_s036",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s084",
+    "ch02_s090",
+    "ch02_s098",
+    "ch02_s137",
+    "ch02_s146",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Excessive",
+   "count": 11,
+   "sections": [
+    "ch02_s032",
+    "ch02_s056",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s114",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "ganglia",
+   "count": 11,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003",
+    "ch02_s009",
+    "ch02_s091",
+    "ch02_s098",
+    "ch02_s118",
+    "ch02_s122",
+    "ch02_s130",
+    "ch02_s133"
+   ]
+  },
+  {
+   "term": "GIT",
+   "count": 11,
+   "sections": [
+    "ch02_s003",
+    "ch02_s014",
+    "ch02_s090",
+    "ch02_s098",
+    "ch02_s101",
+    "ch02_s103",
+    "ch02_s109",
+    "ch02_s113",
+    "ch02_s115",
+    "ch02_s121"
+   ]
+  },
+  {
+   "term": "Inhibition",
+   "count": 11,
+   "sections": [
+    "ch02_s007",
+    "ch02_s069",
+    "ch02_s078",
+    "ch02_s092",
+    "ch02_s098",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s140",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "IOP",
+   "count": 11,
+   "sections": [
+    "ch02_s016",
+    "ch02_s078",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s096",
+    "ch02_s113",
+    "ch02_s120",
+    "ch02_s123",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "Plasma",
+   "count": 11,
+   "sections": [
+    "ch02_s009",
+    "ch02_s017",
+    "ch02_s059",
+    "ch02_s078",
+    "ch02_s123",
+    "ch02_s133",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Reflex",
+   "count": 11,
+   "sections": [
+    "ch02_s034",
+    "ch02_s042",
+    "ch02_s051",
+    "ch02_s055",
+    "ch02_s057",
+    "ch02_s059",
+    "ch02_s061",
+    "ch02_s114",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "resistance",
+   "count": 11,
+   "sections": [
+    "ch02_s038",
+    "ch02_s046",
+    "ch02_s058",
+    "ch02_s060",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s085",
+    "ch02_s130",
+    "ch02_s134",
+    "ch02_s144",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "act",
+   "count": 10,
+   "sections": [
+    "ch02_s007",
+    "ch02_s028",
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s065",
+    "ch02_s092",
+    "ch02_s096",
+    "ch02_s107"
+   ]
+  },
+  {
+   "term": "ACTING",
+   "count": 10,
+   "sections": [
+    "ch02_s005",
+    "ch02_s031",
+    "ch02_s045",
+    "ch02_s047",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s117",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Alpha-blockers",
+   "count": 10,
+   "sections": [
+    "ch02_s056",
+    "ch02_s058",
+    "ch02_s080",
+    "ch02_s126",
+    "ch02_s127"
+   ]
+  },
+  {
+   "term": "alpha1 receptors",
+   "count": 10,
+   "sections": [
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s043",
+    "ch02_s051",
+    "ch02_s060",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s129"
+   ]
+  },
+  {
+   "term": "arrhythmia",
+   "count": 10,
+   "sections": [
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s038",
+    "ch02_s040",
+    "ch02_s049",
+    "ch02_s058",
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "COP",
+   "count": 10,
+   "sections": [
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s059",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "CVS",
+   "count": 10,
+   "sections": [
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s060",
+    "ch02_s078",
+    "ch02_s082",
+    "ch02_s093",
+    "ch02_s109",
+    "ch02_s113",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "EXCEPT",
+   "count": 10,
+   "sections": [
+    "ch02_s002",
+    "ch02_s129",
+    "ch02_s130",
+    "ch02_s134",
+    "ch02_s137",
+    "ch02_s143",
+    "ch02_s148",
+    "ch02_s149",
+    "ch02_s152",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "local",
+   "count": 10,
+   "sections": [
+    "ch02_s029",
+    "ch02_s031",
+    "ch02_s044",
+    "ch02_s078",
+    "ch02_s094",
+    "ch02_s096",
+    "ch02_s102",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "Myocardial",
+   "count": 10,
+   "sections": [
+    "ch02_s036",
+    "ch02_s079",
+    "ch02_s081",
+    "ch02_s132",
+    "ch02_s134",
+    "ch02_s144",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "Organophosphate",
+   "count": 10,
+   "sections": [
+    "ch02_s093",
+    "ch02_s108",
+    "ch02_s109",
+    "ch02_s110",
+    "ch02_s120",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s152",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Physostigmine",
+   "count": 10,
+   "sections": [
+    "ch02_s092",
+    "ch02_s101",
+    "ch02_s102",
+    "ch02_s103",
+    "ch02_s110",
+    "ch02_s111",
+    "ch02_s149",
+    "ch02_s151",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Pyridostigmine",
+   "count": 10,
+   "sections": [
+    "ch02_s092",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s111",
+    "ch02_s149",
+    "ch02_s150",
+    "ch02_s151",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "reverse",
+   "count": 10,
+   "sections": [
+    "ch02_s031",
+    "ch02_s036",
+    "ch02_s053",
+    "ch02_s095",
+    "ch02_s102",
+    "ch02_s104",
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Senile",
+   "count": 10,
+   "sections": [
+    "ch02_s066",
+    "ch02_s069",
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s141",
+    "ch02_s142",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "serotonin",
+   "count": 10,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s050",
+    "ch02_s063",
+    "ch02_s065",
+    "ch02_s071",
+    "ch02_s088",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "Succinylcholine",
+   "count": 10,
+   "sections": [
+    "ch02_s010",
+    "ch02_s123",
+    "ch02_s125",
+    "ch02_s151",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "systolic",
+   "count": 10,
+   "sections": [
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s042",
+    "ch02_s079",
+    "ch02_s110",
+    "ch02_s134",
+    "ch02_s137",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "absorbed",
+   "count": 9,
+   "sections": [
+    "ch02_s028",
+    "ch02_s029",
+    "ch02_s044",
+    "ch02_s077",
+    "ch02_s078",
+    "ch02_s103",
+    "ch02_s108",
+    "ch02_s112",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "administration",
+   "count": 9,
+   "sections": [
+    "ch02_s031",
+    "ch02_s051",
+    "ch02_s074",
+    "ch02_s077",
+    "ch02_s095",
+    "ch02_s146",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Adrenergic",
+   "count": 9,
+   "sections": [
+    "ch02_s028",
+    "ch02_s047",
+    "ch02_s053",
+    "ch02_s054",
+    "ch02_s057",
+    "ch02_s076",
+    "ch02_s129",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Amphetamine",
+   "count": 9,
+   "sections": [
+    "ch02_s005",
+    "ch02_s047",
+    "ch02_s048",
+    "ch02_s050",
+    "ch02_s134",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "Blockade",
+   "count": 9,
+   "sections": [
+    "ch02_s055",
+    "ch02_s059",
+    "ch02_s060",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s098",
+    "ch02_s113",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "Blocking",
+   "count": 9,
+   "sections": [
+    "ch02_s047",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s113",
+    "ch02_s115",
+    "ch02_s118",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "caused",
+   "count": 9,
+   "sections": [
+    "ch02_s051",
+    "ch02_s081",
+    "ch02_s105",
+    "ch02_s114",
+    "ch02_s118",
+    "ch02_s140",
+    "ch02_s146",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "coronary",
+   "count": 9,
+   "sections": [
+    "ch02_s013",
+    "ch02_s030",
+    "ch02_s070",
+    "ch02_s074",
+    "ch02_s079",
+    "ch02_s133",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "Deficiency",
+   "count": 9,
+   "sections": [
+    "ch02_s007",
+    "ch02_s009",
+    "ch02_s010",
+    "ch02_s084",
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "infusion",
+   "count": 9,
+   "sections": [
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s078",
+    "ch02_s137",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Liver",
+   "count": 9,
+   "sections": [
+    "ch02_s006",
+    "ch02_s009",
+    "ch02_s014",
+    "ch02_s035",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s123",
+    "ch02_s132",
+    "ch02_s133"
+   ]
+  },
+  {
+   "term": "min",
+   "count": 9,
+   "sections": [
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s036",
+    "ch02_s061",
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Natural",
+   "count": 9,
+   "sections": [
+    "ch02_s029",
+    "ch02_s034",
+    "ch02_s037",
+    "ch02_s063",
+    "ch02_s064",
+    "ch02_s091",
+    "ch02_s096",
+    "ch02_s101",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Pharmacological",
+   "count": 9,
+   "sections": [
+    "ch02_s030",
+    "ch02_s065",
+    "ch02_s078",
+    "ch02_s083",
+    "ch02_s085",
+    "ch02_s088",
+    "ch02_s093",
+    "ch02_s100",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "Phenoxybenzamine",
+   "count": 9,
+   "sections": [
+    "ch02_s054",
+    "ch02_s055",
+    "ch02_s056",
+    "ch02_s058",
+    "ch02_s140",
+    "ch02_s141",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "Prazosin",
+   "count": 9,
+   "sections": [
+    "ch02_s054",
+    "ch02_s058",
+    "ch02_s060",
+    "ch02_s061",
+    "ch02_s140",
+    "ch02_s141",
+    "ch02_s146",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Sweating",
+   "count": 9,
+   "sections": [
+    "ch02_s016",
+    "ch02_s056",
+    "ch02_s093",
+    "ch02_s097",
+    "ch02_s109",
+    "ch02_s120",
+    "ch02_s129"
+   ]
+  },
+  {
+   "term": "Synthetic",
+   "count": 9,
+   "sections": [
+    "ch02_s029",
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s038",
+    "ch02_s041",
+    "ch02_s096",
+    "ch02_s103",
+    "ch02_s112",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "treat",
+   "count": 9,
+   "sections": [
+    "ch02_s046",
+    "ch02_s084",
+    "ch02_s095",
+    "ch02_s102",
+    "ch02_s112",
+    "ch02_s126",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "administered",
+   "count": 8,
+   "sections": [
+    "ch02_s017",
+    "ch02_s029",
+    "ch02_s036",
+    "ch02_s053",
+    "ch02_s064",
+    "ch02_s078",
+    "ch02_s095",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "alkaloids",
+   "count": 8,
+   "sections": [
+    "ch02_s054",
+    "ch02_s063",
+    "ch02_s064",
+    "ch02_s070",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "Clonidine",
+   "count": 8,
+   "sections": [
+    "ch02_s045",
+    "ch02_s075",
+    "ch02_s085",
+    "ch02_s138",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Combined",
+   "count": 8,
+   "sections": [
+    "ch02_s057",
+    "ch02_s059",
+    "ch02_s060",
+    "ch02_s067",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s087"
+   ]
+  },
+  {
+   "term": "conduction",
+   "count": 8,
+   "sections": [
+    "ch02_s012",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s081",
+    "ch02_s093",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Ephedrine",
+   "count": 8,
+   "sections": [
+    "ch02_s051",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "HCl",
+   "count": 8,
+   "sections": [
+    "ch02_s014",
+    "ch02_s090",
+    "ch02_s093",
+    "ch02_s098",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "Histamine",
+   "count": 8,
+   "sections": [
+    "ch02_s011",
+    "ch02_s017",
+    "ch02_s031",
+    "ch02_s123",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "humor",
+   "count": 8,
+   "sections": [
+    "ch02_s016",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s113",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "junction",
+   "count": 8,
+   "sections": [
+    "ch02_s003",
+    "ch02_s040",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "lead",
+   "count": 8,
+   "sections": [
+    "ch02_s007",
+    "ch02_s044",
+    "ch02_s051",
+    "ch02_s087",
+    "ch02_s095",
+    "ch02_s098",
+    "ch02_s131",
+    "ch02_s150"
+   ]
+  },
+  {
+   "term": "Management",
+   "count": 8,
+   "sections": [
+    "ch02_s056",
+    "ch02_s086",
+    "ch02_s110",
+    "ch02_s136",
+    "ch02_s137",
+    "ch02_s154",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "medulla",
+   "count": 8,
+   "sections": [
+    "ch02_s004",
+    "ch02_s006",
+    "ch02_s034",
+    "ch02_s047",
+    "ch02_s056",
+    "ch02_s088",
+    "ch02_s091",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "MIGRAINE",
+   "count": 8,
+   "sections": [
+    "ch02_s066",
+    "ch02_s067",
+    "ch02_s071",
+    "ch02_s074",
+    "ch02_s080",
+    "ch02_s125",
+    "ch02_s127"
+   ]
+  },
+  {
+   "term": "Mydriasis",
+   "count": 8,
+   "sections": [
+    "ch02_s016",
+    "ch02_s030",
+    "ch02_s113",
+    "ch02_s117",
+    "ch02_s120",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Non-selective",
+   "count": 8,
+   "sections": [
+    "ch02_s041",
+    "ch02_s054",
+    "ch02_s055",
+    "ch02_s059",
+    "ch02_s076",
+    "ch02_s081",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "Parasympathetic",
+   "count": 8,
+   "sections": [
+    "ch02_s002",
+    "ch02_s011",
+    "ch02_s090",
+    "ch02_s091",
+    "ch02_s113",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "prostate",
+   "count": 8,
+   "sections": [
+    "ch02_s060",
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s141",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "renal",
+   "count": 8,
+   "sections": [
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s046",
+    "ch02_s060",
+    "ch02_s078",
+    "ch02_s086",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Salivation",
+   "count": 8,
+   "sections": [
+    "ch02_s014",
+    "ch02_s093",
+    "ch02_s097",
+    "ch02_s101",
+    "ch02_s109",
+    "ch02_s113",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "side",
+   "count": 8,
+   "sections": [
+    "ch02_s031",
+    "ch02_s051",
+    "ch02_s081",
+    "ch02_s084",
+    "ch02_s090",
+    "ch02_s091",
+    "ch02_s097",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "Sudden",
+   "count": 8,
+   "sections": [
+    "ch02_s034",
+    "ch02_s049",
+    "ch02_s071",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s087",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "toxicity",
+   "count": 8,
+   "sections": [
+    "ch02_s050",
+    "ch02_s109",
+    "ch02_s110",
+    "ch02_s111",
+    "ch02_s120",
+    "ch02_s125",
+    "ch02_s152",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Tremors",
+   "count": 8,
+   "sections": [
+    "ch02_s015",
+    "ch02_s033",
+    "ch02_s040",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s081",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "accumulation",
+   "count": 7,
+   "sections": [
+    "ch02_s007",
+    "ch02_s030",
+    "ch02_s050",
+    "ch02_s071",
+    "ch02_s092",
+    "ch02_s100"
+   ]
+  },
+  {
+   "term": "Activation",
+   "count": 7,
+   "sections": [
+    "ch02_s034",
+    "ch02_s051",
+    "ch02_s072",
+    "ch02_s073",
+    "ch02_s130",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "antagonists",
+   "count": 7,
+   "sections": [
+    "ch02_s053",
+    "ch02_s056",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s117",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "beta-",
+   "count": 7,
+   "sections": [
+    "ch02_s030",
+    "ch02_s036",
+    "ch02_s053",
+    "ch02_s077",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "beta2 receptors",
+   "count": 7,
+   "sections": [
+    "ch02_s038",
+    "ch02_s040",
+    "ch02_s041",
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Bronchospasm",
+   "count": 7,
+   "sections": [
+    "ch02_s031",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s109",
+    "ch02_s123",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "catecholamine",
+   "count": 7,
+   "sections": [
+    "ch02_s006",
+    "ch02_s029",
+    "ch02_s034",
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s041"
+   ]
+  },
+  {
+   "term": "ChE",
+   "count": 7,
+   "sections": [
+    "ch02_s008",
+    "ch02_s009",
+    "ch02_s092",
+    "ch02_s093",
+    "ch02_s108",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Cholinergic",
+   "count": 7,
+   "sections": [
+    "ch02_s001",
+    "ch02_s016",
+    "ch02_s091",
+    "ch02_s092",
+    "ch02_s106",
+    "ch02_s113",
+    "ch02_s128"
+   ]
+  },
+  {
+   "term": "Contraindicated",
+   "count": 7,
+   "sections": [
+    "ch02_s067",
+    "ch02_s074",
+    "ch02_s095",
+    "ch02_s099",
+    "ch02_s104",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Contraindications",
+   "count": 7,
+   "sections": [
+    "ch02_s033",
+    "ch02_s082",
+    "ch02_s098",
+    "ch02_s121",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "control",
+   "count": 7,
+   "sections": [
+    "ch02_s058",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s110",
+    "ch02_s123",
+    "ch02_s147",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "diastolic",
+   "count": 7,
+   "sections": [
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s042",
+    "ch02_s079",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "Direct",
+   "count": 7,
+   "sections": [
+    "ch02_s051",
+    "ch02_s059",
+    "ch02_s066",
+    "ch02_s067",
+    "ch02_s092",
+    "ch02_s111",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "dry",
+   "count": 7,
+   "sections": [
+    "ch02_s087",
+    "ch02_s096",
+    "ch02_s113",
+    "ch02_s120",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "enlarged",
+   "count": 7,
+   "sections": [
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s141",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "failure",
+   "count": 7,
+   "sections": [
+    "ch02_s033",
+    "ch02_s060",
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "found",
+   "count": 7,
+   "sections": [
+    "ch02_s011",
+    "ch02_s017",
+    "ch02_s112",
+    "ch02_s130",
+    "ch02_s133"
+   ]
+  },
+  {
+   "term": "hydrolysis",
+   "count": 7,
+   "sections": [
+    "ch02_s008",
+    "ch02_s078",
+    "ch02_s091",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Increases",
+   "count": 7,
+   "sections": [
+    "ch02_s030",
+    "ch02_s041",
+    "ch02_s067",
+    "ch02_s081",
+    "ch02_s105",
+    "ch02_s108",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "muscarinic receptors",
+   "count": 7,
+   "sections": [
+    "ch02_s095",
+    "ch02_s113",
+    "ch02_s118",
+    "ch02_s123",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "nervous",
+   "count": 7,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003",
+    "ch02_s088",
+    "ch02_s108",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Neuronal",
+   "count": 7,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s047",
+    "ch02_s050",
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "orally",
+   "count": 7,
+   "sections": [
+    "ch02_s028",
+    "ch02_s051",
+    "ch02_s064",
+    "ch02_s095",
+    "ch02_s096",
+    "ch02_s123",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "outflow",
+   "count": 7,
+   "sections": [
+    "ch02_s033",
+    "ch02_s045",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s083",
+    "ch02_s085",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Pheochromocytoma",
+   "count": 7,
+   "sections": [
+    "ch02_s006",
+    "ch02_s056",
+    "ch02_s080",
+    "ch02_s126",
+    "ch02_s127",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "Plant",
+   "count": 7,
+   "sections": [
+    "ch02_s050",
+    "ch02_s051",
+    "ch02_s088",
+    "ch02_s096",
+    "ch02_s101",
+    "ch02_s112",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "preferred",
+   "count": 7,
+   "sections": [
+    "ch02_s081",
+    "ch02_s105",
+    "ch02_s117",
+    "ch02_s123",
+    "ch02_s153",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Prolonged",
+   "count": 7,
+   "sections": [
+    "ch02_s044",
+    "ch02_s051",
+    "ch02_s068",
+    "ch02_s071",
+    "ch02_s123",
+    "ch02_s131",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Reserpine",
+   "count": 7,
+   "sections": [
+    "ch02_s088",
+    "ch02_s126",
+    "ch02_s140",
+    "ch02_s145",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Ritodrine",
+   "count": 7,
+   "sections": [
+    "ch02_s038",
+    "ch02_s039",
+    "ch02_s052",
+    "ch02_s125",
+    "ch02_s137",
+    "ch02_s138",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "True",
+   "count": 7,
+   "sections": [
+    "ch02_s009",
+    "ch02_s129",
+    "ch02_s133",
+    "ch02_s151",
+    "ch02_s154",
+    "ch02_s157"
+   ]
+  },
+  {
+   "term": "Uterine",
+   "count": 7,
+   "sections": [
+    "ch02_s038",
+    "ch02_s039",
+    "ch02_s052",
+    "ch02_s066",
+    "ch02_s068",
+    "ch02_s070"
+   ]
+  },
+  {
+   "term": "vessels",
+   "count": 7,
+   "sections": [
+    "ch02_s002",
+    "ch02_s013",
+    "ch02_s030",
+    "ch02_s074",
+    "ch02_s078",
+    "ch02_s144",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Absorption",
+   "count": 6,
+   "sections": [
+    "ch02_s029",
+    "ch02_s031",
+    "ch02_s064",
+    "ch02_s067",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "acts",
+   "count": 6,
+   "sections": [
+    "ch02_s051",
+    "ch02_s091",
+    "ch02_s106",
+    "ch02_s134",
+    "ch02_s135",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "adrenal",
+   "count": 6,
+   "sections": [
+    "ch02_s001",
+    "ch02_s004",
+    "ch02_s056",
+    "ch02_s088",
+    "ch02_s091",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "alkaloid",
+   "count": 6,
+   "sections": [
+    "ch02_s050",
+    "ch02_s051",
+    "ch02_s088",
+    "ch02_s096",
+    "ch02_s101",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "alpha-receptors",
+   "count": 6,
+   "sections": [
+    "ch02_s059",
+    "ch02_s066"
+   ]
+  },
+  {
+   "term": "amines",
+   "count": 6,
+   "sections": [
+    "ch02_s088",
+    "ch02_s112",
+    "ch02_s113",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Atracurium",
+   "count": 6,
+   "sections": [
+    "ch02_s123",
+    "ch02_s126",
+    "ch02_s150",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Bethanechol",
+   "count": 6,
+   "sections": [
+    "ch02_s095",
+    "ch02_s111",
+    "ch02_s126",
+    "ch02_s154",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "blocker",
+   "count": 6,
+   "sections": [
+    "ch02_s010",
+    "ch02_s058",
+    "ch02_s078",
+    "ch02_s110",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "Children",
+   "count": 6,
+   "sections": [
+    "ch02_s048",
+    "ch02_s113",
+    "ch02_s120",
+    "ch02_s121",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Ciliary",
+   "count": 6,
+   "sections": [
+    "ch02_s016",
+    "ch02_s078",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "conditions",
+   "count": 6,
+   "sections": [
+    "ch02_s030",
+    "ch02_s033",
+    "ch02_s045",
+    "ch02_s138",
+    "ch02_s139",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "cord",
+   "count": 6,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003",
+    "ch02_s045",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "depolarization",
+   "count": 6,
+   "sections": [
+    "ch02_s106",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "disorder",
+   "count": 6,
+   "sections": [
+    "ch02_s047",
+    "ch02_s048",
+    "ch02_s049",
+    "ch02_s116",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Donepezil",
+   "count": 6,
+   "sections": [
+    "ch02_s092",
+    "ch02_s107",
+    "ch02_s111",
+    "ch02_s150",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "drainage",
+   "count": 6,
+   "sections": [
+    "ch02_s016",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s113",
+    "ch02_s154",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Edrophonium",
+   "count": 6,
+   "sections": [
+    "ch02_s106",
+    "ch02_s111",
+    "ch02_s149",
+    "ch02_s150",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "endings",
+   "count": 6,
+   "sections": [
+    "ch02_s004",
+    "ch02_s051",
+    "ch02_s091",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Ergots",
+   "count": 6,
+   "sections": [
+    "ch02_s063",
+    "ch02_s064",
+    "ch02_s065",
+    "ch02_s068"
+   ]
+  },
+  {
+   "term": "Glands",
+   "count": 6,
+   "sections": [
+    "ch02_s001",
+    "ch02_s013",
+    "ch02_s091",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "hemorrhage",
+   "count": 6,
+   "sections": [
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s066",
+    "ch02_s068",
+    "ch02_s125",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "hepatic",
+   "count": 6,
+   "sections": [
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s077",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "ileus",
+   "count": 6,
+   "sections": [
+    "ch02_s095",
+    "ch02_s104",
+    "ch02_s111",
+    "ch02_s121",
+    "ch02_s149",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "improve",
+   "count": 6,
+   "sections": [
+    "ch02_s031",
+    "ch02_s048",
+    "ch02_s059",
+    "ch02_s079",
+    "ch02_s106",
+    "ch02_s107"
+   ]
+  },
+  {
+   "term": "induce",
+   "count": 6,
+   "sections": [
+    "ch02_s039",
+    "ch02_s040",
+    "ch02_s067",
+    "ch02_s068",
+    "ch02_s069",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Kidney",
+   "count": 6,
+   "sections": [
+    "ch02_s015",
+    "ch02_s035",
+    "ch02_s077",
+    "ch02_s078",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Manifestations",
+   "count": 6,
+   "sections": [
+    "ch02_s050",
+    "ch02_s084",
+    "ch02_s090",
+    "ch02_s102",
+    "ch02_s109",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "MAO",
+   "count": 6,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s029",
+    "ch02_s088",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Miosis",
+   "count": 6,
+   "sections": [
+    "ch02_s016",
+    "ch02_s057",
+    "ch02_s093",
+    "ch02_s101",
+    "ch02_s102",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "motility",
+   "count": 6,
+   "sections": [
+    "ch02_s003",
+    "ch02_s014",
+    "ch02_s093",
+    "ch02_s113",
+    "ch02_s129"
+   ]
+  },
+  {
+   "term": "Nausea",
+   "count": 6,
+   "sections": [
+    "ch02_s070",
+    "ch02_s097",
+    "ch02_s099",
+    "ch02_s119",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "nicotinic receptors",
+   "count": 6,
+   "sections": [
+    "ch02_s091",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s100",
+    "ch02_s105",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "Obstructive",
+   "count": 6,
+   "sections": [
+    "ch02_s033",
+    "ch02_s080",
+    "ch02_s114",
+    "ch02_s121",
+    "ch02_s125",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Occurs",
+   "count": 6,
+   "sections": [
+    "ch02_s010",
+    "ch02_s061",
+    "ch02_s071",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "organs",
+   "count": 6,
+   "sections": [
+    "ch02_s002",
+    "ch02_s015",
+    "ch02_s035",
+    "ch02_s091",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "Orthostatic",
+   "count": 6,
+   "sections": [
+    "ch02_s051",
+    "ch02_s052",
+    "ch02_s055",
+    "ch02_s057",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "Paralytic",
+   "count": 6,
+   "sections": [
+    "ch02_s095",
+    "ch02_s104",
+    "ch02_s111",
+    "ch02_s121",
+    "ch02_s149",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "pass",
+   "count": 6,
+   "sections": [
+    "ch02_s028",
+    "ch02_s029",
+    "ch02_s077",
+    "ch02_s101",
+    "ch02_s103",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "Phenylephrine",
+   "count": 6,
+   "sections": [
+    "ch02_s042",
+    "ch02_s052",
+    "ch02_s117",
+    "ch02_s134",
+    "ch02_s139",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Pilocarpine",
+   "count": 6,
+   "sections": [
+    "ch02_s092",
+    "ch02_s096",
+    "ch02_s111",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Pralidoxime",
+   "count": 6,
+   "sections": [
+    "ch02_s110",
+    "ch02_s125",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "pulmonary",
+   "count": 6,
+   "sections": [
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s114",
+    "ch02_s135",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "reduce",
+   "count": 6,
+   "sections": [
+    "ch02_s031",
+    "ch02_s086",
+    "ch02_s114",
+    "ch02_s115",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "resulting",
+   "count": 6,
+   "sections": [
+    "ch02_s031",
+    "ch02_s055",
+    "ch02_s081",
+    "ch02_s100",
+    "ch02_s105",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "Rise",
+   "count": 6,
+   "sections": [
+    "ch02_s032",
+    "ch02_s120",
+    "ch02_s123",
+    "ch02_s134",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "similar",
+   "count": 6,
+   "sections": [
+    "ch02_s050",
+    "ch02_s079",
+    "ch02_s091",
+    "ch02_s103",
+    "ch02_s105",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "spasm",
+   "count": 6,
+   "sections": [
+    "ch02_s045",
+    "ch02_s068",
+    "ch02_s074",
+    "ch02_s116",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "spinal",
+   "count": 6,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003",
+    "ch02_s045",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "terminals",
+   "count": 6,
+   "sections": [
+    "ch02_s003",
+    "ch02_s005",
+    "ch02_s008",
+    "ch02_s011",
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "test",
+   "count": 6,
+   "sections": [
+    "ch02_s061",
+    "ch02_s084",
+    "ch02_s105",
+    "ch02_s106",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "uptake",
+   "count": 6,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s047",
+    "ch02_s050",
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "Urinary",
+   "count": 6,
+   "sections": [
+    "ch02_s006",
+    "ch02_s093",
+    "ch02_s113",
+    "ch02_s116",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "vision",
+   "count": 6,
+   "sections": [
+    "ch02_s016",
+    "ch02_s093",
+    "ch02_s113",
+    "ch02_s120",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "work",
+   "count": 6,
+   "sections": [
+    "ch02_s030",
+    "ch02_s032",
+    "ch02_s079",
+    "ch02_s135",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "Acetylcholine",
+   "count": 5,
+   "sections": [
+    "ch02_s001",
+    "ch02_s008",
+    "ch02_s091",
+    "ch02_s130",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "adrenoceptor",
+   "count": 5,
+   "sections": [
+    "ch02_s051",
+    "ch02_s081",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "aging",
+   "count": 5,
+   "sections": [
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s153",
+    "ch02_s157"
+   ]
+  },
+  {
+   "term": "airway",
+   "count": 5,
+   "sections": [
+    "ch02_s031",
+    "ch02_s078",
+    "ch02_s109",
+    "ch02_s110",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "alone",
+   "count": 5,
+   "sections": [
+    "ch02_s035",
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "Angina",
+   "count": 5,
+   "sections": [
+    "ch02_s030",
+    "ch02_s079",
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "antagonist",
+   "count": 5,
+   "sections": [
+    "ch02_s055",
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s077",
+    "ch02_s116"
+   ]
+  },
+  {
+   "term": "Any",
+   "count": 5,
+   "sections": [
+    "ch02_s029",
+    "ch02_s049",
+    "ch02_s081",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "arrest",
+   "count": 5,
+   "sections": [
+    "ch02_s031",
+    "ch02_s052",
+    "ch02_s095",
+    "ch02_s151",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "available",
+   "count": 5,
+   "sections": [
+    "ch02_s029",
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s115",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "BEST",
+   "count": 5,
+   "sections": [
+    "ch02_s128",
+    "ch02_s142",
+    "ch02_s144",
+    "ch02_s147",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Brain",
+   "count": 5,
+   "sections": [
+    "ch02_s004",
+    "ch02_s006",
+    "ch02_s035",
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "cAMP",
+   "count": 5,
+   "sections": [
+    "ch02_s030",
+    "ch02_s081",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "causing",
+   "count": 5,
+   "sections": [
+    "ch02_s071",
+    "ch02_s093",
+    "ch02_s094",
+    "ch02_s108",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "Competitive",
+   "count": 5,
+   "sections": [
+    "ch02_s113",
+    "ch02_s122",
+    "ch02_s123",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "compounds",
+   "count": 5,
+   "sections": [
+    "ch02_s063",
+    "ch02_s064",
+    "ch02_s093",
+    "ch02_s108",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Congenital",
+   "count": 5,
+   "sections": [
+    "ch02_s010",
+    "ch02_s080",
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "Continuous",
+   "count": 5,
+   "sections": [
+    "ch02_s035",
+    "ch02_s036",
+    "ch02_s044",
+    "ch02_s051",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "Cycloplegia",
+   "count": 5,
+   "sections": [
+    "ch02_s113",
+    "ch02_s117",
+    "ch02_s120",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "derivatives",
+   "count": 5,
+   "sections": [
+    "ch02_s047",
+    "ch02_s112",
+    "ch02_s123",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Diarrhea",
+   "count": 5,
+   "sections": [
+    "ch02_s090",
+    "ch02_s097",
+    "ch02_s101",
+    "ch02_s109",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "Dobutamine",
+   "count": 5,
+   "sections": [
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s052",
+    "ch02_s128"
+   ]
+  },
+  {
+   "term": "either",
+   "count": 5,
+   "sections": [
+    "ch02_s028",
+    "ch02_s053",
+    "ch02_s076",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "fewer",
+   "count": 5,
+   "sections": [
+    "ch02_s031",
+    "ch02_s051",
+    "ch02_s091",
+    "ch02_s106",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "form",
+   "count": 5,
+   "sections": [
+    "ch02_s004",
+    "ch02_s006",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "GFR",
+   "count": 5,
+   "sections": [
+    "ch02_s035",
+    "ch02_s059",
+    "ch02_s060",
+    "ch02_s085",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Headache",
+   "count": 5,
+   "sections": [
+    "ch02_s056",
+    "ch02_s071",
+    "ch02_s099",
+    "ch02_s101"
+   ]
+  },
+  {
+   "term": "include",
+   "count": 5,
+   "sections": [
+    "ch02_s011",
+    "ch02_s097",
+    "ch02_s106",
+    "ch02_s108",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "incontinence",
+   "count": 5,
+   "sections": [
+    "ch02_s061",
+    "ch02_s116",
+    "ch02_s125",
+    "ch02_s142",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "increasing",
+   "count": 5,
+   "sections": [
+    "ch02_s035",
+    "ch02_s076",
+    "ch02_s095",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "inotropic",
+   "count": 5,
+   "sections": [
+    "ch02_s030",
+    "ch02_s078",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "intracellular",
+   "count": 5,
+   "sections": [
+    "ch02_s030",
+    "ch02_s081",
+    "ch02_s130",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "Irreversible",
+   "count": 5,
+   "sections": [
+    "ch02_s055",
+    "ch02_s093",
+    "ch02_s100",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "Isoprenaline",
+   "count": 5,
+   "sections": [
+    "ch02_s041",
+    "ch02_s134",
+    "ch02_s135",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "labor",
+   "count": 5,
+   "sections": [
+    "ch02_s039",
+    "ch02_s068",
+    "ch02_s125",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "little",
+   "count": 5,
+   "sections": [
+    "ch02_s006",
+    "ch02_s034",
+    "ch02_s036",
+    "ch02_s061",
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "Methyldopa",
+   "count": 5,
+   "sections": [
+    "ch02_s084",
+    "ch02_s139",
+    "ch02_s145",
+    "ch02_s146",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Midodrine",
+   "count": 5,
+   "sections": [
+    "ch02_s051",
+    "ch02_s052",
+    "ch02_s135",
+    "ch02_s139",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "minutes",
+   "count": 5,
+   "sections": [
+    "ch02_s031",
+    "ch02_s101",
+    "ch02_s106",
+    "ch02_s123",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "Nicotine",
+   "count": 5,
+   "sections": [
+    "ch02_s093",
+    "ch02_s098"
+   ]
+  },
+  {
+   "term": "obstruction",
+   "count": 5,
+   "sections": [
+    "ch02_s033",
+    "ch02_s095",
+    "ch02_s104",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "parenterally",
+   "count": 5,
+   "sections": [
+    "ch02_s029",
+    "ch02_s046",
+    "ch02_s064",
+    "ch02_s123",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Parkinsonism",
+   "count": 5,
+   "sections": [
+    "ch02_s007",
+    "ch02_s066",
+    "ch02_s090",
+    "ch02_s112",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "Phase",
+   "count": 5,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Postoperative",
+   "count": 5,
+   "sections": [
+    "ch02_s104",
+    "ch02_s111",
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Postpartum",
+   "count": 5,
+   "sections": [
+    "ch02_s066",
+    "ch02_s068",
+    "ch02_s125",
+    "ch02_s149",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "pregnancy",
+   "count": 5,
+   "sections": [
+    "ch02_s070",
+    "ch02_s084",
+    "ch02_s099",
+    "ch02_s125",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "Present",
+   "count": 5,
+   "sections": [
+    "ch02_s006",
+    "ch02_s009",
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "prophylaxis",
+   "count": 5,
+   "sections": [
+    "ch02_s067",
+    "ch02_s074",
+    "ch02_s075",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "prostatic",
+   "count": 5,
+   "sections": [
+    "ch02_s060",
+    "ch02_s061",
+    "ch02_s139",
+    "ch02_s143",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "PsChE",
+   "count": 5,
+   "sections": [
+    "ch02_s010",
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "quaternary",
+   "count": 5,
+   "sections": [
+    "ch02_s103",
+    "ch02_s112",
+    "ch02_s114",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "rarely",
+   "count": 5,
+   "sections": [
+    "ch02_s041",
+    "ch02_s051",
+    "ch02_s115",
+    "ch02_s122",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "response",
+   "count": 5,
+   "sections": [
+    "ch02_s031",
+    "ch02_s061",
+    "ch02_s110",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Reversible",
+   "count": 5,
+   "sections": [
+    "ch02_s092",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s105"
+   ]
+  },
+  {
+   "term": "Rivastigmine",
+   "count": 5,
+   "sections": [
+    "ch02_s107",
+    "ch02_s111",
+    "ch02_s149",
+    "ch02_s151",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Salbutamol",
+   "count": 5,
+   "sections": [
+    "ch02_s038",
+    "ch02_s052",
+    "ch02_s138",
+    "ch02_s139"
+   ]
+  },
+  {
+   "term": "skin",
+   "count": 5,
+   "sections": [
+    "ch02_s030",
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s113",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "Sweat",
+   "count": 5,
+   "sections": [
+    "ch02_s001",
+    "ch02_s016",
+    "ch02_s091",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "symptoms",
+   "count": 5,
+   "sections": [
+    "ch02_s090",
+    "ch02_s096",
+    "ch02_s108",
+    "ch02_s141",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Tertiary",
+   "count": 5,
+   "sections": [
+    "ch02_s101",
+    "ch02_s112",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "Thermoregulatory",
+   "count": 5,
+   "sections": [
+    "ch02_s001",
+    "ch02_s016",
+    "ch02_s091",
+    "ch02_s113",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "Timolol",
+   "count": 5,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "Tolterodine",
+   "count": 5,
+   "sections": [
+    "ch02_s112",
+    "ch02_s116",
+    "ch02_s125",
+    "ch02_s149",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "tract",
+   "count": 5,
+   "sections": [
+    "ch02_s003",
+    "ch02_s029",
+    "ch02_s080",
+    "ch02_s093"
+   ]
+  },
+  {
+   "term": "treated",
+   "count": 5,
+   "sections": [
+    "ch02_s079",
+    "ch02_s135",
+    "ch02_s143",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "VMA",
+   "count": 5,
+   "sections": [
+    "ch02_s006",
+    "ch02_s057",
+    "ch02_s131",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "vomiting",
+   "count": 5,
+   "sections": [
+    "ch02_s070",
+    "ch02_s097",
+    "ch02_s119",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "water",
+   "count": 5,
+   "sections": [
+    "ch02_s014",
+    "ch02_s061",
+    "ch02_s087"
+   ]
+  },
+  {
+   "term": "withdrawal",
+   "count": 5,
+   "sections": [
+    "ch02_s081",
+    "ch02_s082",
+    "ch02_s086",
+    "ch02_s087"
+   ]
+  },
+  {
+   "term": "activate",
+   "count": 4,
+   "sections": [
+    "ch02_s028",
+    "ch02_s051",
+    "ch02_s105"
+   ]
+  },
+  {
+   "term": "Adrenaline",
+   "count": 4,
+   "sections": [
+    "ch02_s125",
+    "ch02_s135",
+    "ch02_s137",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Alzheimer",
+   "count": 4,
+   "sections": [
+    "ch02_s106",
+    "ch02_s107",
+    "ch02_s111"
+   ]
+  },
+  {
+   "term": "amine",
+   "count": 4,
+   "sections": [
+    "ch02_s101",
+    "ch02_s103",
+    "ch02_s112",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "Anaphylactic",
+   "count": 4,
+   "sections": [
+    "ch02_s031",
+    "ch02_s052",
+    "ch02_s125",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "anesthetic",
+   "count": 4,
+   "sections": [
+    "ch02_s031",
+    "ch02_s078",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "angle",
+   "count": 4,
+   "sections": [
+    "ch02_s121",
+    "ch02_s126",
+    "ch02_s143",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "anxiety",
+   "count": 4,
+   "sections": [
+    "ch02_s033",
+    "ch02_s049",
+    "ch02_s080",
+    "ch02_s086"
+   ]
+  },
+  {
+   "term": "Arterial",
+   "count": 4,
+   "sections": [
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s084",
+    "ch02_s139"
+   ]
+  },
+  {
+   "term": "Atenolol",
+   "count": 4,
+   "sections": [
+    "ch02_s076",
+    "ch02_s077",
+    "ch02_s128",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "axons",
+   "count": 4,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "BBB",
+   "count": 4,
+   "sections": [
+    "ch02_s028",
+    "ch02_s029",
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "beds",
+   "count": 4,
+   "sections": [
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s093"
+   ]
+  },
+  {
+   "term": "beta-receptor",
+   "count": 4,
+   "sections": [
+    "ch02_s056",
+    "ch02_s076"
+   ]
+  },
+  {
+   "term": "beta-receptors",
+   "count": 4,
+   "sections": [
+    "ch02_s058",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "blocks",
+   "count": 4,
+   "sections": [
+    "ch02_s008",
+    "ch02_s078",
+    "ch02_s088",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "Bronchi",
+   "count": 4,
+   "sections": [
+    "ch02_s013",
+    "ch02_s031",
+    "ch02_s081",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "Bronchoconstriction",
+   "count": 4,
+   "sections": [
+    "ch02_s013",
+    "ch02_s031",
+    "ch02_s097",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "Caffeine",
+   "count": 4,
+   "sections": [
+    "ch02_s064",
+    "ch02_s067",
+    "ch02_s127"
+   ]
+  },
+  {
+   "term": "Cannot",
+   "count": 4,
+   "sections": [
+    "ch02_s028",
+    "ch02_s103",
+    "ch02_s123",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "Carbachol",
+   "count": 4,
+   "sections": [
+    "ch02_s092",
+    "ch02_s094",
+    "ch02_s111",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Cardiogenic",
+   "count": 4,
+   "sections": [
+    "ch02_s036",
+    "ch02_s037",
+    "ch02_s052",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "cardiomyopathy",
+   "count": 4,
+   "sections": [
+    "ch02_s033",
+    "ch02_s080",
+    "ch02_s125",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Cevimeline",
+   "count": 4,
+   "sections": [
+    "ch02_s092",
+    "ch02_s096",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "choline",
+   "count": 4,
+   "sections": [
+    "ch02_s008",
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "clinically",
+   "count": 4,
+   "sections": [
+    "ch02_s064",
+    "ch02_s091",
+    "ch02_s123",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Cocaine",
+   "count": 4,
+   "sections": [
+    "ch02_s050",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "COMT",
+   "count": 4,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s029"
+   ]
+  },
+  {
+   "term": "condition",
+   "count": 4,
+   "sections": [
+    "ch02_s031",
+    "ch02_s052",
+    "ch02_s111",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "considered",
+   "count": 4,
+   "sections": [
+    "ch02_s001",
+    "ch02_s003",
+    "ch02_s031",
+    "ch02_s089"
+   ]
+  },
+  {
+   "term": "convulsions",
+   "count": 4,
+   "sections": [
+    "ch02_s101",
+    "ch02_s109",
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "correct",
+   "count": 4,
+   "sections": [
+    "ch02_s042",
+    "ch02_s137",
+    "ch02_s148",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "degree",
+   "count": 4,
+   "sections": [
+    "ch02_s028",
+    "ch02_s059",
+    "ch02_s064",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "Diagnosis",
+   "count": 4,
+   "sections": [
+    "ch02_s057",
+    "ch02_s106",
+    "ch02_s111",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "dopa",
+   "count": 4,
+   "sections": [
+    "ch02_s004",
+    "ch02_s083"
+   ]
+  },
+  {
+   "term": "Doxazosin",
+   "count": 4,
+   "sections": [
+    "ch02_s054",
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "Echothiophate",
+   "count": 4,
+   "sections": [
+    "ch02_s108",
+    "ch02_s150",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "edema",
+   "count": 4,
+   "sections": [
+    "ch02_s031",
+    "ch02_s032",
+    "ch02_s061",
+    "ch02_s071"
+   ]
+  },
+  {
+   "term": "Ergometrine",
+   "count": 4,
+   "sections": [
+    "ch02_s064",
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s128"
+   ]
+  },
+  {
+   "term": "excess",
+   "count": 4,
+   "sections": [
+    "ch02_s056",
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Exocrine",
+   "count": 4,
+   "sections": [
+    "ch02_s003",
+    "ch02_s091",
+    "ch02_s093"
+   ]
+  },
+  {
+   "term": "function",
+   "count": 4,
+   "sections": [
+    "ch02_s011",
+    "ch02_s048",
+    "ch02_s051",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "gld",
+   "count": 4,
+   "sections": [
+    "ch02_s014",
+    "ch02_s016",
+    "ch02_s093"
+   ]
+  },
+  {
+   "term": "Glycogenolysis",
+   "count": 4,
+   "sections": [
+    "ch02_s014",
+    "ch02_s030",
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "hallucinations",
+   "count": 4,
+   "sections": [
+    "ch02_s049",
+    "ch02_s071",
+    "ch02_s109",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "hours",
+   "count": 4,
+   "sections": [
+    "ch02_s074",
+    "ch02_s101",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "hrs",
+   "count": 4,
+   "sections": [
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s157"
+   ]
+  },
+  {
+   "term": "Hyoscine",
+   "count": 4,
+   "sections": [
+    "ch02_s112",
+    "ch02_s115",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "hypoglycemic",
+   "count": 4,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "Impairment",
+   "count": 4,
+   "sections": [
+    "ch02_s051",
+    "ch02_s057",
+    "ch02_s081",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "indication",
+   "count": 4,
+   "sections": [
+    "ch02_s051",
+    "ch02_s060",
+    "ch02_s116",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "inhibit",
+   "count": 4,
+   "sections": [
+    "ch02_s078",
+    "ch02_s100",
+    "ch02_s101",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "Insulin",
+   "count": 4,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081",
+    "ch02_s134",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "interact",
+   "count": 4,
+   "sections": [
+    "ch02_s053",
+    "ch02_s078",
+    "ch02_s101",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "Ischemic",
+   "count": 4,
+   "sections": [
+    "ch02_s033",
+    "ch02_s074",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "Mention",
+   "count": 4,
+   "sections": [
+    "ch02_s125",
+    "ch02_s126",
+    "ch02_s127",
+    "ch02_s128"
+   ]
+  },
+  {
+   "term": "Metabolites",
+   "count": 4,
+   "sections": [
+    "ch02_s029",
+    "ch02_s030",
+    "ch02_s071",
+    "ch02_s150"
+   ]
+  },
+  {
+   "term": "metabolized",
+   "count": 4,
+   "sections": [
+    "ch02_s010",
+    "ch02_s029",
+    "ch02_s064",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "Methylphenidate",
+   "count": 4,
+   "sections": [
+    "ch02_s048",
+    "ch02_s052",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Motion",
+   "count": 4,
+   "sections": [
+    "ch02_s118",
+    "ch02_s119",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "mouth",
+   "count": 4,
+   "sections": [
+    "ch02_s087",
+    "ch02_s096",
+    "ch02_s120",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Muscarinic agonists",
+   "count": 4,
+   "sections": [
+    "ch02_s092",
+    "ch02_s096",
+    "ch02_s097",
+    "ch02_s098"
+   ]
+  },
+  {
+   "term": "nasal",
+   "count": 4,
+   "sections": [
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s044",
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "neurons",
+   "count": 4,
+   "sections": [
+    "ch02_s003",
+    "ch02_s073",
+    "ch02_s088",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "occur",
+   "count": 4,
+   "sections": [
+    "ch02_s010",
+    "ch02_s049",
+    "ch02_s074",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "Organophosphates",
+   "count": 4,
+   "sections": [
+    "ch02_s108",
+    "ch02_s110",
+    "ch02_s153",
+    "ch02_s157"
+   ]
+  },
+  {
+   "term": "Partial",
+   "count": 4,
+   "sections": [
+    "ch02_s065",
+    "ch02_s066",
+    "ch02_s078",
+    "ch02_s099"
+   ]
+  },
+  {
+   "term": "point",
+   "count": 4,
+   "sections": [
+    "ch02_s034",
+    "ch02_s081",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Positive",
+   "count": 4,
+   "sections": [
+    "ch02_s030",
+    "ch02_s061",
+    "ch02_s084",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "precipitate",
+   "count": 4,
+   "sections": [
+    "ch02_s030",
+    "ch02_s033",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "Presynaptic",
+   "count": 4,
+   "sections": [
+    "ch02_s045",
+    "ch02_s062",
+    "ch02_s078",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Prevent",
+   "count": 4,
+   "sections": [
+    "ch02_s053",
+    "ch02_s056",
+    "ch02_s114",
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "primarily",
+   "count": 4,
+   "sections": [
+    "ch02_s043",
+    "ch02_s047",
+    "ch02_s077",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "properties",
+   "count": 4,
+   "sections": [
+    "ch02_s012",
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "rapid",
+   "count": 4,
+   "sections": [
+    "ch02_s008",
+    "ch02_s029",
+    "ch02_s091",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "RBF",
+   "count": 4,
+   "sections": [
+    "ch02_s035",
+    "ch02_s059",
+    "ch02_s060",
+    "ch02_s085"
+   ]
+  },
+  {
+   "term": "Reduced",
+   "count": 4,
+   "sections": [
+    "ch02_s081",
+    "ch02_s083",
+    "ch02_s129",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "released",
+   "count": 4,
+   "sections": [
+    "ch02_s005",
+    "ch02_s011",
+    "ch02_s053",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "Renin",
+   "count": 4,
+   "sections": [
+    "ch02_s015",
+    "ch02_s061",
+    "ch02_s078",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "Salt",
+   "count": 4,
+   "sections": [
+    "ch02_s061",
+    "ch02_s087"
+   ]
+  },
+  {
+   "term": "Sedation",
+   "count": 4,
+   "sections": [
+    "ch02_s084",
+    "ch02_s087",
+    "ch02_s090",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "seizures",
+   "count": 4,
+   "sections": [
+    "ch02_s049",
+    "ch02_s123",
+    "ch02_s150",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "significant",
+   "count": 4,
+   "sections": [
+    "ch02_s078",
+    "ch02_s106",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "slow",
+   "count": 4,
+   "sections": [
+    "ch02_s029",
+    "ch02_s034",
+    "ch02_s067",
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "Specific",
+   "count": 4,
+   "sections": [
+    "ch02_s009",
+    "ch02_s078",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Sphincters",
+   "count": 4,
+   "sections": [
+    "ch02_s014",
+    "ch02_s093",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "standard",
+   "count": 4,
+   "sections": [
+    "ch02_s114",
+    "ch02_s119",
+    "ch02_s120",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "stimulate",
+   "count": 4,
+   "sections": [
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s098",
+    "ch02_s105"
+   ]
+  },
+  {
+   "term": "surgery",
+   "count": 4,
+   "sections": [
+    "ch02_s010",
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "Surgical",
+   "count": 4,
+   "sections": [
+    "ch02_s057",
+    "ch02_s086",
+    "ch02_s123",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "sympathomimetics",
+   "count": 4,
+   "sections": [
+    "ch02_s005",
+    "ch02_s051",
+    "ch02_s053",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "Tamsulosin",
+   "count": 4,
+   "sections": [
+    "ch02_s058",
+    "ch02_s060",
+    "ch02_s125",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "tone",
+   "count": 4,
+   "sections": [
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s035",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "tumor",
+   "count": 4,
+   "sections": [
+    "ch02_s006",
+    "ch02_s056",
+    "ch02_s057",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "Uterus",
+   "count": 4,
+   "sections": [
+    "ch02_s015",
+    "ch02_s130",
+    "ch02_s131",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Vecuronium",
+   "count": 4,
+   "sections": [
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "ventricular",
+   "count": 4,
+   "sections": [
+    "ch02_s032",
+    "ch02_s033",
+    "ch02_s036",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "vesicles",
+   "count": 4,
+   "sections": [
+    "ch02_s004",
+    "ch02_s005",
+    "ch02_s006",
+    "ch02_s008"
+   ]
+  },
+  {
+   "term": "weakness",
+   "count": 4,
+   "sections": [
+    "ch02_s105",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "weeks",
+   "count": 4,
+   "sections": [
+    "ch02_s009",
+    "ch02_s044",
+    "ch02_s108",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "worsen",
+   "count": 4,
+   "sections": [
+    "ch02_s033",
+    "ch02_s061",
+    "ch02_s106",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "A-V",
+   "count": 3,
+   "sections": [
+    "ch02_s012",
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "Abdominal",
+   "count": 3,
+   "sections": [
+    "ch02_s090",
+    "ch02_s109",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "acid",
+   "count": 3,
+   "sections": [
+    "ch02_s006",
+    "ch02_s131",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "activates",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s034",
+    "ch02_s036"
+   ]
+  },
+  {
+   "term": "ADHD",
+   "count": 3,
+   "sections": [
+    "ch02_s047",
+    "ch02_s048",
+    "ch02_s052"
+   ]
+  },
+  {
+   "term": "adults",
+   "count": 3,
+   "sections": [
+    "ch02_s116",
+    "ch02_s125",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "aggravate",
+   "count": 3,
+   "sections": [
+    "ch02_s035",
+    "ch02_s124",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Alpha-methyldopa",
+   "count": 3,
+   "sections": [
+    "ch02_s083",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "alpha2 receptors",
+   "count": 3,
+   "sections": [
+    "ch02_s043",
+    "ch02_s055",
+    "ch02_s083"
+   ]
+  },
+  {
+   "term": "anesthetics",
+   "count": 3,
+   "sections": [
+    "ch02_s031",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "aortic",
+   "count": 3,
+   "sections": [
+    "ch02_s033",
+    "ch02_s034",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "aqueous",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s113",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "areas",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s004"
+   ]
+  },
+  {
+   "term": "artery",
+   "count": 3,
+   "sections": [
+    "ch02_s013",
+    "ch02_s070",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "artificial",
+   "count": 3,
+   "sections": [
+    "ch02_s010",
+    "ch02_s110",
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "attack",
+   "count": 3,
+   "sections": [
+    "ch02_s067",
+    "ch02_s072"
+   ]
+  },
+  {
+   "term": "Attention",
+   "count": 3,
+   "sections": [
+    "ch02_s047",
+    "ch02_s048"
+   ]
+  },
+  {
+   "term": "aura",
+   "count": 3,
+   "sections": [
+    "ch02_s067",
+    "ch02_s071"
+   ]
+  },
+  {
+   "term": "Autoimmune",
+   "count": 3,
+   "sections": [
+    "ch02_s084",
+    "ch02_s105"
+   ]
+  },
+  {
+   "term": "benefit",
+   "count": 3,
+   "sections": [
+    "ch02_s098",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "Benign",
+   "count": 3,
+   "sections": [
+    "ch02_s060",
+    "ch02_s139",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "Benztropine",
+   "count": 3,
+   "sections": [
+    "ch02_s112",
+    "ch02_s118",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "Betaxolol",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s080",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "better",
+   "count": 3,
+   "sections": [
+    "ch02_s048",
+    "ch02_s051",
+    "ch02_s067"
+   ]
+  },
+  {
+   "term": "blocked",
+   "count": 3,
+   "sections": [
+    "ch02_s034",
+    "ch02_s097",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "bond",
+   "count": 3,
+   "sections": [
+    "ch02_s101",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "box",
+   "count": 3,
+   "sections": [
+    "ch02_s056",
+    "ch02_s061",
+    "ch02_s107"
+   ]
+  },
+  {
+   "term": "Bronchodilatation",
+   "count": 3,
+   "sections": [
+    "ch02_s013",
+    "ch02_s113",
+    "ch02_s128"
+   ]
+  },
+  {
+   "term": "BVs",
+   "count": 3,
+   "sections": [
+    "ch02_s013",
+    "ch02_s066"
+   ]
+  },
+  {
+   "term": "cases",
+   "count": 3,
+   "sections": [
+    "ch02_s037",
+    "ch02_s071",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "Catechol",
+   "count": 3,
+   "sections": [
+    "ch02_s004",
+    "ch02_s028"
+   ]
+  },
+  {
+   "term": "centrally",
+   "count": 3,
+   "sections": [
+    "ch02_s045",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "Certain",
+   "count": 3,
+   "sections": [
+    "ch02_s004",
+    "ch02_s028",
+    "ch02_s091"
+   ]
+  },
+  {
+   "term": "changes",
+   "count": 3,
+   "sections": [
+    "ch02_s059",
+    "ch02_s085",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "characterized",
+   "count": 3,
+   "sections": [
+    "ch02_s028",
+    "ch02_s071",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "Chemistry",
+   "count": 3,
+   "sections": [
+    "ch02_s029",
+    "ch02_s063",
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "Cholinomimetic",
+   "count": 3,
+   "sections": [
+    "ch02_s091",
+    "ch02_s092"
+   ]
+  },
+  {
+   "term": "Cholinomimetics",
+   "count": 3,
+   "sections": [
+    "ch02_s091",
+    "ch02_s092"
+   ]
+  },
+  {
+   "term": "chronotropic",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "Closed",
+   "count": 3,
+   "sections": [
+    "ch02_s095",
+    "ch02_s126",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "colic",
+   "count": 3,
+   "sections": [
+    "ch02_s101",
+    "ch02_s109",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "commonly",
+   "count": 3,
+   "sections": [
+    "ch02_s039",
+    "ch02_s060",
+    "ch02_s075"
+   ]
+  },
+  {
+   "term": "complex",
+   "count": 3,
+   "sections": [
+    "ch02_s035",
+    "ch02_s098",
+    "ch02_s105"
+   ]
+  },
+  {
+   "term": "controls",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "Conversion",
+   "count": 3,
+   "sections": [
+    "ch02_s080",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "cytoplasm",
+   "count": 3,
+   "sections": [
+    "ch02_s006",
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "Death",
+   "count": 3,
+   "sections": [
+    "ch02_s010",
+    "ch02_s080",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "decreases",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s031",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "delivery",
+   "count": 3,
+   "sections": [
+    "ch02_s068",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "depletion",
+   "count": 3,
+   "sections": [
+    "ch02_s088",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "Depolarizing",
+   "count": 3,
+   "sections": [
+    "ch02_s105",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "derivative",
+   "count": 3,
+   "sections": [
+    "ch02_s047",
+    "ch02_s048"
+   ]
+  },
+  {
+   "term": "Diazepam",
+   "count": 3,
+   "sections": [
+    "ch02_s110",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Dihydroergotoxin",
+   "count": 3,
+   "sections": [
+    "ch02_s064",
+    "ch02_s066",
+    "ch02_s069"
+   ]
+  },
+  {
+   "term": "Dilatation",
+   "count": 3,
+   "sections": [
+    "ch02_s016",
+    "ch02_s060",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "directly",
+   "count": 3,
+   "sections": [
+    "ch02_s003",
+    "ch02_s028",
+    "ch02_s105"
+   ]
+  },
+  {
+   "term": "does",
+   "count": 3,
+   "sections": [
+    "ch02_s029",
+    "ch02_s060",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "effective",
+   "count": 3,
+   "sections": [
+    "ch02_s051",
+    "ch02_s110",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Ejaculation",
+   "count": 3,
+   "sections": [
+    "ch02_s015",
+    "ch02_s057",
+    "ch02_s140"
+   ]
+  },
+  {
+   "term": "elevation",
+   "count": 3,
+   "sections": [
+    "ch02_s032",
+    "ch02_s035",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "emergency",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s046",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "end",
+   "count": 3,
+   "sections": [
+    "ch02_s091",
+    "ch02_s105",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "ergot",
+   "count": 3,
+   "sections": [
+    "ch02_s054",
+    "ch02_s063",
+    "ch02_s070"
+   ]
+  },
+  {
+   "term": "Essential",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s143",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "ester",
+   "count": 3,
+   "sections": [
+    "ch02_s094",
+    "ch02_s095",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "examination",
+   "count": 3,
+   "sections": [
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "excitability",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "extensive",
+   "count": 3,
+   "sections": [
+    "ch02_s077",
+    "ch02_s078",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "Fat",
+   "count": 3,
+   "sections": [
+    "ch02_s017",
+    "ch02_s079",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "fatal",
+   "count": 3,
+   "sections": [
+    "ch02_s009",
+    "ch02_s032"
+   ]
+  },
+  {
+   "term": "fibers",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Fluid",
+   "count": 3,
+   "sections": [
+    "ch02_s032",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "functions",
+   "count": 3,
+   "sections": [
+    "ch02_s003",
+    "ch02_s011",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "Ganglion",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s098",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "Glucagon",
+   "count": 3,
+   "sections": [
+    "ch02_s081",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "having",
+   "count": 3,
+   "sections": [
+    "ch02_s004",
+    "ch02_s042",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "help",
+   "count": 3,
+   "sections": [
+    "ch02_s098",
+    "ch02_s154",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "hyperkalemia",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s123",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Hyperprolactinemia",
+   "count": 3,
+   "sections": [
+    "ch02_s069",
+    "ch02_s084",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "impaired",
+   "count": 3,
+   "sections": [
+    "ch02_s035",
+    "ch02_s060",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "important",
+   "count": 3,
+   "sections": [
+    "ch02_s090",
+    "ch02_s097",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "Indirect-acting",
+   "count": 3,
+   "sections": [
+    "ch02_s047",
+    "ch02_s092",
+    "ch02_s100"
+   ]
+  },
+  {
+   "term": "indirectly",
+   "count": 3,
+   "sections": [
+    "ch02_s005",
+    "ch02_s028",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "induced",
+   "count": 3,
+   "sections": [
+    "ch02_s061",
+    "ch02_s067",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "inflammation",
+   "count": 3,
+   "sections": [
+    "ch02_s072",
+    "ch02_s117",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "Inhalation",
+   "count": 3,
+   "sections": [
+    "ch02_s029",
+    "ch02_s114",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "inhibited",
+   "count": 3,
+   "sections": [
+    "ch02_s108",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "inhibits",
+   "count": 3,
+   "sections": [
+    "ch02_s045",
+    "ch02_s050",
+    "ch02_s072"
+   ]
+  },
+  {
+   "term": "Injection",
+   "count": 3,
+   "sections": [
+    "ch02_s031",
+    "ch02_s114",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "innervation",
+   "count": 3,
+   "sections": [
+    "ch02_s002",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "insufficiency",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s066",
+    "ch02_s069"
+   ]
+  },
+  {
+   "term": "intestine",
+   "count": 3,
+   "sections": [
+    "ch02_s006",
+    "ch02_s095",
+    "ch02_s104"
+   ]
+  },
+  {
+   "term": "Ipratropium",
+   "count": 3,
+   "sections": [
+    "ch02_s112",
+    "ch02_s114",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "Iris",
+   "count": 3,
+   "sections": [
+    "ch02_s016",
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "lack",
+   "count": 3,
+   "sections": [
+    "ch02_s010",
+    "ch02_s102",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "lacrimation",
+   "count": 3,
+   "sections": [
+    "ch02_s093",
+    "ch02_s101",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "lidocaine",
+   "count": 3,
+   "sections": [
+    "ch02_s142",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "life",
+   "count": 3,
+   "sections": [
+    "ch02_s049",
+    "ch02_s123",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "limited",
+   "count": 3,
+   "sections": [
+    "ch02_s077",
+    "ch02_s112",
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "lipid",
+   "count": 3,
+   "sections": [
+    "ch02_s059",
+    "ch02_s108",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "loss",
+   "count": 3,
+   "sections": [
+    "ch02_s040",
+    "ch02_s106",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "maintained",
+   "count": 3,
+   "sections": [
+    "ch02_s106",
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "making",
+   "count": 3,
+   "sections": [
+    "ch02_s081",
+    "ch02_s101",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "Mast",
+   "count": 3,
+   "sections": [
+    "ch02_s017",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "mechanisms",
+   "count": 3,
+   "sections": [
+    "ch02_s007",
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "mediate",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "membrane",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s079",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "Metabolic",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "metabolizes",
+   "count": 3,
+   "sections": [
+    "ch02_s006",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "minimal",
+   "count": 3,
+   "sections": [
+    "ch02_s044",
+    "ch02_s045",
+    "ch02_s059"
+   ]
+  },
+  {
+   "term": "Mivacurium",
+   "count": 3,
+   "sections": [
+    "ch02_s123",
+    "ch02_s150"
+   ]
+  },
+  {
+   "term": "mmHg",
+   "count": 3,
+   "sections": [
+    "ch02_s110",
+    "ch02_s135",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Modafenil",
+   "count": 3,
+   "sections": [
+    "ch02_s048",
+    "ch02_s052",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "motor",
+   "count": 3,
+   "sections": [
+    "ch02_s091",
+    "ch02_s105",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Mydriatics",
+   "count": 3,
+   "sections": [
+    "ch02_s112",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Narcolepsy",
+   "count": 3,
+   "sections": [
+    "ch02_s048",
+    "ch02_s049",
+    "ch02_s052"
+   ]
+  },
+  {
+   "term": "near",
+   "count": 3,
+   "sections": [
+    "ch02_s016",
+    "ch02_s093",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "Nebivolol",
+   "count": 3,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "needs",
+   "count": 3,
+   "sections": [
+    "ch02_s123",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "neurotransmitter",
+   "count": 3,
+   "sections": [
+    "ch02_s003",
+    "ch02_s029",
+    "ch02_s091"
+   ]
+  },
+  {
+   "term": "Neurotransmitters",
+   "count": 3,
+   "sections": [
+    "ch02_s003",
+    "ch02_s004",
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "nodal",
+   "count": 3,
+   "sections": [
+    "ch02_s081",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "node",
+   "count": 3,
+   "sections": [
+    "ch02_s012",
+    "ch02_s079",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "non",
+   "count": 3,
+   "sections": [
+    "ch02_s081",
+    "ch02_s105",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "non-catecholamines",
+   "count": 3,
+   "sections": [
+    "ch02_s028",
+    "ch02_s038",
+    "ch02_s042"
+   ]
+  },
+  {
+   "term": "Noradrenaline",
+   "count": 3,
+   "sections": [
+    "ch02_s035",
+    "ch02_s135",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "nose",
+   "count": 3,
+   "sections": [
+    "ch02_s042",
+    "ch02_s043",
+    "ch02_s052"
+   ]
+  },
+  {
+   "term": "nucleus",
+   "count": 3,
+   "sections": [
+    "ch02_s004",
+    "ch02_s028",
+    "ch02_s029"
+   ]
+  },
+  {
+   "term": "operations",
+   "count": 3,
+   "sections": [
+    "ch02_s086",
+    "ch02_s123",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "originate",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "outlet",
+   "count": 3,
+   "sections": [
+    "ch02_s033",
+    "ch02_s080",
+    "ch02_s095"
+   ]
+  },
+  {
+   "term": "Overactivity",
+   "count": 3,
+   "sections": [
+    "ch02_s033",
+    "ch02_s080",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "Oxymetazoline",
+   "count": 3,
+   "sections": [
+    "ch02_s043",
+    "ch02_s052",
+    "ch02_s140"
+   ]
+  },
+  {
+   "term": "parenteral",
+   "count": 3,
+   "sections": [
+    "ch02_s095",
+    "ch02_s114",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Parkinson",
+   "count": 3,
+   "sections": [
+    "ch02_s069",
+    "ch02_s118",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "pathway",
+   "count": 3,
+   "sections": [
+    "ch02_s007",
+    "ch02_s066",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "penetration",
+   "count": 3,
+   "sections": [
+    "ch02_s077",
+    "ch02_s108",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "Peptic",
+   "count": 3,
+   "sections": [
+    "ch02_s098",
+    "ch02_s115",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "pharmacokinetics",
+   "count": 3,
+   "sections": [
+    "ch02_s029",
+    "ch02_s063",
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "Physiological",
+   "count": 3,
+   "sections": [
+    "ch02_s031",
+    "ch02_s034",
+    "ch02_s133"
+   ]
+  },
+  {
+   "term": "Pindolol",
+   "count": 3,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "Pirenzepine",
+   "count": 3,
+   "sections": [
+    "ch02_s112",
+    "ch02_s115",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "placenta",
+   "count": 3,
+   "sections": [
+    "ch02_s068"
+   ]
+  },
+  {
+   "term": "plate",
+   "count": 3,
+   "sections": [
+    "ch02_s091",
+    "ch02_s105",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "potent",
+   "count": 3,
+   "sections": [
+    "ch02_s051",
+    "ch02_s115",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "predominantly",
+   "count": 3,
+   "sections": [
+    "ch02_s041",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Premature",
+   "count": 3,
+   "sections": [
+    "ch02_s052",
+    "ch02_s125",
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "Presence",
+   "count": 3,
+   "sections": [
+    "ch02_s033",
+    "ch02_s129",
+    "ch02_s134"
+   ]
+  },
+  {
+   "term": "pressures",
+   "count": 3,
+   "sections": [
+    "ch02_s032",
+    "ch02_s034",
+    "ch02_s042"
+   ]
+  },
+  {
+   "term": "prototype",
+   "count": 3,
+   "sections": [
+    "ch02_s058",
+    "ch02_s077",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Pupil",
+   "count": 3,
+   "sections": [
+    "ch02_s016",
+    "ch02_s109"
+   ]
+  },
+  {
+   "term": "pupillae",
+   "count": 3,
+   "sections": [
+    "ch02_s030",
+    "ch02_s093",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "rapidly",
+   "count": 3,
+   "sections": [
+    "ch02_s029",
+    "ch02_s108",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "rebound",
+   "count": 3,
+   "sections": [
+    "ch02_s044",
+    "ch02_s067",
+    "ch02_s087"
+   ]
+  },
+  {
+   "term": "Recommended",
+   "count": 3,
+   "sections": [
+    "ch02_s031",
+    "ch02_s060",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "Regarding",
+   "count": 3,
+   "sections": [
+    "ch02_s129",
+    "ch02_s154",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Relative",
+   "count": 3,
+   "sections": [
+    "ch02_s065",
+    "ch02_s076",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "relax",
+   "count": 3,
+   "sections": [
+    "ch02_s041",
+    "ch02_s131",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Repeated",
+   "count": 3,
+   "sections": [
+    "ch02_s031",
+    "ch02_s044",
+    "ch02_s118"
+   ]
+  },
+  {
+   "term": "respond",
+   "count": 3,
+   "sections": [
+    "ch02_s017",
+    "ch02_s034",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "result",
+   "count": 3,
+   "sections": [
+    "ch02_s078",
+    "ch02_s098",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "reversed",
+   "count": 3,
+   "sections": [
+    "ch02_s081",
+    "ch02_s123",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "Salivary",
+   "count": 3,
+   "sections": [
+    "ch02_s014",
+    "ch02_s096",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "salmetrol",
+   "count": 3,
+   "sections": [
+    "ch02_s038",
+    "ch02_s052"
+   ]
+  },
+  {
+   "term": "Scopolamine",
+   "count": 3,
+   "sections": [
+    "ch02_s112",
+    "ch02_s119",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "selectively",
+   "count": 3,
+   "sections": [
+    "ch02_s042",
+    "ch02_s107",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "set",
+   "count": 3,
+   "sections": [
+    "ch02_s034",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "sickness",
+   "count": 3,
+   "sections": [
+    "ch02_s118",
+    "ch02_s119",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "sites",
+   "count": 3,
+   "sections": [
+    "ch02_s047",
+    "ch02_s091",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "SNS",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "stage",
+   "count": 3,
+   "sections": [
+    "ch02_s068",
+    "ch02_s071"
+   ]
+  },
+  {
+   "term": "Start",
+   "count": 3,
+   "sections": [
+    "ch02_s058",
+    "ch02_s061",
+    "ch02_s067"
+   ]
+  },
+  {
+   "term": "statements",
+   "count": 3,
+   "sections": [
+    "ch02_s137",
+    "ch02_s148",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "stimulant",
+   "count": 3,
+   "sections": [
+    "ch02_s048",
+    "ch02_s050",
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "Storage",
+   "count": 3,
+   "sections": [
+    "ch02_s004",
+    "ch02_s005",
+    "ch02_s006"
+   ]
+  },
+  {
+   "term": "stored",
+   "count": 3,
+   "sections": [
+    "ch02_s005",
+    "ch02_s008",
+    "ch02_s028"
+   ]
+  },
+  {
+   "term": "Suppress",
+   "count": 3,
+   "sections": [
+    "ch02_s066",
+    "ch02_s069",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "SYMPATHOMIMETIC",
+   "count": 3,
+   "sections": [
+    "ch02_s028",
+    "ch02_s047",
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "synapse",
+   "count": 3,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002",
+    "ch02_s007"
+   ]
+  },
+  {
+   "term": "synaptic",
+   "count": 3,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007",
+    "ch02_s050"
+   ]
+  },
+  {
+   "term": "syndrome",
+   "count": 3,
+   "sections": [
+    "ch02_s048",
+    "ch02_s096",
+    "ch02_s156"
+   ]
+  },
+  {
+   "term": "Synthesis",
+   "count": 3,
+   "sections": [
+    "ch02_s006",
+    "ch02_s076",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "Synthesized",
+   "count": 3,
+   "sections": [
+    "ch02_s008",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "Tensilon",
+   "count": 3,
+   "sections": [
+    "ch02_s105",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "Terazosin",
+   "count": 3,
+   "sections": [
+    "ch02_s054",
+    "ch02_s058",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "terbutaline",
+   "count": 3,
+   "sections": [
+    "ch02_s038",
+    "ch02_s052"
+   ]
+  },
+  {
+   "term": "Tizanidine",
+   "count": 3,
+   "sections": [
+    "ch02_s045",
+    "ch02_s135",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Toxic",
+   "count": 3,
+   "sections": [
+    "ch02_s064",
+    "ch02_s098",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "transmission",
+   "count": 3,
+   "sections": [
+    "ch02_s015",
+    "ch02_s040",
+    "ch02_s073"
+   ]
+  },
+  {
+   "term": "Tricyclic",
+   "count": 3,
+   "sections": [
+    "ch02_s007",
+    "ch02_s051",
+    "ch02_s075"
+   ]
+  },
+  {
+   "term": "tumors",
+   "count": 3,
+   "sections": [
+    "ch02_s056",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "ulcer",
+   "count": 3,
+   "sections": [
+    "ch02_s098",
+    "ch02_s115",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "unclear",
+   "count": 3,
+   "sections": [
+    "ch02_s075",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "unopposed",
+   "count": 3,
+   "sections": [
+    "ch02_s058",
+    "ch02_s059",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "vasodilator",
+   "count": 3,
+   "sections": [
+    "ch02_s046",
+    "ch02_s069",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "vasopressor",
+   "count": 3,
+   "sections": [
+    "ch02_s114",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Wall",
+   "count": 3,
+   "sections": [
+    "ch02_s003",
+    "ch02_s014",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "why",
+   "count": 3,
+   "sections": [
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "women",
+   "count": 3,
+   "sections": [
+    "ch02_s061",
+    "ch02_s069",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "Yohimbine",
+   "count": 3,
+   "sections": [
+    "ch02_s054",
+    "ch02_s062",
+    "ch02_s140"
+   ]
+  },
+  {
+   "term": "absence",
+   "count": 2,
+   "sections": [
+    "ch02_s095",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Absolute",
+   "count": 2,
+   "sections": [
+    "ch02_s081",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "Accommodation",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "additional",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "adrenoceptors",
+   "count": 2,
+   "sections": [
+    "ch02_s134",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "affinity",
+   "count": 2,
+   "sections": [
+    "ch02_s028",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "again",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Aggravation",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "Allergic",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s139"
+   ]
+  },
+  {
+   "term": "allowing",
+   "count": 2,
+   "sections": [
+    "ch02_s048",
+    "ch02_s101"
+   ]
+  },
+  {
+   "term": "alpha blockers",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "alpha receptors",
+   "count": 2,
+   "sections": [
+    "ch02_s055"
+   ]
+  },
+  {
+   "term": "alpha- blockers",
+   "count": 2,
+   "sections": [
+    "ch02_s055",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "alpha-agonist",
+   "count": 2,
+   "sections": [
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "alpha-methylnorepinephrine",
+   "count": 2,
+   "sections": [
+    "ch02_s083"
+   ]
+  },
+  {
+   "term": "alpha-receptor",
+   "count": 2,
+   "sections": [
+    "ch02_s054"
+   ]
+  },
+  {
+   "term": "alpha1-receptors",
+   "count": 2,
+   "sections": [
+    "ch02_s042",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "alpha2 agonist",
+   "count": 2,
+   "sections": [
+    "ch02_s045"
+   ]
+  },
+  {
+   "term": "alpha2-receptor",
+   "count": 2,
+   "sections": [
+    "ch02_s054",
+    "ch02_s085"
+   ]
+  },
+  {
+   "term": "Although",
+   "count": 2,
+   "sections": [
+    "ch02_s106",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "anemia",
+   "count": 2,
+   "sections": [
+    "ch02_s084",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "anesthesia",
+   "count": 2,
+   "sections": [
+    "ch02_s114",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "Anginal",
+   "count": 2,
+   "sections": [
+    "ch02_s032",
+    "ch02_s070"
+   ]
+  },
+  {
+   "term": "another",
+   "count": 2,
+   "sections": [
+    "ch02_s045",
+    "ch02_s048"
+   ]
+  },
+  {
+   "term": "ANS",
+   "count": 2,
+   "sections": [
+    "ch02_s003",
+    "ch02_s004"
+   ]
+  },
+  {
+   "term": "antidepressant",
+   "count": 2,
+   "sections": [
+    "ch02_s007",
+    "ch02_s075"
+   ]
+  },
+  {
+   "term": "apnea",
+   "count": 2,
+   "sections": [
+    "ch02_s010",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "application",
+   "count": 2,
+   "sections": [
+    "ch02_s044",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "area",
+   "count": 2,
+   "sections": [
+    "ch02_s113",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "arrhythmias",
+   "count": 2,
+   "sections": [
+    "ch02_s079",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "asthmatic",
+   "count": 2,
+   "sections": [
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "athletes",
+   "count": 2,
+   "sections": [
+    "ch02_s080",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "attacks",
+   "count": 2,
+   "sections": [
+    "ch02_s049",
+    "ch02_s066"
+   ]
+  },
+  {
+   "term": "automaticity",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "availability",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "avoid",
+   "count": 2,
+   "sections": [
+    "ch02_s104",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "avoided",
+   "count": 2,
+   "sections": [
+    "ch02_s044",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "becomes",
+   "count": 2,
+   "sections": [
+    "ch02_s108",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "begin",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Beta blockers",
+   "count": 2,
+   "sections": [
+    "ch02_s135",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "beta receptors",
+   "count": 2,
+   "sections": [
+    "ch02_s030",
+    "ch02_s033"
+   ]
+  },
+  {
+   "term": "beta-adrenoceptor",
+   "count": 2,
+   "sections": [
+    "ch02_s036",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "beta-adrenoceptors",
+   "count": 2,
+   "sections": [
+    "ch02_s030",
+    "ch02_s053"
+   ]
+  },
+  {
+   "term": "beta1 receptors",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "beta2 agonists",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s038"
+   ]
+  },
+  {
+   "term": "beta2-mediated",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "beta3",
+   "count": 2,
+   "sections": [
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "Bethanecol",
+   "count": 2,
+   "sections": [
+    "ch02_s092",
+    "ch02_s095"
+   ]
+  },
+  {
+   "term": "Bisoprolol",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "BPH",
+   "count": 2,
+   "sections": [
+    "ch02_s060",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "bpm",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Breakdown",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "Bromocriptine",
+   "count": 2,
+   "sections": [
+    "ch02_s069"
+   ]
+  },
+  {
+   "term": "Bromocryptine",
+   "count": 2,
+   "sections": [
+    "ch02_s064",
+    "ch02_s066"
+   ]
+  },
+  {
+   "term": "Bronchodilation",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s140"
+   ]
+  },
+  {
+   "term": "bronchodilator",
+   "count": 2,
+   "sections": [
+    "ch02_s041",
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "butylbromide",
+   "count": 2,
+   "sections": [
+    "ch02_s112",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "carbamylated",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Carvedilol",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "center",
+   "count": 2,
+   "sections": [
+    "ch02_s146",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "chemical",
+   "count": 2,
+   "sections": [
+    "ch02_s028",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "child",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "cholinesterase",
+   "count": 2,
+   "sections": [
+    "ch02_s008",
+    "ch02_s133"
+   ]
+  },
+  {
+   "term": "class",
+   "count": 2,
+   "sections": [
+    "ch02_s028",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "classic",
+   "count": 2,
+   "sections": [
+    "ch02_s079",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "close",
+   "count": 2,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002"
+   ]
+  },
+  {
+   "term": "cognitive",
+   "count": 2,
+   "sections": [
+    "ch02_s106",
+    "ch02_s107"
+   ]
+  },
+  {
+   "term": "cold",
+   "count": 2,
+   "sections": [
+    "ch02_s070",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "collapse",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "combination",
+   "count": 2,
+   "sections": [
+    "ch02_s074",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "compared",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s095"
+   ]
+  },
+  {
+   "term": "compensatory",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "complete",
+   "count": 2,
+   "sections": [
+    "ch02_s117",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "compound",
+   "count": 2,
+   "sections": [
+    "ch02_s091",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "concentrations",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s044"
+   ]
+  },
+  {
+   "term": "congener",
+   "count": 2,
+   "sections": [
+    "ch02_s045",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "congestion",
+   "count": 2,
+   "sections": [
+    "ch02_s042",
+    "ch02_s044"
+   ]
+  },
+  {
+   "term": "constrictor",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "contain",
+   "count": 2,
+   "sections": [
+    "ch02_s003",
+    "ch02_s028"
+   ]
+  },
+  {
+   "term": "contraindication",
+   "count": 2,
+   "sections": [
+    "ch02_s081",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "correlates",
+   "count": 2,
+   "sections": [
+    "ch02_s007",
+    "ch02_s010"
+   ]
+  },
+  {
+   "term": "cortex",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "cross",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "cystitis",
+   "count": 2,
+   "sections": [
+    "ch02_s116",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "d-tubocurarine",
+   "count": 2,
+   "sections": [
+    "ch02_s150",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "daily",
+   "count": 2,
+   "sections": [
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "decongestants",
+   "count": 2,
+   "sections": [
+    "ch02_s042",
+    "ch02_s043"
+   ]
+  },
+  {
+   "term": "deficit",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s107"
+   ]
+  },
+  {
+   "term": "delay",
+   "count": 2,
+   "sections": [
+    "ch02_s039",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "derived",
+   "count": 2,
+   "sections": [
+    "ch02_s017",
+    "ch02_s050"
+   ]
+  },
+  {
+   "term": "Diabetes",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "digoxin",
+   "count": 2,
+   "sections": [
+    "ch02_s032",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "Dihydroergotamine",
+   "count": 2,
+   "sections": [
+    "ch02_s064",
+    "ch02_s072"
+   ]
+  },
+  {
+   "term": "Dilevalol",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "diseases",
+   "count": 2,
+   "sections": [
+    "ch02_s082",
+    "ch02_s121"
+   ]
+  },
+  {
+   "term": "disorders",
+   "count": 2,
+   "sections": [
+    "ch02_s115",
+    "ch02_s116"
+   ]
+  },
+  {
+   "term": "Distribution",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Diuretics",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s087"
+   ]
+  },
+  {
+   "term": "dreams",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "early",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "EDRF",
+   "count": 2,
+   "sections": [
+    "ch02_s013",
+    "ch02_s093"
+   ]
+  },
+  {
+   "term": "elevated",
+   "count": 2,
+   "sections": [
+    "ch02_s058",
+    "ch02_s059"
+   ]
+  },
+  {
+   "term": "endothelial",
+   "count": 2,
+   "sections": [
+    "ch02_s017",
+    "ch02_s076"
+   ]
+  },
+  {
+   "term": "endotracheal",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "enhance",
+   "count": 2,
+   "sections": [
+    "ch02_s062",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "ENS",
+   "count": 2,
+   "sections": [
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "Esmolol",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "evidence",
+   "count": 2,
+   "sections": [
+    "ch02_s062",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "excreted",
+   "count": 2,
+   "sections": [
+    "ch02_s029",
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "extent",
+   "count": 2,
+   "sections": [
+    "ch02_s029",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "extrapyramidal",
+   "count": 2,
+   "sections": [
+    "ch02_s084",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "facilitate",
+   "count": 2,
+   "sections": [
+    "ch02_s040",
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "facilitates",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s094"
+   ]
+  },
+  {
+   "term": "factor",
+   "count": 2,
+   "sections": [
+    "ch02_s017",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "fall",
+   "count": 2,
+   "sections": [
+    "ch02_s138",
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "False",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s083"
+   ]
+  },
+  {
+   "term": "fatigue",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "fetal",
+   "count": 2,
+   "sections": [
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "fever",
+   "count": 2,
+   "sections": [
+    "ch02_s113",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "Few",
+   "count": 2,
+   "sections": [
+    "ch02_s002",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "fibrillation",
+   "count": 2,
+   "sections": [
+    "ch02_s032",
+    "ch02_s033"
+   ]
+  },
+  {
+   "term": "Fig",
+   "count": 2,
+   "sections": [
+    "ch02_s001",
+    "ch02_s006"
+   ]
+  },
+  {
+   "term": "floor",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "flush",
+   "count": 2,
+   "sections": [
+    "ch02_s113",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "force",
+   "count": 2,
+   "sections": [
+    "ch02_s030",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "formoterol",
+   "count": 2,
+   "sections": [
+    "ch02_s038"
+   ]
+  },
+  {
+   "term": "frequently",
+   "count": 2,
+   "sections": [
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "hemolytic",
+   "count": 2,
+   "sections": [
+    "ch02_s084",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "highly",
+   "count": 2,
+   "sections": [
+    "ch02_s108",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "human",
+   "count": 2,
+   "sections": [
+    "ch02_s130",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "hydrostatic",
+   "count": 2,
+   "sections": [
+    "ch02_s032"
+   ]
+  },
+  {
+   "term": "hydroxylated",
+   "count": 2,
+   "sections": [
+    "ch02_s004"
+   ]
+  },
+  {
+   "term": "hyperactivity",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s048"
+   ]
+  },
+  {
+   "term": "Hyperglycemia",
+   "count": 2,
+   "sections": [
+    "ch02_s030",
+    "ch02_s140"
+   ]
+  },
+  {
+   "term": "hypertensive",
+   "count": 2,
+   "sections": [
+    "ch02_s044",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "Hyperthyroidism",
+   "count": 2,
+   "sections": [
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "Hypertrophic",
+   "count": 2,
+   "sections": [
+    "ch02_s033",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "hypertrophy",
+   "count": 2,
+   "sections": [
+    "ch02_s139",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "hypotensive",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "impair",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "improvement",
+   "count": 2,
+   "sections": [
+    "ch02_s007",
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "INDIRECT",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s111"
+   ]
+  },
+  {
+   "term": "individuals",
+   "count": 2,
+   "sections": [
+    "ch02_s010",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "ineffective",
+   "count": 2,
+   "sections": [
+    "ch02_s143",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "infarction",
+   "count": 2,
+   "sections": [
+    "ch02_s036",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "inflammatory",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s116"
+   ]
+  },
+  {
+   "term": "inhibitor",
+   "count": 2,
+   "sections": [
+    "ch02_s105",
+    "ch02_s150"
+   ]
+  },
+  {
+   "term": "initial",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "injuries",
+   "count": 2,
+   "sections": [
+    "ch02_s045",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "innervate",
+   "count": 2,
+   "sections": [
+    "ch02_s002",
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "innervated",
+   "count": 2,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002"
+   ]
+  },
+  {
+   "term": "insensetive",
+   "count": 2,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "inside",
+   "count": 2,
+   "sections": [
+    "ch02_s003",
+    "ch02_s004"
+   ]
+  },
+  {
+   "term": "insomnia",
+   "count": 2,
+   "sections": [
+    "ch02_s048",
+    "ch02_s101"
+   ]
+  },
+  {
+   "term": "interventricular",
+   "count": 2,
+   "sections": [
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "Intravenous",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "intubation",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "involuntary",
+   "count": 2,
+   "sections": [
+    "ch02_s001",
+    "ch02_s091"
+   ]
+  },
+  {
+   "term": "Iridocyclitis",
+   "count": 2,
+   "sections": [
+    "ch02_s117",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "ischemia",
+   "count": 2,
+   "sections": [
+    "ch02_s035",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "Isoproterenol",
+   "count": 2,
+   "sections": [
+    "ch02_s028",
+    "ch02_s041"
+   ]
+  },
+  {
+   "term": "Labetalol",
+   "count": 2,
+   "sections": [
+    "ch02_s059",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "lacks",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s091"
+   ]
+  },
+  {
+   "term": "Lacrimal",
+   "count": 2,
+   "sections": [
+    "ch02_s016"
+   ]
+  },
+  {
+   "term": "left",
+   "count": 2,
+   "sections": [
+    "ch02_s036",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "Lipolysis",
+   "count": 2,
+   "sections": [
+    "ch02_s017",
+    "ch02_s030"
+   ]
+  },
+  {
+   "term": "locally",
+   "count": 2,
+   "sections": [
+    "ch02_s042",
+    "ch02_s043"
+   ]
+  },
+  {
+   "term": "located",
+   "count": 2,
+   "sections": [
+    "ch02_s001",
+    "ch02_s002"
+   ]
+  },
+  {
+   "term": "lockers",
+   "count": 2,
+   "sections": [
+    "ch02_s057",
+    "ch02_s059"
+   ]
+  },
+  {
+   "term": "long-lasting",
+   "count": 2,
+   "sections": [
+    "ch02_s055",
+    "ch02_s067"
+   ]
+  },
+  {
+   "term": "long-term",
+   "count": 2,
+   "sections": [
+    "ch02_s056",
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "longer",
+   "count": 2,
+   "sections": [
+    "ch02_s060",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "longest",
+   "count": 2,
+   "sections": [
+    "ch02_s059",
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "lost",
+   "count": 2,
+   "sections": [
+    "ch02_s028",
+    "ch02_s038"
+   ]
+  },
+  {
+   "term": "lowering",
+   "count": 2,
+   "sections": [
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "M3 receptors",
+   "count": 2,
+   "sections": [
+    "ch02_s113",
+    "ch02_s116"
+   ]
+  },
+  {
+   "term": "managed",
+   "count": 2,
+   "sections": [
+    "ch02_s050",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "mandelic",
+   "count": 2,
+   "sections": [
+    "ch02_s006",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "MAO-B",
+   "count": 2,
+   "sections": [
+    "ch02_s006",
+    "ch02_s007"
+   ]
+  },
+  {
+   "term": "mares",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "mechanical",
+   "count": 2,
+   "sections": [
+    "ch02_s095",
+    "ch02_s104"
+   ]
+  },
+  {
+   "term": "mediated",
+   "count": 2,
+   "sections": [
+    "ch02_s133",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "mediators",
+   "count": 2,
+   "sections": [
+    "ch02_s071",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "members",
+   "count": 2,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "memory",
+   "count": 2,
+   "sections": [
+    "ch02_s106",
+    "ch02_s107"
+   ]
+  },
+  {
+   "term": "mental",
+   "count": 2,
+   "sections": [
+    "ch02_s084",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "mesenteric",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s046"
+   ]
+  },
+  {
+   "term": "meshwork",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s094"
+   ]
+  },
+  {
+   "term": "Methylergometrine",
+   "count": 2,
+   "sections": [
+    "ch02_s064",
+    "ch02_s068"
+   ]
+  },
+  {
+   "term": "miotic",
+   "count": 2,
+   "sections": [
+    "ch02_s108",
+    "ch02_s148"
+   ]
+  },
+  {
+   "term": "mixed",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s098"
+   ]
+  },
+  {
+   "term": "movement",
+   "count": 2,
+   "sections": [
+    "ch02_s118"
+   ]
+  },
+  {
+   "term": "multiple",
+   "count": 2,
+   "sections": [
+    "ch02_s045",
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "Muscarinic antagonists",
+   "count": 2,
+   "sections": [
+    "ch02_s112",
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "Narrow",
+   "count": 2,
+   "sections": [
+    "ch02_s033",
+    "ch02_s121"
+   ]
+  },
+  {
+   "term": "neurological",
+   "count": 2,
+   "sections": [
+    "ch02_s049",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Nicotinic agonists",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s098"
+   ]
+  },
+  {
+   "term": "Night",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "nightmares",
+   "count": 2,
+   "sections": [
+    "ch02_s084",
+    "ch02_s090"
+   ]
+  },
+  {
+   "term": "nitric",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "NMBs",
+   "count": 2,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "NMJ",
+   "count": 2,
+   "sections": [
+    "ch02_s009",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Non-innervated",
+   "count": 2,
+   "sections": [
+    "ch02_s013",
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "number",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s129"
+   ]
+  },
+  {
+   "term": "numerous",
+   "count": 2,
+   "sections": [
+    "ch02_s089",
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "Once",
+   "count": 2,
+   "sections": [
+    "ch02_s077",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "Open",
+   "count": 2,
+   "sections": [
+    "ch02_s080",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "opening",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s094"
+   ]
+  },
+  {
+   "term": "opposite",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "organ",
+   "count": 2,
+   "sections": [
+    "ch02_s002",
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "organic",
+   "count": 2,
+   "sections": [
+    "ch02_s095",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "overdose",
+   "count": 2,
+   "sections": [
+    "ch02_s081",
+    "ch02_s147"
+   ]
+  },
+  {
+   "term": "oxide",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "Oxybutynin",
+   "count": 2,
+   "sections": [
+    "ch02_s112",
+    "ch02_s116"
+   ]
+  },
+  {
+   "term": "palpitations",
+   "count": 2,
+   "sections": [
+    "ch02_s056",
+    "ch02_s058"
+   ]
+  },
+  {
+   "term": "PAM",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "parasympathomimetics",
+   "count": 2,
+   "sections": [
+    "ch02_s100",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "pathology",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "pelvic",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "peptide",
+   "count": 2,
+   "sections": [
+    "ch02_s073",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "perfusion",
+   "count": 2,
+   "sections": [
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "peristalsis",
+   "count": 2,
+   "sections": [
+    "ch02_s098",
+    "ch02_s101"
+   ]
+  },
+  {
+   "term": "PGE",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "PGI",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "pharmacodynamic",
+   "count": 2,
+   "sections": [
+    "ch02_s125",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "phentolamine",
+   "count": 2,
+   "sections": [
+    "ch02_s054",
+    "ch02_s056"
+   ]
+  },
+  {
+   "term": "Phenylepherine",
+   "count": 2,
+   "sections": [
+    "ch02_s134",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "play",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "PNS",
+   "count": 2,
+   "sections": [
+    "ch02_s002",
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "polar",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s136"
+   ]
+  },
+  {
+   "term": "poorly",
+   "count": 2,
+   "sections": [
+    "ch02_s029",
+    "ch02_s103"
+   ]
+  },
+  {
+   "term": "post-operative",
+   "count": 2,
+   "sections": [
+    "ch02_s095",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Preanesthetic",
+   "count": 2,
+   "sections": [
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "precautions",
+   "count": 2,
+   "sections": [
+    "ch02_s044",
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "predominates",
+   "count": 2,
+   "sections": [
+    "ch02_s002",
+    "ch02_s030"
+   ]
+  },
+  {
+   "term": "pregnant",
+   "count": 2,
+   "sections": [
+    "ch02_s130",
+    "ch02_s131"
+   ]
+  },
+  {
+   "term": "prescribed",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "principles",
+   "count": 2,
+   "sections": [
+    "ch02_s125",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "produced",
+   "count": 2,
+   "sections": [
+    "ch02_s030",
+    "ch02_s063"
+   ]
+  },
+  {
+   "term": "products",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "progressive",
+   "count": 2,
+   "sections": [
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "prolactin",
+   "count": 2,
+   "sections": [
+    "ch02_s069"
+   ]
+  },
+  {
+   "term": "protein",
+   "count": 2,
+   "sections": [
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "Pseudo",
+   "count": 2,
+   "sections": [
+    "ch02_s009",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "pulse",
+   "count": 2,
+   "sections": [
+    "ch02_s110",
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "reduces",
+   "count": 2,
+   "sections": [
+    "ch02_s045",
+    "ch02_s048"
+   ]
+  },
+  {
+   "term": "Reduction",
+   "count": 2,
+   "sections": [
+    "ch02_s085"
+   ]
+  },
+  {
+   "term": "reflexes",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "Regenerates",
+   "count": 2,
+   "sections": [
+    "ch02_s009"
+   ]
+  },
+  {
+   "term": "related",
+   "count": 2,
+   "sections": [
+    "ch02_s036",
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "Relatively",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "relieve",
+   "count": 2,
+   "sections": [
+    "ch02_s042",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "resistant",
+   "count": 2,
+   "sections": [
+    "ch02_s094",
+    "ch02_s095"
+   ]
+  },
+  {
+   "term": "respiration",
+   "count": 2,
+   "sections": [
+    "ch02_s010",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "responsible",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "rhinitis",
+   "count": 2,
+   "sections": [
+    "ch02_s052",
+    "ch02_s139"
+   ]
+  },
+  {
+   "term": "rupture",
+   "count": 2,
+   "sections": [
+    "ch02_s095",
+    "ch02_s104"
+   ]
+  },
+  {
+   "term": "school",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s048"
+   ]
+  },
+  {
+   "term": "Semi-synthetic",
+   "count": 2,
+   "sections": [
+    "ch02_s063",
+    "ch02_s064"
+   ]
+  },
+  {
+   "term": "sensitive",
+   "count": 2,
+   "sections": [
+    "ch02_s113",
+    "ch02_s120"
+   ]
+  },
+  {
+   "term": "sensitivity",
+   "count": 2,
+   "sections": [
+    "ch02_s033",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "septum",
+   "count": 2,
+   "sections": [
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "Sexual",
+   "count": 2,
+   "sections": [
+    "ch02_s062",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "shifted",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "shorter",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "slight",
+   "count": 2,
+   "sections": [
+    "ch02_s043",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "smoking",
+   "count": 2,
+   "sections": [
+    "ch02_s098",
+    "ch02_s099"
+   ]
+  },
+  {
+   "term": "soluble",
+   "count": 2,
+   "sections": [
+    "ch02_s108",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "Sotalol",
+   "count": 2,
+   "sections": [
+    "ch02_s076",
+    "ch02_s144"
+   ]
+  },
+  {
+   "term": "splanchnic",
+   "count": 2,
+   "sections": [
+    "ch02_s030",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "spontaneous",
+   "count": 2,
+   "sections": [
+    "ch02_s123",
+    "ch02_s152"
+   ]
+  },
+  {
+   "term": "stabilizing",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "standing",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "starts",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "states",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "stenosis",
+   "count": 2,
+   "sections": [
+    "ch02_s033",
+    "ch02_s121"
+   ]
+  },
+  {
+   "term": "stimulated",
+   "count": 2,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "Stomach",
+   "count": 2,
+   "sections": [
+    "ch02_s014",
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "strength",
+   "count": 2,
+   "sections": [
+    "ch02_s106",
+    "ch02_s108"
+   ]
+  },
+  {
+   "term": "strenuous",
+   "count": 2,
+   "sections": [
+    "ch02_s082"
+   ]
+  },
+  {
+   "term": "stretch",
+   "count": 2,
+   "sections": [
+    "ch02_s034",
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "stroke",
+   "count": 2,
+   "sections": [
+    "ch02_s044",
+    "ch02_s139"
+   ]
+  },
+  {
+   "term": "structure",
+   "count": 2,
+   "sections": [
+    "ch02_s028",
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "substance",
+   "count": 2,
+   "sections": [
+    "ch02_s031",
+    "ch02_s098"
+   ]
+  },
+  {
+   "term": "subtypes",
+   "count": 2,
+   "sections": [
+    "ch02_s061",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "Sufficient",
+   "count": 2,
+   "sections": [
+    "ch02_s044",
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "Sumatriptan",
+   "count": 2,
+   "sections": [
+    "ch02_s072",
+    "ch02_s125"
+   ]
+  },
+  {
+   "term": "supply",
+   "count": 2,
+   "sections": [
+    "ch02_s002",
+    "ch02_s017"
+   ]
+  },
+  {
+   "term": "Supraventricular",
+   "count": 2,
+   "sections": [
+    "ch02_s079",
+    "ch02_s143"
+   ]
+  },
+  {
+   "term": "terminal",
+   "count": 2,
+   "sections": [
+    "ch02_s008",
+    "ch02_s132"
+   ]
+  },
+  {
+   "term": "Termination",
+   "count": 2,
+   "sections": [
+    "ch02_s006"
+   ]
+  },
+  {
+   "term": "Thickening",
+   "count": 2,
+   "sections": [
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "threatening",
+   "count": 2,
+   "sections": [
+    "ch02_s049",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "three",
+   "count": 2,
+   "sections": [
+    "ch02_s064",
+    "ch02_s065"
+   ]
+  },
+  {
+   "term": "Thyrotoxicosis",
+   "count": 2,
+   "sections": [
+    "ch02_s033"
+   ]
+  },
+  {
+   "term": "topical",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "toxin",
+   "count": 2,
+   "sections": [
+    "ch02_s008",
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "trabecular",
+   "count": 2,
+   "sections": [
+    "ch02_s093",
+    "ch02_s094"
+   ]
+  },
+  {
+   "term": "transfusion",
+   "count": 2,
+   "sections": [
+    "ch02_s010",
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "transmitter",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s083"
+   ]
+  },
+  {
+   "term": "transmitters",
+   "count": 2,
+   "sections": [
+    "ch02_s011",
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "tropicamide",
+   "count": 2,
+   "sections": [
+    "ch02_s112",
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "tyrosine",
+   "count": 2,
+   "sections": [
+    "ch02_s004"
+   ]
+  },
+  {
+   "term": "undergoes",
+   "count": 2,
+   "sections": [
+    "ch02_s152",
+    "ch02_s157"
+   ]
+  },
+  {
+   "term": "underlying",
+   "count": 2,
+   "sections": [
+    "ch02_s125",
+    "ch02_s126"
+   ]
+  },
+  {
+   "term": "unwanted",
+   "count": 2,
+   "sections": [
+    "ch02_s105",
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "utilization",
+   "count": 2,
+   "sections": [
+    "ch02_s079"
+   ]
+  },
+  {
+   "term": "vagal",
+   "count": 2,
+   "sections": [
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "variety",
+   "count": 2,
+   "sections": [
+    "ch02_s063",
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "Vasoconstriction",
+   "count": 2,
+   "sections": [
+    "ch02_s140",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "vasopressors",
+   "count": 2,
+   "sections": [
+    "ch02_s035",
+    "ch02_s042"
+   ]
+  },
+  {
+   "term": "venous",
+   "count": 2,
+   "sections": [
+    "ch02_s051",
+    "ch02_s059"
+   ]
+  },
+  {
+   "term": "verapamil",
+   "count": 2,
+   "sections": [
+    "ch02_s075",
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "vestibulocerebellar",
+   "count": 2,
+   "sections": [
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "vivid",
+   "count": 2,
+   "sections": [
+    "ch02_s078",
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "widely",
+   "count": 2,
+   "sections": [
+    "ch02_s050",
+    "ch02_s064"
+   ]
+  },
+  {
+   "term": "Xerostomia",
+   "count": 2,
+   "sections": [
+    "ch02_s096",
+    "ch02_s111"
+   ]
+  },
+  {
+   "term": "Xylometazoline",
+   "count": 2,
+   "sections": [
+    "ch02_s043",
+    "ch02_s052"
+   ]
+  },
+  {
+   "term": "years",
+   "count": 2,
+   "sections": [
+    "ch02_s047",
+    "ch02_s155"
+   ]
+  },
+  {
+   "term": "Zolmitriptan",
+   "count": 2,
+   "sections": [
+    "ch02_s072",
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "accumulate",
+   "count": 1,
+   "sections": [
+    "ch02_s088"
+   ]
+  },
+  {
+   "term": "adequate",
+   "count": 1,
+   "sections": [
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "alpha- ADRENERGIC",
+   "count": 1,
+   "sections": [
+    "ch02_s054"
+   ]
+  },
+  {
+   "term": "alpha-action",
+   "count": 1,
+   "sections": [
+    "ch02_s080"
+   ]
+  },
+  {
+   "term": "alpha-adrenoceptor",
+   "count": 1,
+   "sections": [
+    "ch02_s042"
+   ]
+  },
+  {
+   "term": "alpha-and",
+   "count": 1,
+   "sections": [
+    "ch02_s135"
+   ]
+  },
+  {
+   "term": "alpha-methyldopamine",
+   "count": 1,
+   "sections": [
+    "ch02_s083"
+   ]
+  },
+  {
+   "term": "alpha1-blockers",
+   "count": 1,
+   "sections": [
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "alpha1-receptor",
+   "count": 1,
+   "sections": [
+    "ch02_s054"
+   ]
+  },
+  {
+   "term": "alpha1A",
+   "count": 1,
+   "sections": [
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "alpha1D",
+   "count": 1,
+   "sections": [
+    "ch02_s061"
+   ]
+  },
+  {
+   "term": "alpha2 agonists",
+   "count": 1,
+   "sections": [
+    "ch02_s138"
+   ]
+  },
+  {
+   "term": "alpha2-blocker",
+   "count": 1,
+   "sections": [
+    "ch02_s062"
+   ]
+  },
+  {
+   "term": "alphad",
+   "count": 1,
+   "sections": [
+    "ch02_s021"
+   ]
+  },
+  {
+   "term": "appropriate",
+   "count": 1,
+   "sections": [
+    "ch02_s142"
+   ]
+  },
+  {
+   "term": "baroreceptor",
+   "count": 1,
+   "sections": [
+    "ch02_s034"
+   ]
+  },
+  {
+   "term": "baroreceptors",
+   "count": 1,
+   "sections": [
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "beta agonist",
+   "count": 1,
+   "sections": [
+    "ch02_s041"
+   ]
+  },
+  {
+   "term": "beta- ADRENERGIC",
+   "count": 1,
+   "sections": [
+    "ch02_s076"
+   ]
+  },
+  {
+   "term": "beta- receptors",
+   "count": 1,
+   "sections": [
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "beta-adrenoreceptor",
+   "count": 1,
+   "sections": [
+    "ch02_s077"
+   ]
+  },
+  {
+   "term": "beta1 agonist",
+   "count": 1,
+   "sections": [
+    "ch02_s036"
+   ]
+  },
+  {
+   "term": "beta1 blocker",
+   "count": 1,
+   "sections": [
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "beta1 blockers",
+   "count": 1,
+   "sections": [
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "beta1-receptors",
+   "count": 1,
+   "sections": [
+    "ch02_s036"
+   ]
+  },
+  {
+   "term": "beta2-receptor",
+   "count": 1,
+   "sections": [
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "beta2-receptors",
+   "count": 1,
+   "sections": [
+    "ch02_s034"
+   ]
+  },
+  {
+   "term": "calcium",
+   "count": 1,
+   "sections": [
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "Captopril",
+   "count": 1,
+   "sections": [
+    "ch02_s145"
+   ]
+  },
+  {
+   "term": "Cevemeline",
+   "count": 1,
+   "sections": [
+    "ch02_s111"
+   ]
+  },
+  {
+   "term": "Cisatracurium",
+   "count": 1,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "cyclopentolate",
+   "count": 1,
+   "sections": [
+    "ch02_s117"
+   ]
+  },
+  {
+   "term": "delirium",
+   "count": 1,
+   "sections": [
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "dephosphorylate",
+   "count": 1,
+   "sections": [
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "differentiate",
+   "count": 1,
+   "sections": [
+    "ch02_s106"
+   ]
+  },
+  {
+   "term": "dilate",
+   "count": 1,
+   "sections": [
+    "ch02_s114"
+   ]
+  },
+  {
+   "term": "diphenoxylate",
+   "count": 1,
+   "sections": [
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "elevate",
+   "count": 1,
+   "sections": [
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "endocrine",
+   "count": 1,
+   "sections": [
+    "ch02_s003"
+   ]
+  },
+  {
+   "term": "endothelium",
+   "count": 1,
+   "sections": [
+    "ch02_s130"
+   ]
+  },
+  {
+   "term": "epithelium",
+   "count": 1,
+   "sections": [
+    "ch02_s078"
+   ]
+  },
+  {
+   "term": "equilibrium",
+   "count": 1,
+   "sections": [
+    "ch02_s119"
+   ]
+  },
+  {
+   "term": "Ergotoxine",
+   "count": 1,
+   "sections": [
+    "ch02_s064"
+   ]
+  },
+  {
+   "term": "fate",
+   "count": 1,
+   "sections": [
+    "ch02_s008"
+   ]
+  },
+  {
+   "term": "Guanithidine",
+   "count": 1,
+   "sections": [
+    "ch02_s146"
+   ]
+  },
+  {
+   "term": "Homatropine",
+   "count": 1,
+   "sections": [
+    "ch02_s112"
+   ]
+  },
+  {
+   "term": "hydrochloride",
+   "count": 1,
+   "sections": [
+    "ch02_s137"
+   ]
+  },
+  {
+   "term": "indicate",
+   "count": 1,
+   "sections": [
+    "ch02_s006"
+   ]
+  },
+  {
+   "term": "intermediate",
+   "count": 1,
+   "sections": [
+    "ch02_s034"
+   ]
+  },
+  {
+   "term": "line",
+   "count": 1,
+   "sections": [
+    "ch02_s089"
+   ]
+  },
+  {
+   "term": "lobeline",
+   "count": 1,
+   "sections": [
+    "ch02_s093"
+   ]
+  },
+  {
+   "term": "M1 receptors",
+   "count": 1,
+   "sections": [
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "M2 receptors",
+   "count": 1,
+   "sections": [
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "mecamylamine",
+   "count": 1,
+   "sections": [
+    "ch02_s122"
+   ]
+  },
+  {
+   "term": "medodrine",
+   "count": 1,
+   "sections": [
+    "ch02_s042"
+   ]
+  },
+  {
+   "term": "meperidine",
+   "count": 1,
+   "sections": [
+    "ch02_s115"
+   ]
+  },
+  {
+   "term": "Methlyergometrine",
+   "count": 1,
+   "sections": [
+    "ch02_s066"
+   ]
+  },
+  {
+   "term": "methoxamine",
+   "count": 1,
+   "sections": [
+    "ch02_s042"
+   ]
+  },
+  {
+   "term": "metoprolol",
+   "count": 1,
+   "sections": [
+    "ch02_s076"
+   ]
+  },
+  {
+   "term": "mild-to-moderate",
+   "count": 1,
+   "sections": [
+    "ch02_s060"
+   ]
+  },
+  {
+   "term": "Monoamine",
+   "count": 1,
+   "sections": [
+    "ch02_s006"
+   ]
+  },
+  {
+   "term": "muscarinic agonist",
+   "count": 1,
+   "sections": [
+    "ch02_s154"
+   ]
+  },
+  {
+   "term": "muscarinic antagonist",
+   "count": 1,
+   "sections": [
+    "ch02_s116"
+   ]
+  },
+  {
+   "term": "muscarinic blocker",
+   "count": 1,
+   "sections": [
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "muscarinic blockers",
+   "count": 1,
+   "sections": [
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "Muscarinic-receptor",
+   "count": 1,
+   "sections": [
+    "ch02_s113"
+   ]
+  },
+  {
+   "term": "nadolol",
+   "count": 1,
+   "sections": [
+    "ch02_s076"
+   ]
+  },
+  {
+   "term": "neuropeptide",
+   "count": 1,
+   "sections": [
+    "ch02_s011"
+   ]
+  },
+  {
+   "term": "nicotinic receptor",
+   "count": 1,
+   "sections": [
+    "ch02_s099"
+   ]
+  },
+  {
+   "term": "Nm receptors",
+   "count": 1,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "opiate",
+   "count": 1,
+   "sections": [
+    "ch02_s086"
+   ]
+  },
+  {
+   "term": "Oxybutinine",
+   "count": 1,
+   "sections": [
+    "ch02_s153"
+   ]
+  },
+  {
+   "term": "penicillin",
+   "count": 1,
+   "sections": [
+    "ch02_s031"
+   ]
+  },
+  {
+   "term": "pool",
+   "count": 1,
+   "sections": [
+    "ch02_s005"
+   ]
+  },
+  {
+   "term": "potentiate",
+   "count": 1,
+   "sections": [
+    "ch02_s081"
+   ]
+  },
+  {
+   "term": "provide",
+   "count": 1,
+   "sections": [
+    "ch02_s151"
+   ]
+  },
+  {
+   "term": "Pseudoephedrine",
+   "count": 1,
+   "sections": [
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "Pyrenzepine",
+   "count": 1,
+   "sections": [
+    "ch02_s149"
+   ]
+  },
+  {
+   "term": "quinidine",
+   "count": 1,
+   "sections": [
+    "ch02_s124"
+   ]
+  },
+  {
+   "term": "reactivate",
+   "count": 1,
+   "sections": [
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "regulate",
+   "count": 1,
+   "sections": [
+    "ch02_s051"
+   ]
+  },
+  {
+   "term": "saline",
+   "count": 1,
+   "sections": [
+    "ch02_s110"
+   ]
+  },
+  {
+   "term": "selegiline",
+   "count": 1,
+   "sections": [
+    "ch02_s007"
+   ]
+  },
+  {
+   "term": "spine",
+   "count": 1,
+   "sections": [
+    "ch02_s045"
+   ]
+  },
+  {
+   "term": "state",
+   "count": 1,
+   "sections": [
+    "ch02_s035"
+   ]
+  },
+  {
+   "term": "Tremazosin",
+   "count": 1,
+   "sections": [
+    "ch02_s141"
+   ]
+  },
+  {
+   "term": "Tubocurarine",
+   "count": 1,
+   "sections": [
+    "ch02_s123"
+   ]
+  },
+  {
+   "term": "tyramine",
+   "count": 1,
+   "sections": [
+    "ch02_s005"
+   ]
+  },
+  {
+   "term": "ValphaC",
+   "count": 1,
+   "sections": [
+    "ch02_s022"
+   ]
+  },
+  {
+   "term": "Varenicline",
+   "count": 1,
+   "sections": [
+    "ch02_s099"
+   ]
+  },
+  {
+   "term": "wide",
+   "count": 1,
+   "sections": [
+    "ch02_s063"
+   ]
+  }
+ ]
+}

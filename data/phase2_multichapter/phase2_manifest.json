@@ -1,0 +1,170 @@
+{
+ "phase": "phase2_multichapter",
+ "chapters": [
+  {
+   "chapter_key": "ch01_general",
+   "file_id": "11ddp-T0jDKKjilHQaaBd1BeDZfweBdfQ",
+   "filename": "01_Chapter_01_General_Principles.pdf",
+   "topic_hint": "General Principles of Clinical Pharmacology, pKa, Absorption, Distribution, Metabolism, Elimination"
+  },
+  {
+   "chapter_key": "ch04_autacoids",
+   "file_id": "106azECp1CKuw3i0A0BMz3R4E1tVpWHDV",
+   "filename": "04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf",
+   "topic_hint": "Autacoids, Histamine, Serotonin, Eicosanoids, Prostaglandins, Leukotrienes, NSAIDs"
+  },
+  {
+   "chapter_key": "ch05_cardio",
+   "file_id": "1PFBIGx2ue3IPwB3xOS0GgQMW9lpzKjKs",
+   "filename": "05_Chapter_05_Cardiovascular_Pharmacology.pdf",
+   "topic_hint": "Cardiovascular Pathophysiology, Heart Failure, Ischemic Heart Disease, Hypertension, Shock"
+  },
+  {
+   "chapter_key": "ch07_respiratory",
+   "file_id": "1xHUDsQjn2y3JrXIxrYclD9cHduVg6t1C",
+   "filename": "07_Chapter_07_Respiratory_Pharmacology.pdf",
+   "topic_hint": "Respiratory Pharmacology, Asthma, Cough, Arterial Blood Gases (ABG), Oxygen Therapy"
+  },
+  {
+   "chapter_key": "ch09_endocrine",
+   "file_id": "1dt61ihJ2QRQbGAGk35rEWN_viFRbzDbO",
+   "filename": "09_Chapter_09_Endocrine_Pharmacology.pdf",
+   "topic_hint": "Endocrine Pharmacology, HPA Axis, Glucocorticoids, Thyroid, Menstrual Cycle, Diabetes"
+  },
+  {
+   "chapter_key": "ch10_cns",
+   "file_id": "1pL9y4ZHpSCkLlpDGFPg-cOemalecLOQ0",
+   "filename": "10_Chapter_10_CNS_Pharmacology.pdf",
+   "topic_hint": "CNS Pharmacology, Neurotransmitters, Seizures, Epilepsy, Parkinsonism, Anesthetics"
+  },
+  {
+   "chapter_key": "ch11_antimicrobial",
+   "file_id": "1Q_-hVCyxBmFtf6B9BIRpfmxWQ_LcA1DX",
+   "filename": "11_Chapter_11_Antimicrobial_Drugs.pdf",
+   "topic_hint": "Antimicrobial Drugs, Beta-lactams, Cephalosporins, Carbapenems, Urinary Tract Infection"
+  }
+ ],
+ "videos": [
+  {
+   "video_id": "zZYHZKfreCA",
+   "duration": 2841,
+   "chapter_key": "ch01_general",
+   "target_archetype": "quantitative_cutoff",
+   "title": "General Principles of Pharmacology (Ar) - 05 - Drug absorption and the pKa",
+   "order": 1,
+   "split": "train",
+   "audio_drive_name": "zZYHZKfreCA.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول General Principles of Clinical Pharmacology, pKa, Absorption, Distribution, Metabolism, Elimination: Receptors، response، ELIMINATION، Metabolism، Plasma، Receptor، Agonist، Enzyme، Absorption، deficiency، Antagonist، concentration، Antagonism، Aspirin، Enzymes، Ionized، administration، Examples، Acidic، Liver، Phase، reactions، Occurs، Renal."
+  },
+  {
+   "video_id": "NV5uiC7tt6o",
+   "duration": 3529,
+   "chapter_key": "ch01_general",
+   "target_archetype": "quantitative_cutoff",
+   "title": "General Principles of Pharmacology (Ar) - 08 - Drug elimination",
+   "order": 2,
+   "split": "train",
+   "audio_drive_name": "NV5uiC7tt6o.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول General Principles of Clinical Pharmacology, pKa, Absorption, Distribution, Metabolism, Elimination: Receptors، response، ELIMINATION، Metabolism، Plasma، Receptor، Agonist، Enzyme، Absorption، deficiency، Antagonist، concentration، Antagonism، Aspirin، Enzymes، Ionized، administration، Examples، Acidic، Liver، Phase، reactions، Occurs، Renal."
+  },
+  {
+   "video_id": "xV-sM9XSLlE",
+   "duration": 2482,
+   "chapter_key": "ch05_cardio",
+   "target_archetype": "disease_to_management",
+   "title": "Cardiovascular Pharmacology (Ar)- 09 - Congestive heart failure - Pathophysiology",
+   "order": 3,
+   "split": "train",
+   "audio_drive_name": "xV-sM9XSLlE.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Cardiovascular Pathophysiology, Heart Failure, Ischemic Heart Disease, Hypertension, Shock: Hypertension، Angina، Beta-blockers، Myocardial، Cardiac، Verapamil، Digoxin، Arrhythmia، failure، Tachycardia، Nitrates، Digitalis، Conduction، Coronary، Ventricular، Nifedipine، Renal، Quinidine، Inhibitors، Pulmonary، receptors، vascular، Diuretics، Reflex."
+  },
+  {
+   "video_id": "c39hWgCDiU4",
+   "duration": 2318,
+   "chapter_key": "ch05_cardio",
+   "target_archetype": "disease_to_management",
+   "title": "Cardiovascular Pharmacology (Ar) - 06 - Ischemic heart disease pathophysiology",
+   "order": 4,
+   "split": "train",
+   "audio_drive_name": "c39hWgCDiU4.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Cardiovascular Pathophysiology, Heart Failure, Ischemic Heart Disease, Hypertension, Shock: Hypertension، Angina، Beta-blockers، Myocardial، Cardiac، Verapamil، Digoxin، Arrhythmia، failure، Tachycardia، Nitrates، Digitalis، Conduction، Coronary، Ventricular، Nifedipine، Renal، Quinidine، Inhibitors، Pulmonary، receptors، vascular، Diuretics، Reflex."
+  },
+  {
+   "video_id": "N3ViU5z9J1o",
+   "duration": 3486,
+   "chapter_key": "ch04_autacoids",
+   "target_archetype": "pathway_cascade",
+   "title": "Autacoids (Ar) - 03 - Prostaglandins, TXA2, leukotrienes",
+   "order": 5,
+   "split": "train",
+   "audio_drive_name": "N3ViU5z9J1o.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Autacoids, Histamine, Serotonin, Eicosanoids, Prostaglandins, Leukotrienes, NSAIDs: acid، Aspirin، receptors، NSAIDs، Uric، synthesis، Pain، Gastric، Histamine، Inflammatory، Inhibit، Platelet، Colchicine، disease، enzyme، Gout، Renal، INHIBITORS، aggregation، COX-2، Joint، Inflammation، weeks، arthritis."
+  },
+  {
+   "video_id": "zrqaJ7yJOOc",
+   "duration": 1990,
+   "chapter_key": "ch07_respiratory",
+   "target_archetype": "clinical_reasoning_case",
+   "title": "Respiratory Pharmacology (Ar) - 03 - ABG and Oxygen Therapy",
+   "order": 6,
+   "split": "train",
+   "audio_drive_name": "zrqaJ7yJOOc.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Respiratory Pharmacology, Asthma, Cough, Arterial Blood Gases (ABG), Oxygen Therapy: Asthma، Oxygen، Bronchial، Cough، Respiratory، Mast، agonists، Inhaled، Ipratropium، Theophylline، Inhalation، inhibit، mucus، receptors، release، Mention، Aminophylline، beta، Cardiac، secretions، side، Corticosteroids، Mucolytics، Adverse."
+  },
+  {
+   "video_id": "31sPXCuMfu8",
+   "duration": 3206,
+   "chapter_key": "ch09_endocrine",
+   "target_archetype": "homeostatic_axis",
+   "title": "Endocrine Pharmacology (Ar) - Lec 05: Glucocorticoids (Part 1)",
+   "order": 7,
+   "split": "train",
+   "audio_drive_name": "31sPXCuMfu8.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Endocrine Pharmacology, HPA Axis, Glucocorticoids, Thyroid, Menstrual Cycle, Diabetes: Insulin، Glucose، receptors، Adverse، Glucocorticoids، Therapeutic، Thyroid، Bone، disease، Mention، Failure، release، gland، Receptor، Secretion، side، hormone، Peripheral، enzyme، inhibit، Administration، Estrogen، risk، Diabetes."
+  },
+  {
+   "video_id": "DbXL_C0VfvY",
+   "duration": 1873,
+   "chapter_key": "ch09_endocrine",
+   "target_archetype": "homeostatic_axis",
+   "title": "Pharmacology of Sex Hormones - Lec 07 (Part 1): Physiology of Menstrual Cycle",
+   "order": 8,
+   "split": "train",
+   "audio_drive_name": "DbXL_C0VfvY.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Endocrine Pharmacology, HPA Axis, Glucocorticoids, Thyroid, Menstrual Cycle, Diabetes: Insulin، Glucose، receptors، Adverse، Glucocorticoids، Therapeutic، Thyroid، Bone، disease، Mention، Failure، release، gland، Receptor، Secretion، side، hormone، Peripheral، enzyme، inhibit، Administration، Estrogen، risk، Diabetes."
+  },
+  {
+   "video_id": "10D-NZH-_Tw",
+   "duration": 4012,
+   "chapter_key": "ch10_cns",
+   "target_archetype": "spatial_anatomical",
+   "title": "CNS Pharmacology (Ar) - Lec 08: Therapy of epilepsy (Part 1): Pathophysiology and clinical aspects",
+   "order": 9,
+   "split": "train",
+   "audio_drive_name": "10D-NZH-_Tw.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول CNS Pharmacology, Neurotransmitters, Seizures, Epilepsy, Parkinsonism, Anesthetics: Morphine، Depression، receptors، Adverse، Therapeutic، RESPIRATORY، Dopamine، anesthesia، Muscle، Opioid، Analgesic، anesthetic، pain، stimulation، Anxiety، Local، Release، Analgesia، channels، Diazepam، Loss، Spinal، brain، Toxicity."
+  },
+  {
+   "video_id": "WPOX5nsAqf8",
+   "duration": 2711,
+   "chapter_key": "ch11_antimicrobial",
+   "target_archetype": "comparative_classification",
+   "title": "Antimicrobial Chemotherapy (Ar): Lecture 03: Cephalosporins, Monobactams, and Carbapenems",
+   "order": 10,
+   "split": "train",
+   "audio_drive_name": "WPOX5nsAqf8.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Antimicrobial Drugs, Beta-lactams, Cephalosporins, Carbapenems, Urinary Tract Infection: Infections، Penicillin، ADVERSE، Bacterial، Bacteria، acid، synthesis، Infection، Active، Urine، Liver، Renal، RESISTANCE، Aminoglycosides، Therapeutic، Gram، Inhibition، COMBINATION، Cephalosporins، Fever، ANTIBIOTICS، Skin، enzyme، Gram-positive."
+  },
+  {
+   "video_id": "Q38xdzKLVvw",
+   "duration": 3447,
+   "chapter_key": "ch11_antimicrobial",
+   "target_archetype": "disease_to_management",
+   "title": "Antimicrobial Chemotherapy (Ar) : Lecture 13: Management of Urinary Tract Infection",
+   "order": 11,
+   "split": "train",
+   "audio_drive_name": "Q38xdzKLVvw.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Antimicrobial Drugs, Beta-lactams, Cephalosporins, Carbapenems, Urinary Tract Infection: Infections، Penicillin، ADVERSE، Bacterial، Bacteria، acid، synthesis، Infection، Active، Urine، Liver، Renal، RESISTANCE، Aminoglycosides، Therapeutic، Gram، Inhibition، COMBINATION، Cephalosporins، Fever، ANTIBIOTICS، Skin، enzyme، Gram-positive."
+  }
+ ]
+}

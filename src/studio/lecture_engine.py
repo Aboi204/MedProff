@@ -1,0 +1,710 @@
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+import time
+from pathlib import Path
+from typing import Any
+
+from src.studio.pdf_parser import enrich_pdf_visuals_with_vision
+from src.studio.tts_engine import extract_spoken_lecture, parse_api_keys
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+PEDAGOGY_DIR = REPO_ROOT / "data" / "pedagogy"
+GEM_PACK_DIR = REPO_ROOT / "data" / "pilot_ch02" / "gemini_gem_pack"
+LECTURES_DIR = REPO_ROOT / "data" / "lectures"
+DEMO_GEM_DIR = REPO_ROOT / "data" / "pilot_ch02" / "candidates" / "gem"
+HOLDOUT_INPUTS_PATH = REPO_ROOT / "data" / "pilot_ch02" / "dataset" / "holdout_inputs.json"
+
+FULL_FLASH_MODELS = ("gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash")
+LITE_MODEL = "gemini-flash-lite-latest"
+
+DEPTH_PRESETS: dict[str, dict[str, Any]] = {
+    "quick": {
+        "label": "مراجعة مركزة (~20-30 دقيقة)",
+        "min_segments": 3,
+        "max_segments": 4,
+        "words_per_seg": 650,
+    },
+    "standard": {
+        "label": "محاضرة قياسية متعمقة (~60 دقيقة)",
+        "min_segments": 5,
+        "max_segments": 8,
+        "words_per_seg": 900,
+    },
+    "deep": {
+        "label": "شرح تفصيلي كامل بالساعات (2+ ساعة)",
+        "min_segments": 10,
+        "max_segments": 16,
+        "words_per_seg": 1100,
+    },
+}
+
+_TERMINAL_PUNCT = (".", "؟", "!", "…", '"', "»", ")", "”", "؟»", '."')
+
+_FORBIDDEN_SCRUB_RULES: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\bيا\s+بطل\b"), "يا دكتور"),
+    (re.compile(r"يا\s+بطل"), "يا دكتور"),
+    (re.compile(r"بيلطش"), "بيأثر على"),
+    (re.compile(r"تلطش"), "تأثر على"),
+    (re.compile(r"يلطش"), "يأثر على"),
+    (re.compile(r"في\s+منتهى\s+الندالة"), "بأسلوب التفافي غير متوقع"),
+    (re.compile(r"حركة\s+ندالة"), "تداخل غير متوقع"),
+    (re.compile(r"مادة\s+ملعونة"), "مادة مثيرة للاضطراب"),
+    (re.compile(r"الكلب\s+اللي\s+قاعد"), "الإنزيم المستعد"),
+    (re.compile(r"بنفخ\s+في\s+قربة\s+مقطوعة"), "بذل جهد ضائع بلا عائد فسيولوجي"),
+    (re.compile(r"لو\s+(?:في\s+)?(?:ال)?شفوي\s+(?:و)?حد\s+يصطادك"), "وهنا يظهر تساؤل إكلينيكي دقيق"),
+    (re.compile(r"أستاذ\s+(?:ال)?شفوي"), "الطبيب المدقق"),
+    (re.compile(r"الممتحن\s+اللئيم"), "التقييم السريري الدقيق"),
+    (re.compile(r"(?:في|من)\s+الامتحان\s+(?:ال)?شفوي"), "في التقييم الإكلينيكي"),
+    (re.compile(r"(?:في|لو)\s+(?:ال)?شفوي"), "في التطبيق الإكلينيكي"),
+    (re.compile(r"(?:في|من)\s+آخر\s+السلايد"), "في ختام هذه الجزئية"),
+    (re.compile(r"(?:في|من|على)\s+السلايد(?:\s+ده|\s+دي)?"), "في هذه الجزئية"),
+    (re.compile(r"السلايد\s+الجاي"), "الجزئية التالية"),
+]
+
+
+def load_pedagogy_knowledge() -> dict[str, Any]:
+    """Load the domain-agnostic General Medical Constitution and 7-Archetype Exemplar Bank."""
+    const_path = PEDAGOGY_DIR / "general_medical_constitution.md"
+    arch_path = PEDAGOGY_DIR / "archetype_exemplars.json"
+
+    constitution = const_path.read_text(encoding="utf-8") if const_path.exists() else ""
+    archetypes: list[dict[str, str]] = []
+    if arch_path.exists():
+        data = json.loads(arch_path.read_text(encoding="utf-8"))
+        archetypes = data.get("archetypes", [])
+    return {
+        "constitution": constitution,
+        "archetypes": archetypes,
+    }
+
+
+def load_fouda_knowledge() -> dict[str, str]:
+    """Backward-compatible helper returning pedagogical knowledge strings."""
+    ped = load_pedagogy_knowledge()
+    return {
+        "constitution": ped["constitution"],
+        "instructions": ped["constitution"],
+        "playbook": ped["constitution"],
+        "golden": select_archetype_exemplars(["pathway_cascade", "clinical_reasoning_case"], max_k=2),
+    }
+
+
+def _score_subpattern(sp: dict[str, Any], arch_id: str, ctx_lower: str, arch_rank: int) -> tuple[float, int]:
+    """Score a sub-pattern against segment context text using tags, structural signals, and archetype rank."""
+    score = 1.0 if arch_rank == 0 else 0.4
+    if not ctx_lower:
+        return score, -arch_rank
+
+    tags = [str(t).lower() for t in sp.get("tags", [])]
+    tags_joined = " ".join(tags)
+    for tag in tags:
+        clean_tag = tag.replace("_", " ")
+        if clean_tag and clean_tag in ctx_lower:
+            score += 3.0
+        elif "_" in tag:
+            parts = [p for p in tag.split("_") if len(p) >= 4]
+            score += sum(1.2 for p in parts if p in ctx_lower)
+
+    # Heuristic structural signal boosts across all medical subjects
+    if any(sig in ctx_lower for sig in ("%", "=", "mmhg", "pka", "t1/2", "curve", "clearance", "half-life", "ratio", "threshold", "عتبة", "منحنى", "معادلة")):
+        if re.search(r"equation|curve|cutoff|ratio|quant|threshold|linear|saturation|gray_zone|hysteresis|numeric", tags_joined):
+            score += 4.0
+    if any(sig in ctx_lower for sig in (" vs", "vs.", "table", "type ", "generation", "classif", "subtype", "مقارنة", "جدول", "تصنيف")):
+        if re.search(r"table|comparison|classification|stages|prototype|generations|sibling|matrix", tags_joined):
+            score += 4.0
+    if any(sig in ctx_lower for sig in ("->", "→", "cascade", "pathway", "enzyme", "obstruction", "مسار", "تسلسل")):
+        if re.search(r"cascade|pathway|sequence|obstruction|backpressure|branching|recycling|compartment", tags_joined):
+            score += 4.0
+    if any(sig in ctx_lower for sig in ("patient", "case", "emergency", "history", "diagnosis", "مريض", "عيان", "طوارئ", "تشخيص")):
+        if re.search(r"case|clinical|diagnosis|emergency|diagnostic|mimic|safety|bedside", tags_joined):
+            score += 4.0
+
+    when_words = {w for w in re.findall(r"[a-z]{4,}", sp.get("when_to_use", "").lower())}
+    ctx_words = {w for w in re.findall(r"[a-z]{4,}", ctx_lower)}
+    score += 0.5 * len(when_words & ctx_words)
+    return score, -arch_rank
+
+
+def select_archetype_exemplars(
+    archetype_ids: list[str] | None,
+    max_k: int = 2,
+    context_text: str = "",
+) -> str:
+    """Select the Top-K matching domain-agnostic sub-patterns (or base archetypes) for prompt conditioning."""
+    ped = load_pedagogy_knowledge()
+    all_archs = ped.get("archetypes", [])
+    if not all_archs:
+        return ""
+
+    by_id = {a["id"]: a for a in all_archs}
+    chosen: list[dict[str, Any]] = []
+    for aid in archetype_ids or []:
+        if aid in by_id and by_id[aid] not in chosen:
+            chosen.append(by_id[aid])
+        if len(chosen) >= max(max_k, 2):
+            break
+
+    if not chosen:
+        for fallback_id in ("pathway_cascade", "clinical_reasoning_case"):
+            if fallback_id in by_id and by_id[fallback_id] not in chosen:
+                chosen.append(by_id[fallback_id])
+            if len(chosen) >= max(max_k, 2):
+                break
+
+    # Check if v2 subpatterns exist inside matched archetypes
+    candidates: list[tuple[tuple[float, int], dict[str, Any], dict[str, Any]]] = []
+    ctx_lower = context_text.lower().strip()
+    for arch_rank, arch in enumerate(chosen):
+        for sp in arch.get("subpatterns", []) or []:
+            sc = _score_subpattern(sp, arch["id"], ctx_lower, arch_rank)
+            candidates.append((sc, arch, sp))
+
+    blocks: list[str] = []
+    if candidates:
+        candidates.sort(key=lambda item: item[0], reverse=True)
+        picked_ids: set[str] = set()
+        picked: list[tuple[dict[str, Any], dict[str, Any]]] = []
+        for _, arch, sp in candidates:
+            sp_id = sp.get("subpattern_id", sp.get("title", ""))
+            if sp_id in picked_ids:
+                continue
+            picked_ids.add(sp_id)
+            picked.append((arch, sp))
+            if len(picked) >= max_k:
+                break
+
+        for arch, sp in picked:
+            blocks.append(
+                f"### نمط فرعي: {sp['title']} (`{arch['id']} / {sp.get('subpattern_id', '')}` — مصدر المنهجية: `{sp.get('source_chapter', '')}`)\n"
+                f"- دليل الإيقاع والتوسع: {sp.get('pacing_guide', '')}\n"
+                f"- الوصفة البنائية:\n{sp['structural_recipe']}\n"
+                f"- نموذج تفكير (<pedagogical_thinking>): {sp['thinking_exemplar']}\n"
+                f"- نموذج شرح متصل: {sp['lecture_exemplar']}"
+            )
+        return "\n\n".join(blocks)
+
+    for arch in chosen[:max_k]:
+        blocks.append(
+            f"### نمط: {arch['name']} (`{arch['id']}`)\n"
+            f"- الوصفة البنائية: {arch['structural_recipe']}\n"
+            f"- نموذج تفكير (<pedagogical_thinking>): {arch['thinking_exemplar']}\n"
+            f"- نموذج شرح متصل: {arch['lecture_exemplar']}"
+        )
+    return "\n\n".join(blocks)
+
+
+def init_concept_ledger() -> dict[str, list[str]]:
+    """Create an empty Rolling Concept Ledger to prevent cross-segment repetition."""
+    return {
+        "covered_concepts": [],
+        "used_analogies": [],
+    }
+
+
+def _extract_segment_ledger(raw_output: str, seg_title: str) -> dict[str, list[str]]:
+    m = re.search(r"<segment_ledger\b[^>]*>(.*?)</segment_ledger>", raw_output, flags=re.DOTALL | re.IGNORECASE)
+    covered: list[str] = []
+    analogies: list[str] = []
+    if m:
+        txt = m.group(1).strip()
+        txt = re.sub(r"^```json\s*|\s*```$", "", txt, flags=re.IGNORECASE).strip()
+        try:
+            parsed = json.loads(txt)
+            if isinstance(parsed, dict):
+                covered = [str(x).strip() for x in parsed.get("covered_concepts", []) if str(x).strip()]
+                analogies = [str(x).strip() for x in parsed.get("used_analogies", []) if str(x).strip()]
+        except Exception:
+            pass
+    if not covered and seg_title:
+        covered = [seg_title.strip()]
+    return {"covered_concepts": covered[:8], "used_analogies": analogies[:5]}
+
+
+def update_concept_ledger(ledger: dict[str, list[str]] | None, seg_result: dict[str, Any]) -> dict[str, list[str]]:
+    """Merge a completed segment's newly explained concepts and analogies into the rolling ledger."""
+    base = {
+        "covered_concepts": list((ledger or {}).get("covered_concepts", [])),
+        "used_analogies": list((ledger or {}).get("used_analogies", [])),
+    }
+    delta = seg_result.get("ledger_delta") or {"covered_concepts": [seg_result.get("title", "")], "used_analogies": []}
+    for item in delta.get("covered_concepts", []):
+        if item and item not in base["covered_concepts"]:
+            base["covered_concepts"].append(item)
+    for item in delta.get("used_analogies", []):
+        if item and item not in base["used_analogies"]:
+            base["used_analogies"].append(item)
+    base["covered_concepts"] = base["covered_concepts"][-25:]
+    base["used_analogies"] = base["used_analogies"][-15:]
+    return base
+
+
+def _build_model_priority(model_name: str) -> list[str]:
+    """Order full-strength Flash models first and keep Lite strictly as a last resort."""
+    req = (model_name or FULL_FLASH_MODELS[0]).strip()
+    chain: list[str] = [req]
+    if req != LITE_MODEL:
+        for m in FULL_FLASH_MODELS:
+            if m not in chain:
+                chain.append(m)
+        chain.append(LITE_MODEL)
+    else:
+        for m in FULL_FLASH_MODELS:
+            if m not in chain:
+                chain.append(m)
+    return chain
+
+
+def _call_gemini_with_model_info(
+    api_key: str,
+    model_name: str,
+    prompt: str,
+    system_instruction: str | None = None,
+    json_mode: bool = False,
+    max_retries: int = 2,
+) -> tuple[str, str]:
+    from google import genai
+    from google.genai import types
+
+    keys = parse_api_keys(api_key)
+    if not keys:
+        raise ValueError("أدخل مفتاح GEMINI_API_KEY أولاً.")
+
+    cfg_kwargs: dict[str, Any] = {"temperature": 0.65}
+    if system_instruction:
+        cfg_kwargs["system_instruction"] = system_instruction
+    if json_mode:
+        cfg_kwargs["response_mime_type"] = "application/json"
+
+    models_to_try = _build_model_priority(model_name)
+    last_exc: Exception | None = None
+
+    for m_name in models_to_try:
+        for key in keys:
+            client = genai.Client(
+                api_key=key,
+                http_options=types.HttpOptions(
+                    timeout=95000,
+                    retry_options=types.HttpRetryOptions(attempts=2),
+                ),
+            )
+            for attempt in range(max_retries):
+                try:
+                    resp = client.models.generate_content(
+                        model=m_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(**cfg_kwargs),
+                    )
+                    txt = getattr(resp, "text", None)
+                    if txt:
+                        return txt, m_name
+                    raise RuntimeError("Empty response text from Gemini.")
+                except Exception as exc:
+                    last_exc = exc
+                    msg = str(exc).lower()
+                    if any(k in msg for k in ("perday", "429", "resource_exhausted", "quota", "404", "not_found")):
+                        break
+                    if any(k in msg for k in ("503", "unavailable", "rate", "deadline", "timed out")):
+                        time.sleep(min(8, 3 * (attempt + 1)))
+                        continue
+                    raise
+
+    raise RuntimeError(f"Gemini call failed across {models_to_try}: {last_exc}")
+
+
+def _call_gemini_with_retry(
+    api_key: str,
+    model_name: str,
+    prompt: str,
+    system_instruction: str | None = None,
+    json_mode: bool = False,
+    max_retries: int = 2,
+) -> str:
+    txt, _ = _call_gemini_with_model_info(
+        api_key=api_key,
+        model_name=model_name,
+        prompt=prompt,
+        system_instruction=system_instruction,
+        json_mode=json_mode,
+        max_retries=max_retries,
+    )
+    return txt
+
+
+def _build_planner_input(pdf_data: dict[str, Any], max_chars: int = 120000) -> str:
+    full_text = pdf_data.get("full_text", "")
+    if len(full_text) <= max_chars:
+        return full_text
+
+    pages = [p for p in pdf_data.get("pages", []) if p.get("text")]
+    if not pages:
+        return full_text[:max_chars]
+
+    per_page_budget = max(250, (max_chars - len(pages) * 24) // len(pages))
+    blocks: list[str] = []
+    for p in pages:
+        ptxt = p["text"]
+        if len(ptxt) > per_page_budget:
+            ptxt = ptxt[:per_page_budget].rstrip() + " ..."
+        blocks.append(f"--- Page {p['page_num']} ---\n{ptxt}")
+    return "\n\n".join(blocks)[:max_chars]
+
+
+def _gather_pages_excerpt(pdf_data: dict[str, Any], page_start: int, page_end: int, max_chars: int = 14000) -> str:
+    pages = pdf_data.get("pages", [])
+    if not pages:
+        return ""
+    total = len(pages)
+    ps = max(1, min(total, int(page_start or 1)))
+    pe = max(ps, min(total, int(page_end or ps)))
+    chunks: list[str] = []
+    for p in pages:
+        if ps <= p["page_num"] <= pe and p.get("text"):
+            chunks.append(f"[Page {p['page_num']}]\n{p['text']}")
+    joined = "\n\n".join(chunks)
+    if len(joined) > max_chars:
+        joined = joined[:max_chars].rstrip() + "\n..."
+    return joined
+
+
+def sanitize_and_complete_lecture(
+    lecture: str,
+    api_key: str | None = None,
+    model_name: str = FULL_FLASH_MODELS[0],
+    complete_if_truncated: bool = True,
+) -> str:
+    """Scrub forbidden catchphrases/viva idioms and complete mid-sentence cutoffs if needed."""
+    cleaned = lecture.strip()
+    for pat, repl in _FORBIDDEN_SCRUB_RULES:
+        cleaned = pat.sub(repl, cleaned)
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned).strip()
+
+    if complete_if_truncated and cleaned and api_key and not cleaned.endswith(_TERMINAL_PUNCT):
+        tail_ctx = cleaned[-450:]
+        cont_prompt = (
+            "الفقرة التعليمية التالية توقفت قبل اكتمال الجملة أو الفكرة الأخيرة. "
+            "أكمل فقط الخاتمة الناقصة مباشرة من موضع التوقف (حوالي 30 إلى 90 كلمة) بنفس النبرة الهادئة والعامية المصرية "
+            "الأكاديمية السليمة مع المصطلحات الإنجليزية في موضعها، واختم بجملة تامة ونقطة. لا تعِد كتابة ما سبق.\n\n"
+            f"نهاية النص:\n{tail_ctx}"
+        )
+        try:
+            raw_cont, _ = _call_gemini_with_model_info(
+                api_key=api_key,
+                model_name=model_name,
+                prompt=cont_prompt,
+                system_instruction="أكمل الجملة الناقصة بسلاسة داخل <fouda_lecture>...</fouda_lecture> فقط.",
+                json_mode=False,
+                max_retries=1,
+            )
+            _, cont_text = extract_spoken_lecture(raw_cont)
+            for pat, repl in _FORBIDDEN_SCRUB_RULES:
+                cont_text = pat.sub(repl, cont_text)
+            cont_text = cont_text.strip()
+            if cont_text:
+                needs_space = not cleaned.endswith((" ", "\n"))
+                cleaned = f"{cleaned}{' ' if needs_space else ''}{cont_text}".strip()
+        except Exception:
+            pass
+
+    return cleaned
+
+
+def plan_lecture(
+    pdf_data: dict[str, Any],
+    depth_key: str,
+    api_key: str,
+    model_name: str = FULL_FLASH_MODELS[0],
+    pdf_source: bytes | str | Path | None = None,
+) -> dict[str, Any]:
+    """Create a domain-agnostic Fouda-style Macro Plan with Vision enrichment and full page coverage."""
+    if pdf_source is not None and not pdf_data.get("visuals_enriched") and pdf_data.get("visual_pages"):
+        pdf_data = enrich_pdf_visuals_with_vision(
+            pdf_data,
+            pdf_source,
+            api_key=api_key,
+            model_name=model_name,
+        )
+
+    preset = DEPTH_PRESETS[depth_key]
+    ped = load_pedagogy_knowledge()
+    pdf_excerpt = _build_planner_input(pdf_data, max_chars=120000)
+
+    prompt = (
+        "أنت أستاذ طب جامعي خبير تتبع المنهجية الاستنباطية لأ.د. عبد المتعال فودة في شرح أي مادة طبية "
+        "(باطنة، جراحة، فسيولوجي، باثولوجي، تشريح، ميكروبيولوجي، فارماكولوجي، أو تفكير إكلينيكي).\n"
+        f"عنوان الملف: {pdf_data['title']} (إجمالي الصفحات: {pdf_data['total_pages']}، الكلمات: {pdf_data['total_words']}).\n"
+        f"مستوى العمق المطلوب: {preset['label']} "
+        f"(قسّم المحاضرة إلى عدد مقاطع بين {preset['min_segments']} و {preset['max_segments']} مقطعاً، "
+        f"بمتوسط حوالي {preset['words_per_seg']} كلمة منطوقة لكل مقطع، مع تغطية كل صفحات الملف من 1 حتى {pdf_data['total_pages']} دون إسقاط).\n\n"
+        "قواعد التخطيط الصارمة:\n"
+        "1. التزم تماماً بموضوع الملف وتخصصه العلمي ولا تقحم أدوية أو فارماكولوجي إذا لم تكن في المحتوى.\n"
+        "2. ابدأ بمقطع تأسيسي (الخريطة الكلية + الفرشة الوظيفية/البنيوية/المعرفية) قبل التفاصيل والتصنيفات.\n"
+        "3. أعد ترتيب النقاط المبعثرة في قصة سببية متصلة من البداية للنهاية.\n"
+        "4. صنّف كل مقطع باختيار نمط أو نمطين فقط من الأنماط المعرفية السبعة التالية في حقل `archetypes`:\n"
+        "   - `pathway_cascade` (مسارات وتفاعلات متسلسلة)\n"
+        "   - `homeostatic_axis` (محاور توازن وتغذية راجعة)\n"
+        "   - `comparative_classification` (مقارنات وتصنيفات كبرى)\n"
+        "   - `disease_to_management` (من السبب للأعراض والتشخيص والعلاج)\n"
+        "   - `quantitative_cutoff` (أرقام ومعايير ومنحنيات)\n"
+        "   - `spatial_anatomical` (مخططات وبنية مكانية وتشريحية)\n"
+        "   - `clinical_reasoning_case` (استدلال سريري وحالات تطبيقية)\n\n"
+        "أعد JSON فقط بهذا الهيكل الدقيق:\n"
+        '{\n'
+        '  "lecture_title": "عنوان المحاضرة بالعربية والإنجليزية",\n'
+        '  "medical_subject": "التخصص الطبي للملف",\n'
+        '  "overview": "ملخص قصير لخطة التسلسل المنطقي للمحاضرة",\n'
+        '  "segments": [\n'
+        '    {\n'
+        '      "segment_id": "seg_01",\n'
+        '      "title": "عنوان المقطع",\n'
+        '      "archetypes": ["pathway_cascade"],\n'
+        '      "prerequisite_note": "ما الفرشة أو الرابط المنطقي المطلوب تمهيده هنا؟",\n'
+        '      "page_start": 1,\n'
+        '      "page_end": 3,\n'
+        '      "focus_points": "النقاط العلمية المحورية التي يغطيها هذا المقطع",\n'
+        f'      "target_words": {preset["words_per_seg"]}\n'
+        '    }\n'
+        '  ]\n'
+        '}\n\n'
+        f"=== نص الـ PDF الكامل ===\n{pdf_excerpt}"
+    )
+
+    raw, used_model = _call_gemini_with_model_info(
+        api_key=api_key,
+        model_name=model_name,
+        prompt=prompt,
+        system_instruction=ped["constitution"][:7500],
+        json_mode=True,
+    )
+    plan = json.loads(raw)
+    for idx, seg in enumerate(plan.get("segments", []), 1):
+        seg["segment_id"] = f"seg_{idx:02d}"
+        seg.setdefault("target_words", preset["words_per_seg"])
+        seg.setdefault("archetypes", ["pathway_cascade"])
+        ps = int(seg.get("page_start") or 1)
+        pe = int(seg.get("page_end") or ps)
+        full_slice = _gather_pages_excerpt(pdf_data, ps, pe, max_chars=14000)
+        focus = str(seg.get("focus_points") or "").strip()
+        llm_excerpt = str(seg.get("source_excerpt") or "").strip()
+        if full_slice:
+            seg["source_excerpt"] = (f"محاور التركيز: {focus}\n\n{full_slice}" if focus else full_slice)
+        else:
+            seg["source_excerpt"] = llm_excerpt or focus
+
+    plan["depth_key"] = depth_key
+    plan["depth_label"] = preset["label"]
+    plan["source_pdf_title"] = pdf_data["title"]
+    plan["planner_model_used"] = used_model
+    plan["visual_pages_enriched"] = pdf_data.get("enriched_page_nums", [])
+    plan["created_at"] = dt.datetime.now().isoformat(timespec="seconds")
+    return plan
+
+
+def generate_segment(
+    plan: dict[str, Any],
+    seg_index: int,
+    previous_tail: str,
+    api_key: str,
+    model_name: str = FULL_FLASH_MODELS[0],
+    ledger: dict[str, list[str]] | None = None,
+) -> dict[str, Any]:
+    """Generate a cohesive, domain-agnostic lecture segment with rolling memory and completion guard."""
+    ped = load_pedagogy_knowledge()
+    seg = plan["segments"][seg_index]
+    is_first = seg_index == 0
+
+    ledger_state = ledger or init_concept_ledger()
+    covered_txt = "، ".join(ledger_state.get("covered_concepts", [])) or "لا يوجد بعد"
+    analogies_txt = "، ".join(ledger_state.get("used_analogies", [])) or "لا يوجد بعد"
+
+    if is_first:
+        continuity_note = "هذه بداية المحاضرة؛ افتتحها بنبرة هادئة مرحبة وواضحة وضع الخريطة الكلية للموضوع قبل التفاصيل."
+    else:
+        continuity_note = (
+            "استكمل الشرح بسلاسة كمحاضرة واحدة متصلة (يُمنع تماماً إعادة السلام أو البسملة أو الترحيب، "
+            "كما يُمنع تماماً تكرار أو إعادة نسخ آخر جملة أو فقرة من المقطع السابق؛ التقط الفكرة فقط وابدأ مباشرة من الجديد!).\n"
+            f"- مفاهيم شُرحت سابقاً (لا تعِد شرحها من الصفر؛ أحِل إليها بإيجاز عند اللزوم فقط): {covered_txt}\n"
+            f"- تشبيهات/أمثلة استُخدمت سابقاً (لا تكررها): {analogies_txt}\n"
+            f"- سياق ختام المقطع السابق (للمتابعة فقط دون تكراره):\n{previous_tail}"
+        )
+
+    ctx_text = f"{seg.get('title', '')} {seg.get('prerequisite_note', '')} {seg.get('source_excerpt', '')[:1600]}"
+    archetype_block = select_archetype_exemplars(seg.get("archetypes"), max_k=2, context_text=ctx_text)
+    system_prompt = (
+        ped["constitution"]
+        + "\n\n=== أمثلة توجيهية للأنماط المعرفية المطلوبة لهذا المقطع ===\n"
+        + archetype_block
+    )
+
+    user_prompt = (
+        f"## المحاضرة: {plan.get('lecture_title', '')} | التخصص: {plan.get('medical_subject', 'طب بشري')}\n"
+        f"## المقطع ({seg_index + 1} من {len(plan['segments'])}): {seg['title']}\n"
+        f"## التأسيس والتمهيد المطلوب: {seg.get('prerequisite_note', '')}\n"
+        f"## الاستمرارية والذاكرة التراكمية:\n{continuity_note}\n"
+        f"## الطول المطلوب للشرح المنطوق الصافي: حوالي {seg.get('target_words', 900)} كلمة متدفقة وعميقة "
+        "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق. "
+        "اكتب المصطلحات الطبية والعلمية الإنجليزية بحروفها الإنجليزية القياسية داخل الجملة مثل Critical Thinking أو Type 1 أو heuristics ولا تعرّب حروفها الصوتية. "
+        "اشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه وتشير إليه على السبورة دون قول 'في السلايد').\n\n"
+        f"## المحتوى العلمي الخام والمرئي لهذا المقطع:\n{seg.get('source_excerpt', '')}\n\n"
+        "أخرج بهذا الترتيب الدقيق:\n"
+        "1. `<pedagogical_thinking>...</pedagogical_thinking>`: خطة تفكيرك المنهجي السببي (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
+        "2. `<fouda_lecture>...</fouda_lecture>`: الشرح المنطوق المتصل الصافي فقط بجملة ختامية تامة.\n"
+        '3. `<segment_ledger>{"covered_concepts": ["مفهوم 1", "مفهوم 2"], "used_analogies": ["التشبيه إن وجد"]}</segment_ledger>`'
+    )
+
+    raw, used_model = _call_gemini_with_model_info(
+        api_key=api_key,
+        model_name=model_name,
+        prompt=user_prompt,
+        system_instruction=system_prompt,
+        json_mode=False,
+    )
+    thinking, lecture = extract_spoken_lecture(raw)
+    lecture = sanitize_and_complete_lecture(
+        lecture,
+        api_key=api_key,
+        model_name=used_model,
+        complete_if_truncated=True,
+    )
+    ledger_delta = _extract_segment_ledger(raw, seg["title"])
+
+    return {
+        "segment_id": seg["segment_id"],
+        "title": seg["title"],
+        "archetypes": seg.get("archetypes", []),
+        "thinking": thinking,
+        "lecture": lecture,
+        "word_count": len(lecture.split()),
+        "model_used": used_model,
+        "ledger_delta": ledger_delta,
+        "raw_output": raw,
+    }
+
+
+def make_lecture_id(title: str) -> str:
+    slug = re.sub(r"[^a-zA-Z0-9\u0600-\u06FF]+", "_", title).strip("_")[:40]
+    ts = dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+    return f"{ts}_{slug or 'lecture'}"
+
+
+def save_lecture_plan(lecture_id: str, plan: dict[str, Any]) -> Path:
+    ldir = LECTURES_DIR / lecture_id
+    ldir.mkdir(parents=True, exist_ok=True)
+    p = ldir / "plan.json"
+    p.write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+    return p
+
+
+def save_segment_result(lecture_id: str, seg_result: dict[str, Any]) -> Path:
+    sdir = LECTURES_DIR / lecture_id / "segments"
+    sdir.mkdir(parents=True, exist_ok=True)
+    p = sdir / f"{seg_result['segment_id']}.json"
+    p.write_text(json.dumps(seg_result, ensure_ascii=False, indent=1), encoding="utf-8")
+    return p
+
+
+def load_lecture_bundle(lecture_id: str) -> dict[str, Any]:
+    ldir = LECTURES_DIR / lecture_id
+    plan = json.loads((ldir / "plan.json").read_text(encoding="utf-8"))
+    segs_dir = ldir / "segments"
+    audio_dir = ldir / "audio"
+    segments: list[dict[str, Any]] = []
+    if segs_dir.exists():
+        for sp in sorted(segs_dir.glob("seg_*.json")):
+            sd = json.loads(sp.read_text(encoding="utf-8"))
+            mp3 = audio_dir / f"{sd['segment_id']}.mp3"
+            sd["audio_path"] = str(mp3) if mp3.exists() else None
+            segments.append(sd)
+    full_mp3 = ldir / "full_lecture.mp3"
+    return {
+        "lecture_id": lecture_id,
+        "dir": ldir,
+        "plan": plan,
+        "segments": segments,
+        "full_audio_path": str(full_mp3) if full_mp3.exists() else None,
+    }
+
+
+def list_saved_lectures() -> list[dict[str, Any]]:
+    if not LECTURES_DIR.exists():
+        return []
+    out: list[dict[str, Any]] = []
+    for d in sorted(LECTURES_DIR.iterdir(), reverse=True):
+        if d.is_dir() and (d / "plan.json").exists():
+            try:
+                plan = json.loads((d / "plan.json").read_text(encoding="utf-8"))
+                n_segs = len(list((d / "segments").glob("seg_*.json"))) if (d / "segments").exists() else 0
+                has_full_mp3 = (d / "full_lecture.mp3").exists()
+                out.append(
+                    {
+                        "lecture_id": d.name,
+                        "title": plan.get("lecture_title", d.name),
+                        "segments_done": n_segs,
+                        "segments_total": len(plan.get("segments", [])),
+                        "has_full_audio": has_full_mp3,
+                    }
+                )
+            except Exception:
+                continue
+    return out
+
+
+def import_demo_alpha_blockers_lecture() -> str:
+    """Import the verified 4.4/5 Alpha Blockers holdout explanation as an instant zero-API-key audio demo."""
+    lecture_id = "demo_alpha_blockers_fouda_4_4"
+    ldir = LECTURES_DIR / lecture_id
+    if (ldir / "plan.json").exists() and len(list((ldir / "segments").glob("seg_*.json"))) >= 6:
+        return lecture_id
+
+    topics = {}
+    if HOLDOUT_INPUTS_PATH.exists():
+        for item in json.loads(HOLDOUT_INPUTS_PATH.read_text(encoding="utf-8")).get("inputs", []):
+            topics[item["input_id"]] = item["topic"]
+
+    gem_files = sorted(DEMO_GEM_DIR.glob("gem_holdout_alpha_*_slides.md"))
+    if not gem_files:
+        raise FileNotFoundError(f"Demo Gem files not found under {DEMO_GEM_DIR}")
+
+    plan_segments = []
+    for idx, gf in enumerate(gem_files, 1):
+        seg_id = f"seg_{idx:02d}"
+        iid = gf.stem.replace("gem_", "").replace("_slides", "")
+        topic = topics.get(iid, f"Alpha Blockers Part {idx}")
+        raw_txt = gf.read_text(encoding="utf-8")
+        thinking, lecture = extract_spoken_lecture(raw_txt)
+        plan_segments.append(
+            {
+                "segment_id": seg_id,
+                "title": topic,
+                "prerequisite_note": "محاضرة تجريبية جاهزة (تقييم 4.4/5 ضد محاضرة د. فودة الحقيقية)",
+                "page_start": idx,
+                "page_end": idx,
+                "source_excerpt": "",
+                "target_words": len(lecture.split()),
+            }
+        )
+        save_segment_result(
+            lecture_id,
+            {
+                "segment_id": seg_id,
+                "title": topic,
+                "thinking": thinking,
+                "lecture": lecture,
+                "word_count": len(lecture.split()),
+                "raw_output": raw_txt,
+            },
+        )
+
+    plan = {
+        "lecture_title": "Alpha Adrenergic Blockers (محاضرة تجريبية جاهزة — تقييم 4.4/5)",
+        "overview": "محاضرة كاملة مولّدة بأسلوب أ.د. عبد المتعال فودة على شابتر Alpha Blockers بدون الحاجة لمفتاح API لتجربة الصوت والمشغل فوراً.",
+        "depth_key": "standard",
+        "depth_label": DEPTH_PRESETS["standard"]["label"],
+        "source_pdf_title": "Chapter 02 — Alpha Adrenergic Blockers",
+        "created_at": dt.datetime.now().isoformat(timespec="seconds"),
+        "segments": plan_segments,
+    }
+    save_lecture_plan(lecture_id, plan)
+    return lecture_id

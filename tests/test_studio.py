@@ -1,0 +1,213 @@
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+
+import pymupdf
+
+from src.studio.lecture_engine import (
+    import_demo_alpha_blockers_lecture,
+    init_concept_ledger,
+    load_lecture_bundle,
+    load_pedagogy_knowledge,
+    sanitize_and_complete_lecture,
+    select_archetype_exemplars,
+    update_concept_ledger,
+)
+from src.studio.pdf_parser import extract_pdf_pages
+from src.studio.tts_engine import (
+    _encode_wav_to_mp3,
+    chunk_text_for_tts,
+    extract_spoken_lecture,
+    merge_audio_segments,
+    parse_api_keys,
+    prepare_for_tts,
+)
+
+
+def test_pdf_parser_chapter_02():
+    pdf_path = Path("data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf")
+    res = extract_pdf_pages(pdf_path)
+    assert res["total_pages"] >= 40
+    assert res["total_words"] > 5000
+    assert "Autonomic" in res["full_text"] or "autonomic" in res["full_text"].lower()
+
+
+def test_visual_page_detection_ignores_repeated_logos(tmp_path: Path):
+    doc = pymupdf.open()
+    # Create a tiny logo pixmap repeated across 4 pages + 1 large diagram page
+    logo_pix = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 80, 80), False)
+    logo_pix.set_rect(logo_pix.irect, (200, 100, 50))
+    logo_bytes = logo_pix.tobytes("png")
+
+    diag_pix = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 320, 240), False)
+    diag_pix.set_rect(diag_pix.irect, (30, 120, 210))
+    diag_bytes = diag_pix.tobytes("png")
+
+    for i in range(4):
+        p = doc.new_page()
+        p.insert_text((72, 72), f"Medical slide text page {i + 1} with plenty of clinical words " * 6)
+        p.insert_image(pymupdf.Rect(10, 10, 90, 90), stream=logo_bytes)
+        if i == 2:
+            p.insert_image(pymupdf.Rect(100, 200, 420, 440), stream=diag_bytes)
+
+    pdf_file = tmp_path / "sample_med.pdf"
+    doc.save(str(pdf_file))
+    doc.close()
+
+    res = extract_pdf_pages(pdf_file)
+    assert res["total_pages"] == 4
+    assert res["visual_pages"] == [3]
+
+
+def test_tts_extraction_and_preprocessing():
+    raw = (
+        "<pedagogical_thinking>\nخطة داخلية لا تُقرأ\n</pedagogical_thinking>\n"
+        "<fouda_lecture>\n### مقدمة\nلما نقفل **α1** و **β2** ← يحصل vasodilation.\n</fouda_lecture>"
+    )
+    thinking, lecture = extract_spoken_lecture(raw)
+    assert "خطة داخلية" in thinking
+    assert "خطة داخلية" not in lecture
+
+    clean = prepare_for_tts(lecture)
+    assert "#" not in clean and "**" not in clean
+    assert "alpha 1" in clean and "beta 2" in clean
+    assert "يؤدي إلى" in clean
+
+
+def test_extract_spoken_lecture_immune_to_nested_tag_mentions():
+    raw = (
+        "<pedagogical_thinking>\n"
+        "خطتي المنهجية تشمل عدم وضع رموز داخل النص (<fouda_lecture>) وكتابة سرد متصل.\n"
+        "</pedagogical_thinking>\n\n"
+        "<pedagogical_thinking>\n"
+        "خطة ثانية فرعية.\n"
+        "</pedagogical_thinking>\n\n"
+        "<fouda_lecture>\n"
+        "بسم الله الرحمن الرحيم، ده الشرح الصافي الحقيقي للمحاضرة.\n"
+        "</fouda_lecture>\n"
+        '<segment_ledger>{"covered_concepts": ["Type 1 vs Type 2"], "used_analogies": []}</segment_ledger>'
+    )
+    thinking, lecture = extract_spoken_lecture(raw)
+    assert "خطتي المنهجية" in thinking
+    assert lecture == "بسم الله الرحمن الرحيم، ده الشرح الصافي الحقيقي للمحاضرة."
+    assert "</pedagogical_thinking>" not in prepare_for_tts(raw)
+    assert "segment_ledger" not in prepare_for_tts(raw)
+
+
+def test_medical_tts_symbol_normalization_all_subjects():
+    txt = "الضغط 140/90 mmHg و نسبة الهيموجلوبين 12.5 g/dL و الصوديوم 135 mEq/L ± 2 في 75% مقارنة Type 1 vs. Type 2 عند 37 °C مثلاً e.g. جرعة 50 µg."
+    clean = prepare_for_tts(txt)
+    assert "millimeter mercury" in clean
+    assert "gram per deciliter" in clean
+    assert "milli-equivalent per liter" in clean
+    assert "موجب أو سالب" in clean
+    assert "75 في المية" in clean
+    assert "مقابل" in clean
+    assert "درجة مئوية" in clean
+    assert "microgram" in clean
+
+
+def test_domain_agnostic_constitution_and_ledger():
+    ped = load_pedagogy_knowledge()
+    const = ped["constitution"]
+    archs = ped["archetypes"]
+    assert len(const) > 1000
+    assert len(archs) == 7
+
+    forbidden = ("يا بطل", "بيلطش", "تلطش", "في منتهى الندالة", "مادة ملعونة", "الممتحن اللئيم", "في الشفوي", "لو شفوي")
+    combined_bank = const + " " + select_archetype_exemplars([a["id"] for a in archs], max_k=7)
+    for bad in forbidden:
+        assert bad not in combined_bank
+
+    scrubbed = sanitize_and_complete_lecture(
+        "خد بالك يا بطل لو شفوي وحد يصطادك من السلايد ده.",
+        api_key=None,
+        complete_if_truncated=False,
+    )
+    assert "يا بطل" not in scrubbed
+    assert "شفوي" not in scrubbed
+    assert "السلايد" not in scrubbed
+
+    ledger = init_concept_ledger()
+    ledger = update_concept_ledger(
+        ledger,
+        {
+            "title": "Dual-Process Theory",
+            "ledger_delta": {"covered_concepts": ["Type 1 vs Type 2"], "used_analogies": ["مثال الاستقبال"]},
+        },
+    )
+    assert "Type 1 vs Type 2" in ledger["covered_concepts"]
+    assert "مثال الاستقبال" in ledger["used_analogies"]
+    assert parse_api_keys("keyA, keyB; keyC\nkeyA") == ["keyA", "keyB", "keyC"]
+
+
+def test_tts_chunking_and_loudnorm_merge(tmp_path: Path):
+    long_text = ("بسم الله الرحمن الرحيم، النهارده هنتكلم عن المنهجية الاستنباطية في الطب البشري. " * 120).strip()
+    assert len(long_text) > 8500
+    chunks_default = chunk_text_for_tts(long_text)
+    assert len(chunks_default) >= 5
+    assert all(len(c) <= 1800 for c in chunks_default)
+
+    chunks_2400 = chunk_text_for_tts(long_text, max_chars=2400)
+    assert all(len(c) <= 2400 for c in chunks_2400)
+
+    wav_1 = tmp_path / "seg_01.wav"
+    mp3_1 = tmp_path / "seg_01.mp3"
+    mp3_2 = tmp_path / "seg_02.mp3"
+    merged = tmp_path / "full.mp3"
+    subprocess.run(
+        ["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=440:sample_rate=24000:duration=1.2", "-ac", "1", str(wav_1)],
+        check=True,
+        capture_output=True,
+    )
+    _encode_wav_to_mp3(wav_1, mp3_1)
+    _encode_wav_to_mp3(wav_1, mp3_2)
+    merge_audio_segments([mp3_1, mp3_2], merged, pause_ms=400)
+    assert merged.exists() and merged.stat().st_size > mp3_1.stat().st_size
+
+
+def test_demo_alpha_blockers_import():
+    lecture_id = import_demo_alpha_blockers_lecture()
+    bundle = load_lecture_bundle(lecture_id)
+    assert len(bundle["segments"]) == 6
+    assert all(s["word_count"] > 100 for s in bundle["segments"])
+
+
+def test_phase2_v2_archetype_bank_and_subpattern_routing():
+    import json
+
+    arch_path = Path("data/pedagogy/archetype_exemplars.json")
+    data = json.loads(arch_path.read_text(encoding="utf-8"))
+    assert data.get("version") == "2.0"
+    assert len(data["archetypes"]) == 7
+
+    subpatterns = [sp for a in data["archetypes"] for sp in a.get("subpatterns", [])]
+    assert len(subpatterns) >= 21
+    assert all(sp.get("source_video_id") and sp.get("pacing_guide") for sp in subpatterns)
+
+    quant_block = select_archetype_exemplars(
+        ["quantitative_cutoff"],
+        max_k=2,
+        context_text="Linear vs saturation curve, half-life t1/2=4h, pKa=7.4 equation and steady state ratio",
+    )
+    case_block = select_archetype_exemplars(
+        ["clinical_reasoning_case"],
+        max_k=2,
+        context_text="Patient arrived to emergency department with atypical chest pain and false negative test",
+    )
+    assert "دليل الإيقاع والتوسع" in quant_block
+    assert "دليل الإيقاع والتوسع" in case_block
+    assert quant_block != case_block
+
+    forbidden = ("يا بطل", "بيلطش", "تلطش", "في منتهى الندالة", "الممتحن", "في الشفوي", "لو شفوي")
+    for bad in forbidden:
+        assert bad not in quant_block
+        assert bad not in case_block
+
+    restored_path = Path("data/phase2_multichapter/restored_windows.json")
+    assert restored_path.exists()
+    rw = json.loads(restored_path.read_text(encoding="utf-8"))
+    assert len(rw) >= 35
+    assert all(item["verbatim_ratio"] >= 0.90 for item in rw)
+    assert all("H8rE8wl2Ybw" not in item["video_id"] for item in rw)

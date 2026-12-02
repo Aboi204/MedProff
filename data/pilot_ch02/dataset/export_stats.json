@@ -1,0 +1,11 @@
+{
+ "total_input_samples": 50,
+ "dropped_by_audit": 12,
+ "dropped_over_token_budget": 2,
+ "kept_units": 38,
+ "val_units": 3,
+ "sft_train_records": 70,
+ "sft_val_records": 6,
+ "dpo_pairs_records": 76,
+ "macro_records": 3
+}

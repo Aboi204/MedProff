@@ -1,0 +1,42 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "تخيل معايا على السبورة إن عندنا أي physiological compartment في الجسم، وليكن مخزون coagulation factor أو hormone معين، بيفقد نصف كميته الموجودة بالضبط في كل half-life. لو إحنا بنعوض المريض بـ 100 unit بانتظام مع كل half-life، الجسم هيحتاج يمر بـ five half-lives عشان يراكم احتياطي داخلي يساوي الـ 100 unit اللي بنضيفها، وعندها فقط يتحقق التوازن أو الـ steady state. ولو ضاعفنا كمية التعويض الدورية لـ 200 unit، مستوى التوازن هيتضاعف تلقائيا بنفس النسبة.\n\nلكن السؤال الإكلينيكي المهم هنا: هل إحنا مضطرين دايما ننتظر خمس فترات كاملة عشان المريض يستفيد؟ في الحالات المستعجلة، نقدر نكسر القاعدة دي بحسبة بسيطة. تخيل لو مسحنا البداية على السبورة وبدأنا بضعف الكمية، يعني 200 unit في أول مرة بس، وبعدين كملنا بالـ 100 unit المعتادة. بعد مرور أول half-life، الـ 200 هينزلوا للنصف ويبقوا 100. ولما نضيف عليهم كمية الـ maintenance الجديدة اللي هي 100، نلاقي نفسنا وصلنا للـ steady state من أول دورة فورا من غير ما ننتظر خمس دورات.\n\nونفس المنطق الحسابي ده بنشوفه بصورة عكسية تماما عند توقف الإمداد. لو المريض كان في حالة steady state بنسبة 100% وفجأة توقف التعويض أو الإنتاج، التركيز هينقسم للنصف تدريجيا مع كل half-life: من 50% إلى 25% ثم 12.5% ثم 6.25%، لحد ما يتبقى حوالي 3% فقط بعد five half-lives. وده يفسر ليه قاعدة الخمسة تحكم الاتجاهين معا: زمن الوصول للثبات، وزمن الخروج الكامل من الجسم.",
+  "pacing_guide": "Open with a concrete baseline compartment balance (20-25% of budget), pose the clinical urgency question to challenge the waiting period and walk step-by-step through the 2x initial bolus arithmetic override (45-50% of budget), then mirror the curve in reverse for abrupt cessation down to ~3% and unify both directions into one bidirectional rule (25-30% of budget).",
+  "structural_recipe": "1. Establish linear mass-balance baseline: show how fixed periodic input against 50% fractional loss per interval scales steady state linearly with input size and takes 5 intervals to accumulate. 2. Pose an urgent clinical constraint: ask whether waiting 5 intervals is mandatory. 3. Chalkboard arithmetic override: replace the initial input with 2x the maintenance amount, trace one 50% decay step to show immediate attainment of the steady-state trough, and resume standard maintenance. 4. Symmetric reverse decay: trace abrupt discontinuation from 100% steady state across 5 halvings (50% -> 25% -> 12.5% -> 6.25% -> ~3%) to unify accumulation and washout under one bidirectional Rule of Five.",
+  "subpattern_id": "bidirectional_equilibrium_and_override",
+  "thinking_exemplar": "الهدف هنا إن الطالب ما يحفظش قاعدة الـ 5 half-lives كرقم مجرد لتقييم الـ steady state أو الـ clearance، بل يستنتجها من مبدأ الـ mass balance. هبدأ بوضع تصور حسابي بسيط على السبورة لـ physiological compartment يفقد 50% من محتواه في كل half-life، مثلا في تعويض coagulation factor أو hormone pool. بدل الانتظار 5 فترات حتى يتراكم مخزون يساوي الكمية الدورية، هطرح سؤال استنتاجي: إزاي نكسر القاعدة في حالة طوارئ جراحية؟ هنثبت حسابيا إن إعطاء ضعف الكمية في البداية يترك بعد أول half-life المخزون المطلوب مباشرة، فيتحقق الـ steady state فورا. بعدها هنعكس المنحنى على السبورة عند توقف الإمداد لنثبت أن الهبوط التدريجي (50% ثم 25% ثم 12.5% ثم 6.25% ثم 3%) يخضع لنفس القاعدة.",
+  "title": "Bidirectional Quantitative Rule Derivation & Clinical Override",
+  "when_to_use": "Use whenever teaching a quantitative time-constant, equilibration cutoff, or half-life rule across any medical subject (e.g., coagulation factor replacement and pre-operative washout in Surgery/Hematology, thyroid or steroid hormone equilibration in Endocrinology, electrolyte or fluid-compartment correction, or clearance of circulating biomarkers) where learners must grasp both how equilibrium builds/decays over ~5 intervals and how clinicians safely bypass the waiting delay with an initial loading bolus.",
+  "source_chapter": "ch01_general",
+  "source_video_id": "NV5uiC7tt6o",
+  "tags": [
+   "rule_of_five",
+   "loading_dose_override",
+   "symmetric_washout_decay",
+   "chalkboard_arithmetic",
+   "prescription_translation"
+  ]
+ },
+ "axis_1_reordering": "The textbook presents disconnected review definitions (\"Elimination half life\", \"Volume of distribution\") and isolated multiple-choice trivia stating that steady state is reached after 5 half-lives. Dr. Fouda replaces that fragmented list with a continuous operational narrative: (1) first confirming linear proportionality between maintenance dose and steady-state concentration, (2) immediately challenging the 5-half-life waiting constraint as a clinical problem, (3) deriving the loading-dose bypass mathematically on the board, (4) translating that math into real-world prescriptions (double initial oral tablets or an initial injection before oral maintenance), and (5) closing the symmetry by inverting the curve for abrupt discontinuation washout (the second half of the Rule of Five).",
+ "axis_2_prerequisite": "Before treating the 5-half-life cutoff or loading dose as memorized formulas, he anchors them in first-order mass-balance conservation: because a fixed 50% of whatever is currently in the body is eliminated every half-life, \"steady state\" is simply the equilibrium point where the lingering body reserve equals the maintenance dose being added—and washout after stopping is the exact mirror-image 50% fractional halving series down to negligible (~3%) residual levels.",
+ "axis_3_causal_deduction": "He turns static textbook rules into pure arithmetic cause-and-effect: (1) Doubling the maintenance input doubles the equilibrium level proportionally because each step scales by the same fractional decay; (2) Waiting 5 half-lives is only required when starting from zero because each interval adds a shrinking remainder until the residual pool matches the dose—therefore, administering 2x the maintenance dose up front causes a single 50% decay step to leave the exact steady-state trough immediately after just one half-life, explaining why clinicians prescribe an initial double oral dose or loading injection so patients improve in one interval instead of waiting 5 x 6 = 30 hours; (3) Stopping from 100% steady state mechanically forces five sequential halvings (100% -> 50% -> 25% -> 12.5% -> 6.25% -> ~3%), proving why both equilibration and ~97% elimination obey the same Rule of Five.",
+ "axis_4_calm_socratic_chalkboard": "Socratic questions: What happens to steady state if we double the dose? Does the rule always force us to wait five half-lives, or can we break the rule and reach steady state from the first half-life? Why do clinicians write a double initial tablet or start with an injection before switching to oral tablets every six hours? What happens if a patient already at steady state suddenly stops the regimen? Mental-chalkboard visual cues: Crossing out the initial 100 on the board and substituting 200, tracing the first half-life drop from 200 down to 100 and immediately adding the maintenance 100 to show instant equilibrium; calculating a concrete clinical schedule (5 x 6 hours = 30 hours saved); and tracing a stepped downward decay curve from a 100% steady-state plateau through 50%, 25%, 12.5%, 6.25%, and ~3% after five half-lives. (All slang catchphrases and oral-exam/MCQ framing removed.)",
+ "axis_5_pacing_profile": {
+  "density_type": "dense_rule_expansion",
+  "expansion_ratio": 4.5,
+  "pacing_rule": "State the linear scaling of a quantitative equilibrium rule, immediately pose an urgency-driven challenge to its time constraint, prove the clinical override via a single-step chalkboard numeric simulation, translate the math into concrete clinical ordering patterns, and close by mirroring the forward buildup into the reverse decay curve."
+ },
+ "primary_archetype": "quantitative_cutoff",
+ "secondary_archetype": "disease_to_management",
+ "structural_tags": [
+  "rule_of_five",
+  "loading_dose_override",
+  "symmetric_washout_decay",
+  "chalkboard_arithmetic",
+  "prescription_translation"
+ ],
+ "window_id": "NV5uiC7tt6o_w04",
+ "video_id": "NV5uiC7tt6o",
+ "chapter_key": "ch01_general",
+ "window_role": "clinical_synthesis"
+}

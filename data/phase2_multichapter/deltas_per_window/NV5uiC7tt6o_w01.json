@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "أهلاً بكم، النهارده هنتكلم على نقطة أساسية في physiology التخلص من الغازات أو المواد الذائبة في الجسم. قبل ما نقرأ جدول المقارنة في الكتاب، مهم نفرق بين كلمتين: كلمة total clearance معناها التخلص الكلي من المادة، ودي بتشمل أي استهلاك أيضي مع الخروج النهائي، يعني أوسع من مجرد excretion في البول أو الزفير. الكتاب جمع لك نمطين في جدول واحد، لكن عشان نفهمهم صح هنفصل النمط الأولاني لوحده الأول. تخيل معايا رسم بياني بنحط فيه time على المحور الأفقي X، و plasma concentration أو alveolar concentration على المحور الرأسي Y، عكس منحنيات الاستجابة الفسيولوجية اللي كنا بنربط فيها المنبه بالاستجابة. افترض إن عند الزمن صفر تركيز المادة في الدم كان 100 mg/dL وتابعناها بدون أي إضافة جديدة. بعد فترة زمنية ثابتة لقينا التركيز بقى 50، وبعد فترة مماثلة بقى 25، ثم 12.5، ثم حوالي 6، وعند الفترة الخامسة هيتبقى تقريباً 3% من التركيز الأصلي. طب لو لغينا الـ 100 وبدأنا بتركيز أعلى عشر مرات يعني 1000 mg/dL، هل الجسم هيتخلص من نفس الكمية؟ لأ، بعد أول فترة الـ 1000 هتبقى 500، يعني خرج 500 بدل 50، وبعد خمس فترات برضه هيتبقى 3%. من التجربة دي تقدر تستنتج لوحدك معنى proportional clearance: النسبة الخارجة ثابتة هي 50% في كل وحدة زمنية ثابتة بنسميها half-time، وبالتالي سرعة التخلص بتزيد كل ما التركيز يزيد، وده اللي بيخلينا نقدر نتوقع التركيز عند أي نقطة زمنية بسهولة.",
+  "pacing_guide": "Allocate ~20% to macro-system positioning, boundary disambiguation, and graph-axis orientation; ~50% to isolating the first regime and running a 5-interval numerical simulation with both a 1x baseline (100) and a 10x scaled anchor (1000); and ~30% to inductively naming the textbook rule, identifying the ~3% 5-interval cutoff, and highlighting quantitative predictability before introducing the contrasting column in a subsequent segment.",
+  "structural_recipe": "1. Locate the topic inside its overarching physiological/clinical cascade and give a brief multi-concept roadmap.\n2. Disambiguate any broad umbrella term from its narrower sub-process before opening the textbook table.\n3. Deconstruct the textbook's parallel comparison table by isolating ONLY the primary/most common regime first (deferring the contrasting column).\n4. Set up the mental chalkboard axes explicitly (Time on X vs Concentration/Level on Y) and contrast them against prior response curves.\n5. Run a single-input, zero-replenishment numerical trace starting at 100 across 5 equal intervals (100 -> 50 -> 25 -> 12.5 -> ~6 -> ~3%).\n6. Stress-test scale invariance by crossing out 100 and re-running from 1000 (1000 -> 500 -> 250 -> 125 -> ... -> ~3%) so the learner sees absolute rate change while percentage remains constant.\n7. Inductively extract the formal textbook phrasing (fixed ratio, rate proportional to concentration, constant half-time, predictable linear/mathematical behavior) only after the numbers make it self-evident.",
+  "subpattern_id": "isolated_column_numerical_induction",
+  "thinking_exemplar": "الكتاب عارض جدول مقارنة بين نظامين للتخلص الفسيولوجي (proportional clearance مقابل saturable capacity-limited transport)، وبيبدأ بتعريفات مجردة زي constant fraction و rate proportional to concentration. لو قريت الجدول سطر بسطر الطالب هيحفظ بدون فهم. الخطة: أبدأ بتحديد موقع العملية داخل وظائف الجهاز وأفصل بين مصطلحين متداخلين قبل ما أفتح الجدول. بعدين أفك الجدول وأعزل العمود الأول لوحده مؤقتاً. أرسم ذهنياً محاور المنحنى (Time على X و Concentration على Y) وأفصلها عن منحنيات قياس الاستجابة. أدي مثال رقمي بسيط لتركيز يبدأ بـ 100 وحدة ويتناقص للنصف كل فترة ثابتة لحد ما يوصل حوالي 3% عند الفترة الخامسة، ثم أغير البداية لـ 1000 وحدة لإثبات ثبات النسبة وتغير الكمية المطلقة، ومن هنا أستنتج التعريف الرياضي.",
+  "title": "Table Splitting & Dual-Anchor Numerical Induction",
+  "when_to_use": "Use when a textbook condenses two contrasting quantitative, kinetic, or transport regimes into a side-by-side comparison table built on abstract rate/proportion definitions (e.g., first-order vs zero-order kinetics, alveolar gas washout, saturable vs non-saturable renal/metabolic clearance, or compartment decay vs fixed-capacity elimination).",
+  "source_chapter": "ch01_general",
+  "source_video_id": "NV5uiC7tt6o",
+  "tags": [
+   "macro_roadmap_framing",
+   "terminology_disambiguation",
+   "single_column_table_split",
+   "axis_orientation_contrast",
+   "dual_anchor_halving_simulation",
+   "inductive_rule_extraction"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading the textbook's two-column comparison table (First-order vs Zero-order elimination) row-by-row from abstract definitions downward, Dr. Fouda executes a four-step inversion: (1) he opens with a macro-roadmap locating the topic as stage 4 of ADME and outlining five sequential concepts; (2) he corrects terminology and naming expectations (Elimination != Excretion; First-order and Zero-order, not Second-order) before touching any table cell; (3) he splits the parallel table apart, isolating First-order elimination completely and deferring Zero-order to a later segment; and (4) he inverts definition-before-example by running a concrete 5-interval halving simulation first and introducing the formal textbook terms ('proportional to plasma concentration', 'fixed ratio', 'half-life', 'linear') only after the numerical pattern is established.",
+ "axis_2_prerequisite": "Before introducing kinetic orders, he builds three missing conceptual foundations absent from the textbook excerpt: (1) Process boundary within physiology—explicitly defining Elimination as the composite of hepatic/tissue Metabolism plus renal/biliary Excretion rather than excretion alone; (2) Graphical axis literacy—explicitly anchoring the Cartesian plane for kinetics (X = Time, Y = Plasma concentration) and contrasting it against pharmacodynamics curves (X = Dose, Y = Response) so students orient the curve correctly; and (3) Experimental baseline setup—specifying a single discrete dose administered at t = 0 with passive observation over equal time intervals without further dosing.",
+ "axis_3_causal_deduction": "He converts memorized table bullets ('constant ratio %', 'rate proportional to plasma concentration', '5 half-lives') into causal deduction through a dual-anchor numerical experiment. First, starting from a single 100 mg dose at t = 0, he traces equal time intervals step-by-step (100 -> 50 -> 25 -> 12.5 -> ~6 -> ~3% at interval 5) so the learner sees a fixed 50% fractional drop per interval and derives the 5-interval (~3% residual) cutoff organically. Second, he cross-checks scale invariance by replacing 100 mg with 1000 mg (1000 -> 500 -> 250 -> 125 -> ... -> ~3% at interval 5). By contrasting 500 mg cleared in the first interval against 50 mg cleared in the first interval, the learner deduces why a constant percentage mathematically forces elimination rate to scale directly with plasma concentration—making concentration at any future interval mentally predictable.",
+ "axis_4_calm_socratic_chalkboard": "Mental chalkboard cues: (1) Drawing a 2D graph on the board with Time on the horizontal X-axis and Plasma concentration on the vertical Y-axis, visually juxtaposed against the earlier Dose-Response axes; (2) Writing a starting value of 100 mg at t = 0 and stepping down across five equal intervals (50, 25, 12.5, ~6, 3%); (3) Visually crossing out 100 on the board and substituting 1000 mg to trace 1000 -> 500 -> 250 -> 125 down to 3%. Calm Socratic prompts (stripped of colloquialisms and exam framing): asking whether elimination is synonymous with excretion; asking what happens to the amount eliminated per fixed interval if the starting dose increases tenfold from 100 mg to 1000 mg; and asking the learner to mentally determine how much drug remains at the third half-life from a single 100 mg dose without a calculator.",
+ "axis_5_pacing_profile": {
+  "density_type": "high_scaffolding_inductive_unpacking",
+  "expansion_ratio": 4.8,
+  "pacing_rule": "When unpacking a dense comparative kinetics/quantitative table at the start of a lesson, expand to ~4.5-5x the target textbook block (~120 words -> ~580 spoken words): spend ~20% on macro-roadmap, term disambiguation, and axis orientation; ~50% isolating one regime through a dual-anchor (1x and 10x) multi-interval numerical simulation; and ~30% inductively naming the formal rule and its 5-interval residual cutoff."
+ },
+ "primary_archetype": "quantitative_cutoff",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "macro_roadmap_framing",
+  "terminology_disambiguation",
+  "single_column_table_split",
+  "axis_orientation_contrast",
+  "dual_anchor_halving_simulation",
+  "inductive_rule_extraction"
+ ],
+ "window_id": "NV5uiC7tt6o_w01",
+ "video_id": "NV5uiC7tt6o",
+ "chapter_key": "ch01_general",
+ "window_role": "opening_foundation"
+}

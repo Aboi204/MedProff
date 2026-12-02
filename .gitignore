@@ -1,0 +1,26 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Large media & generated lecture audio/outputs
+data/**/audio/
+*.opus
+*.mp3
+*.wav
+data/**/book/*.pdf
+data/lectures/
+
+# Temporary smoke test artifacts
+data/pilot_ch02/smoke/
+data/pilot_ch02/smoke_out/
+data/pilot_ch02/yt_captions/
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1874 @@
+[
+ {
+  "section_id": "ch11_antimicrobial_s001",
+  "title": "Part 1: | Basic Principles of Antimicrobial Drugs",
+  "level": 1,
+  "page_start": 3,
+  "page_end": 3,
+  "text": "Chemotherapy is the killing of a living organism whether being bacteria, fungi,\nprotozoa, or virus.\nBacteria are prokaryotic cells. Some bacteria are pathogenic to humans and can\ncause serious infections; the principal treatment of infections is with antibiotics."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s002",
+  "title": "█ CLASSIFICATION OF ANTIMICROBIAL DRUGS - A. According to source:",
+  "level": 3,
+  "page_start": 3,
+  "page_end": 3,
+  "text": " Natural compounds: e.g. penicillin, chloramphenicol.\n Synthetic compounds: e.g. sulfonamides, quinolones.\n Semisynthetic compounds: e.g. ampicillin."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s003",
+  "title": "B. According to the effect on microorganisms: / C. According to mechanism of action:",
+  "level": 3,
+  "page_start": 3,
+  "page_end": 4,
+  "text": " Bactericidal agents: that kills the microorganism e.g. penicillin.\n Bacteriostatic agents: arrest growth of the microorganism e.g. sulfonamides.\n Agents act by inhibition of cell wall synthesis: e.g. penicillin.\n Inhibition of cell membrane function e.g. amphotericin B and azoles.\n Agents act by inhibition of nucleic acid synthesis: e.g. quinolones.\n Agents act by inhibition of protein synthesis:\n‒ By acting on ribosomal 30 S subunit e.g. aminoglycosides.\n‒ By acting on ribosomal 50 S subunit e.g. macrolides.\n Agents act by inhibition of bacterial metabolism: e.g. sulfonamides.\nD. According to antimicrobial spectrum: | Species pluralis (spp.), Latin\nabbreviation for multiple species.\n Narrow spectrum drugs:\n‒ Drugs affect mainly Gram +ve spp. e.g. benzyl penicillin.\n‒ Drugs affect mainly Gram –ve spp. e.g. aminoglycosides.\n Extended spectrum drugs: agents that affect Gram +ve & Gram –ve spp..\n Broad spectrum drugs: agents act on wide range of Gram +ve & Gram –ve\nspp. and others (protozoa) e.g. tetracyclines."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s004",
+  "title": "█ COMBINATION OF ANTIBIOTICS - Indications:",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": " To obtain broader spectrum e.g. amoxicillin + clavulanic acid → co-amoxiclav.\n To obtain synergism e.g. sulfonamides + trimethoprim → co-trimoxazole.\n In mixed bacterial infections e.g. diabetic foot or peritonitis.\n In serious bacterial infections e.g. bacterial meningitis or septicemia.\n To overcome bacterial resistance e.g. TB and pseudomonas infection.\n To reduce toxicity of one drug by using smaller doses of two drugs."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s005",
+  "title": "Results:",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 5,
+  "text": " Bactericidal + bactericidal → synergism: e.g. penicillin with aminoglycosides.\n Bacteriostatic + bacteriostatic → addition: e.g. tetracyclines with sulfonamides.\n Bactericidal + bacteriostatic → antagonism or synergism:\n Antagonism: when bactericidal drug acts by inhibiting cell wall synthesis\n(i.e. kills rapidly multiplying bacteria e.g. penicillin) is combined with\nbacteriostatic drug (e.g. erythromycin) which arrests the organism and\nprevents its multiplication.\n Synergism: in special cases e.g. combination between sulfadiazine +\npenicillin in meningococcal meningitis (both drugs attain high concentrations\nin CSF when meninges are inflamed)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s006",
+  "title": " Fever:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": " Fever is considered a hallmark of most infectious diseases.\n Fever is defined as repeated oral temperatures > 37.2 ◦C.\n Fever may be present in absence of infection e.g. in autoimmune disorders\nand several malignancies.\n Fever may be absent in presence of infection if the immune system is\ndepressed."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s007",
+  "title": " White blood cell count:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": " Normal WBC is 4000-10,000 cells/mm3.\n Bacterial infections are associated with elevated granulocyte counts\n(neutrophils, basophils, and eosinophils).\n Viral, TB and fungal infections are associated with elevated lymphocytic count.\n Parasitic infections and allergic reactions are associated with increased\neosinophilic count."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s008",
+  "title": "B. Selection of antimicrobial agents -  Identification of the infecting organism:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": " Infected body materials (e.g., blood, sputum, urine, wound drainage, etc.) must\nbe sampled and cultured before initiating treatment.\n Empirical therapy before identification of the organism is necessary in the\nfollowing conditions:\n‒ In all acutely ill patients with infections of unknown origin.\n‒ Infection in a neutropenic patient, or a patient with meningitis\n(characteristically described by severe headache, neck rigidity, and sensitivity\nto bright lights). In such conditions any delay in the treatment could be fatal."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s009",
+  "title": " Patient factors:",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": " In neonates, the use of chloramphenicol can lead to shock and cardiovascular\ncollapse (gray baby syndrome) because liver functions are not well developed.\nAlso, the use of sulfonamides may lead to kernicterus (brain damage) due to\ndisplacement of bilirubin from serum albumin.\n In growing children, the use of fluoiroquinolones can lead to arthropathy (joint\nswelling, stiffness and cartilage damage). Also, the use of tetracyclines can bind\nto growing bones and teeth resulting in abnormal teeth and bone formation.\n In old age (> 65 years) the incidence of renal toxicity with aminoglycosides is greater\nthan in younger patients.\n In immunocompromised patients, the use of bactericidal agents is necessary,\nas the host’s immune system is not capable of final elimination of the bacteria.\n Pregnancy: many antibiotics cross the placenta and cause adverse effects to\nthe fetus e.g. aminoglycosides and tetracyclines."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s010",
+  "title": " Tissue penetration:",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": " The capillary lining in some tissues, e.g. prostate, the vitreous body of the eye,\nand brain form natural barriers to drug delivery due to presence of tight\njunctions of the capillary wall.\n Lipid soluble antibiotics e.g. chloramphenicol and metronidazole can cross these\nbarriers in normal conditions. Penicillin is ionized at physiologic pH and cannot\ncross these barriers unless inflammation is present.\n Poor perfusion of some area, e.g. diabetic foot, reduces the amount of antibiotic\nreaching this area, making treatment is difficult."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s011",
+  "title": "C. Determinants of the rational dosing",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "The dose and frequency of an antibiotic is based on three important properties.\nUnderstanding of these concepts can improve clinical outcomes and decrease the\ndevelopment of resistance."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s012",
+  "title": "concentration (MIC):",
+  "level": 4,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "Certain antibiotics (e.g. aminoglycosides) show\nenhanced bacterial killing in concentration above | The MIC is the lowest\nthe MIC. Giving these antibiotics by a single large | concentration of antibiotic\nin body tissues and fluids\ndose per day achieves high peak levels and cause\nthat inhibits bacterial\nrapid killing of bacteria.\ngrowth."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s013",
+  "title": " Time-dependent killing:",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "By contrast, β-lactam antibiotics, macrolides, clindamycin, and linezolid do not\nexhibit this concentration-dependent property; instead, the clinical efficacy depends\non the time of the drug concentration remains above the MIC. So, preparations with\nlong duration kill more bacteria."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s014",
+  "title": " Post-antibiotic effect (PAE):",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "The PAE is a persistent bacterial suppression after levels of antibiotic fall below the\nMIC. Antimicrobials with long PAE (e.g. aminoglycosides and fluoroquinolones)\nusually require one dose per day."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s015",
+  "title": "█ ANTIBIOTIC RESISTANCE",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "The development of antibiotic resistance is a major problem in clinical practice.\nMethicillin-resistant Staph aureus (MRSA) and some strains of Mycobacteria\ntuberculosis are examples of multidrug-resistant bacteria."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s016",
+  "title": " Innate resistance:",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "Innate resistance is a feature of a particular species of bacteria e.g Pseudomonas.\nThe gene(s) of resistance can be transferred between bacteria by transfer of naked\nDNA (transformation), by conjugation with direct cell-to-cell transfer of\nextrachromosomal DNA (plasmids), or through bacteriophage (transduction)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s017",
+  "title": " Acquired resistance:",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "Acquired resistance is when bacteria that were sensitive to certain antibiotic\nbecome resistant with time. Mechanisms responsible for this resistance include:\n Production of enzymes that inactivate the drug.\n Alteration of drug binding site.\n Reduction in drug uptake by the organism.\n Development of altered metabolic pathways."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s018",
+  "title": "█ ADVERSE EFFECTS OF ANTIMICROBIAL AGENTS /  General adverse effects",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 8,
+  "text": "The adverse effects associated with the use of antimicrobial agents include:\n Hypersensitivity or allergic reactions: In form of fever, skin rash, arthralgia,\ncholestatic jaundice or hemolysis. More serious reactions are agranulocytosis,\nbone marrow aplasia or anaphylactic reaction.\n Reactions related to alterations in normal body flora, superinfection or vitamin\nB deficiency may follow the use of broad-spectrum antimicrobials. It is due to\ninhibition of bacterial flora that suppresses commensal micro-organisms which\npresent in gut or that forms these vitamins, respectively.\n Resistance\n Direct toxic reactions, resulting from high doses or drug interactions, on\nhemopoietic system, liver, kidney, GIT, nervous system or CVS."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s019",
+  "title": "█ SUPERINFECTION (Opportunistic infection):",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "Administration of antimicrobials usually alter bacterial flora but with no ill effect in\nmost cases however, broad-spectrum antibiotics if used for long time may alter or\nkill bacterial flora. So, the bacteria and fungi that are normally inhibited by bacterial\nflora will multiply leading to superinfection (its early manifestation may by diarrhea).\nIt is caused by staphylococci, Pseudomonas, proteus, Candida albicans or\nClostridia difficile... etc. Superinfection may be vaginal, oral, pharyngeal or even\nsystemic | infection | e.g. | staphylococcal | enterocolitis, | candidiasis | or\nPseudomembranous colitis (= antibiotic-associated diarrhea)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s020",
+  "title": "Treatment:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "Stop the causative agent and give drug, which kill the organisms responsible for\nsuperinfection e.g. staphylococcal enterocolitis, which is treated by metronidazole\nor vancomycin orally, antifungal nystatin for candidiasis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s021",
+  "title": "█ GENERAL PRINCIPLES OF THERAPY WITH ANTIMICROBIALS",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": " Antimicrobials should only be given when necessary and after antimicrobials\nsusceptibility test whenever possible.\n The pharmacokinetics of the drug should be taken into consideration e.g. the\nstate of hepatic and renal functions of the patient.\n In serious infection it is better to start with a parentral loading of a bactericidal\nagent to avoid emergence of resistant strains by giving adequate dosage for\nsufficient duration and adapting proper combination regimens.\n Antimicrobials should be continued for 3 days after apparent cure is achieved to\navoid relapse."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s022",
+  "title": "A. CELL WALL INHIBITORS - -LACTAM ANTIBIOTICS",
+  "level": 3,
+  "page_start": 9,
+  "page_end": 9,
+  "text": "They share a -lactam ring in their molecular\nstructure which is required for antibacterial\nactivity.\n Penicillin\n Cephalosporins\n Monobactams\n Carbapenem"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s023",
+  "title": "Penicillins - Antibacterial spectrum:",
+  "level": 3,
+  "page_start": 9,
+  "page_end": 9,
+  "text": " Gram-positive cocci, e.g. streptococci,\npneumococci and staphylococci.\n Gram-negative cocci: gonococci and meningococci.\n Gram-positive bacilli: anthrax bacillus, C. diphtheria and clostridia.\n Gram-negative bacilli: shigella, salmonella, pseudomonas…etc.\n Spirochetes: Treponema pallidum.\n Actinomyces."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s024",
+  "title": "Mechanism of action:",
+  "level": 3,
+  "page_start": 9,
+  "page_end": 9,
+  "text": " Penicillins bind to penicillin binding proteins\n(PBPs) on the bacterial cell wall and inhibit\ntranspeptidation reaction essential for bacterial\ncell wall synthesis.\n The next step is activation of intracellular\nautolytic enzymes (autolysins) leading to cell\nrupture. Thus, the antibacterial effect of penicillin\nis the result of both inhibition of cell wall\nsynthesis and destruction of existing cell wall by\nautolysins.\n Penicillins are bactericidal especially for Gram-positive bacteria which have\nthick cell walls.\n The major cause of resistance is the production of β-lactamase (penicillinase)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s025",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": " Absorption of oral penicillins is decreased by food. They must be administered\n1hr before or 2 hr after meals.\n Route of administration of a B-lactam antibiotic is determined by the stability of\nthe drug to gastric acid and by the severity of the infection.\n Oral in moderate infection and acid stable preparations e.g. penicillin V.\n Paraentral in severe infection and acid sensitive preparations e.g. penicillin G\n Penicillins can penetrate to CSF and ocular fluid only during meningitis. They\ncross placental barrier but they are not teratogenic.\n Most penicillins are excreted through organic acid secretory system via the\nkidney. The renal excretion in proximal tubules could be decreased by co-\nadministration of probenecid which prolongs its duration of action."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s026",
+  "title": "PREPARATIONS OF PENICILLINS: - 1.BENZYL PENICILLIN (PENICILLIN G) and RELATED DRUG: / Classification: - A. Injectable Short-acting preparation e.g. benzyl penicillin (penicillin-G):",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "Effectiveness: active against gram-negative and positive cocci, gram-positive\nbacilli and spirochetes. It is sensitive to penicillinase enzyme.\n- It is the prototype of all penicillin family.\n- Primarily covers gram-positive organisms (Pneumococci, streptococci,\nstaphylococci (non-penicillinase-producing), Cl. perfringens,C. diphtheria) with\nlittle gram-negative coverage (Gonococci and meningococci[but not bacilli]),\nmaking it ineffective in urinary tract infection.\n- Others: Treponema pallidum (syphilis).\n- It has some limitations:\n It is acid labile and must be given parentrally.\n It has a short half-life, so frequent injections are required.\n It is easily inactivated by -lactamase enzyme.\n It has narrow spectrum."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s027",
+  "title": "B. Injectable Long-acting preparation - i. Penicillin G Procaine:",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 11,
+  "text": "It is a suspensions of combination of penicillin G with procaine that have longer\nduration (12-24 hrs) allowing reduced frequency of injections. So it is injected just\nonce every day, intramuscularly.\nii. Benzathine Penicillin: This preparation produces low blood levels lasting from\nfew days to 4 weeks depending on the dose. So it is used in chemoprophylaxis\nand in the treatment of syphilis.\nC. Oral Penicillin V: it is an acid stable form of penicillin G (given orally)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s028",
+  "title": "[Methicillin, cloxacillin, dicloxacillin, flucloxacillin, and nafcillin]",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "- They are effective against -lactamase producingStaphylococci.\n- They have low or no activity against other gram-positive and gram-negative\norganisms.\n- The use of these agents is now declining due to increased incidence of\nmethicillin-resistant S. aureus (MRSA)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s029",
+  "title": "3.EXTENDED SPECTRUM PENICILLINS - [Ampicillin and amoxicillin]",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "- They maintain gram-positive coverage with extended coverage of more gram-\nnegative bacteria e.g. Salmonella, H. influenza, Proteus, and Shigella (but not\nPseudomonas).\n- They can be given orally (acid resistant) and"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s030",
+  "title": "Common organisms / capable of producing / penicillinase:",
+  "level": 5,
+  "page_start": 11,
+  "page_end": 12,
+  "text": "by injection (IM and IV).\n- They are inactivated by -lactamase, so they\nare usually combined with clavulanic acid or\nStaphylococcus aureus,\nsulbactam (-lactamase inhibitors) to cover\nEscherichia coli,\n-lactamase | producing | bacteria.\nH. influenzae\n[Amoxicillin/clavulanic acid (co-amoxiclav) | Pseudomonas aeruginosa\nNeisseria gonorrhoeae\n- Ampicillin/sulbactam (Unasyn)].\nProteus\n- Ampicillin is concentrated in bile so it is | Bacteroidesspecies.\neffective in gall bladder disease and typhoid\ncarrier.\n- Ampicillinis more active on shigella and H. influenza.\n- Pro-drugs of ampicillin e.g. pivampicillin and talampicillin are esters of\nampicillin which themselves are microbiologically inactive but after oral\nadministration they are de-esterified in the gut mucosa or liver to release\nampicillin to the systemic circulation. They are better absorbed from the gut\nthan ampicillin itself, so gives higher levels in blood and tissues and they have\nno effect on the gut flora and less G.I. upset.\n- Amoxicillin has better absorption and tissue penetration than ampicillin. So, it\nhas no effect on the gut flora and less G.I. upset.\n- Amoxicillin is more active against Salmonella and Streptococcal fecalis.\n- Amoxicillin can penetrate mucoid and purulant sputum, so it is useful in\nchronic bronchitis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s031",
+  "title": "4.ANTIPSEUDOMONALPENICILLINS - [Ticarcillin, Azlocillin, and Piperacillin]",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "- They are broad-spectrum, but should only be used for pseudomonas infection\nand ampicillin resistant proteus. Also they have activity against anaerobic\ngram negative bacteria e.g. Bacteroids fragilis (a common pathogen in intra-\nabdominal sepsis)\n- They have synergistic effect when they are used with aminoglycosides.\n- They are inactivated by -lactamase so they are combined with clavulanic\nacid forming Timentin to cover -lactamase producing bacteria."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s032",
+  "title": "Nafcillin | Pipracillin",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "Spectrum | Gram +ve spp. Staphylococci Gram +ve and Pseudomonas\nand few Gram | Gram –ve | and Gram –ve\n–ve cocci | spp. (except | spp.\nT. pallidum | Pseudomonas)\n-lactamase | Yes | No | Yes | Yes\nsusceptibility | They are combined with"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s033",
+  "title": "clavulanic acid or sulbactam / Therapeutic uses of penicillins:",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 13,
+  "text": "to cover -lactamase producing\nbacteria.\nA. Treatment: Penicillins may be used in the treatment of:\n Streptococcal infections, e.g. wound sepsis, acute throat infections, subacute\nbacterial endocarditis,.. etc.\n Staphylococcal infections of skin, mucous membrane and bone.\n Pneumococcal infections e.g. pneumonia.\n Syphilis (5 million units single dose) and gonorrhoea.\n Meningococcal infections: Penicillin diffuses into the CSF only when the\nmeninges are acutely inflamed.\n Typhoid and paratyphoid fevers: ampicillin and amoxycillin.\n Pseudomonas infection: (ticarcillin or piperacillin)\n Actinomycosis, Anthrax and H. influenza infections.\n Diphtheria, tetanus and gas gangrene. (Penicillin may be used together with the\nspecific antitoxins).\nB. Prophylaxis: Penicillins may be used prophylactically in the following conditions:\n To prevent recurrence of rheumatic fever: Benzathine penicillin, 1.2 million units\nIM once a month.\n To prevent subacute bacterial endocarditis due to bacteraemia resulting from\noperative procedures such as dental extraction, tonsillectomy…etc. in patients\nwith congenital or acquired valvular disease or immunocompromised patient."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s034",
+  "title": "Adverse effects: - ■ Hypersensitivity reactions:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "‒ It occurs in ~10% of patients receiving penicillin.\n‒ It occurs with all types of penicillin. Allergy is not due\nto penicillin itself but to degradation product\ncommon to all penicillin\n‒ It is more common after parenteral than oral\nadministration.\n‒ All types of reactions, from simple rash to acute\nanaphylaxis and angioedema, can occur within 2\nminutes (early or type I hypersensitivity) or up to 12\ndays (delayed or type II) after administration.\n‒ True anaphylaxis is rare (1:10’000 of cases).\n‒ Penicillin allergy is unpredictable i.e. an individual who tolerated penicillin in\nthe past may develop allergy later on and vice versa."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s035",
+  "title": "Prevention: / ■ Other adverse effects:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": " Never give penicillin if there is history of penicillin allergy.\n Test for hypersensitivity\nManagement of anaphylactic shock: see CVS.\n‒ Penicillin in high doses can cause neurotoxicity and seizures in patients with\nrenal failure.\n‒ Nafcillin is associated with neutropenia and thrombocytopenia.\n‒ Methicillin causes interstitial nephritis (and is no longer used for this reason).\n‒ Co-amoxiclav and flucloxacillin cause hepatotoxicity (cholestatic jaundice)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s036",
+  "title": "Drug interactions:",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Bacteriostatic drugs (e.g. tetracycline, chloroamphenicol, erythromycin)\ninterfere with the action of penicillin because penicillin acts by inhibiting cell wall\nsynthesis (i.e. kills rapidly multiplying bacteria) while bacteriostatic drugs arrest\nthe organism and prevents its multiplication.\n Antipseudomonal penicillins (acidic drugs, ―ve charged) form complex with amin-\noglycosides (basic drugs, +ve charged) if they are mixed in the same infusion fluid."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s037",
+  "title": "Cephalosporins",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Cephalosporins also have a β-lactam ring and have\nthe same mechanisms of action like penicillins.\n Each newer generation of cephalosporins is\nincreasingly resistant to β-lactamase."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s038",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Cephalosporins are widely distributed in body fluids; members of the third and\nfourth generations can penetrate to CSF (except cefoperazone).\n Like penicillins, most cephalosporins are excreted via the kidneyand hence the\ndose must be adjusted in patient with renal insufficiency. The renal excretion is\nalso decreased by probenecid.\n Cefoperazone and ceftriaxone (third generation) are primarily excreted in bile and\nits serum level is not greatly influenced by renal failure."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s039",
+  "title": "Antibacterial spectrum And Classification:",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "st nd rd | th\nThey are divided into 1 , 2 , 3 , and 4 generations. The difference among the\ngroups is marked by changes in antibacterial spectrum. In general, the activity\nagainst gram-positive bacteria decreases from first to third generation while activity\nagainst gram-negative organisms increases."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s040",
+  "title": "1. FIRST-GENERATION CEPHALOSPORINS:",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "[Cephalexin (Keflex), cephradine (Velosef), cefadroxil (Duricef)].\n Primarily cover gram-positive organisms (similar to penicillin G) with some\ngram-negative coverage (E. coil, Klebsiella), making them effective in urinary\ntract infection.\n They are sensitive to β-lactamase.\n They do not penetrate to CSF (even in presence of meningitis).\n There is partial cross allergenicity between them and penicillins."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s041",
+  "title": "2.SECOND-GENERATION CEPHALOSPORINS",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "[Cefoxitin, cefuroxime (Zinnat), cefaclor].\n They maintain gram-positive coverage with enhanced coverage of gram-negative\nbacteria e.g. H. influenza, Neisseria, Proteus, (but not Pseudomonas).\n They are used primarily in the management of urinary and respiratory tract,\nbone, and soft-tissue infections and prophylactically in various surgical\nprocedures.\n They are relatively resistant to -lactamases.\n They do not penetrate to CSF (even in presence of meningitis, except cefuroxime)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s042",
+  "title": "3.THIRD-GENERATION CEPHALOSPORINS",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "[Cefotaxime (Clarofan), Ceftazidine, Cefoperazone (Cefobid), Ceftriaxone (Rocephin)\n They maintain gram-positive coverage with excellent coverage of gram-negative\nbacteria(including Pseudomonas)and active against anaerobes.\n They can penetrate to CSF in presence of meningitis (except cefoperazone).\n They are excreted by the kidney, except cefoperazoneand ceftriaxone which are\nexcreted biliary allowing their use in renal failure.\n They are highly resistant to -lactamase.\n They have long duration (12 hrs) and ceftriaxone has longer duration (24 hrs)"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s043",
+  "title": "4.FOURTH-GENERATION CEPHALOSPORINS",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": " Cefepime has a powerful coverage against most Gram-positive and Gram-\nnegative bacteria (including Pseudomonas) and anaerobes.\n Ceftaroline is sometimes described as “FIFTH GENERATION” drug. ."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s044",
+  "title": "Therapeutic uses:",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": " Severe undiagnosed sepsis especially in immunosuppressed patient.\n Treatment of infection of respiratory tract, urinary tract, skin, soft tissue, bones\nand joints due to susceptible organisms.\n Gram-negative bacterial meningitis may be treated by cefotaxime (third\ngeneration) and ceftriaxone that reach the C.N.S.\n Biliary infection: 3rd generation (cefoperazone or ceftriaxone).\n Gonorrhoea due to penicillin-resistant Gonococci. It is treated by single IM\ninjection of ceftriaxone.\n Pseudomonal infection when aminoglycosides are not desirable."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s045",
+  "title": "Cephradine | Cefuroxime | Cefoperazone - Cefadroxil | Cefaclor | Ceftriaxone",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "Spectrum | Mainly Gram | Maintain Gram Excellent | Wide Gram\n+ve spp. and | +ve coverage | Gram –ve | +ve and Gram\nfew Gram –ve | and enhanced coverage | –ve coverage\nbacilli | Gram –ve | (including | including\ncoverage | Pseudomonas) Pseudomonas\n-lactamase | Yes | Yes | No | No"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s046",
+  "title": "susceptibility / with penicillin",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "Penetration to No even in | No (except | Yes (except | Yes\nCSF | meningitis | cefuroxime) | cefoperazone)\nCross allergy | High | Moderate | Low | Low\nElimination | Renal | Renal | Renal & biliary Renal & biliary"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s047",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "‒ Hypersensitivity reactions: 10% of penicillin-sensitive persons share\nhypersensitivity to cephalosporins. The cross hypersensitivity with penicillin is\nrd | th\nmuch lower with the 3 and 4 generation drugs.\n‒ Some first generation cephalosporins are nephrotoxic especially when\nadministered with loop diuretics or aminoglycosides.\n‒ Some third generation cephalosporins (e.g. cephoperazone) inhibit the enzyme\nvitamin K epoxide reductase leading to hypoprothrombinemia (could be\nprevented by vitamin K)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s048",
+  "title": "‒ Superinfection with C. difficile (pseudomembranous colitis): Cephalosporins / Pseudomembranous colitis",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "are the main cause of hospital-acquired C. difficile colitis, a potentially life-\nthreatening infection.\nPseudomembranous colitis (= antibiotic-associated diarrhea or C.\ndifficile colitis), can occur following antibiotic treatment.\nWhen antibiotics are given, most of the resident intestinal bacteria\nare killed with sparing of some types like Clostridia difficile. The\nnormally harmless C. difficile grow rapidly because of lack of\ncompetition with other flora, and produce toxins. These toxins\ndamage the inner wall of the intestines and cause abdominal pain,\nfever and diarrhea. Severe cases can be life-threatening."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s049",
+  "title": "Treatment:",
+  "level": 4,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "‒ Stop all antibiotics whenever possible.\n‒ Oral metronidazole 250 mg /6 hr (1st choice).\n‒ If metronidazole failed, give oral vancomycin solution 125 mg/6 hr"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s050",
+  "title": "Drug interactions:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " If IV ceftriaxone is added to any IV calcium-containing solution (e.g. Ringer’s\nor parenteral nutrition) dangerous particulates of ceftriaxone-calcium can result\nand precipitate in the lungs and kidney. Separate between IV ceftriaxone and any\nIV calcium-containing solution by at least 48 hours.\n Some third generation cephalosporins inhibit the enzyme aldehyde\ndehydrogenase. If they are co-administered with alcohol, acetaldehyde\naccumulates in blood leading to nausea and vomiting (disulfiram-like reaction)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s051",
+  "title": "█ OTHER beta-LACTAM DRUGS - Aztreonam (Azactam)",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " Aztreonam is a monobactam that share similarity in structure and mechanism\nwith penicillin but is highly resistant to β-lactamase.\n Aztreonam is especially effective against β-lactamase producing gram-negative\nbacteria. It could be used as alternative to aminoglycosides in severe\nrespiratory, urinary, biliary, GIT and female genital tracts infections.\n It has no cross-hypersensitivity with penicillins or cephalosporins.\n Most of the Adverse effects reported have been, for example, hematological\neffects, nephrotoxicity and pseudomembranous colitis,."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s052",
+  "title": "Carbapenems [Imipenem-cilastatin, meropenem]",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " They are broad spectrum antibiotics that share similarity in structure and\nmechanism with penicillin but they are highly resistant to β-lactamase.\n They are one of the antibiotics of last resort for many bacterial infections.\n The ease of penetration (due to its low molecular weight) and resistance to -\nlactamase imparts a broad-spectrum of antimicrobial activity against most\naerobic and anaerobic bacteria (Gram-positive and gram-negative) with the\nexception of occasional Pseudomonas strains.\n If imipenem is given alone it is inactivated by dihydropeptidase enzyme in kidney\nleading to low urinary excretion and significant renal toxicity in animals, therefore\nit is combined with cilastatin (Tienam) to inhibit renal dihydropeptidase enzyme.\n Meropenem does not undergo metabolism by renal dihydropeptidase enzyme."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s053",
+  "title": "Adverse effects: / █ OTHER CELL WALL INHIBITORS - Vancomycin",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 18,
+  "text": " Blood disorders.\n Seizures in high doses. Meropenem is less likely to provoke seizures.\n G.I.T: nausea, vomiting, etc.\n Vancomycin inhibits cell wall synthesis and enhances cell lysis.\n It is active against gram-positive organisms.\n It is given by slow i.v. infusion to treat serious MRSA infections in patients\nallergic to penicillins or cephalosporins.\n Because it is not absorbed orally, it is used by this route to treat antibiotic-\nassociated enterocolitis (C. difficile colitis) and other infection by susceptible\norganisms.\n Rapid infusion of vancomycin may cause anaphylactoid reactions and “red\nman” syndrome (skin rash and flushing due to histamine release).\n Rarely, high levels of vancomycin may cause permanent auditory impairment\n(ototoxicity) and nephrotoxicity."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s054",
+  "title": "Bacitracin",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": " Bacitracin inhibits the building of peptidoglycan blocks (cell wall units).\n It is most active against gram-positive bacteria.\n It is used only topically in combination with neomycin or polymyxin for minor\nskin infections due to serious nephrotoxicity."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s055",
+  "title": "Mechanism of action:",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": " They bind reversibly to the 50S ribosomal\nsubunit and inhibit bacterial protein synthesis.\n They are bacteriostatic in low concentrations and\nbactericidal in high concentrations."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s056",
+  "title": "Antibacterial spectrum:",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": "Macrolids are effective against a number of\norganisms, including gram-positive bacteria, e.g.\npneumoncocci, staphylococci, streptococcus species, C. diphtheria, some gram-\nnegative bacteria, e.g. Neisseria, H. influenza, and intracellular microorganisms\n(Mycoplasma species, legionella and Chlamydia)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s057",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Absorption of erythromycin is affected by food and HCl. To minimize destruction\nand enhance absorption, erythromycin is administered as esters salts.\n Newer macrolides are acid stable and can be given orally.\n They reach all body fluids including prostate, placenta and milk but only small\namounts can penetrate to CSF.\n Azithromycin and roxithromycin are concentrated in neutrophils, macrophages\nand lung tissue, so they have long t (given once daily) and they are useful\n1/2\nagainst intracellular organisms.\n Macrolides are concentrated in liver and excreted primarily in active form via\nbile with only low levels found in urine.\n Azithromycin and clarithromycin are converted into active metabolites."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s058",
+  "title": "Therapeutic uses:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Treatment and prevention of infections caused by staphylococci, streptococci\nand pneumococci (gram-positive) in penicillin-hypersensitive individuals.\n | st\nEradication of C. diphtheriae from pharyngeal carriers (1 choice).\n Azithromycin and roxithromycin are especially effective against intracellular and\natypical bacteria (chlamedia, mycoplasma, legionella)\n Clarithromycin has activity against Toxoplasma. It is also effective against\nHelicobacter pylori in peptic ulcer.\n It is a second line drug for the treatment of gonorrhea and syphilis.\n Treatment of middle ear and sinus infections, since the causative agents, H.\ninfluenza and Strep pneumonia are usually sensitive."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s059",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "‒ Epigastric distress especially with erythromycin.\n‒ Erythromycin may cause cholestatic hepatitis probably due to hypersensitivity\nreaction to the oral estolate form or hepatoxic effect when drug therapy lasts\nlonger than 10 days or repeated courses are prescribed.\n‒ Erythromycin and clarithromycin inhibit hepatic CYP450– metabolism of some\ndrugs e.g. warfarin and phenytoin (Azithromycin is devoid of this side effect).\n‒ Bacterial resistance if it is used more than one week.\n‒ Hypersensitivity reactions: fever, rashes and cholestatic hepatitis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s060",
+  "title": "Interactions:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Combination of the therapeutic dose of erythromycin with penicillin antagonizes\nthe bactericidal effect of penicillin.\n Erythromycin decreases CYP450 enzymes, thus increase serum concentration of\ntheophylline, oral anticoagulants, cyclosporins, and digoxin."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s061",
+  "title": "Lincosamides: Clindamycin",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " The lincosamide family of antibiotics includes lincomycin and clindamycin.\nClindamycin is semisynthetic derivative of lincomycin and is more potent than\nlincomycin.\n Clindamycin is similar, in the mechanism and kinetics, to erythromycin but has\nactivity against anaerobic bacteria.\n It is used as an alternative drug for treatment of anaerobic infections. Topical\npreparations are used for treatment of acne.\n Food in the stomach does not interfere with the absorption of clindamycin. So it\nis completely absorbed after oral administration.\n Approximately 90 % are plasma protein bound. Clindamycin penetrate most\ntissues well, including bone. Therefore, bone and joint infections caused by\nsusceptible organisms respond well to treatment with clindamycin.\n It is associated with high incidence of diarrhea and pseudomembranous colitis\nas side effect due to superinfection by resistant clostridia in addition to side\neffects of erythromycin."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s062",
+  "title": "neomycin] - Mechanism of action",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " Aminoglycosides are transported across the inner\ncell membrane by active transport system present\nonly in Gram-negative aerobic spp.\n Inside the cell, they bind to 30S ribosomal subunit\nand inhibit bacterial protein synthesis.\n They are bactericidal. Bacterial killing is concentra-\ntion-dependent i.e., the higher the concentration, the\nmore bacteria are killed, so they are better given as a\nsingle large dose daily.\n A post-antibiotic effect is also present i.e., residual\nbactericidal activity is present after the serum\nconcentration falls below the MIC."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s063",
+  "title": "Antimicrobial spectrum: / Pharmacokinetics: - Penicillins and",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 21,
+  "text": "They have narrow spectrum against mainly Gram negative bacilli, very few Gram\npositive cocci, and Mycobacteria TB.\n All aminoglycosides are not absorbed orally"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s064",
+  "title": "aminoglycosides",
+  "level": 4,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "(must be given parentrally) and cannot\nThe antibacterial effects of\npenetrate to CSF because they are highly\nall β-lactam antibiotics are\npolar compounds.\nsynergistic with the amino-\n They can cross the placental barrier and may | glycosides. Because penicil-\ncause congenital deafness. | lin inhibits cell wall synthesis\nand facilitate the entry of\n They are excreted unchanged in urine by\naminoglycosides to inside\nglomerular filtration (dose adjustment is\nthe bacterial cell.\nnecessary in renal dysfunction). They become\n[Note: these drugs should\nmore active in alkaline urine.\nnever be combined in the\nsame infusion fluid because"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s065",
+  "title": "Therapeutic uses:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "the basic aminoglycosides\nform inactive complex with\nThe role for aminoglycosides has decreased\nthe acidic penicillin]\nsubstantially due to their narrow spectrum and\npotential toxicity.\n Streptomycin is currently used only for plague, brucellosis and it is one of the\nst | TB\n1 line drugs for | .\n Gentamicin and tobramycin are used in the treatment of gram-negative\ninfections e.g. urinary tract and respiratory infections.\n They are used in gram-negative septicemia, usually combined with penicillin\nand/or metronidazole.\n Pseudomonas infections: they are more efficient when combined with\nantipseudomonal penicillin\n A combination of vancomycin and gentamicin is useful in the treatment of\nenterococcal endocarditis.\n Neomycin is used orally for hepatic encephalopathy to suppress intestinal\nbacteria that produce ammonia.\n Neomycin is used orally for sterilization of intestine before surgery and\nbacillary dysentery.\n Neomycin and gentamycin are used topically for skin and eye infections often in\ncombination with polymixin B or bacitracin."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s066",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "Aminoglycosides have a narrow therapeutic index; it may be necessary to monitor\nserum concentrations and individualize the dose especially in old age."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s067",
+  "title": "■ Nephrotoxicity:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 22,
+  "text": "‒ It is due to accumulation of aminoglycosides in the renal tubular cells.\n‒ It ranges from mild reversible effect to severe irreversible toxicity.\n‒ It is increased by co-administration of other nephrotoxic drugs e.g.\ncephalosporins."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s068",
+  "title": "■ Ototoxicity:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "‒ It is due to accumulation of aminoglycosides in the endolymph and perilymph\nof the inner ear causing damage to the hair cells in the organ of Corti.\n‒ It may affect the cochlear (auditory) or vestibular functions.\n‒ Deafness may be irreversible.\n‒ It is increased by co-administration of other ototoxic drugs e.g. loop diuretics\nand in old age and with renal diseases."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s069",
+  "title": "■ Neuromuscular block:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "‒ Often occurs after direct intraperitoneal or intrapleural application of large\ndoses of aminoglycosides leading to skeletal muscle weakness.\n‒ It is treated by immediate administration of calcium gluconate or neostigmine."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s070",
+  "title": "■ Malabsorption:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "- Occasionally observed following the oral administration of streptomycin,\nneomycin, kanamycin. It is due to binding with bile salts and inhibition of\npancreatic lipase leading to steatorrhoea and diarrhoea."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s071",
+  "title": "Drug interactions: -  With antibiotics:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " With cephalosporins nephrotoxicity increases.\n Anti-pseudomonal penicillins, and cephalosporins decrease the antibacterial\neffect of gentamicin if combined together in the same syringe (in-vitro)\nbecause penicillins are acidic and aminoglycosides are alkaline."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s072",
+  "title": " Skeletal muscle relaxants:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " Aminoglycosides increase the effect of non-depolarizing NMB agents (see ANS).\nIt could be reversed by neostigmine and calcium gluconate.\n Aminoglycosides should be administered with great caution during surgery or in\nthe post-operative period."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s073",
+  "title": " Anticoagulants:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " With oral anticoagulants: oral aminoglycosides impair vitamin K production by\nintestinal bacteria potentiating the effect of anticoagulants.\n Heparin precipitate aminoglycosides (avoid their mixing in the same syringe).\n Diuretics: Diuretics e.g. ethacrynic acid, and mannitol potentiate ototoxicity of\naminoglycosides."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s074",
+  "title": "Mechanism of action: / ribosomal subunit and inhibit bacterial / Antibacterial spectrum:",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": " Tetracyclines bind reversibly to the 30S\nprotein synthesis.\n They are bacteriostatic.\nTetracyclines display broad-spectrum activity and are effective against:\n Most gram-positive, many gram-negative bacteria and Brucella.\n Rickettsia, Coxiella, Mycoplasma and Chlamydia (intracellular organisms).\n Spirochetes, Actinomycines, Protozoa.\n Helicobacter pylori."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s075",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": " These antibiotics are partially absorbed from the stomach and upper\ngastrointestinal tract and the amounts remaining may alter bacterial flora leading\nto super infection. Because absorption of doxycycline is rapid and complete, it\nhas weak effect on intestinal flora.\n Calcium (milk and Ca. antacids), magnesium (Mg hydroxide), aluminum\nhydroxide and iron interfere with their absorption since they form insoluble\nchelates with tetracyclines.\n They reach all body fluids and placenta due to its lipid solubility but only small\namounts can penetrate to CSF (Doxycycline is the most lipid-soluble).\n Because of their chelating properties with calcium they tend to be deposited in\ngrowing bones and teeth causing yellow discoloration of teeth.\n The primary route of elimination is renal. Doxycycline is excreted in stool and\ndoes not accumulate in patients with renal impairment."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s076",
+  "title": "Therapeutic uses:",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 24,
+  "text": " Tetracyclines have broad spectrum activity against both Gram-positive and\nGram-negative organisms, but their use is now declining because of increased\nresistance and the development of safer drugs.\n Doxycycline is used as alternative to macrolides in Chlamydia, Mycoplasma,\nand Legionella infections.\n They have broader spectrum than macrolides against other atypical bacteria\n(Borrelia, Rickettsia, Coxiella):\n- Borrelia burgdorferi: is the cause of Lyme\ndisease, | a | spirochetal | infection\ntransmitted by infected ticks. The disease\nconsists of skin rash, fever, and arthritis.\n- Rickettsia: is a genus of small obligate\nintracellular bacteria causing typhus and\nRocky Mountain spotted fever.\n- Coxiella burnetii: is a small obligate\nintracellular bacterium causing Q fever.\n Doxycycline is used orally (100 mg/12h for 3\nmonths) for treatment of acne vulgaris.\n Doxycycline is effective in treatment of cholera (300 mg single oral dose)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s077",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "- Epigastric distress (nausea, vomiting, epigastric burning and hyperacidity)\nresulting from irritation of gastric mucosa. This can be prevented by giving\ntetracycline after meals.\n- Yellow staining of both the deciduous and\npermanent teeth and dental enamel hypoplasia\n(increased susceptibility to caries, as well as\nretardation of bone growth) because of their\nchelating properties with calcium. This can\noccur if tetracyclines are administered after the\nfourth month of gestation or if they are given to\nchildren less than 8 years of age, this is a"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s078",
+  "title": "further reason for avoiding their use during",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "pregnancy.\n- Cholestatic hepatitis particularly in pregnant women and at large doses.\n- Phototoxicity: skin reaction in the form of sunburn, occurs when a patient taking\ntetracyclines is exposed to sunlight or ultraviolet rays.\n- Superinfection with resistant staphylococci or C. difficile (C. difficile colitis).\nAlso, decreased synthesis of Vit. B12 leads to sore tongue & black hairy tongue\n- Teratogenesis, when administered early in pregnancy."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s079",
+  "title": "Contraindications:",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": " Severe hepatic disease and renal disease.\n It should be avoided in patients with peptic ulcer,\n In children (less than 8 years of age)\n In pregnancy and lactation."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s080",
+  "title": "Interactions:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Avoid simultaneous ingestion of dairy products (milk & cheese), antacids, or iron\nwith tetracyclines because of chelating action of tetracyclines.\n Tetracyclines decrease vitamin K synthesis in intestinal lumen due to inhibition of\nintestinal flora leading to potentiation of oral anti-coagulant effect."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s081",
+  "title": "Chloramphenicol - Mechanism of action:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Chloramphenicol binds to the 50S ribosomal\nsubunit and inhibits bacterial protein synthesis.\n The drug is either bacteriostatic (more common)\nor bactericidal depending on the organism."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s082",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Due to its lipophilic nature, chloramphenicol is absorbed rapidly, so there is less\nalteration of bacterial flora with less susceptibility to superinfection and\ndistributed throughout body fluids.\n Therapeutic levels can penetrate to the CSF and placenta.\n Chloramphenicol is inactivated in the liver by glucuronyl transferase.\n Elimination is mainly renal. About 10 % of the administered drug is excreted\nunchanged (so it is not useful in UTI)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s083",
+  "title": "Therapeutic uses:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Chloramphenicol has broad spectrum against both Gram-negative and Gram-\npositive spp., but its use is limited because of its severe toxicity.\n It could be used as an alternative to macrolides and tetracyclines for diseases\ncaused by atypical bacteria (Mycoplasma, Legionella, Rickettsia, Coxiella, etc).\n As an alternative to penicillin and cephalosporins for treatment of meningitis\n(due to H. influenza), typhoid fever, and anaerobic infections.\n Used as eye drops (0.5%) for eye infections."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s084",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 26,
+  "text": " Aplastic anemia and bone marrow suppression:\n‒ It is dose dependent – rare but fatal.\n‒ It may occur weeks or months after stopping of the drug.\n‒ It may be a result of the inhibition of human mitochondrial protein synthesis.\n‒ Management of BM suppression: see blood.\n Gray baby syndrome:\n‒ It occurs in neonates because their liver\ncannot metabolize chloramphenicol.\n‒ It consists of cyanosis, collapse,\nabdominal distension, and shock.\n‒ Mortality is high (40%).\n Inhibition of cytochrome P-450 enzymes\ncan increase levels of other drugs."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s085",
+  "title": "Fluoroquinolones - [Ofloxacin, norfloxacin, ciprofloxacin, levofloxacin, moxifloxacin, gemifloxacin]",
+  "level": 2,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "Quinolones are synthetic analogues of Nalidixic acid. The earlier quinolone nalidixic\nacid did not achieve systemic antibacterial levels and is useful only as urinary\nantiseptic. Fluorination was found to produce\ncompounds with greater antibacterial activity, achieving\nuseful drug levels in the blood and tissues."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s086",
+  "title": "Members:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": " First generation: Nalidixic acid.\n Second generation: Pipemidic acid.\n Third generation: Most are fluorinated. They include ciprofloxacin, ofloxacin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s087",
+  "title": "(tarivid), levofloxacin etc… / Mechanism of action:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": " Fourth generation: e.g. moxifloxacin, trovafloxacin, they are like third\ngeneration with enhanced gram-positive and anaerobes activity.\n They inhibit type II DNA topoisomerase (DNA gyrase) that is necessary for\nbacterial replication.\n Quinolones are bactericidal. Like aminoglycosides, they exhibit concentration-\ndependent killing and a post-antibiotic effect.\n Resistance is due to point mutations in the target enzyme."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s088",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 27,
+  "text": " The absorption of fluoroquinolonesis is ↓ by stomach contents especially milk,\niron and antacids.\n They reach all body tissues but only small amounts can reach CSF.\n Newer fluoroquinolones (e.g. levofloxacin and moxifloxacin) accumulate in\nneutrophils and macrophages, so they have long t (given once daily) and they"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s089",
+  "title": "1/2 / Therapeutic uses:",
+  "level": 4,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "are useful against intracellular organisms.\n They are excreted primarily unchanged in urine, so they are useful in UTIs.\n Fluoroquinolones are especially indicated in resistant infections. Empiric use of\nthese agents in minor infections should be discouraged.\n | rd | gram-negative\n3 generation e.g. Ciprofloxacin have greater activity against\nbacteria and moderate activity against gram-positive organisms and\nanaerobes. Newer compounds (moxifloxacin, trovafloxacin) have equal activities\nagainst all.\n Levofloxacin and moxifloxacin are known as “respiratory quinolones” due to\ntheir high activity against S. pneumonia and other atypical respiratory\npathogens (legionella, mycoplasma).\n | rd | severe systemic infections\n3 generation are used for most | e.g. GIT infection,\nurinary tract infections and prostatitis, respiratory infections, skin and Bone\ninfections (osteomyelitis).\n Treatment of pseudomonas infection.\n Ciprofloxacin for salmonella; enteric fever"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s090",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 27,
+  "page_end": 27,
+  "text": " GIT upset: nausea, vomiting (the most common).\n Arthropathy (in experimental animals):\n‒ It was manifested as articular damage & erosions in weight-bearing joints.\n‒ Although this side effect has not been reported in human, the use of\nfluoroquinolones is not recommended in children <18 years.\n Tendinitis and tendon rupture: there is increased risk of tendinitis and\nspontaneous tendon rupture especially with ciprofloxacin. The Achilles tendon is\nthe most frequently affected.\n CNS (1-2%): seizures and psychiatric problems.\nFluoroquinolones should be used cautiously in\npatients with epilepsy.\n Prolongation of QT interval and ↑ risk of\ntorsade de pointes.\n Inhibition of cytochrome P-450 isozymes can\nincrease levels of other drugs."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s091",
+  "title": "Mechanism of action:",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": " Bacteria cannot utilize preformed folic acid; they use\nP-aminobenzoic acid (PABA) as a precursor for\nsynthesis of dihydrofolic acid (by the enzyme\ndihydrofolate synthase), then to the active form\ntetrahydrofolic acid (by the enzyme dihydrofolate\nreductase), necessary for bacterial nucleic acid\nsynthesis.\n Sulfonamides are structural analogs of PABA. They\ncompete with PABA at the enzyme dihydrofolate synthase resulting in inhibition of\ndihydrofolic acid synthesis.\n Trimethoprim acts by inhibition of next step (formation of the active form\ntetrahydrofolic acid) via inhibition of dihydrofolate reductase enzyme.\n Both sulfonamides and trimethoprim are bacteriostatic drugs.\n Co-trimoxazole is a combination of sulfamethoxazole (400 mg) and\ntrimethoprim (80 mg) to produce sequential block of folic acid synthesis.\n Bacterial resistance occurs by development of alternative metabolic pathway for\nfolic acid synthesis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s092",
+  "title": "Pharmacokinetics:",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": " Most sulfonamides are adequately absorbed from the GIT (except sulfasalazine).\n They reach all body fluids including CSF (even without meningitis).\n Sulfonamides are metabolized in the liver and excreted by the kidney. The\nacetylated products can precipitate and crystalize in acidic urine leading to\nurinary stones (crystalluria).\n Alkalinization of urine can enhance activity of sulfonamides and reduce\ncrystalluria."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s093",
+  "title": "Therapeutic uses: -  Co-trimoxazole:",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": " Treatment of upper respiratory tract infections and bronchitis caused by S.\npneumonia and H. influenza.\n Treatment of non-complicated UTIs and prostatitis.\n The drug of choice for treatment of Pneumocystis carinii pneumonia (PCP)\nand toxoplasomosis in AIDS patients."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s094",
+  "title": " Other sulfonamide combinations: / Plasmodium falciparum malaria",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": " Fansidar is a combination of sulfadoxine + pyrimethamine is used as an\nalternative treatment of malaria caused by chloroquine-resistant\n Sulfasalazine is poorly absorbed combination of sulfapyridine + 5-\naminosalicylic acid used to treat ulcerative colitis.\n Silver sulfadiazine is used topically for the treatment of burn."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s095",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "- Hypersensitivity reactions:\n- Fever and rash are the most\ncommon.\n- Steven-Johnson syndrome\nis a rare, but fatal form of\nextensive skin and mucus\nmembrane lesions due to\nhypersensitivity reaction.\n- Crystalluria: due to precipitation\nof sulfonamide metabolites in acidic urine leading to colic, hematuria and even\nanuria.\n- Kernicterus: sulfonamides cause displacement of bilirubin from plasma protein\nbinding sites. When they are given to neonates (or in the last 2 weeks of\npregnancy), high free bilirubin levels in the blood can cross BBB and cause\npermanent brain damage.\n- Anemia:\n Megaloblastic anemia: due to folic acid deficiency (can be prevented by\ngiving folic acid supplementation)\n Aplastic anemia leading to granulocytopenia and thrombocytopenia.\n Hemolytic anemia in patients with G-6-PD deficiency."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s096",
+  "title": "Metronidazole",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": " Metronidazole was introduced as an antiprotozoal agent but it is also active\nagainst anaerobic bacteria such as Bacteroides, Clostridia, and some\nStreptococci (see antiamebic drugs)\n It is effective in the therapy of pseudomembranous colitis, and serious\nanaerobic infections (e.g. sepsis secondary to bowel disease)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s097",
+  "title": "Fusidic acid",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": " Fusidic acid is a narrow-spectrum steroid antibiotic active mainly against Gram-\npositive bacteria. It acts by inhibiting bacterial protein synthesis.\n It is used in combination with other antistaphylococcal agents in staphylococcal\nsepsis, and topically for staphylococcal infections (e.g. as eye drops).\n It is associated with GIT upset (common), skin eruptions and jaundice."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s098",
+  "title": "Streptogramins: Quinupristin and dalfopristin",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": " Quinupristin and dalfopristin are new class of protein synthesis inhibitors. They\ninhibit bacterial protein synthesis by binding to the 50S ribosomal subunit.\n Individually, they exhibit only mild bacteriostatic activity, but combined together as\nan intravenous injection, they exert bactericidal activity against drug-resistant\nGram-positive spp. including vancomycin-resistant Enterococci and MRSA.\n Their use is limited to serious bacterial infections when other antibiotics fail.\n Bacterial resistance is still uncommon.\n Both drugs undergo extensive first-pass hepatic metabolism and must be given\nas an intravenous infusion.\n Adverse effects include inflammation and pain at the infusion site, arthralgia,\nmyalgia and GIT upset."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s099",
+  "title": "Oxazolidinones: Linezolid",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 31,
+  "text": " Linezolid is the first member of this new class of protein synthesis inhibitors\n(approved in 2000). They inhibit bacterial protein synthesis by binding to the\n50S ribosomal subunit.\n It is active against a wide variety of drug-resistant Gram-positive bacteria such\nas vancomycin-resistant Enterococci and MRSA. The drug is also effective\nagainst some anaerobes, such as C. difficile.\n Its use is limited to serious bacterial infections when other antibiotics fail.\n Bacterial resistance is still uncommon.\n Adverse effects include thrombocytopenia and GIT upset."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s100",
+  "title": "Rifaximin",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 31,
+  "text": " It is a poorly-absorbed antibiotic related to rifampicin (see antiTB drugs). It has\nactivity against many Gram positive and Gram negative bacteria. Like rifampin, it\ninhibits bacterial DNA and RNA synthesis.\n It is used orally for hepatic encephalopathy to suppress intestinal bacteria that\nproduce ammonia.\n It is recently approved to reduce symptoms of abdominal bloating and flatulence\nassociated with irritable bowel syndrome."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s101",
+  "title": "Nifuroxazide (Antinal)",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 31,
+  "text": " It is a poorly-absorbed antibiotic related to nitrofurantoin (see UTI). It has\nactivity against many Gram positive and Gram negative enteropathogenic\nbacteria. The exact mechanism is unclear.\n Bacterial resistance is still uncommon.\n It is used orally as intestinal antiseptic in cases of infectious diarrhea."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s102",
+  "title": "Polymixins",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 31,
+  "text": " The polymixin antibiotics are polymixin B and colistin (polymixin E). They exert\ntheir antibacterial action by disrupting the outer cell membrane.\n They have selective and rapid bactericidal action on Gram-negative bacilli,\nespecially Pseudomonas and coliform spp.\n They are not absorbed from the GIT.\n Due to their high toxicity, they are used only locally for eye and skin infections."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s103",
+  "title": "Antipseudomonal drugs",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 32,
+  "text": " Antipseudomonal penicillins: e.g. ticarcillin, piperacillin, etc.\n Monobactams: e.g. aztreonam\n Carbapenems: e.g. imipenem, meropenem.\n rd | th\n3 and 4 generation cephalosporins: e.g. ceftazidime & cefipime\n Fluorinated quinolones: e.g. ciprofloxacin.\n Tobramycin and gentamycin.\nCASE STUDY"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s104",
+  "title": "Part 3: - Treatment of Urinary Tract Infections (UTI)",
+  "level": 1,
+  "page_start": 32,
+  "page_end": 32,
+  "text": "Definition: infection of the urinary tract indicated\nby presence of > 10 pus cells/HPF in\ncentrifuged urine sample (pyuria).\nSterile pyuria: presence of pus cells without\norganisms. It occurs in some conditions e.g."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s105",
+  "title": "renal TB, analgesic nephropathy, and bladder / ▌Predisposing factors",
+  "level": 4,
+  "page_start": 32,
+  "page_end": 32,
+  "text": "tumors.\nBacteriuria: urine culture proves presence of\nbacteria in urine with or without symptoms of UTI.\n Females > males due to short urethra – Children > adults due to bad hygiene.\n Immunosuppression e.g. in cases of diabetes mellitus.\n Presence of obstruction to urine flow e.g. congenital abnormalities, urethral\nstrictures, and stones."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s106",
+  "title": "▌Causative organisms",
+  "level": 3,
+  "page_start": 32,
+  "page_end": 32,
+  "text": " E-coli is the most common organism (80%) in uncomplicated infection.\n Staphylococcus saprophyticus (10%).\n Other Gram-negative bacilli e.g. Proteus, Pseudemonus & Klebsiella are the\ncommonest organisms. in complicated infection."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s107",
+  "title": "▌Clinical picture",
+  "level": 3,
+  "page_start": 32,
+  "page_end": 32,
+  "text": " Upper UTI (pyelonephritis): inflammation of the\nrenal tissue or pelvis.\nManifestations: loin pain, chills, & fever.\n Lower UTI (cystitis): inflammation of the bladder\n& urethra.\nManifestations: dysuria (burning micturition),\nurgency & frequency of urination.\n Uncomplicated (simple) UTI: | st\noccurs for the 1\ntime without complications. It is usually lower UTI.\n Complicated (recurrent) UTI: usually upper UTI\nwith complications e.g. renal stones or anatomical dysfunction."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s108",
+  "title": "▌Laboratory investigations",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 33,
+  "text": " Urine analysis: the most common test.\n‒ Macroscopic: color, pH, glucose, protein, etc.\n‒ Microscopic: WBCs, RBCs, epithelial cells, crystals, casts, ova, etc.\n Urine culture & sensitivity test:\n‒ Culture and sensitivity test is essential in recurrent UTI because mixed\ninfection and drug resistance are common."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s109",
+  "title": "NO because:",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 33,
+  "text": "- The antibacterial drug is not excreted in sufficient amount in urine or\nexcreted in urine but as inactive metabolite.\n- Presence of contraindications of the drug e.g pregnancy or children.\n‒ Most bacteria causing UTI cause alkaline urine, but strongly alkaline urine is\nsuggestive of Proteus infection because it is urease +ve and splits urea into\nammonia (NH ) in the urine.\n Plain X-ray & i.v. pyelography: to exclude stone or obstruction.\n Serum creatinine to avoid use of nephrotoxic drugs."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s110",
+  "title": " In lower UTI (usually simple):",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 33,
+  "text": "‒ The antimicrobial drug should be excreted in large amount in urine.\n‒ Drugs used routinely: co-trimoxazole, amoxycillin or nitrofurantoin.\n‒ Duration of treatment: 3-5 days.\n‒ In some cases, simple UTI could be treated by single large dose of\nfosfomycin (3g oral once) but with lower cure rates."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s111",
+  "title": " In upper UTI (usually recurrent): / aminoglycosides, fluorinated quinolones or 3rd gen cephalosporins",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 33,
+  "text": "‒ The antimicrobial drug should be bactericidal of high tissue penetration e.g.\n.\n‒ Duration of treatment: 10-14 days followed by chemoprophylaxis for 15-30\ndays to prevent recurrence.\n‒ Indications of chemoprophylaxis: recurrent upper UTI and UTI in pregnancy\nand children.\n‒ Drugs used routinely in chemo-prophylaxis: co-trimoxazole, amoxycillin or\nnitrofurantoin."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s112",
+  "title": "of unchanged drug",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " Normal urine pH is 5.2-6.5. It is | Ampicillin | 75-92\npossible, | by | the | use | of | Amoxicillin | 60-98\nPiperacillin | 75-90\npharmacological agents, to produce\nTicarcillin | 80-98\nurinary pH values ranging from ~ 5.0\nAztreonam | 65-95\nto 8.5.\nImipenem | 5-40\nMeropenem | 62-83\n Alkalinization of the urine: | Cephalexin | 91-100\nCeftriaxone | 65-95"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s113",
+  "title": "Indications:",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "Ciprofloxacin | 30-50\n To enhance the activity of | Levofloxacin | 61-86\nsulfonamides & aminoglycosides. | Moxifloxacin | 20\nGentamycin | >90\n To prevent uric acid stones and\nTopramycin | >90\nsulfonamides crystalluria.\nNitrofurantoin | 27-56\n To relieve dysuria (burning\nCo-trimoxazole | 50-75\nmicturition) in some cases of\nbladder infection.\n E. coli is inhibited in alkaline medium."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s114",
+  "title": "Alkalinizing agents:",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " Oral: sodium and potassium citrate salts: citrate is metabolized into\nbicarbonate which is excreted in urine.\n Intravenous bicarbonate solution: contains 5% NaHCO3."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s115",
+  "title": " Acidification of the urine: - Indications:",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " To enhance the activity of nitrofurantoin, fosfomycin, and hexamine.\n Acidifying agents can lead to dangerous systemic acidosis in cases of renal\nor hepatic impairment."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s116",
+  "title": "Acidifying agents: / 3. Urinary antiseptics: -  Hexamine (Methenamine)",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " Oral: ascorbic acid > 2 g/d.\n Intravenous ammonium chloride (NH4Cl) solution.\n‒ In acidic urine, hexamine is hydrolyzed into ammonia and formaldehyde.\nFormaldehyde is bactericidal and lacks bacterial resistance. Urine must be\nacidified (pH below 5.5) to get this effect.\n‒ Side effects: Chemical cystitis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s117",
+  "title": " Nitrofurantoin",
+  "level": 3,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "‒ Nitrofurantoin causes bacterial DNA damage by an unclear mechanism\n‒ It is used only as a urinary antiseptic in lower simple UTI against E. coli.\nOther urinary tract Gram-negative bacteria are often resistant.\n‒ It becomes more active in acidic urine.\n‒ It is contraindicated in renal failure.\n‒ Adverse effects include hemolytic anemia in patients with G-6-PD\ndeficiency, peripheral neuritis, and dark brown urine."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s118",
+  "title": " Fosfomycin",
+  "level": 3,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "‒ Fosfomycin inhibits bacterial cell wall synthesis.\n‒ It is a broad spectrum antibiotic against many Gram positive and negative spp.\n‒ It is used only as a urinary antiseptic in lower simple UTI.\n‒ It becomes more active in acidic urine."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s119",
+  "title": "Causes of failure of treatment:",
+  "level": 3,
+  "page_start": 35,
+  "page_end": 35,
+  "text": " Improper choice, dose, or duration of drug treatment.\n Bacterial resistance.\n Presence of complications e.g. renal calculi, ureteric stricture, etc.\n Renal failure.\n Immunocompromized patient: e.g. DM"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s120",
+  "title": "Contraindicated drugs | Recommended drugs",
+  "level": 3,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "UTI with |  Nitrofurantoin: absolutely contraindicated  Penicillin\nRenal | because it is nephrotoxic and needs |  Most cephalosporins\nFailure | acidic urine to act while we cannot acidify\n Co-trimoxazole\nurine in renal failure.\n K salts and acidifying agents: absolutely\ncontraindicated because they can cause\ndangerous acidosis or hyperkalemia.\n Aminoglycosides.\nUTI in |  Sulfonamides → kernicterus. |  Penicillin\nPregnancy  Fluorinated quinolones → arthropathy. |  Most cephalosporins\nand |  Aminoglycosides → congenital deafness.\nlactation |  Tetracyclines → teratogenic and cause\nyellow staining of teeth.\n Chloramphenicol → grey baby syndrome."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s121",
+  "title": "Overview:",
+  "level": 3,
+  "page_start": 36,
+  "page_end": 36,
+  "text": " Mycobacterium tuberculosis, one of a\nnumber of mycobacteria, can lead to\nserious infections of the lungs, genito-\nurinary tract, skeleton, and meninges.\n Worldwide estimations record 9 million new\ncases every year, and approximately 2\nmillion die of the disease each year.\n Treatment of TB (and other mycobacteria)\npresents therapeutic problems because:\n Tubercle bacilli are either extracellular\n(metabolically | active), | intracellular\n(metabolically inactive) or inactive inside\nnecrotic caseous material. However, most\nof tubercle bacilli are intracellular with slow\ngrowth rate. Resistant strains occur\nnaturally to any agent given as sole drug.\n Bacterial | resistance | is | common,\nparticularly in patients non-adherent to the treatment protocol.\n The organism grows slowly and may require 6-24 months of treatment."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s122",
+  "title": "General rules during TB therapy:",
+  "level": 3,
+  "page_start": 36,
+  "page_end": 36,
+  "text": " Never treat TB by a single drug: at least two of the first line drugs, are used to\nprevent emergence of resistant strains.\n Never add a single drug to a failing regimen!\n Treatment must be continued for long period (6-24 months) to eradicate bacilli.\n Poor patient compliance is the commonest cause of therapeutic failure, so it is\nbetter to give drugs in a single daily dose to enhance patient compliance.\n The patient must be followed up for detection of adverse effects of drugs and/or\ntherapeutic failure."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s123",
+  "title": "█ FIRST LINE ANTI-TUBERCULOUS DRUGS / 1. Isoniazid (INH) - Mechanism of action",
+  "level": 3,
+  "page_start": 36,
+  "page_end": 37,
+  "text": " Isoniazide\n Rifampicin (Rifampin)\n Ethambutol\n Pyrazinamide\n Streptomycin\n INH is an analog of pyridoxine (vitamin B6).\n INH is a prodrug that is activated inside M. tuberculosis into\nactive metabolite which inhibits the synthesis of mycolic\nacid, an essential component of the mycobacterial cell wall (bactericidal).\n Mycolic acid is present only in M. tuberculosis, so INH has no activity on other\nbacteria or atypical mycobacteria.\n Resistance is due to mutations in the enzyme responsible for conversion of INH\ninto the active metabolite.\nN.B."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s124",
+  "title": "Pharmacokinetics",
+  "level": 3,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "INH exerts competitive\n Absorption of INH is good after oral | antagonism with pyridoxine\nadministration. It penetrates most body fluids | for enzyme apotryptophan\nincluding the CSF. | leading to clinical picture of\n | pyridoxine deficiency\nIt accumulates in caseated lesions and can\n(neurotoxicity).\nattack both extra- and intracellular bacilli.\n INH is acetylated in the liver. The rate of\nacetylation is genetically determined (“rapid acetylators” and “slow acetylators”)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s125",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 37,
+  "page_end": 37,
+  "text": " Treatment of TB: INH is administered in combination with one or more other\nfirst-line drugs to minimize the development of resistance.\n For prophylaxis (close contacts), INH is used alone."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s126",
+  "title": "Adverse effects / N Neurotoxicity:",
+  "level": 3,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "I Inhibition of CYP450 (↓ metabolism of other drugs, especially phenytoin).\n‒ High levels of INH compete with pyridoxine at the enzyme pyridoxal kinase\nleading to peripheral neuropathy.\n‒ It is more common in slow acetylators.\n‒ It could be minimized by co-administration of pyridoxine (vitamin B6).\nH Hepatotoxicity with jaundice (3%):\n‒ It is due to accumulation of toxic metabolites in the liver.\n‒ It is more common in rapid acetylators and in individuals over 35 years.\nH Hypersensitivity reactions with rash and fever (2%).\nH Hemolytic anemia in patients with G-6PD deficiency"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s127",
+  "title": "2. Rifampin (Rifampicin) - Mechanism of action / dependent RNA polymerase enzyme",
+  "level": 3,
+  "page_start": 38,
+  "page_end": 38,
+  "text": " Rifampin selectively inhibits bacterial DNA-\nleading to ↓ RNA synthesis (human enzyme\nis not affected).\n Rifampin is bactericidal for both intra- and\nextracellular M. tuberculosis, and atypical mycobacteria.\n It is also effective against many Gram-positive and Gram-negative bacteria.\n Resistance develops rapidly if the drug is used alone. It is due to a change in\nthe polymerase enzyme."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s128",
+  "title": "Pharmacokinetics",
+  "level": 3,
+  "page_start": 38,
+  "page_end": 38,
+  "text": " Rifampin is absorbed orally and can reach all body tissue and fluids including\nthe CSF, pleural and ascetic fluids.\n It can reach TB cavities, sputum and penetrate macrophage killing intra- and\nextracellular TB bacilli.\n It enters enterohepatic circulation and induces hepatic microsomes to\ndecrease the half-lives of other drugs.\n It is excreted through the bile and urine. Its metabolites cause orange-red\ndiscoloration of urine, stool, tears, and sweat; the patient should be warned."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s129",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 38,
+  "page_end": 38,
+  "text": " Treatment of TB in combination with INH and pyrazinamide. Rifampin and INH\nare the most effective antituberculous drugs.\n Although rifampin has activity against many Gram positive and negative bacteria\nbut should be used only against TB to prevent development of resistance.\n Treatment of leprosy in combination of dapsone and clofazemine.\n Used prophylactically for individuals exposed to meningitis caused by\nMeningococci or H. influenzae."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s130",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "‒ Hepatotoxicity (rare): abnormal liver enzymes, jaundice, etc. especially in old\npatients and patients with chronic liver disease.\n‒ Microsomal enzyme induction leading to decrease half-lives of other drugs.\n‒ Flu-like symptoms: with intermittent therapy.\n‒ Red tears and urine: harmless, but can stain contact lenses.\n‒ GIT upset (nausea and vomiting) and skin rash."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s131",
+  "title": "3. Ethambutol - Mechanism of action",
+  "level": 3,
+  "page_start": 39,
+  "page_end": 39,
+  "text": " Ethambutol inhibits arabinosyl transferase involved in cell wall biosynthesis.\n Ethambutol is specific bacteriostatic for M. tuberculosis. It is active against\nintra- and extracellular TB bacilli.\n Relatively less toxic and resistant strains develop slowly."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s132",
+  "title": "Therapeutic uses / Adverse effects - ‒ Peripheral neuropathy and visual disturbances (1-5%):",
+  "level": 3,
+  "page_start": 39,
+  "page_end": 39,
+  "text": " Treatment of TB in combination with INH and rifampin to minimize resistance.\n Treatment of TB during pregnancy because it is the least toxic.\n‒ Optic neuropathy manifested by field defects and red-green color\nblindness. These effects are reversible on stopping the drug.\n‒ There is no specific treatment other than stopping of the drug.\n‒ Hyperuricemia and gout: due to ↓ uric acid excretion.\n‒ GIT disturbance & hypersensitivity reactions."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s133",
+  "title": "4. Pyrazinamide - Mechanism of action",
+  "level": 3,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "Pyrazinamide is taken up by the macrophages and is converted into the active\nproduct by the acidic medium of the lysosomes inside the macrophages. It inhibits\nmycobacterial cell wall functions.\nTherapeutic uses: In combination with INH and rifampin to minimize resistance"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s134",
+  "title": "Adverse effects / 5. Streptomycin",
+  "level": 3,
+  "page_start": 39,
+  "page_end": 40,
+  "text": "‒ Hepatotoxicity is the major side effect.\n‒ Hyperuricemia and gout: due to ↓ uric acid excretion.\n It is one of the aminoglycosides. It is bactericidal for extracellular bacilli but it is\nineffective against intracellular bacilli. Why?\n Therapeutic uses: in combination with INH & rifampin to treat resistant\npulmonary TB and renal TB (because 50-90% is excreted unchanged via the\nkidney). It is given by IM injections.\n Adverse effects: | th\nnephrotoxicity, ototoxicity (8 nerve damage), and NM block."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s135",
+  "title": "█ SECOND-LINE ANTI-TUBERCULOUS DRUGS / 1. Para aminosalicylic acid (PAS)",
+  "level": 3,
+  "page_start": 40,
+  "page_end": 40,
+  "text": " Para aminosalicylic acid\n Ethionamide\n Cycloserine\n Fluoroquinolones\n Capreomycin\nPAS is an analog of PABA; it works similar to sulfonamides but only against\nmycobacteria."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s136",
+  "title": "2. Ethionamide",
+  "level": 3,
+  "page_start": 40,
+  "page_end": 40,
+  "text": "Ethionamide, like isoniazid, blocks the synthesis of mycolic acids. Resistance\ndevelops rapidly. It commonly produces severe GI disturbances.\n3. Other drugs: fluoroquinolones, cycloserine, etc."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s137",
+  "title": "█ REGIMEN OF TB THERAPY",
+  "level": 3,
+  "page_start": 40,
+  "page_end": 41,
+  "text": " Patients with active TB:\n‒ Initial phase (first 2-4 months): 4 drugs are used (RIPE): (Rifampin + INH +\nPyrazinamide + Ethmabutol). N.B. Recent guidelines now recommend\ngiving a 'fourth drug' such as Ethambutol routinely - previously this was only\nadded if drug-resistance was suspected.\n‒ Continuation phase (next 4-6 months): at least 2 drugs are used (INH +\nrifampin).\n Patients with latent TB (i.e. patients with +ve Tuberculin skin test and had\nhistory of contact to a person proved to have TB): INH alone for 6 months or dual\nRifampicin + INH for 3 months.\n Patients with meningeal TB: are treated for a prolonged period (12-18 months)\nwith the addition of steroids.\n TB during pregnancy: the only anti-TB drug which is absolutely contraindicated\nis streptomycin because of the high risk of congenital deafness. The other first\nline anti-TB drugs are safe for use in pregnancy.\n TB with liver disease: INH, rifampin, and pyrazinamide are hepatotoxic but\nbecause of their effectiveness, they should be used depending on monitoring of\nliver function tests. In severe liver damage, only one drug can be used."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s138",
+  "title": "█ CHEMOTHERAPY OF LEPROSY - 1. Dapson",
+  "level": 3,
+  "page_start": 41,
+  "page_end": 41,
+  "text": " Structural analogue of PABA and chemically related to sulfonamides.\n Mechanism of action: similar to sulfonamides (bacteriostatic).\n Therapeutic uses: treatment of leprosy with rifampin for 2-5 years.\n Adverse effects:\n‒ Nausea, vomiting, skin rash\n‒ Hemolysis and methemoglobinemia,\n‒ Exacerbation of skin lesion of lepromatous leprosy."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s139",
+  "title": "2. Clofazimine",
+  "level": 3,
+  "page_start": 41,
+  "page_end": 41,
+  "text": " Mechanism of action: inhibit mycobacteria DNA synthesis (bactericidal).\n Therapeutic uses: in combination with dapson and rifampin to prevent\nresistance.\n Adverse effects: abdominal pain, brown urine, atropine-like actions.\n3. Rifampin: is the most active antilepromatous drug available."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s140",
+  "title": "1. Acyclovir",
+  "level": 3,
+  "page_start": 42,
+  "page_end": 42,
+  "text": " Acyclovir is a purine analog that inhibits the activity of viral DNA polymerase.\n It is active against herpes simplex virus (HSV) types I and II, and to a lesser"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s141",
+  "title": "extent against Epstein–Barr virus, varicella-zoster virus, and cytomegalo / 2. Gancyclovir",
+  "level": 3,
+  "page_start": 42,
+  "page_end": 42,
+  "text": "virus (CMV).\n Adverse effects: reversible nephrotoxicity and neurotoxicity\n Similar to acyclovir but highly active against CMV.\n Adverse effects: reversible neutropenia and thrombocytopenia"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s142",
+  "title": "█ ANTI-INFLUENZA AGENTS - 1. Amantadine and rimantadine",
+  "level": 3,
+  "page_start": 42,
+  "page_end": 42,
+  "text": " Amantadine and rimantadine inhibit the uncoating and replication of the viral\nRNA in infected cells.\n They are used to treat influenza A infections when administered within the first\n48 hours of symptoms, and as prophylaxis during flu season.\n Adverse effects: mild CNS effects (insomnia, nervousness) and some GI\ndysfunction. Patients with a history of seizures require close monitoring."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s143",
+  "title": "2. Ribavirin",
+  "level": 3,
+  "page_start": 42,
+  "page_end": 42,
+  "text": " Ribavirin, a guanosine analog that appears to inhibit viral RNA polymerases; the\nmechanism of action is not clear.\n It is used to treat respiratory syncytial virus (RSV) and influenza A and B.\n Adverse effects: Hemolytic anemia and teratogenic in pregnancy."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s144",
+  "title": "3. Zanamivir and Oseltamivir (Tamiflu)",
+  "level": 3,
+  "page_start": 42,
+  "page_end": 42,
+  "text": " Zanamivir, (administered by inhalation), and oseltamivir, (administered orally), are\nneuraminidase inhibitors.\n They are used for the treatment and prophylaxis of acute uncomplicated\ninfluenza infection. The agents are effective against both influenza A and B.\n Abdominal pain and GI dysfunction are common with oseltamivir. Zanamivir\nmay cause bronchospasm."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s145",
+  "title": "█ ANTI-RETROVIRAL DRUGS - 1. Reverse Transcriptase Inhibitors (RTIs): / Adverse effects:",
+  "level": 3,
+  "page_start": 43,
+  "page_end": 43,
+  "text": "■ Nucleoside analogs (NRTI): zidovudine, lamivudine, tenofovir\n■ Non-Nucleoside analogs (NNRTI): efavirenz, nevirapine\n‒ All agents: peripheral neuropathy and interaction with CYP450.\n‒ Zidoviodine: myopathy and anemia.\n2. Protease inhibitors: ritonavir, lopinavir, atazanavir"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s146",
+  "title": "Adverse effects:",
+  "level": 3,
+  "page_start": 43,
+  "page_end": 43,
+  "text": "‒ All agents: diabetes, hypertriglyceridaemia and hypercholesterolaemia\n‒ Ritonavir is the most potent inhibitor of CYP450 known.\n3. Fusion receptor protein inhibitors: Enfuvirtide.\n‒ It competes with the gp41 subunit of the HIV-1 viral envelope and prevents\nfusion to the cell membrane CD4 receptors.\n4. Integrase inhibitors: Raltegravir\n‒ It is a new class of drugs that inhibit the viral enzyme integrase to prevent\nHIV replication and viral integration into the host cell."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s147",
+  "title": "█ ANTI-HEPATITIS VIRUS DRUGS - 1. Interferon-alpha and peginterferon-alpha (Pegasys)",
+  "level": 3,
+  "page_start": 43,
+  "page_end": 43,
+  "text": " Interferons are group of natural cytokines released by host cells in response to\ninfection. They have several classes; all have antiviral effects and regulate the\nimmune function.\n Genetically engineered interferon-α is used, in combination with ribavirin, for\nboth HBV and HCV. Peginterferon has long duration (injected once-weekly s.c.).\n Antiviral mechanism:\n‒ Interferon binds to cell membrane receptors to initiate a\nseries of reactions leading to inhibition of viral replication.\n‒ They promote apoptosis of viral-infected cells.\n Adverse effects:\n‒ Flu-like symptoms: muscle pain, fever, and fatigue.\n‒ Bone marrow depression: neutropenia.\n‒ Neuropsychiatric effects: depression, convulsions."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s148",
+  "title": "2. Lamivudine",
+  "level": 3,
+  "page_start": 44,
+  "page_end": 44,
+  "text": " It is a nucleoside reverse transcriptase inhibitor (NRTI) used for HBV infections,\nproviding effective and rapid response in most patients, and slows progression\nof liver fibrosis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s149",
+  "title": "3. Sofosbuvir (Sovaldi®) / 4. Grazoprevir/Elbasvir (Zepatier®)",
+  "level": 3,
+  "page_start": 44,
+  "page_end": 44,
+  "text": " It is a nucleotide analog used for treatment of HCV in combination with ribavirin\nand interferon.\n It works by inhibition of viral RNA polymerase.\n It is a recently approved combination for treatment of HCV (genotypes 1, 3, 4).\n Grazoprevir is a NS3/4A protease inhibitor. This protease enzyme enables the C\nvirus to survive and replicate in host cells. Elbasvir is a NS5A inhibitor. NS5A is a\nprotein needed by the virus for various stages of infection.\n The effectiveness and adverse effects of sofosbuvir, grazoprevir, and elbasvir are\nunder current investigation."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s150",
+  "title": "█ Management of chronic HCV infection",
+  "level": 3,
+  "page_start": 44,
+  "page_end": 44,
+  "text": " Treatment with interferon-α alone gives 10-15% success rate in achieving long\nterm clearing of plasma hepatitis C RNA. A combination of interferon and\nribavirin gives 50% success rate.\n About 50% of successfully treated patients will relapse despite treatment.\n HCV genotype will give guidance to the length of treatment and response"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s151",
+  "title": "rate:",
+  "level": 3,
+  "page_start": 44,
+  "page_end": 44,
+  "text": "‒ Those with genotype 2 and 3 can achieve SVR after 24 weeks as they have\nbetter response to treatment.\n‒ In genotype 1 and 4, therapy is continued for 48 weeks due to lower\nresponse rate.\n The following also predict a good long term response to interferon:\n‒ Younger age.\n‒ Female gender.\n‒ Absence of cirrhosis on liver biopsy.\n‒ Non-black racial origin.\n‒ Low hepatic iron.\n No HCV vaccine is currently available."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s152",
+  "title": "Part 6: | Chemotherapy of Fungal Infections / infections:",
+  "level": 1,
+  "page_start": 45,
+  "page_end": 45,
+  "text": "Fungal infection is termed mycosis\n‒ Dermatophytes: cause infection\nof skin, hair, and nails: e.g.\ntinea capitis (scalp), tinea\ncruris (groin), tinea pedis\n(foot), onychomycosis (nails).\n‒ Yeasts: cause infections of\nmoist skin and mucous\nmembranes: e.g. Candida albicans causing oral, pharyngeal, vaginal, & bladder\ninfections.\n Systemic mycoses: are fungal infections affecting internal organs. It occurs in\nimmunocompromized patients e.g. cryptococcosis, and aspergillosis (lung)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s153",
+  "title": "▌Classification of antifungal drugs:",
+  "level": 3,
+  "page_start": 45,
+  "page_end": 45,
+  "text": "A. Drugs for | Systemic  Azoles: Fluconazole, Itraconazole,\nmucocutaneous | drugs | Voriconazole.\ninfections: |  Griseofulvin\n Terbinafine\nTopical |  Azoles: Ketoconazole, Miconazole,\ndrugs | Clotrimazole, Tioconazole, etc.\n Nystatin\n Terbinafine.\n Other drugs: Tolnaftate, Ciclopirox,\nNaftifine, Whitfield ointment, Gentian\nviolet, Castellani paint, Tincture iodine.\nB. Drugs for systemic |  Azoles: Fluconazole, Itraconazole,\ninfections: | Voriconazole.\n Amphotericin-B\n Flucytosine\n Caspofungin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s154",
+  "title": "Mechanism of action",
+  "level": 3,
+  "page_start": 46,
+  "page_end": 46,
+  "text": " Azoles inhibit fungal cytochrome P450 necessary for ergosterol synthesis, a\nmajor component of fungal cell membrane. This will alter membrane permeability\nand disrupt its function.\n They are broad spectrum fungistatic against many dermatophytes and candida."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s155",
+  "title": "Pharmacokinetics",
+  "level": 3,
+  "page_start": 46,
+  "page_end": 46,
+  "text": " Absorption of azoles from stomach if affected by food and gastric HCl.\n Fluconazole can reach the CSF with good concentrations. The other drugs cannot.\n Fluconazole is excreted in the urine mostly unchanged"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s156",
+  "title": "Therapeutic uses -  Superficial fungal infections: [ketoconazole – itraconazole – miconazole]",
+  "level": 3,
+  "page_start": 46,
+  "page_end": 46,
+  "text": "‒ Dermatophytes infection of the skin (tinea), hair, and nails (onychomycosis):\n‒ For skin infection: treatment continued for 2-4 weeks.\n‒ For hair infection: treatment continued for 6-8 weeks.\n‒ For nail infection: treatment continued for 3-6 months.\n‒ Mucocautaneous candidiasis: oropharyngeal, vulvovaginal, etc."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s157",
+  "title": " Systemic fungal infections: [itraconazole – fluconazole – voriconazole]",
+  "level": 3,
+  "page_start": 46,
+  "page_end": 46,
+  "text": "‒ Itraconazole (orally or IV) is the drug of choice\nfor systemic blastomycosis.\n‒ Fluconazole (orally or IV) is the drug of choice\nfor systemic candidiasis, and cryptococcal\nmeningitis (because it the only azole that can\ncross to CSF with good concentration).\n‒ Voriconazole is the drug of choice for\ninvasive aspergillosis of the lung.\nN.B. Itraconazole has\nlargely replaced ketocon-\nAdverse effects | azole in most uses.\n‒ Hepatotoxicity and ↑ of serum transaminases.\n‒ Azoles inhibit hepatic CYP450 enzymes (fluconazole is the least among them).\n‒ Ketoconazole causes antianderogenic effects: gynecomastia and impotence\ndue to ↓ gonadal steroid synthesis.\n‒ Voriconazole causes transient visual disturbances."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s158",
+  "title": "2. Amphotericin-B - Mechanism of action",
+  "level": 3,
+  "page_start": 47,
+  "page_end": 47,
+  "text": "Amphotericin B is polyene macrolide that binds to ergosterol of fungal cell\nmembranes and forms “pores” that alter membrane stability and allow leakage of\ncellular contents."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s159",
+  "title": "Pharmacokinetics",
+  "level": 3,
+  "page_start": 47,
+  "page_end": 47,
+  "text": " Amphotericin B is polar compound that cannot be absorbed from the GIT or\ncross the CSF. It should be administered IV or intrathecal.\n Half-life is 15 days. Dialysis is ineffective in case of toxicity.\n Because of significant toxicity, amphotericin B is available in liposomal form in\nwhich the drug is enclosed in lipid microspheres “liposomes”. These lipid\nmicrospheres bind preferentially to ergosterol in the fungal cell membrane with\nlower affinity to mammalian cell membranes."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s160",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 47,
+  "page_end": 47,
+  "text": "Amphotericin B has the broadest spectrum of activity. It is used to treat severe\nsystemic fungal infections, including those caused by Candida albicans,\nHistoplasma capsulatum, Cryptococcus neoformans, Coccidioides immitis,\nBlastomyces dermatitidis, Aspergillus spp., and Sporothrix schenckii."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s161",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 47,
+  "page_end": 47,
+  "text": "‒ Amphotericin B is highly toxic drug. It causes nephrotoxicity in 80% of patients\nwhich is dose-dependent and may be irreversible.\n‒ Chills and fever in 50% of patients.\n‒ Seizures and neurotoxicity\n‒ Hypokalemia and thrombocytopenia"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s162",
+  "title": "█ OTHER ANTIFUNGAL DRUGS - Flucytosine",
+  "level": 3,
+  "page_start": 47,
+  "page_end": 47,
+  "text": " Flucytosine is actively transported into fungal cells and is converted to the uracil\nform 5-fluorouracil (5-FU) which inhibits nucleic acid synthesis. Human cells\nlack the ability to convert large amounts of flucytosine into 5-FU.\n It is often used in combination with other antifungal agents (because of rapid\ndevelopment of resistance) to treat severe systemic fungal infections.\n Adverse effects: Flucytosine is relatively nontoxic; the major adverse effect is\ndepression of bone marrow at high doses and hair loss."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s163",
+  "title": "Griseofulvin",
+  "level": 3,
+  "page_start": 48,
+  "page_end": 48,
+  "text": " Griseofulvin binds to microtubules and prevents spindle formation and mitosis\nin fungi. It is fungistatic and requires long duration of therapy.\n The drug binds to keratin structures and accumulates in skin, hair, and nails.\n Griseofulvin is used orally for long-term therapy of dermatophyte infections of\nthe hair and nail.\n Adverse effects: hepatotoxicity (liver functions should be checked during\ntherapy), hypersensitivity reactions (skin rash), and CNS effects."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s164",
+  "title": "Terbinafine",
+  "level": 3,
+  "page_start": 48,
+  "page_end": 48,
+  "text": " Terbenafine inhibits the fungal enzyme squalene epoxidase. This leads to the\naccumulation of the sterol squalene, which is toxic to the organism.\n Like griseofulvin, it accumulates in keratin structures and used orally or topically\nfor treatment of dermatophyte infections of the hair and nail."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s165",
+  "title": "Nystain",
+  "level": 3,
+  "page_start": 48,
+  "page_end": 48,
+  "text": " Nystatin is polyene macrolide very similar in kinetics and mechanism to\namphotericin B.\n It is too toxic for parenteral administration and is used only topically.\n It is active mainly against Candida, and is used topically for oralpharyngeal and\nvaginal candidiasis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s166",
+  "title": "Caspofungin",
+  "level": 3,
+  "page_start": 48,
+  "page_end": 48,
+  "text": " It is large cyclic peptide that disrupts the fungal cell wall resulting in cell death.\n Caspofungin is used by i.v. route for salvage therapy in patients with severe\ninvasive aspergillosis or esophageal candidiasis who failed to respond to\namphotericin B (second line drug)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s167",
+  "title": "Ciclopirox",
+  "level": 3,
+  "page_start": 48,
+  "page_end": 48,
+  "text": " Broad-spectrum antifungal effective against dermatophytes and yeasts. The\nmechanism is unclear.\n It is used topically for skin and nail infections."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s168",
+  "title": "Part 7: | Antiamoebic Drugs",
+  "level": 1,
+  "page_start": 49,
+  "page_end": 49,
+  "text": " The causative organism for amoebiasis is Entamoeba histolytica. Initial\ninfection occurs by ingestion of the cyst form. The infectious cysts pass into the\ncolon, where they develop into trophozoites. These motile organisms adhere to\ncolonic epithelial cells. Here, the trophozoites feed, multiply, encyst and\neventually pass out in the feces “asymptomatic carrier”.\n The motile organism invades the colonic mucosa causing “amoebic dysentery”.\nThey may also spread to the liver causing acute “amoebic liver abscess”."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s169",
+  "title": "▌Classification of antiamoebic drugs: - A. Luminal amoebicidal drugs: these agents |  Diloxanide / B. Tissue amoebicidal drugs: they destroy the |  Emetine and",
+  "level": 3,
+  "page_start": 49,
+  "page_end": 49,
+  "text": "destroy the trophozoites of E. histolytica that |  Iodoquinol\neventually form into cysts in the intestine. |  Paromomycin\ninvading trophozoite in the tissues (e.g. liver) but | dehydroemetine\nare ineffective against the trophozoites in the |  Chloroquine: active only\nintestinal lumen. Their use now is very limited. | against liver infection."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s170",
+  "title": "C. Mixed tissue and luminal amoebicides: | Metronidazole, tinidazole, / 1. Mixed amebicides: Metronidazole - Structure and mechanism of action",
+  "level": 3,
+  "page_start": 49,
+  "page_end": 50,
+  "text": "ornidazole.\n Metronidazole is 5-nitroimidazole compound. Anaerobic protozoa & bacteria lack\nmitochondria; instead, they have ferredoxin oxidoreductase enzyme in the\ncytoplasm to generate ATP.\n This enzyme system can transfer electron to the 5-nitro groups of metronidazole\nconverting it into cytotoxic product. This product causes DNA damage and\ninhibits DNA repair.\n Metronidazole is active against anaerobic organisms including anaerobic bacteria:\n(e.g. Bacteroids, C. difficile), E. histolytica, G. lamblia, T. vaginalis, B. coli."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s171",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 50,
+  "page_end": 50,
+  "text": " Amebiasis: Metronidazole is the most effective agent available for the treatment\nof all forms of amoebiasis except asymptomatic person that excrete cysts.\nMetronidazole kills trophozoites but not cysts.\n Urogenital trichomoniasis: 250 mg t.d.s. for 7 days is the treatment of choice.\nThe other partner should be treated simultaneously.\n Giardiasis: 250 mg t.d.s. for 5 days.\n Balantidiasis: 750 mg t.d.s. for 5 days\n Severe anaerobic infections: e.g. puerperal sepsis, peritonitis, acute ulcerative\ngingivitis, etc."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s172",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 50,
+  "page_end": 50,
+  "text": "‒ GIT: nausea, vomiting & metallic taste.\n‒ CNS: insomnia, headache, vertigo, parasthesia, ataxia, & seizures.\n‒ Blood: bone marrow depression, leukopenia &\nN.B. Disulfiram is a drug\nthrombocytopenia.\nused for treatment of chronic\n‒ Disulfiram-like | reaction: | metronidazole\nalcoholism. It blocks metab-\ncauses accumulation of acetaldehyde if alcohol\nolism of acetaldehyde by the\nis consumed leading to nausea & vomiting.\nenzyme aldhyde dehydro-\n‒ Dark brown urine. | genase leading to accumula-\ntion of acetaldehyde → nau-\nsea, vomiting, flushing, etc."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s173",
+  "title": "2. Luminal amebicidal drugs:",
+  "level": 3,
+  "page_start": 50,
+  "page_end": 51,
+  "text": " Diloxanide: Is active against both trophozoite and cyst forms in the intestinal\nlumen but not in the intestinal wall or extraintestinal tissues. The mechanism is\nunknown.\n Iodoquqinol: it is iodinated quinolone derivative. Is active against both\ntrophozoite and cyst forms in the intestinal lumen but not in the intestinal wall or\nextraintestinal tissues. The mechanism is unknown.\nBecause it contains iodine, it can cause dermatitis and persistent diarrhea\n(iodine intolerance).\n Paromomycin: it is a poorly-absorbable aminoglycoside antibiotic. It is used as\nalternative to iodoquinol and diloxanide. The antiamoebic mechanism is unclear\nbut may be due to alteration of the cell membrane permeability and leakage of\ncell contents."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s174",
+  "title": "Uses of luminal drugs",
+  "level": 3,
+  "page_start": 51,
+  "page_end": 51,
+  "text": " They are used for treatment of asymptomatic or mild intestinal infection.\n They can also be added to metronidazole in acute amoebic dysentery as well as\nhepatic abscess to eradicate cysts in the lumen which may cause relapse."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s175",
+  "title": "3. Tissue amebicidal drugs:",
+  "level": 3,
+  "page_start": 51,
+  "page_end": 51,
+  "text": " Emetine and dehydroemetine: Emetine is a\nplant alkaloid. Dehydroemetine is a potent\nderivative. All have significant toxicity.\n Chloroquine: it is a synthetic drug (see\ntreatment of malaria).\n Both drugs can be used as alternative to\nmetronidazole in the treatment of amoebic\nliver abscess or extraintestinal amoebiasis,\nhowever, their use now is very limited."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s176",
+  "title": "Part 8: | Antimalarial Drugs - █ Life cycle of malaria and sites of drug actions",
+  "level": 1,
+  "page_start": 52,
+  "page_end": 52,
+  "text": "A. Sexual cycle in the female mosquito.\nB. Asexual cycle in man and consists of:\n Sporozoite stage: sporozoites injected by the mosquito rapidly enter the liver."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s177",
+  "title": " Exo-erythrocytic (liver) stages:",
+  "level": 3,
+  "page_start": 52,
+  "page_end": 52,
+  "text": "Pre-exo-erythrocytic stage (primary liver stage):\nSporozoites in the liver undergo multiplication to form tissue schizont which\neventually ruptures and releases merozoites to infect RBCs. During this stage\nthe patient is asymptomatic.\nSecondary exo-erythrocytic stage (persistent liver stage):\nSporozoite of P. vivax or P. ovale form dormant hypnozoites in the liver that\ncan persist and reactivated after a latent period causing relapse of malaria.\n Erythrocytic stage: merozoites liberated from ruptured liver schizont will\ninvade RBCs to form blood schizont. This blood schizont will eventually\nrupture to liberate merozoites and toxic products causing fever and clinical\nrd\nmanifestations of malaria (every 3 day in tertiary malaria).\n Gametocytes stage: some merozoites develop into gametocytes which will\nbe sucked by the mosquito to complete the sexual cycle."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s178",
+  "title": "▌Types of treatment: - I. Chemoprophylaxis: (Killing the parasite before multiplication inside RBCs)",
+  "level": 3,
+  "page_start": 53,
+  "page_end": 53,
+  "text": " Causal prophylaxis: killing the parasite in the liver:\nProguanil and primaquine.\n Clinical prophylaxis: killing the parasite as soon as they reach the RBCs:\nProguanil and chloroquine."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s179",
+  "title": "II. Suppressive or clinical cure: (killing the parasite in the RBCs)",
+  "level": 3,
+  "page_start": 53,
+  "page_end": 53,
+  "text": " Chloroquine: for chloroquine-sensitive malaria.\n Quinine and mefloquine: for chloroquine-resistant malaria.\n Artemisinin and its analogs: for chloroquine-resistant malaria.\n Sulfonamides and pyrimethamine: Fansidar (sulfadoxine + pyrimethamine).\nIII. Radical cure: (clearing the dormant hypnozoite from the liver to prevent relapse)\nPrimaquine + chloroquine"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s180",
+  "title": "IV. Prevention of transmission: (killing the gametocytes) / Chloroquine - Mechanism of action",
+  "level": 3,
+  "page_start": 53,
+  "page_end": 53,
+  "text": "Proguanil, primaquine, and pyrimethamine.\n Inside RBCs, the malarial parasite digest\nhemoglobin in a vacuole inside the parasite cell\nto acquire amino acids essential for\nmultiplication.\n Chloroquine enters the digestion vacuole by\nsimple diffusion. The acidic pH inside the\nvacuole makes chloroquine ionized and, thus,\ncannot diffuse outside the vacuole and\nbecomes trapped inside it.\n Inside the vacuole, the ionized chloroquine\nreacts with the digestive products of heme\nmolecule and forms a highly toxic complex\nthat kills the parasite.\n Chloroquine is a blood schizonticide for Plasmodium vivax, P. ovale, and P.\nmalariae but not for P. falciparum which is usually resistant."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s181",
+  "title": "Pharmacokinetics",
+  "level": 3,
+  "page_start": 54,
+  "page_end": 54,
+  "text": " Absorption from the GIT is good and complete.\n It binds to melanin-rich tissue e.g. skin, eye, etc.\n Chloroquine has very high Vd (100-1000L/Kg) and slow rate of elimination."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s182",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 54,
+  "page_end": 54,
+  "text": " Malaria (except P. falciparum):\n‒ For treatment of acute attack: 1g IV followed by 500 mg after 6, 24, 48h.\n‒ For chemoprophylaxis: 500 mg once/week orally.\n | nd | amoebic liver abscess:\nAs a 2 line for treatment of | 500 mg daily for 14 days.\n | nd | giardiasis.\nAs a 2 line (after metronidazole) for treatment of\n Treatment of rheumatoid arthritis and SLE: 500 mg/day then 250 mg/day."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s183",
+  "title": "Adverse effects - ‒ Long term administration:",
+  "level": 3,
+  "page_start": 54,
+  "page_end": 54,
+  "text": "‒ Skin: pruritus (common), dermatitis, bleaching of hair, and alopecia.\n‒ Visual disturbances: corneal deposits, optic atrophy, and retinopathy.\n‒ Rapid i.v. injection causes hypotension, ECG changes, and cardiac arrest.\nParenteral administration is better avoided or should be infused slowly.\n‒ Hemolysis in G-6PD deficient persons."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s184",
+  "title": "Quinine (and Quinidine) - Structure and mechanism of action",
+  "level": 3,
+  "page_start": 54,
+  "page_end": 55,
+  "text": " Both quinine and quinidine are derivatives from the park of cinchona tree.\nQuinidine is the D-isomer of quinine.\n Quinine is highly active blood schizonticide against the four species of human\nmalaria parasites, but it is primarily used to treat chloroquine-resistant P.\nfalciparum, often in combination with doxycycline.\n The exact antimalarial mechanism is unknown.\nTherapeutic uses: treatment of chloroquine-resistant P. falciparum.\nAdverse effects (more common with i.v. administration)\n‒ Cinchonism: tinnitus, ringing in ears, blurred vision, headache, and vomiting.\n‒ CVS: hypotension, syncope, cardiac arrhythmias and ↑ QT interval.\n‒ Hypoglycemia is important and may be fatal side effect with i.v. administration.\nIt is due to stimulation of insulin release).\n‒ Blackwater fever (rare): massive hemolysis with fever, hemoglobinurea, and\ndark urine. The pathogenesis is unclear.\n‒ Hemolysis in G-6PD deficient persons. | N.B.\n‒ Hypersensitivity reactions.\nAlthough quinine causes"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s185",
+  "title": "uterine contractions but the / Artemisinin and its analogs | pregnancy is NOT a / Structure and mechanism of action",
+  "level": 4,
+  "page_start": 55,
+  "page_end": 55,
+  "text": "WHO guidelines consider\ncontraindication of quinine.\n Artemisinin is the active component of a Chinese\nherb. The compound contains unusual peroxide\nbridge. Cleavage of this peroxide bridge inside the\ndigestion vacuole liberates oxygen free radicals\nwhich are lethal to the parasite.\n Artemisinin and its analogs are very rapidly acting\nblood schizonticides against all human malaria\nparasites. They have no effect on hepatic stages."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s186",
+  "title": "Pharmacokinetics",
+  "level": 3,
+  "page_start": 55,
+  "page_end": 55,
+  "text": " Artemisinin is insoluble and can be used only orally.\n Artesunate and artemether are semisynthetic analogs with improved solubility\nto be suitable for parenteral administration."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s187",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 55,
+  "page_end": 55,
+  "text": " Combination of artemisinin and other antimalarials is now the standard treatment\nof falciparum malaria in nearly all endemic areas.\n IV artesunate is now recommended by the WHO in preference to IV quinine due\nto fewer side effects.\nAdverse effects: GI disturbances and, rarely, allergic reactions and hemolysis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s188",
+  "title": "Mefloquine - Structure and mechanism of action",
+  "level": 3,
+  "page_start": 55,
+  "page_end": 55,
+  "text": " Mefloquine is structurally related to quinine.\n Strong blood schizonticide against P. falciparum by unknown mechanism.\n It is given only orally because parenteral administration causes severe irritation.\nTherapeutic uses: treatment of chloroquine-resistant falciparum malaria.\nAdverse effects: neurotoxicity: headache, vertigo, psychosis, and confusion."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s189",
+  "title": "Primaquine - Mechanism of action / Therapeutic uses",
+  "level": 3,
+  "page_start": 56,
+  "page_end": 56,
+  "text": "Primaquine is a hepatic schizonticide (for P. vivax and P. ovale) and gametocide\n(in all 4 types of malaria), through an unknown mechanism.\n Radical cure: after successful treatment, it is given orally for 15 days to kill the\ndormant hypnozoites in the liver and prevent relapse.\n Causal prophylaxis: but prolonged course of primaquine should be avoided.\n Prevention of transmission: by killing the gametocytes in all 4 types of malaria."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s190",
+  "title": "Adverse effects / Antifolate drugs - (Pyrimethamine, Proguanil, Fansidar)",
+  "level": 3,
+  "page_start": 56,
+  "page_end": 56,
+  "text": "‒ Methemoglobinemia nearly in all patients.\n‒ Severe hemolysis in patients with G-6PD deficiency.\n‒ GIT upset, visual disturbance, and leucopenia.\nMechanism of action: ↓ folic acid synthesis necessary for DNA synthesis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s191",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 56,
+  "page_end": 56,
+  "text": " Fansidar is a combination of sulfadoxine + pyrimethamine. It produces\nsequential block of folic acid synthesis. It is used to treat the acute attack of\nchloroquine-resistant malaria in combination with quinine or artemisinin.\n Proguanil is used for prophylaxis and for prevention of transmission.\n Pyrimethamine is used for clinical cure and for prevention of transmission."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s192",
+  "title": "Nematodes (round worms) Trematodes (flukes) | Cestodes (tape worms)",
+  "level": 3,
+  "page_start": 57,
+  "page_end": 57,
+  "text": "Intestinal nematodes: | Taenia saginata\nSchistosomes\nAscaris lumbricoides | Taenia solium\nAnkylostoma duodenale | Intestinal flukes: | Diphyllobothrium latum\nEnterobius vermicularis | Heterophyes heterophyes Hymenolepis nana.\nTrichuris trichiura | Metagonimus yokogawia | Hydatid tape worm.\nStrongyloides stercoralis | Fasciolopsis buski\nTrichostrongylus"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s193",
+  "title": "Liver flukes: / Lung flukes: / [Albendazole – Mebendazole – Thiabendazole] - Mechanism of action",
+  "level": 3,
+  "page_start": 57,
+  "page_end": 57,
+  "text": "Tissue nematodes: | Fasciola hepatica\nFilaria.\nGuinea worm.\nParagonimus westermani\nCutaneous and visceral\nLarva migrans.\nThese agents inhibit microtubule synthesis and glucose uptake by the worms.\nThe two effects lead to ↓ ATP production and paralysis of the worm."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s194",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 57,
+  "page_end": 57,
+  "text": "Benzimidazoles are broad-spectrum anthelmintic drugs.\n For intestinal nematodes: (400 mg once daily on an empty stomach for 2-3 days).\n For tissue nematodes: (400 mg twice daily with a fatty meal for 10 days).\n For hydatid disease: (400 mg twice daily for one month).\n Neurocysticercosis: albendazole is the drug of choice (400 mg twice daily with a\nfatty meal for 21 days). It is given with corticosteroids to minimize the immune\nreaction caused by the dying organisms.\nAdverse effects: usually mild and mainly GIT upsets."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s195",
+  "title": "2. Pyrantel pamoate",
+  "level": 3,
+  "page_start": 58,
+  "page_end": 58,
+  "text": " It causes depolarizing neuromuscular blockade and inhibits ChE enzyme in the\nparasite → paralysis of the worm.\n It is used for intraluminal round worms.\n Adverse effects: very few."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s196",
+  "title": "3. Diethylcarbamazine (Hetrazan)",
+  "level": 3,
+  "page_start": 58,
+  "page_end": 58,
+  "text": " It causes paralysis of microfilaria and alters their surface structure, making them\nmore susceptible to destruction by host defense mechanisms. The mechanism is\nunknown.\n Therapeutic uses: treatment of filariasis (Wucheraria bancrofti and Loa loa).\n Adverse effects: sudden death of the microfilaria can produce severe allergic\nreactions e.g. fever, leukocytosis, eosinophilia, edema, rashes, tachycardia and\nheadache (corticosteroids may be needed to suppress these allergic reactions)."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s197",
+  "title": "1. Praziquantel - Mechanism of action / Therapeutic uses",
+  "level": 3,
+  "page_start": 58,
+  "page_end": 58,
+  "text": "2+\nIt increases cell membrane permeability of Ca . This leads to rapid and prolonged\nmuscle contraction and paralysis of the worm.\n Treatment of schistosomiasis: it is active against adult worm and all immature\nforms in all species (40 mg/kg single dose orally).\n Other flukes: e.g. H. heterophyes, Fasciolopsis buski, Paragonimus westermani.\n Cestodes: T. saginata, T. solium, D. latum, and H. nana."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s198",
+  "title": "Adverse effects / Contraindications and cautions:",
+  "level": 3,
+  "page_start": 58,
+  "page_end": 58,
+  "text": " Nausea, vomiting, drowsiness, arthralgia, myalgia and low grade fever.\n Mild elevation of liver enzymes.\nPraziquantel is contraindicated in ocular cysticercosis, because parasite\ndestruction in the eye may cause immune reaction and irreversible damage. Some\nworkers also caution against use of the drug in neurocysticercosis for the same\nreason."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s199",
+  "title": "2. Bithinol",
+  "level": 3,
+  "page_start": 59,
+  "page_end": 59,
+  "text": " It inhibits the parasite respiration.\n It is an alternative to triclabendazole for Fasciola hepatica (sheep liver fluke\ninfection) and as an alternative to praziquantel for pulmonary paragonimiasis."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s200",
+  "title": "3. Niclosamide",
+  "level": 3,
+  "page_start": 59,
+  "page_end": 59,
+  "text": " It is a second line drug for most tape worm (cestodes) infections.\n It appears to act by inhibition of oxidative phosphorylation and ↓ energy\nproduction.\n It is given as 2g once on an empty stomach.\n Adverse effects are minimal because the drug is not absorbed."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s201",
+  "title": "Review Questions",
+  "level": 1,
+  "page_start": 61,
+  "page_end": 61,
+  "text": "1. Mention the antibacterial mechanism of action and the major adverse effects of\neach of the following drugs:\n Penicillin\n Clarithromycin\n Aminoglycosides\n Tetracyclines\n Vancomycin\n Isoniazid\n Ethambutol\n2. Mention the antiviral mechanism of action and the major adverse effects of each\nof the following drugs:\n Interferon-alpha\n Acyclovir\n Amantadine\n3. Mention the antifungal mechanism of action and the major adverse effects of\neach of the following drugs:\n Itraconazole\n Amphotricin B\n4. Mention the antiprorozoal mechanism of action and the major adverse effects of\neach of the following drugs:\n Metronidazole\n Chloroquine\n Artemisinin\n5. Give a short account on the drug management and drug(s) of best choice in the\nfollowing infections:\n Bacterial meningitis\n Community-acquired pneumonia\n Bites (human or animal)\n Typhoid fever\n Pseudomembranous colitis\n Gonorrhea\n6. Discuss drug treatment of hepatitis C virus. Mention the mechanism of action\nand major adverse effects of interferon-alpha.\n7. Discuss drug treatment of amebic liver abscess. Mention the mechanism of each\ndrug.\n8. Discuss drug treatment of chloroquine-resistant P. falciparum malaria. Mention\nthe mechanism and major adverse effects of each drug."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s202",
+  "title": "the longest duration of action is | A. Typhoid",
+  "level": 4,
+  "page_start": 62,
+  "page_end": 62,
+  "text": "A. Benzathine penicillin | B. Tonsilitis\nB. Sodium penicillin | C. Shigella enteritis\nC. Potassium penicillin | D. Subacute bacterial endocarditis\nD. Procaine penicillin | E. Gonorrhoea\nE. Pipracillin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s203",
+  "title": "7. Which one of the following",
+  "level": 4,
+  "page_start": 62,
+  "page_end": 62,
+  "text": "2. If a patient gives history of | statements about ampicillin is false?\nurticaria, itching and swelling of lips | A. Its activity is enhanced by sulbactam\nfollowing injection of penicillin G, then | B. It causes maculopapular rashes\nA. He will develop milder reaction | C. It is the drug of choice for Listeria\nwhenever penicillin is injected | monocytogenes infection\nB. He can be given ampicillin safely | D. It eradicates most strains of MRSA\nC. He can be given cephalosporins safely | E. Pseudomembranous colitis may occur\nD. He can be given oral phenoxymethyl | with its use\npenicillin safely\nE. All natural and semisynthetic | 8. The mechanism of antibacterial\npenicillins are contraindicated for him | action of azithromycin involves\nA. Binding to a component of the 50S\n3. The most important reason for | ribosomal subunit\nhighly restricted use of penicillin G | B. Inhibition of translocase activity\ninjections in present day therapeutics | C. Blockade of binding of aminoacyl –\nis its | tRNA to bacterial ribosomes\nA. Narrow spectrum of activity | D. Selective inhibition of ribosomal\nB. Potential to cause hypersensitivity | peptidyl transferases\nreaction | E. Inhibition of DNA–dependent RNA\nC. Short duration of action | polymerase\nD. Neurotoxicity\nE. Nephrotoxicity | 9. In the empiric treatment of severe"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s204",
+  "title": "bacterial infections of unidentified / mechanism: | combination with an aminoglycoside,",
+  "level": 4,
+  "page_start": 62,
+  "page_end": 62,
+  "text": "4. Cefotaxime act by the following | etiology, this drug, often used in\nA. Inhibition of bacterial protein synthesis | provides coverage against many\nB. Inhibition of bacterial cell wall | staphylococci\nsynthesis | A. Amoxicillin\nC. Inhibition of bacterial nucleic acid | B. Clavulanic acid\nsynthesis | C. Erythromycin\nD. Inhibition of bacterial folic acid | D. Nafcillin\nsynthesis | E. Tetracycline\nE. Inhibition of bacterial cell division"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s205",
+  "title": "5. Benzathine penicillin injected once | complication with the use of:",
+  "level": 4,
+  "page_start": 62,
+  "page_end": 62,
+  "text": "every 4 weeks for 8 years or more is | A. Cephalosporins\nthe drug of choice for | B. Vancomycin\nA. Agranulocytosis patients | C. Co-trimoxazole\nB. Prophylaxis of bacterial endocarditis in | D. Meropenem\npatients with valvular defects | E. Flucoloxacillin\nC. Prophylaxis of rheumatic fever\nD. Treatment of anthrax | 11. Beta – lactamase production by\nE. Treatment of sinusitis | strains of Haemophilus influenzae,"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s206",
+  "title": "against penicillin G. which one of the | because",
+  "level": 4,
+  "page_start": 63,
+  "page_end": 63,
+  "text": "following antibiotics is most likely to be | A. They produce a β-lactamase which\neffective against all strains of each of | destroys methicillin and related drugs\nthe above organisms? | B. They elaborate an amidase which\nA. Ampicillin | destroys methicillin and related drugs\nB. Ceftriaxone | C. They have acquired a penicillin binding\nC. Clindamycin | protein which has low affinity for β-\nD. Erythromycin | lactam antibiotics\nE. Piperacillin | D. They are less permeable to β-lactam\nantibiotics"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s207",
+  "title": "with different antibiotics on several | sodium salt yields a nearly neutral / such treatment she developed a severe | use in the eye",
+  "level": 4,
+  "page_start": 63,
+  "page_end": 63,
+  "text": "occasions. During the course of one | solution which is suitable for topical\ndiarrhea and was hospitalized. | A. Sulfadiazine\nSigmoidoscopy revealed colitis, and | B. Sulfacetamide\npseudomembranes, were confirmed | C. Sulfamerazine\nhistologically. Which of the following | D. Sulfamethizole"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s208",
+  "title": "colitis due to C difficile? | sulfonamides?",
+  "level": 4,
+  "page_start": 63,
+  "page_end": 63,
+  "text": "A. Ampicillin | A. They are primarily metabolized by\nB. Azithromycin | acetylation\nC. Clindamycin | B. They are more likely to produce\nD. Metonidazole | crystalluria in alkaline urine in which\nE. Tetracycline | they are less soluble\nC. They may exert bactericidal action in\n13. The drug of choice for Lyme | the urinary tract\ndisease is: | D. Used alone, they have become\nA. Doxycycline | therapeutically unreliable for serious\nB. Sulfonamides | infections\nC. Penicillin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s209",
+  "title": "19. Clavulanic acid is combined with / 14. The drug of choice for anaerobic | amoxicillin",
+  "level": 4,
+  "page_start": 63,
+  "page_end": 63,
+  "text": "D. Erythromycin\nE. Topramycin | amoxicillin because\nA. It kills bacteria that are not killed by\ninfections is: | B. It reduces renal clearance of\nA. Tetracycline | amoxicillin\nB. Sulfonamides | C. It counteracts the adverse effects of\nC. Penicillin | amoxicillin\nD. Erythromycin | D. It inhibits beta lactamases that destroy\nE. Metronidazole | amoxicillin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s210",
+  "title": "fever is: | aminoglycoside antibiotics is most",
+  "level": 4,
+  "page_start": 63,
+  "page_end": 63,
+  "text": "A. Tetracycline | irreversible in nature?\nB. Sulfonamides | A. Optic neuropathy\nC. Penicillin G | B. Ototoxicity\nD. Ciprofloxacin | C. Hepatotoxicity\nE. Metronidazole | D. Muscle weakness\nE. Kidney damage"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s211",
+  "title": "use of",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 64,
+  "text": "A. Ampicillin | 27. The primary mechanism of\nB. Chloramphenicol | antibacterial action of penicillin\nC. Vancomycin | involves inhibition of:\nD. Clindamycin | A. Beta-lactamases\nE. Gentamycin | B. Cell membrane synthesis\nC. N-acetylmuramic acid synthesis\n22. Which antibiotic class can cause | D. Peptidoglycan cross-linking\nteeth staining and dental enamel | E. Transglycosylation"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s212",
+  "title": "hypoplasia if given to small children?",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 64,
+  "text": "A. Fluoroquinolones | 28. Fluid expressed from the penile\nB. Cephalosporins | chancre of a patient revealed to be\nC. Tetracyclines | infected with Treponema pallidum, the\nD. Aminoglycosides | best course of action would be to:\nE. Macrolides | A. Administer a single oral dose of\nfosfomycin\n23. Antiviral agents that are active | B. Administer a single oral dose of"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s213",
+  "title": "against cytomegalovirus (CMV) include | gentamycin",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 64,
+  "text": "which of the following? | C. Inject intramuscular benzathine\nA. Ganciclovir | penicillin G\nB. Acyclovir | D. Treat with oral tetracycline for 7 d\nC. Amantadine | E. Treat with vancomycin\nD. Oseltamivir"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s214",
+  "title": "about beta-lactam antibiotics is false?",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 64,
+  "text": "24. Which one of the following drugs is | A. Cephalexin and other first-generation\nleast likely to be effective in the | cephalosporins do not cross the\ntreatment of esophageal candidiasis, it | blood-brain barrier\nis used by the oral route? | B. Ceftriaxone and nafcillin are both\nA. Amphotericin B | eliminated mainly via biliary secretion\nB. Clotrimazole | C. Instability of penicillins in gastric acid\nC. Fluconazole | can limit their oral absorption\nD. Griseofulvin | D. Renal tubular reabsorption of\nE. Ketoconazole | amoxicillin is inhibited by probenecid\nE. Ticarcillin has activity against several\n25. Which one of the following drugs is | gram negative rods"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s215",
+  "title": "candidiasis? | 30. A patient needs antibiotic",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 64,
+  "text": "A. Clotrimazole | treatment for native valve, culture\nB. Griseofluvin | positive infective enterococcal\nC. Fluconazole | endocarditis. His medical history"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s216",
+  "title": "best approach would be treatment with / include inhibition of both RNA and DNA | B. Aztreonam",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 64,
+  "text": "26. The antiviral actions of this drug | A. Amoxicillin-clavulanate\nsynthesis. The drug is used for the | C. Ceftriaxone\ntreatment of severe respiratory | D. Ticarcillin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s217",
+  "title": "syncytial virus infections in neonates. | E. Vancomycin / used in combination in the treatment of | cephalosporin",
+  "level": 4,
+  "page_start": 64,
+  "page_end": 65,
+  "text": "A. Amantadine\nB. Amprenavir\n31. If ampicillin and piperacillin are | B. Intravenous third-generation\ninfections resulting from Pseudomonas | C. Oral amoxicillin\naeruginosa, antagonism may occur. | D. Oral ciprofloxacin\nThe most likely explanation is that | E. Oral neomycin\nA. Ampicillin is bacteriostatic\nB. Ampicillin induces beta-lactamase | 36. Clarithromycin and erythromycin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s218",
+  "title": "production | have very similar spectra of / piperacillin | advantage of clarithromycin is that it",
+  "level": 4,
+  "page_start": 65,
+  "page_end": 65,
+  "text": "C. Autolytic enzymes are inhibited by | antimicrobial activity. The major\nD. Piperacillin blocks the attachment of | A. Does not inhibit hepatic drug-\nampicillin to penicillin-binding proteins | metabolizing enzymes\nE. The 2 drugs form an insoluble | B. Eradicates mycoplasmal infections in\ncomplex | a single dose\nC. Has greater activity against H pylori\n32. Which statement about | D. Is active against methicillin-resistant\nvancomycin is accurate? | strains of staphylococci\nA. Active against methicillin-resistant | E. Is active against strains of\nstaphylococci | streptococci that are resistant to\nB. Bacteriostatic | erythromycin\nC. Binds to PBPs\nD. Hepatic metabolism | 37. The primary mechanism of\nE. Oral bioavailability | resistance of gram-positive organisms"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s219",
+  "title": "to macrolide antibiotics including - 33. A 52 years old patient with signs | erythromycin is",
+  "level": 4,
+  "page_start": 65,
+  "page_end": 65,
+  "text": "and symptoms suggestive of typical | A. Changes in the 30S ribosomal subunit\nbacterial meningitis. Treatment of this | B. Decreased drug permeability of the\npatient should be initiated immediately | cytoplasmic membrane\nwith intravenous administration of | C. Formation of drug-inactivating\nA. Amoxicillin | acetyltransferases\nB. Cephalexin | D. Formation of esterases that hydrolyze\nC. Benzylpenicillin G | the lactone ring\nD. Nafcillin | E. Methylation of binding sites on the\nE. Piperacillin | 50S ribosomal subunit"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s220",
+  "title": "action of azithromycin involves: | community-acquired pneumonia with",
+  "level": 4,
+  "page_start": 65,
+  "page_end": 65,
+  "text": "A. Antagonism of bacterial translocase | little risk of drug interactions can be\nactivity | achieved with\nB. Binding to a component of the 50S | A. Azithromycin\nribosomal subunit | B. Clindamycin\nC. Inhibition of DNA-dependent RNA | C. Doxycycline\npolymerase | D. Erythromycin\nD. Interference with binding of | E. Vancomycin\naminoacyl-tRNA to bacterial"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s221",
+  "title": "ribosomes | 39. Regarding the toxicity of",
+  "level": 4,
+  "page_start": 65,
+  "page_end": 66,
+  "text": "E. Selective inhibition of ribosomal | aminoglycosides which statement is\npeptidyl transferases | accurate?\nA. Gentamicin and tobramycin rarely\n35. If a patient had been scheduled for | cause renal damage\nelective colonic surgery, optimal | B. Ototoxicity includes vestibular\nprophylaxis against infection would be | dysfunction, which may be irreversible\nachieved by the use of | C. Ototoxicity is reduced if loop diuretics\nA. Intravenous cefoxitin | are used to facilitate the renal\nexcretion of aminoglycoside | 44. Silver sulfadiazine is clinically used\nantibiotics | for:\nD. Reduced blood creatinine is an early | A. Treatment of Rocky Mountain spotted\nsign of aminoglycoside nephrotoxicity | fever\nE. Skin reactions are very rare following | B. To prevent infections of skin burns\ntopical use of neomycin | C. Treatment of typhoid fever\nD. Treatment of Legionella pneumonia\n40. Your 23-year-old female patient is | E. Treatment of lead toxicity"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s222",
+  "title": "following exposure to amoxicillin. The | fluoroquinolones is accurate?",
+  "level": 4,
+  "page_start": 66,
+  "page_end": 66,
+  "text": "most appropriate drug to use is | A. Antacids increase their oral\nA. Azithromycin | bioavailability\nB. Cefixime | B. Contraindicated in patients with\nC. Ceftriaxone | hepatic dysfunction\nD. Ciprofloxacin | C. Fluoroquinolones are drugs of choice\nE. Doxycycline | in a 6-year-old child with a urinary\ntract\n41. In a patient suffering from | D. Gonococcal resistance to\npseudomembranous colitis due to C | fluoroquinolones may involve changes\ndifficile with established | in DNA gyrase\nhypersensitivity to metronidazole the | E. Modification of dosage is required in\nmost likely drug to be of clinical value | patients renal impairment."
+ },
+ {
+  "section_id": "ch11_antimicrobial_s223",
+  "title": "is",
+  "level": 4,
+  "page_start": 66,
+  "page_end": 66,
+  "text": "A. Amoxicillin | 46. Which adverse effect is most\nB. Chloramphenicol | common with sulfonamides?\nC. Doxycycline | A. Stevens Johnson syndrome\nD. Levofloxacin | B. Hematuria\nE. Vancomycin | C. Kernicterus in the newborn\nD. Neurologic dysfunction"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s224",
+  "title": "infections in the AIDS patient? | ciprofloxacin is accurate?",
+  "level": 4,
+  "page_start": 66,
+  "page_end": 66,
+  "text": "A. Cryptococcal meningitis | A. Antagonism occurs if used with\nB. Herpes simplex | dihydrofolate reductase inhibitors\nC. Oral candidiasis | B. Ciprofloxacin is active against MRSA\nD. Toxoplasmosis | strains of staphylococci\nE. Tuberculosis | C. Most “first-time” urinary tract\ninfections are resistant to ciprofloxacin\n43. A 65-year-old woman has returned | D. Organisms that commonly cause ear\nfrom a vacation abroad suffering from | infections are highly resistant\ntraveler’s diarrhea, and her problem | E. Tendinitis may occur during treatment"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s225",
+  "title": "drugs. A pathogenic gram-negative - bacillus is suspected. Which drug is | prevent anemia in folate-deficient",
+  "level": 4,
+  "page_start": 66,
+  "page_end": 66,
+  "text": "most likely to be effective in the | persons who use this drug\ntreatment of this patient? | A. Ciprofloxacin\nB. Levofloxacin\nA. Ampicillin\nB. Ciprofloxacin | C. Linezolid\nD. Clarithromycin\nC. Sulfadiazine\nE. Trimethoprim\nD. Trimethoprim\nE. Vancomycin"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s226",
+  "title": "prevent neurotoxicity in persons who | AIDS patient is",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 67,
+  "text": "use this drug | A. Fluconazole\nA. Ciprofloxacin | B. Gancyclovir\nB. Isoniazid | C. Indinavir\nC. Linezolid | D. Rifabutin\nD. Clarithromycin | E. Trimethoprim-sulfamethoxazole\nE. Trimethoprim"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s227",
+  "title": "50. Which statement regarding | about interferon-alpha is false?",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 67,
+  "text": "ethambutol is correct? | A. At the start of treatment, most patients\nA. It is contraindicated in pregnancy | experience flu-like symptoms\nB. Visual adverse effects are very rare | B. Therapeutic outcome is low when\nC. It inhibits arabinosyl transferase | used alone for HCV\ninvolved in cell wall biosynthesis | C. It is used in the management of\nD. Ocular toxicity of ethambutol is | hepatitis B and C\nprevented by thiamine | D. Lamivudine interferes with its activity\nE. Resistance is common and rapid. | against hepatitis B\nE. Toxicity includes bone marrow"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s228",
+  "title": "cell membrane components can result",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 67,
+  "text": "in the formation of pores lined by | 56. A 22-year-old man with gonorrhea\nhydrophilic groups present in the drug | is to be treated with cefixime and will"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s229",
+  "title": "molecule. | need another drug to provide coverage",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 67,
+  "text": "A. Caspofungin | for possible urethritis caused by\nB. Flucytosine | Clmydia trachomatis. Which of the\nC. Griseofulvin | following drugs is least likely to be"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s230",
+  "title": "D. Nystatin | effective in non-gonococcal urethritis?",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 67,
+  "text": "E. Terbinafine | A. Azithromycin\nB. Ciprofloxacin\n52. Which statement about fluconazole | C. Co-trimoxazole\nis accurate? | D. Nitrofurantoin\nA. Does not penetrate the blood-brain | E. Tetracycline\nbarrier\nB. Drug of choice in treatment of | 57. The drug regimen most likely to be\naspergillosis | effective in treating severe\nC. Induces hepatic drug-metabolizing | extraintestinal amebiasis is\nenzymes | A. Chloroquine\nD. Has the least effect of all azoles on | B. Diloxanide furoate plus iodoquinol\ndrug metabolism | C. Emetine plus diloxanide furoate plus\nE. Oral bioavailability is less than that of | chloroquine\nketoconazole | D. Chloroquine followed by primaquine\nE. Tinidazole plus diloxanide furoate"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s231",
+  "title": "for invasive aspergillosis | 58. Metronidazole is not effective in the",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 67,
+  "text": "A. Voriconazole | treatment of\nB. Ketoconazole | A. Amebiasis\nC. Miconazole | B. Infections due to Bacteroides fragilis\nD. Fluconazole | C. Infections due to Pneumocystis carinii\nE. Itraconazole | D. Pseudomembranous colitis\nE. Trichomoniasis"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s232",
+  "title": "antiprotozoal drugs is accurate?",
+  "level": 4,
+  "page_start": 67,
+  "page_end": 68,
+  "text": "A. Chloroquine is an inhibitor of | 62. After successful treatment of\nplasmodial dihydrofolate reductase | malaria, which drug should be given\nB. Mefloquine destroys secondary | later to eradicate schizonts and latent\nexoerythrocytic schizonts | hypnozoites in the patient’s liver?\nC. Primaquine is a blood schizonticide | A. Artesunate\nand does not affect secondary tissue | B. Fansidar (Pyrimethamine-sulfadoxine)\nschizonts | C. Chloroquine\nD. Artemisinin is not useful for P. | D. Primaquine\nfalciparum malaria | E. Quinine\nE. Intravenous quinine can cause serious\narrhythmia"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s233",
+  "title": "Answers - 60. Plasmodial resistance to",
+  "level": 4,
+  "page_start": 68,
+  "page_end": 68,
+  "text": "chloroquine is due to: | 1 A | 14 E | 27 D | 40 A | 53 A\nA. Change in receptor structure | 2 E | 15 D | 28 C | 41 E | 54 B\nB. Decreased accumulation of the drug in | 3 A | 16 A | 29 D | 42 D | 55 D\nthe food vacuole | 4 B | 17 B | 30 E | 43 B | 56 D\nC. Increased activity of DNA repair | 5 C | 18 B | 31 E | 44 B | 57 E\nmechanisms\n6 C | 19 D | 32 A | 45 D | 58 C\nD. Increased synthesis of dihydrofolate\n7 D | 20 B | 33 C | 46 E | 59 E\nreductase\n8 A | 21 D | 34 B | 47 E | 60 B\nE. Induction of drug-inactivating\n9 D | 22 C | 35 E | 48 E | 61 A\nenzymes\n10 A | 23 A | 36 C | 49 B | 62 D\n11 B | 24 D | 37 E | 50 C"
+ },
+ {
+  "section_id": "ch11_antimicrobial_s234",
+  "title": "61. Which drug should be used for / treatment of the acute attack of P vivax / malaria but does not eradicate - exoerythrocytic forms of the parasite?",
+  "level": 4,
+  "page_start": 68,
+  "page_end": 68,
+  "text": "12 D | 25 C | 38 A | 51 D\n13 A | 26 D | 39 B | 52 D\nA. Chloroquine\nB. Mefloquine\nC. Primaquine\nD. Pyrimethamine-sulfadoxine\nE. Quinidine"
+ }
+]

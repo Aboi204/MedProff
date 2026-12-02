@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نحفظ جدول أرقام الـ Shock، خلينا نثبت القاعدة الفسيولوجية الطبيعية قدامنا على السبورة الذهنية: أي Tissue perfusion سليم بيعتمد على معادلة بسيطة هي إن ضغط الدم بيساوي الـ Cardiac Output مضروب في الـ Systemic Vascular Resistance. لو تخيلنا جدول مقارنة من تلاتة صفوف بالترتيب، نقدر نفهم كل نوع من غير حفظ جامد. في الصف الأول عندنا الـ Hypovolemic Shock، وهنا الحجم اللي راجع للقلب قل، يعني الـ Preload أو الـ Central Venous Pressure نزل، فطبيعي الـ Cardiac Output يقل، والجسم يحاول يعوض ده بانقباض الأوعية فيرفع الـ Resistance، وعشان كده أطراف المريض بتبرد. في الصف التاني عندنا الـ Cardiogenic Shock، والمشكلة هنا مش نقص سوائل، المشكلة في المضخة نفسها؛ الـ Cardiac Output وقع، والدم بيتراكم ورا القلب فـ الـ Central Venous Pressure بيعلى، وبرضه الجسم بيرفع الـ Resistance عشان يحافظ على الضغط. أما الصف التالت اللي بحطه جنبهم للمقارنة الصريحة فهو الـ Distributive Shock، زي حالات الـ Sepsis، وهنا التغيير معكوس تماما: الوعاء الدموي نفسه اتمدد فـ الـ Resistance انهارت، والقلب في الأول بيحاول يضخ أسرع وأقوى فـ الـ Cardiac Output بيبقى عالي مش واطي. خلي الجدول ده دايما في ذهنك كمرجع واحد؛ لأنك لما تقابل مريض ضغطه واطي بس أطرافه دافية، اسأل نفسك الأول: هل المشكلة في نقص الحجم ولا في تمدد الأوعية؟ بالرجوع للجدول هتستنتج مباشرة إن الخلل الأساسي في انهيار الـ Vascular Resistance وإن الأولوية هي استعادة التوتر الوعائي.",
+  "pacing_guide": "~15% normal physiological baseline anchor -> ~45% progressive tiered comparative matrix with simplified ratio/multiplicative anchors -> ~20% isolated contrastive outlier column -> ~20% backward-deductive clinical scenario linking presentation back to the matrix.",
+  "structural_recipe": "1. Anchor the entire comparison to one normal physiological baseline (value = 1 or core equation) before introducing variants. 2. Order entities as a progressive problem-solving or mechanistic sequence across 2-3 orthogonal functional axes rather than an alphabetical or flat textbook list. 3. Compress quantitative values into memorable ratios or simple multiplicative steps (e.g., 1x -> 2x -> 4x) and highlight why exceptions exist. 4. Place an extreme or opposite physiological/functional class alongside the main group in a visually distinct contrastive column strictly to sharpen boundaries. 5. Close the matrix by posing a calm clinical deduction problem that forces the learner to trace backward from the patient's physiological deficit to the exact axis on the board.",
+  "subpattern_id": "tiered_comparative_matrix_to_clinical_deduction",
+  "thinking_exemplar": "الكتاب بيسرد أنواع الـ Shock كقائمة تعريفات منفصلة، وده بيخلي الطالب يحفظ أرقام الـ CVP والـ Cardiac Output والـ SVR بدون ربط سببي. عشان أنقل الفكرة بمنهجية واضحة، هبدأ أولا بمرجع الـ Normal Hemodynamics كـ baseline: الضغط بيساوي حاصل ضرب الـ Cardiac Output في الـ Systemic Vascular Resistance. بعد كده هرتب الأنواع على مصفوفة مقارنة بصرية من تلاتة محاور (Preload, Pump, Resistance) ونشوف كل نوع بيمثل خلل في أنهي محور تحديدا. هحط الـ Distributive Shock في عمود مقارن لوحده عشان أوضح التناقض الفسيولوجي بتاعه: انخفاض حاد في الـ SVR مع ارتفاع تعويضي مبدئي في الـ Cardiac Output على عكس باقي الأنواع. في النهاية هسأل سؤال استنتاجي هادئ يرجع من العرض الإكلينيكي للمصفوفة: لو المريض جاي بأطراف دافية وضغط واطي، أنهي محور هو اللي انهار فسيولوجيا؟",
+  "title": "Progressive Comparative Matrix & Backward Clinical Deduction",
+  "when_to_use": "Use whenever a textbook presents a dry classification list or flat table of related entities (diseases, shock states, metabolic profiles, histological patterns, or therapeutic classes) separated from their clinical reasoning applications.",
+  "source_chapter": "ch09_endocrine",
+  "source_video_id": "31sPXCuMfu8",
+  "tags": [
+   "color_coded_matrix",
+   "endogenous_baseline_anchor",
+   "iterative_design_narrative",
+   "multiplicative_pacing_rule",
+   "contrastive_column_isolation",
+   "backward_clinical_deduction"
+  ]
+ },
+ "axis_1_reordering": "Bypassed the textbook's skeletal 3-line steroid classification and flat 10-item adverse-effect bullet list entirely. Instead, inverted the flow by building an evolutionary, tiered comparative matrix first (short-acting 12-16h -> intermediate-acting 24h -> long-acting twin molecules 48h), placing Mineralocorticoids (Aldosterone, Fludrocortisone) in a separate contrastive anchor block, and pivoting directly to clinical selection logic (shock/hypotension) before returning to adverse effects.",
+ "axis_2_prerequisite": "Built three foundational pillars absent from the textbook snippet before comparing agents: (1) an endogenous physiological baseline (natural Hydrocortisone = 1 unit of anti-inflammatory activity; Aldosterone originating specifically from the adrenal Zona Glomerulosa), (2) pharmacodynamic dissociation showing that anti-inflammatory potency and salt-water retention are independent axes that can be separated (1 -> 5 -> 10 -> 30 vs. 0.1 -> 0), and (3) the hemodynamic link connecting Na+/water retention to intravascular volume, blood pressure, and tissue perfusion.",
+ "axis_3_causal_deduction": "Converted static drug names, potency scores, and half-lives into a goal-directed causal narrative: each synthetic tier exists to solve the flaws of the previous tier—increasing anti-inflammatory potency (1 -> 5 -> 10 -> 30), stripping away unwanted salt retention (0.1 -> 0), replacing slightly toxic intermediates (Triamcinolone -> Paramethasone), and doubling duration sequentially (12 -> 24 -> 48 hours). Used ratio relativity (Aldosterone's 10 anti-inflammatory vs. 500 salt-retaining) to deduce its true physiological role and synthetic mimic (Fludrocortisone), then reasoned backward from a clinical deficit (hypotension/shock -> need tissue perfusion -> need Na+/water retention) to select the right class.",
+ "axis_4_calm_socratic_chalkboard": "Visualizes a persistent, color-coded reference matrix on a mental chalkboard (yellow = short-acting 12-16h, blue = intermediate-acting ~24h, green = mineralocorticoids kept strictly as a contrastive side-column) and anchors numbers onto a clean x2 doubling ladder (12 -> 24 -> 48h) relative to an endogenous baseline of 1. Frames classification changes as iterative engineering thought experiments ('if the earlier compound still retains salt or wears off too fast, what must we modify next?') and closes with a calm backward-deductive Socratic question: given a patient with hypotension and impaired tissue perfusion, which functional axis on the reference table must the chosen intervention maximize?",
+ "axis_5_pacing_profile": {
+  "density_type": "scaffolded_comparative_matrix_expansion",
+  "expansion_ratio": 3.8,
+  "pacing_rule": "When expanding a terse textbook classification (~1-3 lines per class), spend ~60% of the window constructing a progressive, ratio-anchored comparative matrix anchored to an endogenous baseline, ~20% isolating an extreme outgroup for contrast, and ~20% validating comprehension with one backward-deductive clinical scenario before enumerating side effects."
+ },
+ "primary_archetype": "comparative_classification",
+ "secondary_archetype": "clinical_reasoning_case",
+ "structural_tags": [
+  "color_coded_matrix",
+  "endogenous_baseline_anchor",
+  "iterative_design_narrative",
+  "multiplicative_pacing_rule",
+  "contrastive_column_isolation",
+  "backward_clinical_deduction"
+ ],
+ "window_id": "31sPXCuMfu8_w02",
+ "video_id": "31sPXCuMfu8",
+ "chapter_key": "ch09_endocrine",
+ "window_role": "mechanistic_core"
+}

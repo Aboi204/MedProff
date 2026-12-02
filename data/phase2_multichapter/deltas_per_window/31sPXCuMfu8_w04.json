@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نحفظ أعراض زيادة هرمون الغدة الدرقية كقائمة، تعالوا نرجع للقاعدة الفسيولوجية التي تحكم المحور كله: الـ TSH والـ T4 في الحالة الطبيعية بيتحركوا عكس بعض. يعني إيه؟ فوق عندنا الـ pituitary بتطلع TSH ينزل ينبه الـ thyroid gland فتطلع T4، ولما الـ T4 يعلى في الدم بيرجع يثبط الـ pituitary فيقل الـ TSH. القاعدة العكسية دي هي المفتاح اللي يخلينا نفرق بين مصطلحين كتير بيتلخبطوا فيهم: thyrotoxicosis و hyperthyroidism. تخيل المحور قدامك: أي سبب في الجسم يخلي الـ T4 يزيد في الدم ويعمل الأعراض ده اسمه العام thyrotoxicosis، سواء المريض أخد الهرمون في أقراص من بره، أو حصل التهاب في الغدة ففضّت المخزون بتاعها، أو الغدة نفسها صنعت هرمون زيادة. إمتى بقى نخصص الاسم ونقول hyperthyroidism؟ في الحالة اللي يكون فيها مصنع الـ thyroid gland نفسه شغال بزيادة وبيصنع هرمون جديد، ولو لقينا الـ T4 عالي ومعاه الـ TSH كمان عالي يبقى المحرك الأساسي فوق في الـ pituitary. طيب لو جالنا مريض بأعراض الزيادة دي نحدد القصة منين؟ بنمشي على المحور نفسه بخطوتين: أولاً نقيس الـ TSH مع الـ free T4 عشان نعرف الاتجاه من فوق ولا من تحت، وتانياً نعمل radioactive iodine uptake scan عشان نشوف هل الغدة تحت بتصنع بنشاط ولا الهرمون جاي من تسريب أو مصدر خارجي.",
+  "pacing_guide": "Compress or defer surrounding symptom or complication lists and dedicate 85-90% of the window to three chained beats: (1) establish the prerequisite inverse/coupled physiological law, (2) draw the two-node axis and derive the 'all causes except one locus' classification across 2-3 scenarios, and (3) map two targeted diagnostic tests directly onto the two anatomical nodes.",
+  "structural_recipe": "1. Hook onto an unexplained paired-variable bullet or parenthetical syndrome label in the textbook. 2. Establish the prerequisite inverse physiological law (when variable A is retained/elevated, variable B moves in the opposite direction). 3. Sketch the two-node controller-to-effector axis spatially (upper controller -> trophic signal -> lower target organ -> effector hormone). 4. Define the umbrella clinical term as ANY cause (exogenous, ectopic, or primary target-organ) producing the excess effector, and isolate the narrower named term to ONE specific locus on the axis. 5. Transition to a bedside clinical presentation and map two first-line investigations directly onto the two anatomical nodes of the axis.",
+  "subpattern_id": "axis_umbrella_vs_locus_localization",
+  "thinking_exemplar": "النص يعرض علامات زيادة الـ thyroid hormone كقائمة متفرقة ويذكر مصطلح thyrotoxicosis دون تأسيس المحور الهرموني أو التفريق بينه وبين hyperthyroidism. سأعيد الترتيب بالبدء بقاعدة التوازن العكسي بين الـ TSH والـ T4 في المحور السليم، ثم رسم محور الـ pituitary إلى الـ thyroid gland على السبورة الذهنية لتصنيف الأسباب إلى قاعدة عامة واستثناء. أولاً أؤسس أن ارتفاع الـ T4 يثبط الـ TSH عكسياً ما دام الخلل في الغدة أو من مصدر خارجي. ثانياً أوضح أن كل زيادة في الهرمون بالدم تسمى thyrotoxicosis، بينما يُطلق hyperthyroidism فقط عندما تصنع الغدة الهرمون بنشاط، وإذا ارتفع الـ TSH والـ T4 معاً فالمصدر علوي في الـ pituitary. أختم بربط المحور بفحصين تشخيصيين: قياس الـ TSH مع الـ free T4 ثم الـ radioactive iodine uptake لتحديد موضع الخلل تشريحياً.",
+  "title": "Axis-Grounded Umbrella vs. Specific-Locus Classification & Bedside Localization",
+  "when_to_use": "Use whenever a textbook presents a coupled physiological effect as a bare bullet (e.g., Na+/K+, TSH/T4, PTH/Ca2+) or introduces an umbrella clinical syndrome alongside a locus-specific subtype (e.g., Cushing syndrome vs disease, thyrotoxicosis vs hyperthyroidism, primary vs secondary hyperaldosteronism) without explaining the underlying regulatory axis or diagnostic localization.",
+  "source_chapter": "ch09_endocrine",
+  "source_video_id": "31sPXCuMfu8",
+  "tags": [
+   "inverse_electrolyte_rule",
+   "two_node_axis_mapping",
+   "umbrella_vs_locus_classification",
+   "exception_based_taxonomy",
+   "axis_to_imaging_localization",
+   "selective_conceptual_zoom"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading through the textbook's sequential lists (metabolic effects, electrolytes, anti-inflammatory action, Addisonian crisis, fetal lung maturation, and adverse effects), Dr. Fouda selectively extracts only two high-yield hooks from the excerpt: the one-line electrolyte note ('Na & water retention and hypokalemia') and the parenthetical label ('Cushing syndrome'). He defers the surrounding lists and reorders the explanation around an upward conceptual arc: first establishing a universal electrolyte-opposition rule, then pivoting off the 'Cushing syndrome' label to rebuild the HPA axis, differentiate Cushing syndrome from Cushing disease (a distinction absent from the textbook excerpt), and finally close with bedside diagnostic imaging localization.",
+ "axis_2_prerequisite": "He builds two missing physiological foundations before classifying anything: (1) the inverse electrolyte-coupling rule that sodium and potassium move in opposite directions (retaining Na+ and water obligatorily drives K+ excretion), which the textbook states only as a bare outcome; and (2) the two-node Hypothalamic-Pituitary-Adrenal (HPA) axis (pituitary -> ACTH -> suprarenal/adrenal gland -> cortisol), which the textbook presupposes later under 'feedback inhibition of ACTH' without diagramming it first.",
+ "axis_3_causal_deduction": "He converts memorized bullets and terminology into two causal chains: (1) Electrolyte deduction—because Na+ retention forces K+ loss, water/Na+ retention logically entails hypokalemia without separate memorization; and (2) All-except-one taxonomic deduction—using the two-node axis, every pathway that elevates cortisol (ectopic ACTH from small cell lung cancer driving the adrenal gland, exogenous cortisone administration, or a primary adrenal tumor) causes Cushing syndrome, EXCEPT one specific anatomical locus: a pituitary tumor/adenoma hypersecreting ACTH to overdrive the adrenal gland, which is uniquely termed Cushing disease. He then maps diagnostic testing causally onto the same two anatomical nodes (abdominal ultrasound for the adrenal node; brain MRI for the pituitary node).",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic questions (stripped of oral-exam/viva framing and personal catchphrases): 'What is the opposite of sodium?' (prompting deduction of potassium loss from sodium retention); 'What is the difference between Cushing syndrome and Cushing disease?'; 'When is the condition specifically called Cushing disease rather than Cushing syndrome?'; and 'When a patient presents with moon face and Cushingoid features, how do we determine which underlying mechanism is responsible?' Spatial mental-chalkboard cues: drawing a vertical two-node axis with the pituitary above and the suprarenal/adrenal gland below linked by a downward ACTH arrow; tracing three distinct causal arrows onto the board—an external exogenous arrow, a distant ectopic lung-to-adrenal ACTH arrow, and a local lower-gland tumor—versus isolating a lesion directly on the upper pituitary node; then pointing back to each of the two nodes to pair them with abdominal ultrasound (lower gland) and brain MRI (upper pituitary).",
+ "axis_5_pacing_profile": {
+  "density_type": "selective_conceptual_zoom",
+  "expansion_ratio": 12,
+  "pacing_rule": "When a textbook compresses a physiological relationship into a one-line bullet or drops an unexplained syndrome label alongside dense lists, skip adjacent lists for a separate pass and expand the selected hook ~10-14x by rebuilding the regulatory axis, deriving an all-except-one classification across concrete scenarios, and mapping two bedside tests to the axis nodes."
+ },
+ "primary_archetype": "homeostatic_axis",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "inverse_electrolyte_rule",
+  "two_node_axis_mapping",
+  "umbrella_vs_locus_classification",
+  "exception_based_taxonomy",
+  "axis_to_imaging_localization",
+  "selective_conceptual_zoom"
+ ],
+ "window_id": "31sPXCuMfu8_w04",
+ "video_id": "31sPXCuMfu8",
+ "chapter_key": "ch09_endocrine",
+ "window_role": "clinical_synthesis"
+}

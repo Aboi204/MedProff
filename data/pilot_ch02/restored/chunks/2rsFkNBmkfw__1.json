@@ -1,0 +1,516 @@
+{
+ "chunk_id": "2rsFkNBmkfw#1",
+ "video_id": "2rsFkNBmkfw",
+ "status": "passed",
+ "verbatim_ratio": 0.9655,
+ "segments": [
+  {
+   "id": 1,
+   "start": 0.85,
+   "end": 6.91,
+   "text": "بسم الله الرحمن الرحيم و اهلا بيكو في مجموعة فيديوهات شرح ال autonomic pharmacology"
+  },
+  {
+   "id": 2,
+   "start": 6.91,
+   "end": 13.91,
+   "text": "ال background اللي احنا هنديها لك في الفيديو ده و الفيديو اللي جاي هي اللي هنبني عليها شغل الادوية كله في بيت الشابتر"
+  },
+  {
+   "id": 3,
+   "start": 13.91,
+   "end": 18.91,
+   "text": "لو فهمت ان شاء الله ال background اللي هنديها دي كل اللي جاي هيبقى سهل"
+  },
+  {
+   "id": 4,
+   "start": 18.91,
+   "end": 26.2,
+   "text": "عايزة نبهك لحاجة لانه احنا ما نقدرش نشرح الفيسيولوجي كله في فيديو ولا اتنين"
+  },
+  {
+   "id": 5,
+   "start": 26.2,
+   "end": 31.2,
+   "text": "لكننا سنركز على الـ Physiology"
+  },
+  {
+   "id": 6,
+   "start": 31.2,
+   "end": 38.2,
+   "text": "لكن سنركز على بعض النقط التي ستحتك بها كثيرا والذي سنبني عليها شغل الفرما في الشفتر كله"
+  },
+  {
+   "id": 7,
+   "start": 38.2,
+   "end": 42.39,
+   "text": "طيب بداية كده انت عارف من سنة اولى و من سنة ثانية انه"
+  },
+  {
+   "id": 8,
+   "start": 42.39,
+   "end": 49.79,
+   "text": "الـ Autonomic Nervous System is the division of the Nervous System concerned with Regulation of Autonomic Function"
+  },
+  {
+   "id": 9,
+   "start": 49.79,
+   "end": 52.39,
+   "text": "يعني كل الـ visceral function اللي عند حضرتك"
+  },
+  {
+   "id": 10,
+   "start": 52.39,
+   "end": 54.79,
+   "text": "intestine, heart, lung, whatever"
+  },
+  {
+   "id": 11,
+   "start": 54.79,
+   "end": 56.79,
+   "text": "كلها not under your control"
+  },
+  {
+   "id": 12,
+   "start": 56.79,
+   "end": 61.19,
+   "text": "إنما under control وفي حاجة اللي نسميها الـ Autonomic Nervous System"
+  },
+  {
+   "id": 13,
+   "start": 61.19,
+   "end": 64.28,
+   "text": "الـ Autonomic Nervous System له 2 divisions"
+  },
+  {
+   "id": 14,
+   "start": 64.28,
+   "end": 65.08,
+   "text": "زي ما انت عارب"
+  },
+  {
+   "id": 15,
+   "start": 65.08,
+   "end": 68.48,
+   "text": "الـ Sympathetic والـ Parasympathetic"
+  },
+  {
+   "id": 16,
+   "start": 68.48,
+   "end": 69.48,
+   "text": "كويس كده"
+  },
+  {
+   "id": 17,
+   "start": 69.48,
+   "end": 74.98,
+   "text": "وطالما تقول سيستم وهتتكلم عن سيستم يبقى أنت هتتكلم عن أربع حاجات"
+  },
+  {
+   "id": 18,
+   "start": 74.98,
+   "end": 85.18,
+   "text": "هتتكلم عن Higher Centers هتتكلم كمان عن nerves أعصاب طلعة هتتكلم عن chemical transmitters"
+  },
+  {
+   "id": 19,
+   "start": 85.18,
+   "end": 88.78,
+   "text": "ونمرة أربعة هتتكلم على receptors"
+  },
+  {
+   "id": 20,
+   "start": 88.78,
+   "end": 97.11,
+   "text": "جاي زالوقت ما يسعفناش في الفيديو ده نحن نتكلم على كل الأيتمز على الأقل نحاول نخلص الـ Centers الـ nerves الـ transmitters"
+  },
+  {
+   "id": 21,
+   "start": 97.11,
+   "end": 101.11,
+   "text": "ونخلي ان شاء الله الفيديو اللي جاي نشرح فيها الـ receptors بالتفصيل"
+  },
+  {
+   "id": 22,
+   "start": 101.11,
+   "end": 106.24,
+   "text": "طيب لو حضرتك بترسم الـ Autonomic Nervous System بتاخد اوتلاين كده"
+  },
+  {
+   "id": 23,
+   "start": 106.24,
+   "end": 108.65,
+   "text": "اداء الـ Brain"
+  },
+  {
+   "id": 24,
+   "start": 108.65,
+   "end": 112.12,
+   "text": "Spinal Cord"
+  },
+  {
+   "id": 25,
+   "start": 112.12,
+   "end": 115.38,
+   "text": "انت عارف انه اداء الـ Higher Centers"
+  },
+  {
+   "id": 26,
+   "start": 115.38,
+   "end": 117.38,
+   "text": "اللي احنا هنبتدي بيها"
+  },
+  {
+   "id": 27,
+   "start": 117.38,
+   "end": 121.38,
+   "text": "هنحاول نخلي الـ Sympathetic مثلا نمثله بالاحمر"
+  },
+  {
+   "id": 28,
+   "start": 121.38,
+   "end": 124.76,
+   "text": "والـ Parasympathetic نخليه بالاسود"
+  },
+  {
+   "id": 29,
+   "start": 124.76,
+   "end": 130.24,
+   "text": "هؤلاء الذي اللي بتتحكم في الـ Autonomic Function كلها"
+  },
+  {
+   "id": 30,
+   "start": 130.24,
+   "end": 132.68,
+   "text": "في الـ viscera التي لديها حضرتك كلها"
+  },
+  {
+   "id": 31,
+   "start": 132.68,
+   "end": 135.92,
+   "text": "اللي يقول Higher Centers"
+  },
+  {
+   "id": 32,
+   "start": 135.92,
+   "end": 138.18,
+   "text": "نحن نتكلم كده كده"
+  },
+  {
+   "id": 33,
+   "start": 138.18,
+   "end": 141.06,
+   "text": "إنما variation في الـ Medulla"
+  },
+  {
+   "id": 34,
+   "start": 141.06,
+   "end": 143.21,
+   "text": "فوقها على طول Hypothalamus"
+  },
+  {
+   "id": 35,
+   "start": 143.21,
+   "end": 145.21,
+   "text": "فوقها reticular formation"
+  },
+  {
+   "id": 36,
+   "start": 145.21,
+   "end": 146.39,
+   "text": "فوقها Cortex"
+  },
+  {
+   "id": 37,
+   "start": 146.39,
+   "end": 147.41,
+   "text": "الذين نعام videos"
+  },
+  {
+   "id": 38,
+   "start": 147.41,
+   "end": 149.11,
+   "text": "نتسميهم Higher Centers"
+  },
+  {
+   "id": 39,
+   "start": 149.11,
+   "end": 151.35,
+   "text": "أنا ممكن أدخل بدواء"
+  },
+  {
+   "id": 40,
+   "start": 151.35,
+   "end": 153.85,
+   "text": "هتحكم في داجك في الـ Autonomic Function"
+  },
+  {
+   "id": 41,
+   "start": 153.85,
+   "end": 161.85,
+   "text": "بان انا اشتغل على الـ Higher Centers هتلاقي ان شاء الله في الشابتر واحنا ماشيين ادوية كتير بتتحكم في الـ Autonomic Function عن طريق الـ Higher Centers"
+  },
+  {
+   "id": 42,
+   "start": 161.85,
+   "end": 167.85,
+   "text": "طيب الـ Higher Centers دي هتبعت nerves او fibers يعني تمشي في الـ Spinal Cord"
+  },
+  {
+   "id": 43,
+   "start": 167.85,
+   "end": 176.56,
+   "text": "الاحمر ده Sympathetic الاسويت ده الـ Parasympathetic طيب الـ Sympathetic اهو هيمشي"
+  },
+  {
+   "id": 44,
+   "start": 176.56,
+   "end": 185.72,
+   "text": "الـ Parasympathetic كمان اهو هنروح لاي organ وليكن هنعمل"
+  },
+  {
+   "id": 45,
+   "start": 185.72,
+   "end": 189.32,
+   "text": "هنعمل يعني هنمثل بالـ Heart ناخد الـ Heart كأكزامبل"
+  },
+  {
+   "id": 46,
+   "start": 189.32,
+   "end": 192.61,
+   "text": "ناخد الـ Heart كأكزامبل لحاجة involuntary"
+  },
+  {
+   "id": 47,
+   "start": 192.61,
+   "end": 199.08,
+   "text": "عندك dual supply رايحين اهو العصب الاحمر ده الـ Sympathetic اهو"
+  },
+  {
+   "id": 48,
+   "start": 199.08,
+   "end": 202.95,
+   "text": "الاسود الـ Parasympathetic"
+  },
+  {
+   "id": 49,
+   "start": 202.95,
+   "end": 212.55,
+   "text": "دايما بيقولوا ان معظم الـ internal organs معظمها وليس كلها بتاخد dual supply يعني واخدة تونر الـ Sympathetic و Parasympathetic"
+  },
+  {
+   "id": 50,
+   "start": 212.55,
+   "end": 217.31,
+   "text": "طيب الـ nerve جاي من الـ Higher Center"
+  },
+  {
+   "id": 51,
+   "start": 217.31,
+   "end": 219.15,
+   "text": "الذي نازل في الـ Spinal Cord"
+  },
+  {
+   "id": 52,
+   "start": 219.15,
+   "end": 221.95,
+   "text": "وماشي كده على طول رايح للـ internal organ"
+  },
+  {
+   "id": 53,
+   "start": 221.95,
+   "end": 225.15,
+   "text": "هينتهي بحاجة اسمها nerve terminal"
+  },
+  {
+   "id": 54,
+   "start": 225.15,
+   "end": 227.55,
+   "text": "هتاخد بالك منها كويس شدة هنتكلم عنه"
+  },
+  {
+   "id": 55,
+   "start": 227.55,
+   "end": 232.55,
+   "text": "الـ nerve terminals مختلفة في حالة الـ Sympathetic عن الـ Parasympathetic"
+  },
+  {
+   "id": 56,
+   "start": 232.55,
+   "end": 235.55,
+   "text": "وهنشوف الخلاف جاي منين واحنا نقدر نستغله ازاي في الفرد"
+  },
+  {
+   "id": 57,
+   "start": 235.55,
+   "end": 239.11,
+   "text": "بس قبل ما نتكلم على كده عايز اقول لك حاجة مهمة"
+  }
+ ],
+ "term_fixes": [
+  {
+   "from": "الرئيسيولوجيا",
+   "to": "الـ Physiology"
+  },
+  {
+   "from": "السيمباسيتيك",
+   "to": "الـ Sympathetic"
+  },
+  {
+   "from": "والباراسيمباسيتيك",
+   "to": "والـ Parasympathetic"
+  },
+  {
+   "from": "هاير سينترز",
+   "to": "Higher Centers"
+  },
+  {
+   "from": "نيرز",
+   "to": "nerves"
+  },
+  {
+   "from": "كيميكال ترانسيمترز",
+   "to": "chemical transmitters"
+  },
+  {
+   "from": "ريسبترز",
+   "to": "receptors"
+  },
+  {
+   "from": "السينترز",
+   "to": "الـ Centers"
+  },
+  {
+   "from": "النيرز",
+   "to": "الـ nerves"
+  },
+  {
+   "from": "الترانسيمترز",
+   "to": "الـ transmitters"
+  },
+  {
+   "from": "الريسيبتورز",
+   "to": "الـ receptors"
+  },
+  {
+   "from": "الاوتنوميك نيربال سيستم",
+   "to": "الـ Autonomic Nervous System"
+  },
+  {
+   "from": "البرين",
+   "to": "الـ Brain"
+  },
+  {
+   "from": "سبينا الكورت",
+   "to": "Spinal Cord"
+  },
+  {
+   "from": "الهاير سنترز",
+   "to": "الـ Higher Centers"
+  },
+  {
+   "from": "السمباتاتيك",
+   "to": "الـ Sympathetic"
+  },
+  {
+   "from": "والبارا سمباتاتيك",
+   "to": "والـ Parasympathetic"
+  },
+  {
+   "from": "الفصرة",
+   "to": "الـ viscera"
+  },
+  {
+   "from": "المضلة",
+   "to": "الـ Medulla"
+  },
+  {
+   "from": "reticulate formation",
+   "to": "reticular formation"
+  },
+  {
+   "from": "الهير سنترس",
+   "to": "الـ Higher Centers"
+  },
+  {
+   "from": "نيربز",
+   "to": "nerves"
+  },
+  {
+   "from": "فيبرز",
+   "to": "fibers"
+  },
+  {
+   "from": "Bara Sympathetic",
+   "to": "Parasympathetic"
+  },
+  {
+   "from": "أورجن",
+   "to": "organ"
+  },
+  {
+   "from": "بالهارت",
+   "to": "بالـ Heart"
+  },
+  {
+   "from": "الهارت",
+   "to": "الـ Heart"
+  },
+  {
+   "from": "انفولونتري",
+   "to": "involuntary"
+  },
+  {
+   "from": "دي والصبلاي",
+   "to": "dual supply"
+  },
+  {
+   "from": "السيمباسيتك",
+   "to": "الـ Sympathetic"
+  },
+  {
+   "from": "البارا سيمباتيتك",
+   "to": "الـ Parasympathetic"
+  },
+  {
+   "from": "الانترنال أورجنز",
+   "to": "الـ internal organs"
+  },
+  {
+   "from": "وبارا سيمباتيتك",
+   "to": "و Parasympathetic"
+  },
+  {
+   "from": "النيرف",
+   "to": "الـ nerve"
+  },
+  {
+   "from": "الهير سينتر",
+   "to": "الـ Higher Center"
+  },
+  {
+   "from": "الاسباين الكورد",
+   "to": "الـ Spinal Cord"
+  },
+  {
+   "from": "للإنترنال أورجان",
+   "to": "للـ internal organ"
+  },
+  {
+   "from": "نيرف ترمينال",
+   "to": "nerve terminal"
+  },
+  {
+   "from": "النيرف ترمينالز",
+   "to": "الـ nerve terminals"
+  },
+  {
+   "from": "السيمباثيتيك",
+   "to": "الـ Sympathetic"
+  },
+  {
+   "from": "البارا سيمباثيك",
+   "to": "الـ Parasympathetic"
+  }
+ ]
+}

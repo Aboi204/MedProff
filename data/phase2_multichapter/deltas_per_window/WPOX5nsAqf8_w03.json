@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نحفظ مضاعفات الـ chronic kidney disease كقائمة صماء، تعالوا نرسم على جنب دورة فسيولوجية مهمة جداً هتقابلنا هنا وفي باب الـ endocrinology كمان. في الحالة الطبيعية، الكلية مش مجرد فلتر، ده فيها أنابيب قريبة بتفرز إنزيم اسمه 1-alpha-hydroxylase، والإنزيم ده وظيفته ياخد الـ vitamin D غير النشط ويحوله للصورة النشطة calcitriol عشان يرفع امتصاص الـ calcium من الأمعاء ويحافظ على توازنه في الدم، وفي نفس الوقت يبعت إشارة تهدئة لغدة الـ parathyroid عشان متفرزش زيادة. دلوقتي اسأل نفسك: لو النسيج الكلوي بدأ يتلف تدريجياً، إيه أول حلقة هتتكسر في الدايرة دي؟ الإنزيم المنشط هيقل، والـ phosphate هيتراكم في الدم ويسحب معاه الـ calcium المتاح، فينخفض مستوى الـ calcium الحر. هنا غدة الـ parathyroid تحس إن الجسم في خطر فتبدأ تفرز كميات كبيرة من الـ parathyroid hormone في محاولة تعويضية مستمرة بنسميها secondary hyperparathyroidism، ومع الوقت الهرمون العالي ده يسحب الكالسيوم من العظام فتضعف وتظهر حالة الـ renal osteodystrophy. لاحظ إزاي استنتجنا العَرَض العظمي من تعطل خطوة إنزيمية واحدة من غير ما نحفظ كلمة. أما المضاعفات التانية اللي بتتكرر تلقائياً مع أي فشل كلوي مزمن، زي تراكم الـ uremia واحتباس السوائل، فدي نتيجة حتمية ومباشرة لهبوط الـ glomerular filtration rate، بمجرد ما تتخيل إن الفلتر الرئيسي فقد قدرته على التصريف، تقدر تستنتج كل علاماتها بالمنطق.",
+  "pacing_guide": "Open briefly by separating subgroup-specific complications from universal class-wide effects (1x). Expand sharply (8-12x) when introducing the hidden physiological or biochemical recycling loop and tracing its enzymatic blockade forward to the clinical phenotype. Compress back (2-3x) when deriving universal equilibrium/clearance consequences from two or three foundational properties.",
+  "structural_recipe": "1. Anchor the topic using a compact functional grouping or clinical hook rather than reciting a raw bullet list. 2. Explicitly separate subgroup-specific complications from universal class-wide consequences. 3. Pause before naming the mechanism of a specific complication to draw the missing baseline physiological/biochemical recycling loop on a mental side-panel (\"draw this aside\"). 4. Introduce the pathological or pharmacological disruption at the rate-limiting enzyme/step and trace pool depletion forward to the dominant clinical sign. 5. Cross-link the exact same loop to adjacent organ-system chapters so students retain one unified principle. 6. Derive the universal class complication deductively from disruption of baseline ecological or homeostatic balance.",
+  "subpattern_id": "prerequisite_loop_blockade_and_ecological_sorting",
+  "thinking_exemplar": "النص المرجعي يسرد مضاعفات chronic kidney disease كقائمة خطية جافة دون تفسير التسلسل السببي. سأعيد ترتيب الشرح عبر فصل المضاعفات النوعية الناتجة عن تعطل حلقة فسيولوجية محددة عن المضاعفات العامة الحتمية. أولاً، سأتوقف لبناء الأساس الفسيولوجي المفقود قبل ذكر المرض: كيف تنشط الكلية vitamin D عبر إنزيم 1-alpha-hydroxylase للحفاظ على توازن calcium وكبح parathyroid hormone (PTH). ثانياً، سأضع المشكلة كعائق في هذه الحلقة على السبورة الذهنية وأترك الطالب يستنتج تساقط التفاعلات حتى نصل إلى secondary hyperparathyroidism و renal osteodystrophy، مع ربط المعلومة بباب الغدد الصماء لتوحيد الفهم. أخيراً، أستنتج المضاعفات العامة مثل uremia و fluid overload منطقياً من هبوط glomerular filtration rate (GFR) دون حفظ، بأسلوب هادئ مترابط خالٍ من الترهل.",
+  "title": "Causal Recycling-Loop Unfolding & Subgroup-vs-Universal Consequence Sorting",
+  "when_to_use": "Use when teaching any pathology, pharmacology, or clinical topic whose complications split into (a) specific subgroup toxicities caused by interrupting a hidden biochemical or physiological recycling pathway, and (b) predictable class-wide complications caused by disrupting baseline ecological or homeostatic equilibrium.",
+  "source_chapter": "ch11_antimicrobial",
+  "source_video_id": "WPOX5nsAqf8",
+  "tags": [
+   "textbook_divergence_clinical_synthesis",
+   "mnemonic_to_mechanism_anchoring",
+   "cross_chapter_prerequisite_bridge",
+   "enzyme_recycling_blockade_cascade",
+   "subgroup_vs_universal_effect_sorting",
+   "ecological_commensal_disruption"
+  ]
+ },
+ "axis_1_reordering": "Whereas the textbook excerpt presents a static, linear taxonomic introduction (defining chemotherapy, prokaryotic bacteria, and antibiotics), Dr. Fouda bypasses linear definitions and organizes the teaching window around clinical consequence synthesis: (1) recalling an organizing mnemonic anchor (\"dislike\" -> disulfiram-like reaction; \"prothrombin\" -> hypoprothrombinemia), (2) pausing mid-list to insert an out-of-chapter hepatic coagulation biochemistry module before completing the bleeding mechanism, (3) sorting generation-specific adverse effects (1st-generation nephrotoxicity vs 3rd-generation hypoprothrombinemia) apart from universal class-wide effects, and (4) closing by deducing a 5th adverse effect (superinfection / C. difficile colitis) directly from baseline drug properties rather than memorizing another bullet.",
+ "axis_2_prerequisite": "Before explaining the drug toxicities, Dr. Fouda constructs three foundational prerequisites absent from the textbook excerpt: (1) Ethanol metabolism consequence: buildup of acetaldehyde during alcohol intake triggers nausea and vomiting (disulfiram-like reaction); (2) Hepatic vitamin K recycling loop: the liver synthesizes clotting factors II, VII, IX, and X (\"1972\") using reduced (active) vitamin K, which exits oxidized as inactive vitamin K epoxide and must be continuously restored by vitamin K epoxide reductase so body stores do not deplete; (3) Intestinal microbial ecology: thousands of gut bacterial species—harmless commensals and potentially virulent organisms—coexist in a balanced commensal relationship that normally keeps pathogens suppressed.",
+ "axis_3_causal_deduction": "Turns rote adverse-effect labels and clotting factor numbers into linear cause-and-effect chains: (a) Drug + alcohol -> acetaldehyde accumulation in blood -> nausea and vomiting; (b) 3rd-generation agent inhibits vitamin K epoxide reductase -> oxidized vitamin K cannot recycle -> ongoing hepatic factor synthesis consumes the finite pool of active vitamin K -> synthesis of factors II, VII, IX, X stalls -> prothrombin (factor II) drops most noticeably -> hypoprothrombinemia and bleeding tendency (also unified across General, Blood, and Chemotherapy chapters as one rule); (c) Oral + broad-spectrum + bactericidal properties -> elimination of susceptible harmless commensal flora -> loss of ecological competition -> overgrowth of resistant virulent anaerobes (Clostridium difficile) -> superinfection colitis.",
+ "axis_4_calm_socratic_chalkboard": "Uses three calm, structured visual and Socratic devices (stripped of slang and exam roleplay): (1) Clinical scenario framing—imagining a patient taking the medication alongside alcohol and tracing acetaldehyde accumulation to explain why nausea occurs; (2) Mental-chalkboard side-panel diagram—setting aside a dedicated space on the board (\"set this aside from the blood chapter\") to trace reduced vitamin K entering the liver, exiting oxidized, and returning via a recycling enzyme, followed by a Socratic perturbation prompt (\"If a drug blocks this return enzyme, vitamin K enters once, oxidizes, and cannot return—what happens to the total body pool and clotting factor production?\"); (3) Deductive property-to-outcome cue—asking how one can predict superinfection purely from three properties (oral, broad-spectrum, bactericidal) by picturing the intestinal lumen as a balanced community of harmless and virulent bacteria where wiping out the benign majority leaves the resistant pathogen unchecked.",
+ "axis_5_pacing_profile": {
+  "density_type": "causal_prerequisite_expansion",
+  "expansion_ratio": 13,
+  "pacing_rule": "Expand heavily (8-13x against compact textbook text or dense bullet items) whenever an adverse effect or clinical outcome depends on an unstated biochemical recycling loop or physiological equilibrium—build the intact cycle first, break one step, and trace downstream failure; then compress universal class-wide consequences into a rapid deductive chain from 2-3 core properties."
+ },
+ "primary_archetype": "pathway_cascade",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "textbook_divergence_clinical_synthesis",
+  "mnemonic_to_mechanism_anchoring",
+  "cross_chapter_prerequisite_bridge",
+  "enzyme_recycling_blockade_cascade",
+  "subgroup_vs_universal_effect_sorting",
+  "ecological_commensal_disruption"
+ ],
+ "window_id": "WPOX5nsAqf8_w03",
+ "video_id": "WPOX5nsAqf8",
+ "chapter_key": "ch11_antimicrobial",
+ "window_role": "clinical_synthesis"
+}

@@ -1,0 +1,1370 @@
+[
+ {
+  "section_id": "ch01_general_s001",
+  "title": "█ Introductory definitions",
+  "level": 3,
+  "page_start": 3,
+  "page_end": 3,
+  "text": "Medical pharmacology is a basic science. It the science dealing with small\nmolecules used to prevent, diagnose, or treat diseases.\nClinical pharmacology is the science concerned with the rational, safe and\neffective use of drugs in humans. It combines elements of basic pharmacology with\nclinical medicine; in other words, it involves the complex interaction between the\ndrug and the patient.\nA drug is any chemical molecule that can interact with body systems at the\nmolecular level and produce effect."
+ },
+ {
+  "section_id": "ch01_general_s002",
+  "title": "The drug-body interactions - Part 1: | Pharmacodynamics (Mechanism of drug action)",
+  "level": 3,
+  "page_start": 3,
+  "page_end": 3,
+  "text": "Pharmacodynamics is summarized as what a drug does to the body; a drug may\nproduce its effects through:\n■ Interaction with body control systems (regulatory proteins):\n(a) Receptors | (b) Ion channels\n(c) Enzymes | (d) Carrier molecules\n■ Direct chemical or physical mechanisms.\n■ Interaction with certain metabolic pathways."
+ },
+ {
+  "section_id": "ch01_general_s003",
+  "title": "A. RECEPTORS",
+  "level": 1,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "Receptors: they are protein macromolecules. When they combine with a drug, they\nmay be activated or blocked.\nLigand: is any molecule that can combine with the receptors. A ligand that activates\nthe receptor is called agonist. A ligand that blocks the receptor is called\nantagonist.\nAffinity: it is the empathy of the receptor to the ligand. It determines the number of\nreceptors occupied by the drug."
+ },
+ {
+  "section_id": "ch01_general_s004",
+  "title": "ligand-gated ion channels):",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "- The receptor is an ion channel consists of 5\ntransmembrane subunits (α , α , β, γ, δ).\n1 2\n- Binding of the agonist to the extracellular part of\nthe receptor causes opening of the channel for a\nspecific ion.\n- The response of these receptors is very fast and their duration is very short.\n- Examples:\n Nicotinic Ach receptors in the motor end-plate: | +\nthe ion channel opens for Na\nions in response to stimulation by Ach.\n The Gama aminobuteric acid (GABA) receptors in the brain: the ion channel\n-\nopens for Cl ions in response to stimulation by GABA."
+ },
+ {
+  "section_id": "ch01_general_s005",
+  "title": "■ G-protein-linked receptors:",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 5,
+  "text": "- The receptor consists of 7 membrane subunits.\n- Binding of the agonist to the extracellular part\nof the receptor causes activation of\nintracellular G-protein.\n- When the G-protein is activated, its α subunit\nbinds to GTP to be phosphorylated and bring\nstimulatory or inhibitory response.\n- Their response is slower than ion channel\nreceptors but their duration is longer.\n- Stimulatory G-protein (Gs) leads to increase\nadenyl cyclase enzyme → ↑ cAMP → activation\nof specific proteins (protein kinases).\nExamples of Gs-coupled receptors are the β1\nand β2-adrenergic receptors.\n- Inhibitory G-protein (Gi) leads to decrease adenyl cyclase enzyme → ↓ cAMP →\ninhibition of protein kinases. Examples of Gi-coupled receptors are the α2-\nadrenergic receptors and M2 muscarinic receptors.\n- Gq-coupled receptors: they increase inositol triphosphate (IP3) and\n2+\ndiacylglycerol (DAG). IP3 increases free intracellular Ca . Examples of Gq-coupled\nreceptors are the α1-adrenergic receptors, M1 and M3 muscarinic receptors."
+ },
+ {
+  "section_id": "ch01_general_s006",
+  "title": "■ Tyrosine kinase (TK)-linked receptors:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "- The receptor consists of 2 large domains: an\nextracellular hormone-binding domain and an\nintracellular TK-binding domain connected by a\ntransmembrane segment.\n- Binding of the agonist to the hormone-binding\ndomain causes activation of the intracellular\ndomain to activate TK enzyme → activation of\nseveral proteins known as “signaling proteins”.\n- Examples: insulin receptors."
+ },
+ {
+  "section_id": "ch01_general_s007",
+  "title": "■ Intracellular receptors:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "- They are located inside the cell either in the cytoplasm or directly on the DNA.\n- They regulate transcription of genes in the nucleus or the mitochondria.\n- Their agonist must enter inside the cell to reach them.\n- They have two important features:\n Their response is slow (time is required for synthesis of new proteins).\n Their effects persist for long time after the agonist is removed.\n- Examples: receptors for corticosteroids, sex hormones, thyroxin, etc."
+ },
+ {
+  "section_id": "ch01_general_s008",
+  "title": "Types of drug-receptor bonds - ■ The ionic bond:",
+  "level": 2,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "It is an electrical attraction between two opposing charges. It\nis strong but reversible."
+ },
+ {
+  "section_id": "ch01_general_s009",
+  "title": "■ The hydrogen bond:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "It is an attraction between two hydrogen bonds. It is weak\nand reversible."
+ },
+ {
+  "section_id": "ch01_general_s010",
+  "title": "■ The covalent bond:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "Very strong and irreversible.\nIf occurred between drug and receptor, the receptor becomes\npermanently blocked."
+ },
+ {
+  "section_id": "ch01_general_s011",
+  "title": "(Dose-response relationship studies)",
+  "level": 1,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "When a drug combines with a receptor, this may lead to one of the following:\n■ Agonist effect: means that the drug combines with the receptor and gives\nresponse.\n■ Antagonist effect: means that the drug combines with the receptor but gives\nNO response, and prevents the receptor from binding to another drug."
+ },
+ {
+  "section_id": "ch01_general_s012",
+  "title": "▌Agonist effect",
+  "level": 2,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "According to the “dose-response relationship curves”, there are 2 types of\nresponses to drugs:"
+ },
+ {
+  "section_id": "ch01_general_s013",
+  "title": "Graded response | Quantal response",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "- The response is increased | - The response does not increase\nproportionally to the dose of the | proportionally to the agonist but it is\nagonist e.g. the response of the heart | all-or-none response e.g. prevention\nto adrenaline. | of convulsions by antiepileptic drugs\n- It is the response to most drugs. | - It is response to few drugs.\n- The response could be tested in one | - The response could not be tested in\nor more animals. | one animal and must be tested in a\ngroup of animals."
+ },
+ {
+  "section_id": "ch01_general_s014",
+  "title": "Effectiveness and safety - ■ Efficacy",
+  "level": 2,
+  "page_start": 6,
+  "page_end": 7,
+  "text": "- It is the ability of a drug to produce response (effect) after binding to the receptor.\n- It is measured by the Emax (the maximal response that a drug can elicit at full\nconcentration):\n■ Full agonist is the drug that gives maximal response at full\nconcentration (at full occupancy).\n■ Partial agonist is that agonist gives submaximal response even at full\nconcentration i.e. never gives Emax"
+ },
+ {
+  "section_id": "ch01_general_s015",
+  "title": "■ Potency",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "- ED50 (Effective Dose) is the dose of the drug that gives 50% of the Emax, or it is\nthe dose that gives the desired effect in 50% of a test population of subjects.\n- A drug that gives ED50 by smaller doses is described as “potent” drug.\n- Potency of drugs is generally less clinically important than efficacy because you\ncan increase the dose of a less potent drug to obtain the effect of a more potent\none (provided that it is not toxic)."
+ },
+ {
+  "section_id": "ch01_general_s016",
+  "title": "■ Safety",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 8,
+  "text": "- TD50 (Toxic Dose) is the dose of the drug needed to cause a harmful effect in\n50% of a test population of subjects.\n- LD50 (Lethal Dose) is the dose needed to cause death in 50% of a test group of\nanimals. It is experimental term that can be determined in animals.\n- Therapeutic index (TI) LD50/ED50:\n- It is the ratio between the LD50 and the ED50. It is a measure of safety; if there is\na large difference between the dose of a drug that produces the desired effect\nand the dose that produces a toxic effect, it is said that the drug has a large TI.\n- Drugs with high TI are more safe for clinical use, and vice versa (e.g. warfarin has\na narrow TI and requires careful therapeutic monitoring)."
+ },
+ {
+  "section_id": "ch01_general_s017",
+  "title": "▌Antagonist effect",
+  "level": 2,
+  "page_start": 8,
+  "page_end": 8,
+  "text": " Antagonist is the ligand that combines with the receptor and does not activate\nit. It has no intrinsic activity, but may cause a pharmacological response by\ninhibiting the actions of endogenous substances or other drugs.\n If the antagonist binds to the same site of the agonist on the receptor, it is called\ncompetitive antagonist. If the antagonist binds to another site on the receptor,\nand prevented the action of the agonist, it is called non-competitive antagonist.\n Competitive antagonism may be reversible or irreversible:\n Reversible antagonist makes weak bond with the receptor so as you can\novercome the block by giving high doses of the agonist, and even you can get\nthe maximal response in presence of the antagonist (i.e. surmountable effect).\nThe duration of block is short because the antagonist can be easily washed off\nthe receptors.\n Irreversible antagonist makes covalent bond with the receptor so as you\ncannot overcome the block or get the maximal response by increasing the\ndose of the agonist (i.e. non-surmountable effect). The occupied receptors are\npermanently blocked, so the duration of block is long, and the body has to\nsynthesize new receptors to regain the original state."
+ },
+ {
+  "section_id": "ch01_general_s018",
+  "title": "Other types of drug antagonism",
+  "level": 3,
+  "page_start": 9,
+  "page_end": 9,
+  "text": "■ Chemical antagonism: e.g. one acidic drug when added to a basic drug can\ncause precipitation of each other’s\nExample: the addition of gentamycin (basic drug) to carpenicillin (acidic drug) in\nthe same syringe causes chemical complex.\n■ Physical antagonism: antagonism between two\ndrugs carrying opposite charges.\nExample: protamine is used for treatment of\nheparin overdose because protamine carries +ve\ncharge while heparin carries –ve charge. One mg\nof protamine can neutralize 100 units of heparin.\n■ Physiological antagonism: antagonism between\ntwo drugs producing opposite effects by activation\nof different receptors.\nExample: adrenaline is the physiological antagonist of histamine because while\nhistamine causes hypotension and bronchoconstriction through activation of\nhistamine H receptors, adrenaline causes hypertension and bronchodilatation\nthrough activation of adrenergic α & β receptors respectively.\n■ Pharmacokinetic antagonism: (see drug interactions).\n- One drug may prevent absorption of another drug e.g. antacids ↓ absorption of\niron & aspirin.\n- One drug may increase metabolism of another drug e.g. rifampicin induces\nhepatic enzymes and ↑ metabolism of oral contraceptive pills.\n- One drug may ↑ excretion of another drug e.g. NaHCO3 cause alkalinization of\nurine and ↑ excretion of acidic drugs like aspirin."
+ },
+ {
+  "section_id": "ch01_general_s019",
+  "title": "B. ION CHANNELS - How drugs could modulate ion channels?",
+  "level": 2,
+  "page_start": 9,
+  "page_end": 9,
+  "text": " | +\nPhysical block: e.g. blocking of Na\nchannels by local anesthetics.\n The ion channel may be part of the\nreceptor e.g. ion channel-linked receptors.\n The ion channel may be modulated by G-\nprotein linked receptors.\n | +\nIon channels may be modulated by intracellular ATP e.g. ATPase sensitive K\nchannels in the pancreatic β cells, rise of intracellular ATP causes closure of\n+\npancreatic K channels."
+ },
+ {
+  "section_id": "ch01_general_s020",
+  "title": "C. ENZYMES - How drugs could affect enzymes?",
+  "level": 2,
+  "page_start": 10,
+  "page_end": 10,
+  "text": " The drug may act as a competitive inhibitor of the enzyme e.g. neostigmine on\ncholinesterase enzyme.\n The drug may act as irreversible inhibitor of the enzyme e.g. organophosphates\non cholinesterase enzyme.\n The drug may act as a false substrate for the enzyme e.g. α-methyldopa is a false\nsubstrate for dopa decarboxylase.\n The drug may induce or inhibit hepatic microsomal enzymes activity (see later)."
+ },
+ {
+  "section_id": "ch01_general_s021",
+  "title": "D. CARRIER MOLECULES",
+  "level": 2,
+  "page_start": 10,
+  "page_end": 10,
+  "text": " These are small protein molecules that carry organic molecules across the cell\nmembrane when they are too large or too polar.\n Drugs could affect carrier molecules by blocking their recognition site."
+ },
+ {
+  "section_id": "ch01_general_s022",
+  "title": "1. Drug shape (stereoisomerism):",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "- Most | drugs | have\nmultiple stereoisomers\n(enantiomers) (e.g. L-\nthyroxin | and | D-\nthyroxin). The receptor\nsite is usually sensitive\nfor one stereoisomer\nand not suitable for\nanother, like the hand\nand the glove. This\nmeans that one isomer\nmay be hundred times\nmore potent than the\nother. In other instances one isomer is beneficial while the other is toxic.\n- This phenomenon may explain how a single drug could act as agonist and\nantagonist (i.e. partial agonist) because many drugs are present in “racemic\nmixtures” rather than as pure isomers; or how one isomer is effective and the\nother isomer is toxic."
+ },
+ {
+  "section_id": "ch01_general_s023",
+  "title": "2. Molecular weight (MW):",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "- Most drugs have MW between 100-1000 Da. Drug particles larger than MW 1000\nDa cannot be absorbed or distributed. They should be given parenterally.\n- Drug particles larger than MW 1000 Da cannot cross placental barrier."
+ },
+ {
+  "section_id": "ch01_general_s024",
+  "title": "3. Time of drug administration (Chronopharmacology):",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "- Many body functions (e.g. liver metabolism, RBF, blood pressure, HR, gastric\nemptying time, etc.) have daily circadian rhythm. Some enzymes responsible for\nmetabolism of drugs are active in the morning or evening.\n- Also many diseases (e.g. asthma attacks, myocardial infarction, etc.) are circadian\nphase dependent.\n- Chronopharmacology is the science dealing with tailoring drug medication\naccording to the circadian rhythm of the body to get better response and/or to\navoid possible side effects.\n- Examples:\n- Episodes of acute bronchial asthma are common at night due to circadian\nvariation of cortisol and other inflammatory mediators, so it is better to give the\nanti-asthmatic medications in the evening.\n- Blood pressure is at its peak during afternoon, so it is better to give the\nantihypertensive medications at morning."
+ },
+ {
+  "section_id": "ch01_general_s025",
+  "title": "4. Drug cumulation:",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "Cumulation occurs when the rate of drug administration exceeds the rate of its\nelimination (especially in patients with liver or renal disease). Some drugs are\ncumulative due to their slow rate of elimination e.g. digoxin."
+ },
+ {
+  "section_id": "ch01_general_s026",
+  "title": "5. Drug combination:",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "Drug combination is very common in clinical practice. When two or more drugs\nare combined together, one of the following may occur:"
+ },
+ {
+  "section_id": "ch01_general_s027",
+  "title": "a) Summation or addition:",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "- Summation means that the combined effect of two drugs is equal to the sum\nof their individual effects (i.e. 1+1=2). It usually occurs between drugs having\nthe same mechanism, for example, the use of two simple analgesics together."
+ },
+ {
+  "section_id": "ch01_general_s028",
+  "title": "b) Synergism and potentiation:",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 12,
+  "text": "- Synergism means that the combined effect of two drugs is greater than the\nsum of their individual effects (i.e. 1+1=3). The two drugs usually have\ndifferent mechanisms of action, for example, the use of penicillin with\naminoglycosides to exert bactericidal effect.\n- Potentiation is similar to synergism but, in potentiation, the effect of one drug\nitself is greatly increased by intake of another drug without notable effect (i.e.\n1+0=2), for example, Phenobarbitone has no analgesic action but it can\npotentiate the analgesic action of aspirin."
+ },
+ {
+  "section_id": "ch01_general_s029",
+  "title": "c) Antagonism:",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "One drug abolishes the effect of the other i.e. 1+1=0 (see before)."
+ },
+ {
+  "section_id": "ch01_general_s030",
+  "title": "B. FACTORS RELATED TO THE PATIENT",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "1. Age, sex, and weight."
+ },
+ {
+  "section_id": "ch01_general_s031",
+  "title": "2. Pathological status:",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "Liver or kidney diseases significantly alter the response to drugs due to altered\nmetabolism. Also the failing heart is more sensitive to digitalis than the normal heart."
+ },
+ {
+  "section_id": "ch01_general_s032",
+  "title": "3. Pharmacogenetic factors (idiosyncrasy):",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "It is abnormal response to drugs due to genetic abnormality in drug metabolism.\nThese are some examples:"
+ },
+ {
+  "section_id": "ch01_general_s033",
+  "title": "a) Pseudocholinestrase deficiency:",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "Succinylcholine is a neuromuscular blocker metabolized by pseudo-\ncholinestrase enzyme. Some individuals with deficient PsChE, when they take\nsuccinylcholine, severe muscle paralysis occurs due to lack of succinylcholine\nmetabolism, and may lead to death from respiratory paralysis (succinylcholine\napnea)."
+ },
+ {
+  "section_id": "ch01_general_s034",
+  "title": "b) Glucose-6-phosphate dehydrogenase (G6PD) deficiency:",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "- G6PD is the most common human enzyme defect. G6PD enzyme catalyzes\nthe reduction of NADP+ into NADPH which maintains glutathione in the RBCs\nin its reduced form. Reduced glutathione keeps Hb in the reduced (ferrous)\nform and prevent formation of methemoglobin and cell membrane injury\n(hemolysis) by oxidizing drugs.\n- Individuals with deficiency of G6PD may suffer acute hemolysis if they are\nexposed to oxidizing drugs e.g. nitrates, antimalarial drugs, and others."
+ },
+ {
+  "section_id": "ch01_general_s035",
+  "title": "c) Thiopurine methyltransferase (TPMT) deficiency:",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 13,
+  "text": "- Thiopurine methyltransferase (TPMT) is an enzyme that methylates thiopurine\nanticancer drugs (e.g. 6-mercaptopurine and 6-thioguanine) into less toxic\ncompounds.\n- Genetic deficiency in TPMT leads to increased conversion of parent thiopurine\ndrugs into more toxic compounds, leading to severe myelotoxicity and bone\nmarrow suppression which may be fatal.\n- TPMT deficiency prevalence is 1:300. Screening for TPMT deficiency is\nnecessary in patients treated by thiopurine anticancer drugs."
+ },
+ {
+  "section_id": "ch01_general_s036",
+  "title": "d) Acetylator phenotypes:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "Many drugs are metabolized in the liver by acetylation (e.g. isoniazid).\nAcetylation reaction is under genetic control and people can be classified\naccording to their rate of acetylation into rapid and slow acetylators:\n- In rapid acetylators: excessive isoniazid toxic metabolites accumulate in the\nliver causing hepatocellular necrosis.\n- In slow acetylators: isoniazid accumulates in\nperipheral tissues causing peripheral neuropathy\ndue to interference with pyridoxine metabolism, (so\npyridoxine “vit B6” is added to isoniazid therapy to\nprevent neurotoxicity).\n- Some drugs that are metabolized by acetylation can\ncause systemic lupus erythematosis-like syndrome\n(SLE) in slow acetylators (see box)."
+ },
+ {
+  "section_id": "ch01_general_s037",
+  "title": "a) Resistance to coumarin (warfarin) anticoagulants:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "- In normal individuals, warfarin anticoagulant acts by inhibiting the enzyme vit\nK epoxide reductase responsible for reduction of the oxidized vit K (inactive) to\nits reduced form (active).\n- Some individuals have another variant of this enzyme making them needing 20\ntimes the usual dose of coumarin to get the response."
+ },
+ {
+  "section_id": "ch01_general_s038",
+  "title": "b) Resistance to vit D (vit D-resistant rickets):",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "Children with vit D-resistant rickets need huge doses of vit D to be treated."
+ },
+ {
+  "section_id": "ch01_general_s039",
+  "title": "c) Resistance to mydriatics:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "Dark eyes are genetically less responsive to the effect of mydriatics."
+ },
+ {
+  "section_id": "ch01_general_s040",
+  "title": "4. Hyporeactivity to drugs: - (Tolerance; tachyphylaxis; drug resistance)",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "Tolerance means progressive decrease in drug response with successive admin-\nistration. The same response could be obtained by higher doses. It occurs over long\nperiod. Tachyphylaxis is an acute type of tolerance that occurs very rapidly."
+ },
+ {
+  "section_id": "ch01_general_s041",
+  "title": "Mechanism of tolerance:",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Pharmacodynamic tolerance: may occur due to:\n Receptor desensitization: prolonged exposure to the drug leads to slow\nconformational changes in the receptors by which the receptor shape\nbecomes no longer fitted well with the drug.\n Receptor down-regulation: prolonged exposure to the drug leads to decrease\nnumber of the functional receptors.\n Exhaustion of mediators: e.g. depletion of catecholamines by amphetamine.\n Pharmacokinetic tolerance:\n Due to ↑ metabolic degradation of a drug by induction of hepatic enzymes\ne.g. with chronic administration of ethanol.\n Behavioral tolerance:\n It occurs by a drug independent learning of the brain how to actively\novercome a certain drug-induced effect through practice e.g. with\npsychoactive drugs."
+ },
+ {
+  "section_id": "ch01_general_s042",
+  "title": "5. Hyperreactivity to drugs: - (Rebound and withdrawal effect)",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "Rebound effect: is recurring of symptoms in exaggerated form when a drug is\nsuddenly stopped after a long period of administration.\nMechanism: prolonged administration of the antagonist leads to up-regulation\n(increase number) of receptors. When the antagonist is suddenly stopped, severe\nreaction occurs e.g. severe tachycardia and arrhythmia occurs after sudden stopping\nof beta-blockers.\nWithdrawal effect (syndrome) is recurring of symptoms in exaggerated form plus\naddition of new symptoms when a drug is suddenly stopped e.g. withdrawal effects\nthat occur after sudden stopping of opioids in opioid addicts."
+ },
+ {
+  "section_id": "ch01_general_s043",
+  "title": "Drug | Sudden withdrawal can lead to:",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "Beta-blockers | : Severe tachycardia, arrhythmia, and even myocardial infarction.\nClonidine | : Severe hypertension (hypertensive crisis).\nCimetidine | : Severe hyperacidity and even peptic ulceration.\nCorticosteroids : Acute Addisonian crisis.\nMorphine | : Withdrawal symptoms (see CNS).\nWarfarin | : Thrombotic catastrophes"
+ },
+ {
+  "section_id": "ch01_general_s044",
+  "title": "Part 3: | Clinical pharmacokinetics",
+  "level": 1,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "Definition: it is the journey of the drug inside the body. It includes 4 processes:\nAbsorption | Distribution | Metabolism | Excretion"
+ },
+ {
+  "section_id": "ch01_general_s045",
+  "title": "█ ABSORPTION OF DRUGS",
+  "level": 2,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "Definition: it is the passage of drug from the site of administration to the plasma.\nThe main routes of administration: oral, sublingual, rectal, inhalation, injection, etc."
+ },
+ {
+  "section_id": "ch01_general_s046",
+  "title": "Factors affecting drug absorption: - A. Factors related to the drug",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "- Molecular size: small molecules are absorbed than large molecules.\n- Dose: absorption increases with increasing the dose (up to limit).\n- Drug formulations: e.g. sustained-release tablets are slow in absorption.\n- Local effects of the drug: e.g. drugs producing VC ↓ their own absorption.\n- Drug combination: e.g. vit C ↑ absorption of iron.\n- Lipid solubility, drug ionization, and the pKa of the drug."
+ },
+ {
+  "section_id": "ch01_general_s047",
+  "title": "B. Factors related to the absorbing surface:",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "- Route of administration: i.v. route is the fastest while rectal is the slowest.\n- Integrity of the absorbing surface: may ↑ or ↓ absorption.\n- Local blood flow: ischemia ↓ absorption.\n- Specific factors: e.g. apoferritin system for iron, etc."
+ },
+ {
+  "section_id": "ch01_general_s048",
+  "title": "The pKa and drug ionization - Principles",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "- Ionized (polar; charged) drugs are poorly absorbed,\nwhile unionized (non-polar, non-charged) drugs are\nmore absorbed.\n- Most drugs are weak acids or bases. They become\nionized or non-ionized according to the pH around them.\n- Acidic drugs (e.g. aspirin) are more ionized in alkaline pH and vice versa.\n- Basic drugs (e.g. amphetamine) are more ionized in acidic pH and vice versa.\n- pKa of a drug: is the pH at which 50% of the drug is ionized and 50% is non-\nionized. | (Where p = inverse log; Ka = association/dissociation constant)."
+ },
+ {
+  "section_id": "ch01_general_s049",
+  "title": "Example of pH variation and drug kinetics with aspirin:",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "Aspirin is an acidic drug; its pKa = 3.5\nThe pH of the stomach is 1.5 | The pH of the intestine is 8.5"
+ },
+ {
+  "section_id": "ch01_general_s050",
+  "title": "►When aspirin is put in the stomach:",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": " Aspirin is acidic drug and becomes more absorbable in acidic pH.\n | 2\nLog (Unionized /Ionized)* = pKa – pH = 3.5 – 1.5 = 2 (log 2 =10 ).\n This means that the ratio of unionized: ionized = 100/1 (or accurately 0.99 parts\nare absorbed and 0.01 parts are non-absorbed)."
+ },
+ {
+  "section_id": "ch01_general_s051",
+  "title": "►When aspirin is put in the intestine:",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": " Aspirin is acidic drug and becomes less absorbable in alkaline pH.\n | –5\nLog (Unionized/Ionized)* = pKa – pH = 3.5 – 8.5 = – 5 (log -5 =10 ).\n This means that the ratio of unionized/ionized = 1/100000 (or accurately 0.00001\nparts are absorbed and 0.99999 parts are non-absorbed).\n*N.B. The above rule applies only to acidic drugs like aspirin. For basic drugs, the ratio\nwould be reversed."
+ },
+ {
+  "section_id": "ch01_general_s052",
+  "title": "►Ion trapping of aspirin:",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "In the stomach, aspirin is more absorbable into\nstomach cells but once entered the cells, the pH\nchanges from 1.5 outside to 7.4 inside the cell.\nSo aspirin becomes ionized inside the cells and\ncan’t diffuse outside them again → gastric ulcer."
+ },
+ {
+  "section_id": "ch01_general_s053",
+  "title": "Clinical significance of pKa",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": " Knowing the site of drug absorption from the GIT (see principles).\n Treatment of drug toxicity:\n- Toxicity with acidic drugs (e.g. aspirin) could be treated by alkalinization of\nurine, which renders this drug more ionized in urine and less reabsorbable.\n- Toxicity with basic drugs (e.g. amphetamine) could be treated by acidification\nof urine, which renders this drug more ionized in urine and less reabsorbable.\n Ion trapping in breast milk:\n- The pH of the breast milk is 7 i.e. it is considered acidic in relation to plasma\n(pH 7.4).\n- Basic drugs (with pKa > 7.2) tend to be ionized, and thus trapped, inside breast\nmilk more than acidic drugs; hence, the milk/plasma ratio (M/P ratio) would be\nhigh."
+ },
+ {
+  "section_id": "ch01_general_s054",
+  "title": "█ DISTRIBUTION OF DRUGS - Sites of drug distribution",
+  "level": 2,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " Plasma: | 3 liters\n Extracellular water: | 9 liters\n Intracellular water: | 29 liters"
+ },
+ {
+  "section_id": "ch01_general_s055",
+  "title": "▌Volume of distribution (Vd)",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": "Definition: The apparent volume of water into which\nthe drug is distributed in the body after distribution\nequilibrium."
+ },
+ {
+  "section_id": "ch01_general_s056",
+  "title": "Calculation:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": "Total amount of the drug in the body\nVd = ————————————————————————— L\nPlasma conc of the drug (after distribution equilibrium)"
+ },
+ {
+  "section_id": "ch01_general_s057",
+  "title": "Clinical significance:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " Determination of the site of drug distribution e.g.:\n- A total Vd < 5 L: means that the drug is confined to the vascular compartment\nand can be removed by dialysis.\n- A total Vd 5-15 L: means that the drug is restricted to the ECF.\n- A total Vd > 41 L: means that the drug is highly bound to tissue proteins and\ncannot be removed by dialysis.\n Calculation of the total amount of drug in the body by single measurement of\nplasma concentration (from the equation).\n Calculation of the loading dose (LD) needed to attain a desired plasma\nconcentration (Cp): | LD = Vd x Cp.\n Calculation of drug clearance:"
+ },
+ {
+  "section_id": "ch01_general_s058",
+  "title": "▌Binding of drugs to plasma proteins",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " Most drugs when introduced into the body are bound to plasma proteins.\n Albumin: the most important plasma protein and it can bind –ve or +ve charged\ndrugs."
+ },
+ {
+  "section_id": "ch01_general_s059",
+  "title": "Clinical significance:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 18,
+  "text": " The pharmacological effect of the drug is related only to its free part not to its\nbound part (the bound part acts only as a reservoir from which the drug is slowly\nreleased).\n Binding of drugs to plasma proteins prolongs their effects.\n When the drug has high plasma protein binding (e.g. 99% for warfarin), the free\npart that exerts the pharmacologic effect is 1%. Any small displacement of the\nbound part by another drug (say for example another1% is displaced) can lead to\ndramatic toxicity (doubles the amount of the free part in plasma).\n Many disease states (e.g. chronic liver disease, pregnancy, renal failure) can\naffect the level of albumin and the nature of plasma proteins, thus causing serious\nproblems with some drugs."
+ },
+ {
+  "section_id": "ch01_general_s060",
+  "title": "█▌EXCRETION AND ELIMINATION OF DRUGS",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": "Elimination of drugs may follow one of 2 processes (orders):"
+ },
+ {
+  "section_id": "ch01_general_s061",
+  "title": "First-order elimination | Zero-order elimination",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": "- Occurs to most drugs. | - Occurs to limited number of drugs.\n- Constant ratio (%) of the drug is | - Constant amount of the drug is\neliminated per unit time i.e. the rate of | eliminated per unit time i.e. the rate of\nelimination is proportional to plasma | elimination is not proportional to\nconcentration. The higher the | plasma concentration. A familiar\nconcentration, the greater the rate of | example is ethanol, concentrations of\nelimination. | which decline at a constant rate of\napproximately 15 mg/100 mL/h.\n- Elimination does not depend on | - Elimination depends on saturable\nsaturable enzyme system. | enzyme system.\n- The t of the drug is constant. | - The t of the drug is not constant."
+ },
+ {
+  "section_id": "ch01_general_s062",
+  "title": "1/2 | 1/2",
+  "level": 5,
+  "page_start": 18,
+  "page_end": 18,
+  "text": "- Drug cumulation is not common | - Drug cumulation is common\nExamples of drugs eliminated by zero-order: prednisolone, theophylline.\nN.B. Some drugs are eliminated by first-order elimination in low doses and by\nzero-order elimination in high doses e.g. aspirin and phenytoin."
+ },
+ {
+  "section_id": "ch01_general_s063",
+  "title": "Clinical significance of zero-order - elimination:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Modest change in drug dose may\nproduce unexpected toxicity.\n Elimination of drugs or attainment of\nCpss takes long time.\n Changes in drug formulation may\nproduce adverse effects.\n Drug cumulation and interactions are\ncommon."
+ },
+ {
+  "section_id": "ch01_general_s064",
+  "title": "▌Elimination half-life (t1/2)",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "Definition: It is the time taken for the\nconcentration of a drug in blood to fall\nhalf to its original value."
+ },
+ {
+  "section_id": "ch01_general_s065",
+  "title": "Calculation:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " From the plasma concentration versus\ntime curve.\n From the equation:"
+ },
+ {
+  "section_id": "ch01_general_s066",
+  "title": "Clinical significance:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Determination of inter-dosage interval: drugs are given every t to avoid wide\n1/2\nfluctuations of the peak level (the highest plasma concentration of the drug) and\ntrough level (the lowest plasma concentration).\n Time-course of drug accumulation: if a drug is started as a constant infusion,\nthe Cp will accumulate to approach steady-state after 4-5 t .\n1/2\n Time-course of drug elimination: If a drug is stopped after an infusion, the Cp\nwill decline to reach complete elimination after 4-5 t1/2.\n Drugs having long t could be given once daily to improve patient compliance.\n1/2"
+ },
+ {
+  "section_id": "ch01_general_s067",
+  "title": "▌Steady-state plasma concentration (Cpss)",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "Definition: the steady level of drug in plasma achieved when the rate of\nadministration equals the rate of elimination."
+ },
+ {
+  "section_id": "ch01_general_s068",
+  "title": "The rule of 5:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 20,
+  "text": " The Cpss is reached after 4-5 t\n1/2.\n If we changed the dose, the new Cpss is reached after 4-5 t\n1/2.\n If dosing stops, complete elimination of drug from plasma occurs after 4-5 t\n1/2."
+ },
+ {
+  "section_id": "ch01_general_s069",
+  "title": "▌Therapeutic drug monitoring (TDM)",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "Definition: monitoring of serum drug concentrations to optimize drug therapy.\n Serum drug samples are usually taken when the drug has reached the CPSS\n(e.g. at the trough level, just before the next dose).\n TDM can be done by monitoring drug effect rather than concentration e.g. in\nwarfarin therapy, TDM is done via monitoring the INR (see blood)."
+ },
+ {
+  "section_id": "ch01_general_s070",
+  "title": "Clinical significance:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": " To avoid toxicity in the following situations:\n- Drugs with a low ‘therapeutic index’ e.g. lithium, digoxin, and warfarin.\n- Presence of disease states (e.g. liver or renal dysfunction) that can affect the\ndrug’s pharmacokinetics.\n To improve efficacy of drugs having pharmacokinetic problems e.g. phenytoin\nand other drugs with non-linear kinetics.\n Differentiation between drug resistance and patient non-compliance."
+ },
+ {
+  "section_id": "ch01_general_s071",
+  "title": "▌Clearance as a channel of elimination",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "Definition: plasma clearance of a substance means the volume of plasma cleared\nfrom this substance per minute."
+ },
+ {
+  "section_id": "ch01_general_s072",
+  "title": "Calculation: - Clinical significance of renal clearance:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "If the drug is cleared by the kidney, clearance can help to determine whether this drug\nis eliminated by renal filtration or secretion: a drug that is eliminated only by filtration\ncannot exceed 127 ml/min. If clearance > 127 ml/min → the drug is eliminated also by\ntubular secretion."
+ },
+ {
+  "section_id": "ch01_general_s073",
+  "title": "Routes of elimination:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": " Kidney (the major route).\n Bile and liver.\n Lungs, intestine, milk, saliva and sweat."
+ },
+ {
+  "section_id": "ch01_general_s074",
+  "title": "Clinical importance of knowing the route of elimination:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": " Help to adjust the dose to avoid cumulation.\n Avoid drugs eliminated by a diseased organ.\n Targeting therapy: e.g. drugs eliminated by the lung could be used as\nexpectorants."
+ },
+ {
+  "section_id": "ch01_general_s075",
+  "title": "█ METABOLISM OF DRUGS (biotransformation)",
+  "level": 2,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " The liver is the major site of drug metabolism but other organs can also\nmetabolize drugs e.g. kidney, lungs, and adrenal glands.\n Many lipid soluble drugs must be converted into a water-soluble form (polar) to\nbe excreted.\n Some drugs are not metabolized at all and excreted unchanged (hard drugs).\n Metabolism of drugs may lead to:\n- Conversion of active drug into inactive metabolites → termination of drug\neffect.\n- Conversion of active drug into active metabolites → prolongation of drug\neffect e.g. codeine (active drug) is metabolized to morphine (active product).\n- Conversion of inactive drug into active metabolites (prodrugs) e.g. enalapril\n(inactive drug) is metabolized to enalaprilat (active metabolite).\n- Conversion of non-toxic drug into toxic metabolites (e.g. paracetamol is\nconverted into the toxic product N-acetylbenzoquinone)."
+ },
+ {
+  "section_id": "ch01_general_s076",
+  "title": "Biochemical reactions involved in drug metabolism",
+  "level": 2,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "The drug must enter phase I of chemical reactions be excreted as water-soluble\ncompound. If the drug is not liable to conversion into water-soluble compound by\nphase I, it must enter phase II to increase solubility and enhance elimination."
+ },
+ {
+  "section_id": "ch01_general_s077",
+  "title": "▌Phase I reactions",
+  "level": 2,
+  "page_start": 22,
+  "page_end": 23,
+  "text": "- Phase I reactions include oxidation,\nreduction, and hydrolysis.\n- Enzymes catalyzing phase I reactions include\ncytochrome P450, aldehyde and alcohol\ndehydrogenase, deaminases, esterases,\namidases, and epoxide hydratases.\n- The majority of phase I reactions is done by\nthe cytochrome P450 (CYP450) enzyme\nsystem located primarily inside membranous\nvesicles (microsomes) on the surface of the\nsmooth | endoplasmic | reticulum | of\nparenchymal liver cells. CYP450 activity is\nalso present in other tissue e.g. kidney,\ntestis, ovaries and GIT.\n- Although this class has more than 50 enzymes, six of them metabolize 90% of\ndrugs. The most important subfamily is CYP3A4 which is responsible for\nmetabolism of over 50% of drugs.\n- Genetic polymorphism of several clinically important CYP450 enzymes is a\nsource of variability of drug metabolism in humans.\n- Drugs may be metabolized by only one CYP450 enzyme (e.g. metoprolol by\nCYP2D6) or by multiple enzymes (e.g. warfarin).\n- Some drugs and environmental substances can induce (increase activity) or\ninhibit certain CYP450 enzymes leading to significant drug interactions.\n- Other examples of non-microsomal oxidation include xanthine oxidase\n(converts xanthine to uric acid) and monoamine oxidase (MAO) (oxidizes\ncatecholamines and serotonin). Only the microsomal enzymes are subjected to\ninduction or inhibition by drugs."
+ },
+ {
+  "section_id": "ch01_general_s078",
+  "title": "Microsomal enzyme induction | Microsomal enzyme inhibition",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": " Microsomal inducers ↑ rate of |  Microsomal inhibitors ↓ rate of\nmetabolism of some drugs leading to | metabolism of some drugs leading to\n↓ their serum levels and therapeutic | ↑ their serum levels and toxicity.\nfailure. |  Enzyme inhibition can occur after\n Induction usually requires prolonged | short period of exposure to the\nexposure to the inducing drug. | inhibiting drug.\n Examples of inducing agents: |  Examples of inhibiting agents:\nphenytoin, phenobarbitone, | macrolide antibiotics (e.g.\ncarbamazepine, rifampicin, smoking, | erythromycin), ciprofloxacin,\nchronic alcohol intake, St John's | cimetidine, ketoconazole, ritonavir,\nWort, | grapefruit juice.\n Clinical examples: |  Clinical examples:\n- Rifampicin accelerates metabolism of - Ciprofloxacin inhibits metabolism of\ncontraceptive pills leading to failure of | warfarin (anticoagulant) leading to\ncontraception. | accumulation of warfarin and\n- Phenytoin accelerates metabolism of | bleeding.\ncyclosporine-A leading to graft | - Erythromycin inhibits metabolism of\nrejection. | theophylline leading to toxicity of\ntheophylline (cardiac arrhythmia)."
+ },
+ {
+  "section_id": "ch01_general_s079",
+  "title": "▌Phase II reactions (conjugation)",
+  "level": 2,
+  "page_start": 23,
+  "page_end": 24,
+  "text": "- It involve coupling of a drug or its metabolite to water-soluble substrate (usually\nglucuronic acid) to form water-soluble conjugate.\n- Glucuronyl transferase is a set of enzymes that is responsible for the majority\nof phase II reactions. This set of enzymes is also located inside liver\nmicrosomes and is the only phase II reaction that is inducible by drugs and is a\npossible site of drug interactions e.g. phenobarbital induces glucuronidation of\nthyroid hormone and reduces their plasma levels.\n- Some glucuronide conjugates secreted in bile can be hydrolyzed by intestinal\nbacteria and the free drug can be reabsorbed again (enterohepatic circulation),\nthis can extend the action of some drugs.\n- Other examples of non-glucurounide conjugation reactions include sulphate\nconjugation (steroids), glycine conjugation (salicylic acid), and glutathione\nconjugation (ethacrynic acid)."
+ },
+ {
+  "section_id": "ch01_general_s080",
+  "title": "▌First-pass metabolism (pre-systemic elimination)",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "Definition: metabolism of drugs at the site of administration before reaching\nsystemic circulation e.g. the liver after oral administration, the lung after inhalation,\nthe skin after topical administration, etc."
+ },
+ {
+  "section_id": "ch01_general_s081",
+  "title": "Hepatic first-pass metabolism:",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": " Complete: lidocaine.\n Partial: propranolol, morphine,\nnitroglycerine\n None: atenolol and mononitrates"
+ },
+ {
+  "section_id": "ch01_general_s082",
+  "title": "How to avoid?",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "- By increasing the dose of the drug.\n- By giving the drug through other routes e.g. sublingual, inhalation, or i.v."
+ },
+ {
+  "section_id": "ch01_general_s083",
+  "title": "▌Bioavailability",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "Definition: it is the fraction of the drug become available for systemic effect after\nadministration. The bioavailability of drugs given i.v. is 100%."
+ },
+ {
+  "section_id": "ch01_general_s084",
+  "title": "Factors affecting bioavailability:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Factors affecting absorption.\n Factors affecting metabolism.\n First-pass metabolism."
+ },
+ {
+  "section_id": "ch01_general_s085",
+  "title": "Part 4: | Adverse drug reactions (ADR)",
+  "level": 1,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "An ADR is any response to a drug which is noxious, unintended, and occurs at\ndoses used in man for prophylaxis, diagnosis or therapy."
+ },
+ {
+  "section_id": "ch01_general_s086",
+  "title": "Predisposing factors:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Multiple drug therapy.\n Extremes of age: due to age related changes in pharmacokinetics and dynamics.\n Associated disease: e.g. impaired renal or hepatic function.\n Genetics: can affect the pharmacokinetics."
+ },
+ {
+  "section_id": "ch01_general_s087",
+  "title": "Classification: - ▌Type A (Augmented):",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "These reactions are predictable from the known pharmacology of the drug. They\nmay result from an exaggerated response (e.g. hypotension from an\nantihypertensive) or non-specificity (e.g. anticholinergic effects with tricyclic\nantidepressants)."
+ },
+ {
+  "section_id": "ch01_general_s088",
+  "title": "Prevention",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": " Take a careful history for predisposing factors.\n Use the smallest dose of the drug adequate for the desired effect.\n Adjust dosage to therapeutic end-points, e.g. blood pressure or INR.\n Adjust dosage to optimum plasma concentrations, e.g. digoxin.\n Adjust dosage in relation to renal function, hepatic function, or other drugs."
+ },
+ {
+  "section_id": "ch01_general_s089",
+  "title": "▌Type B (Bizarre):",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "These are less common, less predictable, and may be severe. Examples are:\n Immunologic: penicillin allergy\n Genetic: haemolysis in G6PD deficiency\n Disease: amoxycillin rash in glandular fever\n Idiosyncratic: malignant hyperpyrexia in anesthesia."
+ },
+ {
+  "section_id": "ch01_general_s090",
+  "title": "Prevention",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 26,
+  "text": " Take a careful drug history, especially of allergies\n Family history: allergies or genetic disease\n Avoid drugs susceptible to ADRs in particular disease states, e.g. clozapine in\nbone marrow depression."
+ },
+ {
+  "section_id": "ch01_general_s091",
+  "title": "Type A (Augmented) | Type B (Bizarre)",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "- Predictable | - Unpredictable\n- Dose-dependent | - Dose-independent\n- High incidence | - Low incidence\n- May respond to dose adjustment | - Generally need to stop the drug"
+ },
+ {
+  "section_id": "ch01_general_s092",
+  "title": "█ Drug-induced liver injury (DILI)",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "DILI accounts for up to 10% of all adverse drug reactions and may be fatal.\nIt may be classified into:\n According to time course: acute or chronic.\n According to mechanism: dose-dependent, idiosynchratic, or immune mediated\n According to histological finding: hepatocellular, cholestatic, or mixed picture."
+ },
+ {
+  "section_id": "ch01_general_s093",
+  "title": "Features: | Features:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": " The drug or its metabolites affects |  The drug or its metabolites affect\nparenchymal liver cells leading to | the biliary canaliculi leading to\ncell necrosis and initiation of | narrowing or destruction of biliary\ninflammatory process. | passages.\n It may be spotty, zonal, or diffuse. |  Clinically it resembles obstructive\n Clinically it resembles viral hepatitis | jaundice with pruritus and ↑ALP.\nwith ↑ ALT and AST."
+ },
+ {
+  "section_id": "ch01_general_s094",
+  "title": "Common drugs: | Common drugs:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "Paracetamol – methyldopa – | Chloropromazine – sulfonylureas –\namiodarone – isoniazid – valproic acid | oral contraceptive pills – anabolic\nsteroids – macrolides – co-amoxiclav"
+ },
+ {
+  "section_id": "ch01_general_s095",
+  "title": "█ ADR on pregnancy - Key facts:",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": " Fetal birth defects represent 2-3% of all births, the majority of which are related\ndo drugs.\n Some fetal defects may be impossible to identify, or can be delayed e.g. the use\nof diethylstilbesterol (estrogenic compound) during pregnancy is associated with\ndevelopment of adenocarcinoma of girls’ vagina at teen age.\n Three factors determine the risk of teratogenicity: dose of the drug; duration of\nadministration; and stage of pregnancy.\n Most drugs with a MW <1000 can cross the placental barrier.\n All drugs should be considered harmful until proven otherwise."
+ },
+ {
+  "section_id": "ch01_general_s096",
+  "title": "Mechanism of teratogenicity according to pregnancy stage:",
+  "level": 3,
+  "page_start": 27,
+  "page_end": 27,
+  "text": " Before implantation: (0-17 day): The effect is all-or-none i.e. either death of the\nembryo (abortion) or no effect.\n Early pregnancy: (3-10 weeks):\n- It is the most dangerous period because it is period of organogenesis.\n- Selective interference can produce characteristic anatomical abnormality e.g.\nth\naminoglycosides cause damage to 8 cranial nerve.\n Late pregnancy:\n- Gross anatomical abnormalities are less liable to occur.\n- Functional defects rather than anatomical abnormalities can occur especially\nin organs having delayed formation e.g. brain, testes, and bone."
+ },
+ {
+  "section_id": "ch01_general_s097",
+  "title": "Examples of teratogenic drugs:",
+  "level": 3,
+  "page_start": 27,
+  "page_end": 27,
+  "text": " ACE inhibitors and angiotensin receptor blockers cause fetal pulmonary and\nrenal dysfunction.\n Antithyroid drugs can cause fetal goiter and hypothyroidism.\n Tetracycline antibiotics inhibit growth of fetal bones and stain teeth."
+ },
+ {
+  "section_id": "ch01_general_s098",
+  "title": " Aminoglycosides | th",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "cause fetal 8 cranial nerve damage.\n Warfarin can cause fetal intracerebral bleeding.\n NSAIDs cause premature closure of ductus arteriosus.\n Benzodiazepines cause cleft lip and palate.\n Sex hormones can cause inappropriate virilization or feminization.\n Antiepileptic drugs cause neural tube defect (spina bifida).\n Cytotoxic drugs can cause multiple structural damage."
+ },
+ {
+  "section_id": "ch01_general_s099",
+  "title": "The FDA pregnancy categories: - Category | Definition | Animal | Human",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "Adequate studies in animal and human did\nA | not show a risk to the fetus either in the |  | \nfirst or in the late trimesters.\nAnimal studies did not show risk to the |  | ?\nfetus but there are no adequate studies in\nhuman.\nB\nor: Animal studies showed a fetal risk, but\nadequate studies in human did not show a |  | \nrisk to the fetus.\nAnimal studies showed a risk to the fetus\nbut there are no adequate studies in |  | ?\nC | humans; the benefits from the use of the\ndrug in pregnant women may by\nacceptable despite its potential risks. | Benefit > Risk\nThere is evidence of human fetal risk, but\n | \nD | the potential benefit of the drug may\noutweigh its potential risk. | Benefit > Risk\nStudies in animals and humans showed\n | \nevidence of fetal risk. The potential risk of\nX\nuse in pregnant women clearly outweighs"
+ },
+ {
+  "section_id": "ch01_general_s100",
+  "title": "Risk > Benefit",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "any potential benefit."
+ },
+ {
+  "section_id": "ch01_general_s101",
+  "title": "Classification:",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "■ Pharmacokinetics interactions.\n■ Pharmacodynamic interactions."
+ },
+ {
+  "section_id": "ch01_general_s102",
+  "title": "█ PHARMACOKINETIC INTERACTIONS - Drug interactions in vitro:",
+  "level": 2,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "e.g. antipseudomonal penicillins and aminoglycosides form complexes in the infusion\nfluid (see chemotherapy)."
+ },
+ {
+  "section_id": "ch01_general_s103",
+  "title": "Drug interactions in vivo: - Absorption",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": " Formation of complexes:\n- | 2+ | 2+ | 3+\nTetracycline forms complexes with Ca , Mg and Al\n- Cholestyramine forms complexes with digitalis and thyroxin.\n Absorption can be blocked:\n- Adrenaline ↓ absorption of local anesthetics due to VC.\n- Colchicine ↓ absorption of vitamin B12\n Change in intestinal motility:\n- Anticholinergic drugs ↓intestinal motility → ↑ absorption of some drugs.\n- Prokinetic drugs ↑ intestinal motility → ↓ absorption of some drugs.\n Changes in gastric pH:\n- Antacids ↓absorption of salicylates.\n- Ketoconazole is poorly absorbed in absence of gastric acidity."
+ },
+ {
+  "section_id": "ch01_general_s104",
+  "title": "Distribution",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "- Sulfonamides displace bilirubin from pl pr in premature infants → kernicterus.\n- Phenylbutazone displaces warfarin → excessive bleeding."
+ },
+ {
+  "section_id": "ch01_general_s105",
+  "title": "Metabolism",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "- Inhibition or induction of microsomal metabolism (see before).\n- Inhibition of non-microsomal enzymes:\n- MAO inhibitors ↓ metabolism of some drugs e.g. benzodiazepines, serotonin\nand norepinephrine.\n- Disulfiram inhibits acetaldehyde dehydrogenase enzyme → ↓ metabolism of\nacetaldehyde → accumulation of acetaldehyde causes flushing, nausea,\nvomiting, and tachycardia."
+ },
+ {
+  "section_id": "ch01_general_s106",
+  "title": "Excretion",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 30,
+  "text": " Reduction in urinary elimination:\n- Probenecid ↓ renal excretion of penicillin.\n- Quinidine ↓ renal excretion of digoxin.\n Changes in urinary pH:\n- Alkalinization of urine (e.g. sodium bicarbonate) ↑ excretion of weak acids\n- Acidification of urine (e.g. ammonium chloride) ↑ excretion of weak bases.\n Changes in urinary volume:\nDiuretics can increase toxicity of some drugs by reducing plasma volume e.g.\nthiazide can increase lithium toxicity.\n Stimulation of biliary excretion:\nPhenobarbital ↑ biliary excretion of many drugs by increasing both bile flow and\nthe synthesis of conjugating proteins."
+ },
+ {
+  "section_id": "ch01_general_s107",
+  "title": "██ PHARMACODYNAMIC INTERACTIONS",
+  "level": 2,
+  "page_start": 30,
+  "page_end": 30,
+  "text": " Antagonism: competitive, non-competitive, chemical, physical, etc.\n Synergism: e.g. MAO inhibitors can cause toxic synergism with TCA.\n Potentiation: e.g. ethanol can enhance CNS depression caused by opioids\n Changes in the intracellular or extracellular environment: e.g. diuretic-\ninduced hypokalemia can ↑ digitalis toxicity."
+ },
+ {
+  "section_id": "ch01_general_s108",
+  "title": "Review Questions - Define the following pharmacokinetic parameters:",
+  "level": 1,
+  "page_start": 33,
+  "page_end": 33,
+  "text": " Volume of distribution\n pKa of drugs\n Elimination half life\n First-pass metabolism\n Bioavailability"
+ },
+ {
+  "section_id": "ch01_general_s109",
+  "title": "Mention the clinical significance of each of the following:",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 33,
+  "text": " Volume of distribution\n pKa of drugs\n Plasma protein binding of drugs\n Elimination half-life\n Zero-order elimination\n Microsomal enzyme induction\n Hepatic conjugation of drugs"
+ },
+ {
+  "section_id": "ch01_general_s110",
+  "title": "Mention the main differences between:",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 33,
+  "text": " Reversible and irreversible antagonism.\n Graded response and quantal response.\n First order elimination and zero order elimination.\n Potency and efficacy.\n Physical and physiological antagonism.\n Habituation and addiction.\n Oxidation and conjugation of drugs."
+ },
+ {
+  "section_id": "ch01_general_s111",
+  "title": "Write short account on antagonism between drugs",
+  "level": 3,
+  "page_start": 33,
+  "page_end": 34,
+  "text": "Of each of the following questions, | D. Sex hormones act on these types of\nselect ONE BEST answer: | receptors\nE. Corticosteroids act on these types of"
+ },
+ {
+  "section_id": "ch01_general_s112",
+  "title": "mechanisms EXCEPT:",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "A. Interaction with protein | 5. The following statements are true\nmacromolecules embedded in the cell | for graded dose-response relationship\nmembranes | EXCEPT:\nB. Interaction with cell membrane ion | A. It is the response to most drugs\nchannels | B.\nThe response is directly proportional\nC. Interaction with intracellular enzymes | to drug concentration (linear relation)\nD. Interaction with cell membrane | C. It could be tested in one animal\nphospholipids | D. It can be used for comparing the\nE. Interaction with gene functions | potencies and efficacies of drugs\nE. It can be used for calculation of the"
+ },
+ {
+  "section_id": "ch01_general_s113",
+  "title": "ligand-gated ion channels) are - characterized by: | 6. The following statements are true",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "A. They are the type of receptors | for quantal dose-response relationship\nprincipally present in autonomic | EXCEPT:\nganglia and skeletal ms motor end | A. It is the response to anticonvulsant\nplate\nand antiarrhythmic drugs\nB. They are the type of receptors | B.\nThe response to the drug is not\nprincipally present in vascular | directly proportional to drug\nendothelium | concentration (all-or-none)\nC. They are rosette-shaped structures | C.\nIt could be tested in one animal\nconsist of 7 membrane subunits\nD. It helps in calculation of the ED50 and\nD. Their response is slower than other\nLD50 of drugs\nreceptors\nE. It helps in estimation of the degree of\nE. Activation of these receptors leads to\ndrug safety\nactivation of a second messenger"
+ },
+ {
+  "section_id": "ch01_general_s114",
+  "title": "response curve, this means: - as belonging to the tyrosine kinase",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "A. The drug is lethal"
+ },
+ {
+  "section_id": "ch01_general_s115",
+  "title": "family of receptors:",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "B. The drug is expensive\nA. GABA receptors\nC. The drug is efficacious\nB. β-Adrenergic receptors\nD. The drug is safe\nC. Insulin receptors\nE. Minimal change in the dose can lead\nD. Nicotinic acetylcholine receptors\nto dramatic effect.\nE. Hydrocortisone receptors"
+ },
+ {
+  "section_id": "ch01_general_s116",
+  "title": "8. The following statements are true",
+  "level": 2,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "4. All the following are true for | for drug’s therapeutic index EXCEPT:"
+ },
+ {
+  "section_id": "ch01_general_s117",
+  "title": "intracellular (DNA-linked) receptors",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 34,
+  "text": "A. It is the relation between the lethal"
+ },
+ {
+  "section_id": "ch01_general_s118",
+  "title": "EXCEPT:",
+  "level": 4,
+  "page_start": 34,
+  "page_end": 35,
+  "text": "dose in 50% of animals to the curative\nA. They regulate transcription of genes | dose in 50% of them\ninside the nucleus\nB. The lower the TI, the safer will be the\nB. Their response is very fast but | drug.\npersists for long time\nC. It should be done to any drug before\nC. Their agonists must enter inside the | it’s being approved for human use\ncell to reach them inside the nucleus\nD. For theoretically useful drugs, it must | E. Is described as addition if the action\nbe greater than 1 | of one drug abolishes the effects of\nE. It could be applied in animal testing | another\n9. The following is true for competitive | 13.A drug may interact with ion"
+ },
+ {
+  "section_id": "ch01_general_s119",
+  "title": "mechanisms EXCEPT:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "A. It never occurs with enzymes\nB. | A. The drug may change the ion channel\nIs the same as physiological\nantagonism | structure\nC. | B. The drug may block the channel\nThe agonist can never abolish the\nphysically\neffect of the antagonist\nD. | C. The drug may change an intracellular\nIs best exemplified by the use of\nneostigmine to treat curare toxicity | ATP on which the channel depends\nE. | D. The ion channel may be part of ion\nBest described as non-surmountable\nprocess | channel-linked receptors\nE. The ion channel may be modulated by\n10.A drug is said to be reversible | G-protein linked receptors"
+ },
+ {
+  "section_id": "ch01_general_s120",
+  "title": "antagonist when: - 14.Failure of the patient to breath after",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "A. It blocks the receptors by making"
+ },
+ {
+  "section_id": "ch01_general_s121",
+  "title": "surgical operation may be due to:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "covalent bonds with them\nB. | A. Pseudocholinestrase deficiency\nThe duration of blockade is too long\nB. Methemoglobin reductase deficiency\nC. Increasing the dose of the agonist will\nreverse the block | C. G-6-PD deficiency\nD. The response curve of the agonist in | D. Vitamin K epoxide reductase\npresence of this drug is not parallel to | deficiency\nthat of the agonist alone | E. Monoamine oxidase deficiency\nE. Termination of the drug effect dep-\nends on synthesis of new receptors | 15.Hemolysis that may occur with"
+ },
+ {
+  "section_id": "ch01_general_s122",
+  "title": "sulfonamides therapy may be due to:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "11.The interaction that may occur | A. Pseudocholinestrase deficiency\nbetween acidic and basic drugs is | B. Methemoglobin reductase deficiency"
+ },
+ {
+  "section_id": "ch01_general_s123",
+  "title": "called:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "C. G-6-PD deficiency\nA. Chemical antagonism\nD. Vitamin K epoxide reductase\nB. Physical antagonism | deficiency\nC. Physiological antagonism | E. Monoamine oxidase deficiency\nD. Biological antagonism\nE. Receptor antagonism | 16.Severe myelosuppression following"
+ },
+ {
+  "section_id": "ch01_general_s124",
+  "title": "6-mercaptopurine therapy is most likely - 12.The following is true for interactions | due to:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "between drugs: | A. Pseudocholinestrase deficiency\nA. Is not harmful if occurred between | B. Methemoglobin reductase deficiency\ndrugs having steep dose-response | C. G-6-PD deficiency\ncurves\nD. Vitamin K epoxide reductase\nB. Is not harmful if occurred between | deficiency\ndrugs having narrow therapeutic\nE. Thiopurine methyltransferase\nratios\ndeficiency\nC. Is not harmful if occurred between\ndrugs undergoing zero-order kinetics"
+ },
+ {
+  "section_id": "ch01_general_s125",
+  "title": "17.Hepatic toxicity that may",
+  "level": 2,
+  "page_start": 35,
+  "page_end": 36,
+  "text": "D. May lead to valuable therapeutic | accompany isoniazide therapy may be\neffects | due to:\nA. Defective oxidation reaction | D. Phenobarbital (pKa = 7.4)\nB. Defective conjugation reaction | E. Propranolol (pKa = 9.4)\nC. Defective deamination reaction\nD. Slow acetylation reaction | 22.The following statements are true"
+ },
+ {
+  "section_id": "ch01_general_s126",
+  "title": "for Vd of drugs EXCEPT:",
+  "level": 4,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "E. Rapid acetylation reaction\nA. It can exceed the volume of water in"
+ },
+ {
+  "section_id": "ch01_general_s127",
+  "title": "18.Failure of some children with rickets | the body",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "to respond to therapeutic doses of | B. Drugs with large Vd can be removed"
+ },
+ {
+  "section_id": "ch01_general_s128",
+  "title": "vitamin D is most likely to be due to: | by dialysis",
+  "level": 4,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "A. Differences in sex | C. Would be expected to be 5L if the\ndrug is confined to the blood.\nB. Differences in body weight\nD. Highly lipid-soluble drugs would be\nC. Genetic variation\nexpected to have large Vd\nD. Tolerance\nE. It can help in the calculation of the\nE. Intolerance\ntotal amount of the drug in the body"
+ },
+ {
+  "section_id": "ch01_general_s129",
+  "title": "phenomenon (drug intolerance)",
+  "level": 4,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "A. Is expressed as the percentage that"
+ },
+ {
+  "section_id": "ch01_general_s130",
+  "title": "EXCEPT:",
+  "level": 4,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "remains ½ hour after administration\nA. It occurs due to down-regulation of\nB. Will be short if the drug gets into the\nreceptors\nenterohepatic circulation\nB. It occurs after sudden stoppage of\nC. Cannot be calculated if the drug is\nsome drugs given for long time\nexcreted through the bile\nC. It may lead to serious withdrawal\nD. Is constant for drugs having zero-\neffects\norder elimination\nD. It can be avoided by gradual\nE. Can be prolonged by slowing the rate\ncessation of drugs\nof drug elimination\nE. It is best exemplified by occurrence of\nsevere tachycardia after sudden"
+ },
+ {
+  "section_id": "ch01_general_s131",
+  "title": "24.The bioavailability of a drug:",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "stopping of beta blockers.\nA. Is defined as the actual blood\nconcentration required to produce a"
+ },
+ {
+  "section_id": "ch01_general_s132",
+  "title": "20.The following statements are true",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "pharmacological effect"
+ },
+ {
+  "section_id": "ch01_general_s133",
+  "title": "for pKa of drugs EXCEPT:",
+  "level": 4,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "B. Will be unaffected by changes in\nA. Ionized drugs are poorly absorbed\nformulation\nwhile unionized drugs are more\nabsorbed | C. May be affected by liver damage\nB. Ionization of most drugs depends on | D. Must be 100% for a drug given by\nthe pH of the medium around them | mouth and is completely absorbed\nC. pKa of drugs can help knowing the | E. Is a term applied only to oral\nsite of drug absorption. | administration\nD. Acidic drugs become more\nabsorbable in alkaline pH | 25.All the following are phase I"
+ },
+ {
+  "section_id": "ch01_general_s134",
+  "title": "biotransformation reactions EXCEPT:",
+  "level": 4,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "E. Basic drugs become more\nreabsorbable in alkaline urine | A. Sulfate conjugation\nB. Xanthine oxidation"
+ },
+ {
+  "section_id": "ch01_general_s135",
+  "title": "21.Which of the following drugs will be | C. Nitroreduction",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 37,
+  "text": "absorbed to the LEAST extent in the | D. Ester hydrolysis\nstomach: | E. Oxidative deamination\nA. Ampicillin (pKa = 2.5)\nB. Aspirin (pKa = 3.5)\nC. Warfarin (pKa = 5.0)\n26.Metabolism (biotransformation) of | E. Drug X will have a shorter duration of\ndrugs can lead to all the following | action than drug Y because less of\nresults EXCEPT: | drug X is present for a given effect.\nA. Conversion of active compound into\ninactive metabolites | 30.Which of the following terms best\nB. Conversion of active compound into | describes the antagonism of\nactive metabolites | leukotriene’s bronchoconstrictor effect"
+ },
+ {
+  "section_id": "ch01_general_s136",
+  "title": "(mediated at leukotriene receptors) by",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. Conversion of inactive compound into\nactive metabolites | terbutaline (acting at adrenoceptors) in"
+ },
+ {
+  "section_id": "ch01_general_s137",
+  "title": "a patient with asthma?",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Conversion of non-toxic compound\ninto toxic metabolites | A. Pharmacologic antagonist.\nE. Conversion of water-soluble | B. Partial agonist.\ncompound into lipid-soluble | C. Physiologic antagonist.\nmetabolites | D. Chemical antagonist.\nE. Noncompetitive antagonist."
+ },
+ {
+  "section_id": "ch01_general_s138",
+  "title": "for First-order kinetics EXCEPT: | 31.Which of the following provides",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Apply to most drugs in clinical use | information about the variation in\nB. Apply to salicylate (aspirin) | sensitivity to the drug within the\nmetabolism within small dose. | population studied?\nC. The concentration versus time curve | A. Maximal efficacy.\nis non-linear. | B. Therapeutic index.\nD. The rate of elimination depends on | C. Drug potency.\nplasma concentration of the drug | D. Graded dose-response curve.\nE. Steady state plasma concentration | E.\nQuantal dose-response curve.\ncan be reached after 5 half lives"
+ },
+ {
+  "section_id": "ch01_general_s139",
+  "title": "a drug can produce, regardless of",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Elimination rate is independent of the | dose?\ndose\nA. Drug potency.\nB. Elimination depends on saturable\nB. Maximal efficacy.\nenzyme system\nC. Mechanism of receptor action.\nC. Plasma concentration of the drug\nD. Therapeutic index.\ncannot be expected at any time\nE. Therapeutic window.\nD. The t1/2 of the drug is not constant\nE. There is no fear from drug cumulation"
+ },
+ {
+  "section_id": "ch01_general_s140",
+  "title": "33.A pro-drug is:",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "or interactions\nA. The prototype member of a class of\ndrugs."
+ },
+ {
+  "section_id": "ch01_general_s141",
+  "title": "29.Drugs X and Y have the same",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "B. The oldest member of a class of drugs"
+ },
+ {
+  "section_id": "ch01_general_s142",
+  "title": "mechanism of diuretic action. Drug X in",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. An inactive drug that is transformed in"
+ },
+ {
+  "section_id": "ch01_general_s143",
+  "title": "a dose of 5mg produces the same",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "the body to an active metabolite."
+ },
+ {
+  "section_id": "ch01_general_s144",
+  "title": "magnitude of diuresis as 500 mg of",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "drug Y. This suggests that: | D. A drug that is stored in the body\ntissues and is then gradually released\nA. Drug Y is less efficacious than drug X\nin the circulation.\nB. Drug X is about 100 times more\nE. Ionized drug trapped in breast milk.\npotent than drug Y.\nC. Toxicity of drug X is less than that of"
+ },
+ {
+  "section_id": "ch01_general_s145",
+  "title": "34.If the rate of infusion of a drug were",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "drug Y."
+ },
+ {
+  "section_id": "ch01_general_s146",
+  "title": "doubled, what response in the steady",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Drug X is a safer drug than drug Y."
+ },
+ {
+  "section_id": "ch01_general_s147",
+  "title": "expected?",
+  "level": 4,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "A. Remain unchanged | 40.Concerning the renal excretion of\nB. Doubled | drugs:\nC. Increase 50% | A. Drugs that are ionized in the renal\nD. Decrease 50% | tubules are more likely to undergo\npassive reabsorption.\nE. Decrease 100%\nB. Low MW drugs are much more likely\nto be actively secreted than filtered."
+ },
+ {
+  "section_id": "ch01_general_s148",
+  "title": "35.Half-life of a drug may be helpful to",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "determine: | C. Only the fraction of the drug that is\nunbound (free) to plasma proteins is\nA. Elimination of the drug\nfiltered by the glomerulus.\nB. Level of absorption\nD. Decreasing urinary pH enhance\nC. Rate of absorption through the GIT\nexcretion of weakly acidic drugs.\nD. Time to reach the steady state\nE. Renal clearance cannot exceed the\nE. Distribution into body systems.\nGFR (125 ml/min)."
+ },
+ {
+  "section_id": "ch01_general_s149",
+  "title": "compartments? - constructed?",
+  "level": 4,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "A. Partition constant\nA. Prevention of convulsions\nB. Degree of ionization\nB. Prevention of arrhythmias\nC. pH\nC. Reduction of death\nD. Molecular size\nD. Reduction of fever\nE. All of the above\nE. Relief of insomnia"
+ },
+ {
+  "section_id": "ch01_general_s150",
+  "title": "A. 0% | safety of a drug?",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "B. 25% | A. T.I.\nC. 50% | B. LD50\nD. 75% | C. ED50\nE. 100% | D. EC50\nE. TD50"
+ },
+ {
+  "section_id": "ch01_general_s151",
+  "title": "43.Flurazepam has a pKa of 8.2. What",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "A. Bound to plasma albumin | percentage of flurazepam will be\nB. Concentrated in the bile | ionized at a urine pH of 5.2?\nC. Concentrated in the urine | A. 0.1%\nD. Not absorbed from the GI tract | B. 1.0%\nE. Unbound to plasma proteins | C. 50%\nD. 99%\n39.Aspirin is a weak organic acid with | E.\n99.9%"
+ },
+ {
+  "section_id": "ch01_general_s152",
+  "title": "A. About 1% | pass metabolism?",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 39,
+  "text": "B. About 10% | A. Intravenous\nC. About 50% | B. Sublingual\nD. About 90% | C. Oral\nD. Inhalation | E. Phase I metabolism of Drug A will\nE. Intramuscular | increase its intracellular access and\nactions"
+ },
+ {
+  "section_id": "ch01_general_s153",
+  "title": "45.If a drug was given by a constant",
+  "level": 2,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "infusion rate, which of the following | 48.The FDA assigns the letters A, B, C,\nfactors determines how long it will take | D, and X to drugs approved for human\nfor the drug to reach a steady-state | use. To which of the following does this"
+ },
+ {
+  "section_id": "ch01_general_s154",
+  "title": "concentration (Cpss) in the blood? | classification apply?",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "A. Apparent volume of distribution | A. Amount of dosage reduction needed\nas serum creatinine clearances fall\nB. Bioavailability\nB. Fetal risk when given to pregnant\nC. Clearance\nwomen\nD. Half-life\nC. Amount of dosage reduction needed\nE. Infusion rate (mg of drug/min)\nin presence of liver dysfunction\nD. Relative margins of safety/therapeutic"
+ },
+ {
+  "section_id": "ch01_general_s155",
+  "title": "46.Which of the following best",
+  "level": 2,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "index"
+ },
+ {
+  "section_id": "ch01_general_s156",
+  "title": "describes what the term",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "E. The number of unlabeled uses for a"
+ },
+ {
+  "section_id": "ch01_general_s157",
+  "title": "“tachyphylaxis” means?",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "drug\nA. An increase in the rate of the\nresponse, for example, an increase of"
+ },
+ {
+  "section_id": "ch01_general_s158",
+  "title": "49.Which effect may lead to toxic",
+  "level": 2,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "the rate of muscle contraction"
+ },
+ {
+  "section_id": "ch01_general_s159",
+  "title": "reactions when a drug is taken",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "B. Immediate hypersensitivity reactions"
+ },
+ {
+  "section_id": "ch01_general_s160",
+  "title": "continuously or repeatedly?",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "(i.e., anaphylaxis)\nA. Refractoriness\nC. Prompt conformational changes of the\nB. Cumulative effect\nreceptor such that agonists, but not\nantagonists, are able to bind and | C. Tolerance\ncause a response | D. Tachyphylaxis\nD. Quick and progressive rises in the | E. Intolerance\nintensity of drug response, with\nrepeated administration, even when | 50.Tolerance and drug resistance can\nthe doses are unchanged | be a consequence of:\nE. Rapid development of tolerance to the | A. Change in receptors, loss of them or\ndrug’s effects | exhaustion of mediators\nB. Increased receptor sensitivity"
+ },
+ {
+  "section_id": "ch01_general_s161",
+  "title": "47.Drug A undergoes a series of Phase",
+  "level": 2,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "C. Decreased metabolic degradation"
+ },
+ {
+  "section_id": "ch01_general_s162",
+  "title": "I metabolic reactions before being",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "D. Decreased renal tubular secretion"
+ },
+ {
+  "section_id": "ch01_general_s163",
+  "title": "eliminated. Which of the following",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "E. Activation of a drug after hepatic first-"
+ },
+ {
+  "section_id": "ch01_general_s164",
+  "title": "statements best describes the",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "pass"
+ },
+ {
+  "section_id": "ch01_general_s165",
+  "title": "51.If two drugs with the same effect,",
+  "level": 2,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "A. Complete metabolism of Drug A by"
+ },
+ {
+  "section_id": "ch01_general_s166",
+  "title": "taken together, produce an effect that",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "Phase I will yield products that are"
+ },
+ {
+  "section_id": "ch01_general_s167",
+  "title": "is equal in magnitude to the sum of the",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "less likely to undergo renal tubular"
+ },
+ {
+  "section_id": "ch01_general_s168",
+  "title": "effects of the drugs given individually, it",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "reabsorption"
+ },
+ {
+  "section_id": "ch01_general_s169",
+  "title": "is called as:",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "B. Drug A is a very polar substance\nA. Antagonism\nC. Drug A will be biologically inactive\nB. Potentiation\nuntil it is metabolized\nC. Synergism\nD. Phase I metabolism of Drug A\nD. Additive effect\ninvolves conjugation with glucuronic\nacid or sulfate | E. Supersensitivity"
+ },
+ {
+  "section_id": "ch01_general_s170",
+  "title": "EXCEPT:",
+  "level": 4,
+  "page_start": 40,
+  "page_end": 40,
+  "text": "A. Efficacy is usually a more important\nclinical consideration than potency\nB. Efficacy is the maximum effect of a\ndrug\nC. Potent drugs usually given in small\ndose.\nD. Potency is a comparative measure,\nrefers to the different doses of two\ndrugs that are needed to produce the\nsame effect\nE. The ED50 is a measure of drug’s\nefficacy"
+ },
+ {
+  "section_id": "ch01_general_s171",
+  "title": "Answers",
+  "level": 4,
+  "page_start": 40,
+  "page_end": 40,
+  "text": "1 D | 11 A | 21 E | 31 E | 41 D\n2 A | 12 D | 22 B | 32 B | 42 A\n3 C | 13 A | 23 E | 33 C | 43 E\n4 B | 14 A | 24 C | 34 B | 44 C\n5 E | 15 C | 25 A | 35 D | 45 D\n6 C | 16 E | 26 E | 36 E | 46 E\n7 E | 17 E | 27 C | 37 E | 47 A\n8 B | 18 C | 28 E | 38 E | 48 B\n9 D | 19 A | 29 B | 39 E | 49 B\n10 C | 20 D | 30 C | 40 C | 50 A\n51 D\n52 E"
+ }
+]

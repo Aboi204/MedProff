@@ -1,0 +1,303 @@
+from __future__ import annotations
+
+import json
+import re
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+import pymupdf
+
+_OVERLAP_GARBLE_RE = re.compile(r"\b\w*([a-zA-Z])\1([a-zA-Z])\2\w*\b")
+
+
+def _clean_page_text(text: str) -> str:
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in text.splitlines()]
+    lines = [ln for ln in lines if ln and not (ln.isdigit() and len(ln) <= 4)]
+    return "\n".join(lines).strip()
+
+
+def _extract_page_rawdict_dedup(page: pymupdf.Page) -> str:
+    """Recover clean text on overlapping-box PDFs via character-level y-clustering."""
+    pdict = page.get_text("rawdict")
+    chars: list[tuple[float, float, float, str]] = []
+    for block in pdict.get("blocks", []):
+        if block.get("type", 0) != 0:
+            continue
+        for line in block.get("lines", []):
+            for sp in line.get("spans", []):
+                for ch in sp.get("chars", []):
+                    c = ch.get("c", "")
+                    if not c.strip():
+                        continue
+                    bbox = ch.get("bbox", (0, 0, 0, 0))
+                    y_mid = round((bbox[1] + bbox[3]) / 2.0, 1)
+                    chars.append((y_mid, float(bbox[0]), float(bbox[2]), c))
+
+    if not chars:
+        return ""
+
+    chars.sort(key=lambda item: (item[0], item[1]))
+    clustered_lines: list[list[tuple[float, float, float, str]]] = []
+    for ch_item in chars:
+        if clustered_lines and abs(ch_item[0] - clustered_lines[-1][0][0]) <= 3.5:
+            clustered_lines[-1].append(ch_item)
+        else:
+            clustered_lines.append([ch_item])
+
+    out_lines: list[str] = []
+    for cl in clustered_lines:
+        cl.sort(key=lambda item: item[1])
+        kept: list[tuple[float, float, float, str]] = []
+        for ch_item in cl:
+            if kept and kept[-1][3] == ch_item[3] and abs(ch_item[1] - kept[-1][1]) < 1.2:
+                continue
+            kept.append(ch_item)
+        if not kept:
+            continue
+        pieces: list[str] = []
+        prev_x2: float | None = None
+        for _, x0, x2, c in kept:
+            if prev_x2 is not None:
+                gap = x0 - prev_x2
+                if gap > 18.0:
+                    pieces.append(" | ")
+                elif gap > 1.8:
+                    pieces.append(" ")
+            pieces.append(c)
+            prev_x2 = x2
+        ln = re.sub(r"\s+", " ", "".join(pieces)).strip()
+        if ln and not (ln.isdigit() and len(ln) <= 4):
+            out_lines.append(ln)
+    return "\n".join(out_lines).strip()
+
+
+def _looks_garbled_overlap(plain_text: str) -> bool:
+    if not plain_text:
+        return False
+    # Ignore legitimate English double-letter combos like 'successfully' or 'bookkeeper'
+    # Only trigger when at least 2 distinct multi-double-letter tokens appear on a page
+    matches = _OVERLAP_GARBLE_RE.findall(plain_text)
+    return len(matches) >= 2
+
+
+def detect_visual_pages(doc: pymupdf.Document, pages: list[dict[str, Any]]) -> list[int]:
+    """Identify pages containing meaningful diagrams, flowcharts, or embedded figures (ignoring repeated logos)."""
+    xref_pages: Counter[int] = Counter()
+    page_images_meta: list[list[tuple[int, int, int]]] = []
+
+    for idx in range(len(doc)):
+        page = doc[idx]
+        seen_on_page: set[int] = set()
+        metas: list[tuple[int, int, int]] = []
+        for im in page.get_images(full=True):
+            xref = int(im[0])
+            w, h = int(im[2]), int(im[3])
+            metas.append((xref, w, h))
+            if xref not in seen_on_page:
+                xref_pages[xref] += 1
+                seen_on_page.add(xref)
+        page_images_meta.append(metas)
+
+    visual_page_nums: list[int] = []
+    for idx, pdata in enumerate(pages):
+        page = doc[idx]
+        drawings_count = len(page.get_drawings())
+        words = pdata["words"]
+
+        significant_imgs = [
+            (xref, w, h)
+            for xref, w, h in page_images_meta[idx]
+            if xref_pages[xref] < 3 and w >= 180 and h >= 140
+        ]
+        large_unique_img = any(w >= 200 and h >= 150 for _, w, h in significant_imgs)
+        sparse_visual = words < 55 and (drawings_count >= 20 or len(significant_imgs) > 0)
+        dense_vector_diagram = drawings_count >= 90 and words <= 240
+
+        is_visual = bool(large_unique_img or sparse_visual or dense_vector_diagram)
+        priority = 0
+        if large_unique_img:
+            priority += 50 + len(significant_imgs) * 15
+        if sparse_visual:
+            priority += 40
+        if dense_vector_diagram:
+            priority += min(45, drawings_count // 3)
+
+        pdata["drawings_count"] = drawings_count
+        pdata["unique_images_count"] = len(significant_imgs)
+        pdata["has_visual_diagram"] = is_visual
+        pdata["visual_priority"] = priority
+        pdata.setdefault("visual_notes", "")
+        if is_visual:
+            visual_page_nums.append(pdata["page_num"])
+
+    return visual_page_nums
+
+
+def _open_pdf_doc(source: bytes | str | Path, filename: str = "lecture.pdf") -> tuple[pymupdf.Document, str]:
+    if isinstance(source, (str, Path)):
+        return pymupdf.open(str(source)), Path(source).stem
+    return pymupdf.open(stream=source, filetype="pdf"), Path(filename).stem
+
+
+def _rebuild_full_text(pages: list[dict[str, Any]]) -> str:
+    blocks: list[str] = []
+    for p in pages:
+        if p["text"] or p.get("visual_notes"):
+            blocks.append(f"--- Page {p['page_num']} ---\n{p['text']}")
+    return "\n\n".join(blocks)
+
+
+def extract_pdf_pages(source: bytes | str | Path, filename: str = "lecture.pdf") -> dict[str, Any]:
+    """Extract clean text + visual diagram metadata page-by-page from PDF bytes or path."""
+    doc, title = _open_pdf_doc(source, filename=filename)
+
+    pages: list[dict[str, Any]] = []
+    for idx in range(len(doc)):
+        page = doc[idx]
+        plain = _clean_page_text(page.get_text("text") or "")
+        if _looks_garbled_overlap(plain) or not plain:
+            deduped = _extract_page_rawdict_dedup(page)
+            cleaned = deduped if len(deduped) >= len(plain) * 0.5 else plain
+        else:
+            cleaned = plain
+
+        pages.append(
+            {
+                "page_num": idx + 1,
+                "text": cleaned,
+                "words": len(cleaned.split()),
+            }
+        )
+
+    visual_pages = detect_visual_pages(doc, pages)
+    doc.close()
+
+    non_empty_pages = [p for p in pages if p["text"]]
+    return {
+        "title": title,
+        "total_pages": len(pages),
+        "non_empty_pages": len(non_empty_pages),
+        "total_words": sum(p["words"] for p in pages),
+        "pages": pages,
+        "visual_pages": visual_pages,
+        "visuals_enriched": False,
+        "enriched_page_nums": [],
+        "full_text": _rebuild_full_text(pages),
+    }
+
+
+def enrich_pdf_visuals_with_vision(
+    pdf_data: dict[str, Any],
+    source: bytes | str | Path,
+    api_key: str,
+    model_name: str = "gemini-3-flash-preview",
+    max_visual_pages: int = 8,
+) -> dict[str, Any]:
+    """Use Gemini Vision on diagram-heavy pages to extract flowcharts, arrows, tables, and visual labels."""
+    if pdf_data.get("visuals_enriched") or not api_key or not api_key.strip():
+        return pdf_data
+
+    candidates = [p for p in pdf_data.get("pages", []) if p.get("has_visual_diagram")]
+    if not candidates:
+        pdf_data["visuals_enriched"] = True
+        return pdf_data
+
+    candidates.sort(key=lambda p: (p.get("visual_priority", 0), -p["page_num"]), reverse=True)
+    selected = sorted(candidates[:max_visual_pages], key=lambda p: p["page_num"])
+    selected_nums = [p["page_num"] for p in selected]
+
+    from google import genai
+    from google.genai import types
+
+    keys = [k.strip() for k in re.split(r"[,;\s]+", api_key.strip()) if k.strip()]
+    if not keys:
+        return pdf_data
+
+    models_order: list[str] = []
+    for m in [model_name, "gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash", "gemini-flash-lite-latest"]:
+        if m and m not in models_order:
+            models_order.append(m)
+
+    doc, _ = _open_pdf_doc(source, filename=pdf_data.get("title", "lecture.pdf"))
+    page_images: dict[int, bytes] = {}
+    try:
+        for pnum in selected_nums:
+            pix = doc[pnum - 1].get_pixmap(dpi=140)
+            page_images[pnum] = pix.tobytes("png")
+    finally:
+        doc.close()
+
+    enriched_notes: dict[int, str] = {}
+    batch_size = 4
+    for i in range(0, len(selected_nums), batch_size):
+        batch_nums = selected_nums[i : i + batch_size]
+        parts: list[Any] = [
+            (
+                "هذه صفحات من محاضرة طبية تحتوي على مخططات بصرية أو رسومات أو جداول تدفق. "
+                f"أرقام الصفحات بالترتيب: {batch_nums}.\n"
+                "استخرج لكل صفحة **فقط** المعلومات البصرية المهمة التي قد لا تظهر بوضوح في النص العادي "
+                "(مثل اتجاهات الأسهم، العلاقات في المخططات Flowcharts، تسميات الأجزاء التشريحية، أعمدة المقارنات، أو منحنيات).\n"
+                "أعد JSON فقط بصيغة: "
+                '{"page_notes": {"<page_num>": "وصف بصري علمي مركز بالعربية مع المصطلحات الإنجليزية في سطرين أو 3"}}'
+            )
+        ]
+        for pnum in batch_nums:
+            parts.append(f"Page {pnum}:")
+            parts.append(types.Part.from_bytes(data=page_images[pnum], mime_type="image/png"))
+
+        raw_json = ""
+        for k in keys:
+            client = genai.Client(
+                api_key=k,
+                http_options=types.HttpOptions(timeout=75000, retry_options=types.HttpRetryOptions(attempts=1)),
+            )
+            for m_name in models_order:
+                try:
+                    resp = client.models.generate_content(
+                        model=m_name,
+                        contents=parts,
+                        config=types.GenerateContentConfig(
+                            temperature=0.2,
+                            response_mime_type="application/json",
+                        ),
+                    )
+                    if getattr(resp, "text", None):
+                        raw_json = resp.text
+                        break
+                except Exception:
+                    continue
+            if raw_json:
+                break
+
+        if raw_json:
+            try:
+                parsed = json.loads(raw_json)
+                notes_map = parsed.get("page_notes", parsed) if isinstance(parsed, dict) else {}
+                for k_num, note_txt in notes_map.items():
+                    try:
+                        p_idx = int(str(k_num).strip())
+                    except ValueError:
+                        continue
+                    note_clean = str(note_txt or "").strip()
+                    if note_clean and p_idx in batch_nums:
+                        enriched_notes[p_idx] = note_clean
+            except Exception:
+                continue
+
+    if enriched_notes:
+        pages_by_num = {p["page_num"]: p for p in pdf_data.get("pages", [])}
+        for pnum, note in enriched_notes.items():
+            if pnum in pages_by_num:
+                p = pages_by_num[pnum]
+                p["visual_notes"] = note
+                marker = f"[محتوى بصري/مخطط في صفحة {pnum}]: {note}"
+                if marker not in p["text"]:
+                    p["text"] = f"{p['text']}\n{marker}".strip()
+                    p["words"] = len(p["text"].split())
+        pdf_data["full_text"] = _rebuild_full_text(pdf_data["pages"])
+        pdf_data["total_words"] = sum(p["words"] for p in pdf_data["pages"])
+
+    pdf_data["visuals_enriched"] = True
+    pdf_data["enriched_page_nums"] = sorted(enriched_notes.keys())
+    return pdf_data

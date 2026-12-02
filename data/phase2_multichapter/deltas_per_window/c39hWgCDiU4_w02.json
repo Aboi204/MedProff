@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "لو بصينا على الرسمة بتاعتنا لوحدتين متجاورتين من الـ alveoli، خلينا الأول نفهم الميزان الطبيعي قبل ما نتكلم عن أي مرض. في الشخص الطبيعي، لما بيعمل مجهود عضلي ويزيد الـ metabolic demand، الجهاز التنفسي بيستجيب تلقائيا بزيادة الـ minute ventilation وتنشيط الـ capillary recruitment، فكمية الـ oxygen uptake تزيد بنفس المقدار اللي زاد بيه المجهود، ويفضل الميزان متوازن. طيب تخيل معايا لو فيه منطقة في الرئة اتعرضت لـ chronic interstitial fibrosis على مدار سنين؛ جدار الـ alveoli في المنطقة دي بقى سميك وصلب، يعني فقد الـ compliance بتاعته. لما المريض ده يطلع سلم أو يعمل مجهود، الـ oxygen demand هيزيد كالعادة، لكن الحتة المتليفة دي ما تقدرش تتمدد وتستوعب هواء أو دم إضافي، وهنا يظهر ضيق النفس مع المجهود كحالة stable chronic limitation. ولو فكرنا بمنطق الميزان، هل ينفع نعتمد على رفع ضغط الهواء لوحده عشان نفتح الأنسجة المتليفة؟ لأ، لأن الضغط الزيادة هيروح للـ healthy alveoli اللي لسه مرنة ومش هيصلح الجزء المتليف، فالحل الأذكى إننا نقلل كفة الـ demand بتهدئة المجهود وتقليل استهلاك الطاقة عشان القدرة المتاحة تكفي الجسم. لكن لو على نفس الرسمة حصل فجأة injury أدى إلى partial exudate يسد المساحة المتبقية، المريض هيشتكي من تغير مفاجئ في حدة النفس، ودي مرحلة غير مستقرة لأن السد الجزئي ده لو كمل وتحول إلى complete alveolar filling يبقى دخلنا في acute respiratory failure.",
+  "pacing_guide": "Expand ~2.5–3x relative to terse textbook bullets when building the foundational supply–demand balance, deriving why rigid lesions break intuitive supply-boosting therapy, and tracing the continuous progression from chronic stability to acute partial and complete failure; defer isolated lab/ECG/protocol checklists until the causal arc is complete.",
+  "structural_recipe": "1. Mental-Chalkboard Unit: Sketch two parallel anatomical/functional units (healthy vs. chronically diseased) paired with a two-pan balance scale (Demand vs. Supply/Capacity). 2. Normal Physiology Baseline: Show how healthy tissue proportionally scales supply to meet rising demand during stress. 3. Chronic Structural Lesion & Therapeutic Deduction: Add fixed structural rigidity/narrowing to one unit, deduce effort-induced symptoms, prove Socratic-style why supply-forcing interventions act only on the healthy unit, and pivot to lowering the Demand pan as the rational management lever. 4. Temporal Crisis Continuum: On the exact same drawing, introduce acute structural disruption progressing from partial compromise (unstable clinical change) to complete occlusion/failure (irreversible tissue injury).",
+  "subpattern_id": "balance_scale_continuum_to_management",
+  "thinking_exemplar": "بدل ما أقرأ الـ chronic dyspnea والـ acute respiratory failure كقوائم منفصلة، هأرتب الشرح حوالين ميزان الـ metabolic demand قصاد الـ alveolar gas exchange capacity. الأول أبني الأساس الفسيولوجي: في الرئة السليمة، مع أي مجهود الـ minute ventilation والـ capillary recruitment بيزيدوا بنفس قدر زيادة الطلب. بعدين أحط على نفس الرسمة وجود chronic interstitial fibrosis: الأنسجة المتليفة فقدت مرونتها، فدفع الهواء بضغط أعلى هيوسع الحويصلات السليمة ومش هيفتح المتليفة، وبالتالي التدخل المنطقي يركز على تقليل الـ oxygen demand وتهدئة المجهود عشان السعة المتاحة تكفي. أخيرا أنتقل على نفس الرسمة من الحالة المستقرة للـ acute decompensation: لو حصل partial alveolar exudate مفاجئ، النفس يتغير فجأة ويبقى unstable، لأن تطوره إلى complete consolidation تاني يوم يدخل المريض في respiratory failure كامل.",
+  "title": "Supply–Demand Balance Scale & Chronic-to-Acute Continuum Deduction",
+  "when_to_use": "Use when a textbook separates chronic stable disease, acute decompensation, and treatment mechanisms into disconnected bullet lists—especially when structural rigidity/narrowing prevents boosting the supply side and forces management to target the demand side of a physiological balance.",
+  "source_chapter": "ch05_cardio",
+  "source_video_id": "c39hWgCDiU4",
+  "tags": [
+   "supply_demand_balance",
+   "chronic_to_acute_continuum",
+   "structural_compliance_loss",
+   "therapeutic_lever_deduction",
+   "chalkboard_vessel_bifurcation",
+   "partial_vs_complete_occlusion"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading the textbook's three compressed blocks linearly (ACS definitions -> vasodilator hemodynamic bullet list -> AMI diagnostic/CCU checklist), Dr. Fouda reconstructs a continuous pathophysiological and therapeutic arc: (1) he starts upstream with chronic/classic stable angina (absent from the ACS excerpt) to anchor the baseline lesion; (2) he pulls management logic directly inside the stable-angina mechanism (why coronary vasodilators fail on a fibrotic stenosis and why reducing cardiac work via bradycardia/beta-blockade restores balance) instead of leaving drug effects as a detached list; and (3) he advances temporally along the same plaque from stable narrowing -> plaque fissure/rupture with partial occlusion (unstable angina) -> complete occlusion and necrosis (MI), holding off static diagnostic checklists (ECG, troponin, CCU admission) until the causal story is established.",
+ "axis_2_prerequisite": "Before defining unstable angina or drug effects, he builds three missing foundations: (1) end-artery / non-compensating collateral anatomy (when one coronary branch narrows, the neighboring branch cannot adequately compensate for the downstream territory); (2) normal physiological metabolic-sympathetic coronary autoregulation framed as a two-pan balance scale ('الميزان') where exertion-driven strain, metabolites, and sympathetic stimulation normally dilate coronaries in exact proportion to increased cardiac work; and (3) loss of vascular compliance (chronic cholesterol deposition turns the vessel wall fibrotic and rigid, permanently abolishing its ability to dilate).",
+ "axis_3_causal_deduction": "He converts static definitions and bullet lists into unbroken if-then causal chains: (1) Exertion -> sympathetic stimulation + ↑ cardiac work -> healthy vessel dilates via metabolites, whereas fibrotic atherosclerotic branch cannot dilate -> supply lags behind demand -> exertional chest pain. (2) Because the fibrotic segment cannot dilate, a vasodilator preferentially dilates the healthy branch rather than the fixed stenosis; therefore, looking at the two-pan Work vs. Perfusion scale, therapy must lower the Work pan (bradycardia -> ↓ O2 demand -> the reduced blood flow becomes sufficient). (3) On the same plaque, chronic stability persists while the cap is intact; once the cholesterol plaque fissures/ruptures, extruded subintimal cholesterol, calcium, and blood cause sudden partial occlusion -> sudden change in pain character -> labeled 'unstable' precisely because partial occlusion today risks progressing to complete occlusion and cell necrosis (myocardial infarction) tomorrow.",
+ "axis_4_calm_socratic_chalkboard": "Mental-chalkboard spatial cues: (1) A shared two-branch coronary diagram where one branch has progressive subintimal cholesterol deposition narrowing the lumen while the adjacent branch remains healthy; (2) a two-pan balance scale pitting Cardiac Work / O2 demand against Coronary Perfusion; (3) visualizing the cholesterol plaque as a layered wall ('plaque يعني طبقة') that develops a fissure/tear through which subintimal cholesterol, calcium, and blood extrude into the lumen, progressing from partial narrowing to complete blockage. Calm Socratic questions: (a) 'Why does chest pain appear specifically on exertion?' -> contrasting normal proportional dilation with a rigid fibrotic pipe; (b) 'If a segment is fibrotic and can neither dilate nor constrict, what happens when you give a vasodilator?' -> deducing healthy-branch preference and shifting to work reduction; (c) 'Why is sudden partial plaque-rupture angina classified as unstable?' -> deducing the imminent risk of progression from partial occlusion to complete occlusion and necrosis. All personal catchphrases, colloquial humor, and dramatized phone-call/exam theater are stripped.",
+ "axis_5_pacing_profile": {
+  "density_type": "conceptual_continuum_unpacking",
+  "expansion_ratio": 2.85,
+  "pacing_rule": "Expand ~2.5–3x over terse diagnostic and pharmacologic bullets to build the underlying supply–demand balance, derive therapeutic failure/success on rigid vs. compliant tissue, and walk along the chronic-to-acute lesion continuum while deferring static lab/ECG/protocol checklists until the mechanism is complete."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "supply_demand_balance",
+  "chronic_to_acute_continuum",
+  "structural_compliance_loss",
+  "therapeutic_lever_deduction",
+  "chalkboard_vessel_bifurcation",
+  "partial_vs_complete_occlusion"
+ ],
+ "window_id": "c39hWgCDiU4_w02",
+ "video_id": "c39hWgCDiU4",
+ "chapter_key": "ch05_cardio",
+ "window_role": "mechanistic_core"
+}

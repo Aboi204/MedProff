@@ -1,0 +1,35 @@
+{
+ "unit_id": "kcFQQv0nqDA_u01",
+ "video_id": "kcFQQv0nqDA",
+ "topic": "Lecture Opening and Six-Part Roadmap for Remaining Direct-Acting Sympathomimetics",
+ "category": "lecture_opening_or_recap",
+ "duration_sec": 62.6,
+ "previous_tail": "",
+ "verbatim": "اهلا بيكو يا شباب وتعالوا نكمل بقية Sympathomimetics ما زلنا بنتكلم في Direct Acting Sympathomimetics في الفيديو اللي فات اتكلمنا على ال Adrenaline باستفادة علشان قلت لك ان هو Prototype و قلت لك ان احنا بعد ما نتخلص ال Epinephrine هنبتدي نتكلم على بقية العيلة بس باختصار تاني دوا بعد ال Epinephrine هناخده او يعني بمعنى اخر في الفيديو ده هنتكلم على الادوية الاتية او Norepinephrine اتنين هكلمك على Dopamine هنتكلم على Dobutamine وهنتكلم على beta2 agonists سواء selective أو non-selective وهنتكلم نمر 5 على Dopamine receptor قبل Dopamine alpha agonists وبعدين Dopamine receptor agonists هؤلاء الأدواء التي سنتحدث عنها في هذا الفيديو",
+ "approach_chain": {
+  "analogies_and_cases": [],
+  "deduction_over_rote": "Frames the upcoming six drugs/classes through Prototype-based compression rather than isolated memorization: mastering the Adrenaline/Epinephrine prototype first enables concise, comparative coverage (باختصار) of the rest of the family, reinforced by an explicit 6-item structural roadmap before detailed mechanisms begin.",
+  "exam_and_clinical_traps": [],
+  "prerequisite_bridge": "Re-anchors the lecture within Sympathomimetics -> Direct Acting Sympathomimetics and explicitly bridges from the previous lecture on Adrenaline (Epinephrine), recalling that it was taught in depth as the family's Prototype so the remaining drugs can now be covered concisely (باختصار) by building on that foundation.",
+  "socratic_questions": [],
+  "structural_reordering": [
+   "Taxonomic orientation first: confirm position in Direct Acting Sympathomimetics before naming any new drug.",
+   "Prototype compression link: connect Epinephrine (previous video) directly to Norepinephrine as the second drug in sequence.",
+   "Group individual non-epinephrine catecholamines consecutively (1. Norepinephrine, 2. Dopamine, 3. Dobutamine) before moving to receptor-class categories.",
+   "Order receptor-selective classes systematically, self-correcting mid-delivery so 5. alpha agonists precedes 6. Dopamine receptor agonists after 4. beta2 agonists (selective and non-selective)."
+  ]
+ },
+ "book_input_text": "",
+ "pedagogical_thinking": "هبدأ الفيديو بترحيب ودي بالطلبة علشان أشد انتباههم من أول ثانية، وبعدها فورًا أثبّت موقعنا في خريطة الـ Sympathomimetics وأأكد إننا ما زلنا جوه عيلة الـ Direct Acting Sympathomimetics. قبل ما أدخل في أي دواء جديد، لازم أربط بالـ Prerequisite اللي بنينا عليه المرة اللي فاتت وهو الـ Adrenaline (Epinephrine)؛ وهنا بوضّح لهم الحكمة المنهجية: إني شرحته باستفاضة لأنه هو الـ Prototype، وبناءً عليه إحنا خلصنا القاعدة الأساسية وهناخد بقية العيلة باختصار من غير ما نعيد شرح المبادئ من الصفر، وده بيطمن الطالب وبيخليه يركز على الفروقات بدل الحفظ. بعدها برسم خريطة طريق واضحة ومُرقّمة لمحتوى الفيديو كله في 6 عناصر: أبدأ بباقي الـ Catecholamines بالترتيب (Norepinephrine كتانِي دواء بعد الـ Epinephrine، ثم Dopamine، ثم Dobutamine)، وبعدين أنتقل للأدوية الموجهة لمستقبلات محددة (beta2 agonists سواء selective أو non-selective، ثم الـ alpha agonists — مع الحرص إني أصلّح الترتيب فورًا وأقدّم الـ alpha agonists على الـ Dopamine receptor agonists علشان أخلص مستقبلات الأدرينالين قبل مستقلات الدوبامين — وأختم بـ Dopamine receptor agonists). الوحدة دي افتتاحية وتوجيهية بالكامل؛ فمافيش فيها استنتاج تأثيرات أو أمثلة سريرية أو أسئلة سقراطية أو أفخاخ امتحانات لسه، وظيفتها تثبيت الخريطة الذهنية تمهيدًا للشرح الفعلي بدايةً من Norepinephrine.",
+ "signature_transitions": [
+  "اهلا بيكو يا شباب وتعالوا نكمل بقية Sympathomimetics",
+  "ما زلنا بنتكلم في Direct Acting Sympathomimetics",
+  "في الفيديو اللي فات اتكلمنا على ال Adrenaline باستفادة علشان قلت لك ان هو Prototype",
+  "هنبتدي نتكلم على بقية العيلة بس باختصار",
+  "تاني دوا بعد ال Epinephrine هناخده",
+  "او يعني بمعنى اخر في الفيديو ده هنتكلم على الادوية الاتية",
+  "اتنين هكلمك على",
+  "هؤلاء الأدواء التي سنتحدث عنها في هذا الفيديو"
+ ],
+ "slide_bullets": "Direct-Acting Sympathomimetics (Remaining Agents — Lecture Outline)\n- Context: Continuation of direct-acting sympathomimetics following Epinephrine (Adrenaline).\n- Remaining drugs and agonist classes covered:\n  1. Norepinephrine\n  2. Dopamine\n  3. Dobutamine\n  4. Beta2 agonists (selective and non-selective)\n  5. Alpha agonists\n  6. Dopamine receptor agonists"
+}

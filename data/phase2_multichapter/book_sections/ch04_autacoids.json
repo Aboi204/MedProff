@@ -1,0 +1,1562 @@
+[
+ {
+  "section_id": "ch04_autacoids_s001",
+  "title": "Part 1: | Autacoids",
+  "level": 1,
+  "page_start": 3,
+  "page_end": 3,
+  "text": "Inflammation is the complex biological response of vascular tissues to harmful\nstimuli. Injury produces locally-acting substances that initiate inflammatory response\nand activate the repair process. These substances are termed 'autacoids'."
+ },
+ {
+  "section_id": "ch04_autacoids_s002",
+  "title": "Examples of autacoids:",
+  "level": 3,
+  "page_start": 3,
+  "page_end": 3,
+  "text": " Amino acid derivatives: e.g. histamine and 5-HT (serotonin).\n Vasoactive peptides: e.g. angiotensin, kinins and endothelins.\n Fatty acid derivatives: e.g. prostaglandins, thromboxanes, leukotrienes, etc.\n The family of cytokines: e.g. interleukins, interferones, TNF, growth factors, etc."
+ },
+ {
+  "section_id": "ch04_autacoids_s003",
+  "title": "█ Histamine",
+  "level": 2,
+  "page_start": 3,
+  "page_end": 3,
+  "text": " Histamine is formed from the amino acid histidine by the action of histidine\ndecarboxylase and stored mainly in mast cells. Non-mast cell histamine is found\nin several tissues including the brain.\n No clinically useful drugs affect the synthesis or metabolism of histamine, but\ncertain drugs can cause release of histamine from mast cells as a side effect.\nHistamine release: can occur through 2 processes:\n Ca2+ dependent mechanism:\nby fixation of IgE to the surface of mast cell with\n2+\nsubsequent activation of the complement, this causes Ca | influx and\ndegranulation of mast cells. Many drugs can induce this type e.g. penicillin.\n Ca2+ independent mechanism:\n– Displacement of histamine from storage granules by drugs: e.g. morphine,\ntubocurarine, vancomycin, and amine antibiotics.\n– Mast cell damage: by venoms, or mechanical trauma."
+ },
+ {
+  "section_id": "ch04_autacoids_s004",
+  "title": "Pharmacological effects of histamine",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "Histamine acts on at least 4 types of receptors:"
+ },
+ {
+  "section_id": "ch04_autacoids_s005",
+  "title": "R Postreceptor Site | Effect - mechanism",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "H1 Gq | CNS | Functions related to appetite and satiety\n↑ IP3 & DAG | Nonvascular | Spasm (→ bronchoconstriction, GIT spasm).\nsmooth ms\nBlood vessels – VD of microcirculation (arterioles and\nprecapillary sphincters) → ↑ capillary\npermeability (edema) and fall of BP.\n– This VD is due to release of NO from\nvascular endothelium.\nExocrine glds | ↑ exocrine secretions (bronchial, lacrimal, etc)\nSensory nerves Pain and itching\nH2 Gs | Gastric parietal ↑ HCl secretion.\n↑ cAMP | cells\nHeart | ↑ cardiac contractility and HR.\nMast cells | ↓ histamine release (-ve feed back effect).\nH3 Gi | CNS and | Wakefulness and modulation of other\n↓ cAMP | presynaptic | neurotransmitters release.\nnerve endings\nH4 Gi | Inflammatory | Regulation of the inflammatory response\n↓ cAMP | cells"
+ },
+ {
+  "section_id": "ch04_autacoids_s006",
+  "title": "Clinical uses of histamine",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": " Histamine itself has no clinical applications.\n Some selective agonists are available for diagnostic purposes only e.g. test for\ngastric secretion."
+ },
+ {
+  "section_id": "ch04_autacoids_s007",
+  "title": "Histamine antagonists",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "■ Physiological antagonists (adrenaline): adrenaline reverses all the effects of\nhistamine by action on different receptors (see ANS)."
+ },
+ {
+  "section_id": "ch04_autacoids_s008",
+  "title": "■ Histamine receptor antagonists:",
+  "level": 2,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "– H -blockers: e.g. diphenhydramine, loratidine, etc. (see below)\n– H -blockers: e.g. cimetidine, ranitidine, famotidine, etc. (see GIT)\n– H and H -blockers: are not yet available for clinical use.\n3 | 4"
+ },
+ {
+  "section_id": "ch04_autacoids_s009",
+  "title": "■ Histamine release inhibitors (mast cell stabilizers): ketotifen and cromoglycate",
+  "level": 2,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "2+\nThey inhibit Ca influx into mast cells and prevent mast cell degranulation."
+ },
+ {
+  "section_id": "ch04_autacoids_s010",
+  "title": "■ Desensitization therapy (immunotherapy):",
+  "level": 2,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "Immunotherapy is a process in which an allergic patient can become\ndesensitized to antigens that trigger allergic responses. Small doses of the\nallergic substance are injected weekly. Each week the dose is increased.\nGradually a protective antibody (IgG) is formed to block the allergic reaction.\nMany patients notice an improvement within 6 months."
+ },
+ {
+  "section_id": "ch04_autacoids_s011",
+  "title": "█ H1-receptor antagonists - 1st generation H1 blockers | 2nd generation H1 blockers",
+  "level": 2,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "Examples | Diphenhydramine | Loratidine\nDimenhydrinate | Azelastine\nClemastine | Cetirizine\nAntazoline | Fexofenadine\nCyclizine - Meclizine\nnd\nChlorpheniramine | Ketotifen is a 2 gen H1 blocker\nPromethazine | and mast cell stabilizer (see\nCyproheptadine | respiratory pharmacology).\nCNS | They can cross BBB (more | Cannot cross BBB (less lipophilic)\neffects | lipophilic) and exert significant | and have little or no CNS actions\nCNS actions\nPotency | Less potent H1 blockers | More potent H1 blockers\nEffects | – Relief of itching, pain and allergic response.\nrelated to | – ↓ capillary permeability and inflammatory edema induced by\nH1 | histamine\nblocking | – ↓ bronchoconstriction, bronchial secretions, lacrimation, etc.\nOther | Sedation: but excitation or even\neffects | convulsions may occur in some\ncases (especially in children or\nwith high doses)."
+ },
+ {
+  "section_id": "ch04_autacoids_s012",
+  "title": "Atropine-like actions: most of",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "the first generation drugs can\nblock peripheral muscarinic | Not present\nreceptors leading to urine\nretention and blurred vision.\nAntiemetic action: useful in\npreventing motion sickness."
+ },
+ {
+  "section_id": "ch04_autacoids_s013",
+  "title": "α-receptor blocking action:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 6,
+  "text": "leading to orthostatic (postural)\nhypotension in susceptible\nindividuals."
+ },
+ {
+  "section_id": "ch04_autacoids_s014",
+  "title": "5-HT receptor blocking action",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "(especially cyproheptadine): so it\nis useful drug for treating\ncarcinoid syndrome.\nDuration of | 3-8 h | 3-24 h\naction\nTherapeutic ■ Allergic conditions:\nuses | – The use of H1-blockers is effective in allergic conditions in which\nhistamine is the primary mediator (e.g. allergic rhinitis and\nurticaria).\n– N.B. In bronchial asthma, which involves several mediators, the\nuse of H1-blockers is generally ineffective."
+ },
+ {
+  "section_id": "ch04_autacoids_s015",
+  "title": "■ Motion sickness and vestibular disturbances:",
+  "level": 2,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "– The first-generation H1-blockers (especially diphenhydramine and\npromethazine) are effective in preventing motion sickness, but their\nefficacy in Ménièrs's disease is not established.\n– They act by blocking H1 and muscarinic receptors in the\nvestibulocerebellar pathway.\n– N.B. Scopolamine remains the most effective treatment for motion\nsickness."
+ },
+ {
+  "section_id": "ch04_autacoids_s016",
+  "title": "■ Carcinoid syndrome:",
+  "level": 2,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "– Carcinoid syndrome is caused by a serotonin-secreting neoplasm\nof the enterochromaffin cells of the GIT.\n– When the tumor is not operable, cyproheptadine and other 5-HT\nblockers can be used to block 5-HT receptors.\nAdverse | – Sedation with impaired | The second-generation drugs\neffects | concentration, but rarely | are metabolized by the hepatic\nexcitation and convulsions | CYP450 enzymes. Some of the\nmay occur in children after | early drugs in this group\ntoxic doses. | prolonged the QT interval and\ncaused serious arrhythmia"
+ },
+ {
+  "section_id": "ch04_autacoids_s017",
+  "title": "– Anticholinergic (atropine-",
+  "level": 2,
+  "page_start": 6,
+  "page_end": 7,
+  "text": "(torsade de pointes) when given\nlike) actions: this may cause\nwith other drugs that inhibit\nurine retention, dry mouth and\nCYP450 system (e.g.\nblurred vision.\nketoconazole), and in patients\n– Orthostatic hypotension due with liver disease. These drugs are\nto their α-receptor blocking | now withdrawn from the market.\naction.\nInteractions These drugs can potentiate the | Dangerous arrhythmia when\nsedative effect of hypnotics, | given with other drugs that inhibit\nalcohol, etc. | CYP450 system."
+ },
+ {
+  "section_id": "ch04_autacoids_s018",
+  "title": "█ Serotonin (5-hydroxytryptamine; 5-HT)",
+  "level": 2,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT is formed from the amino acid tryptophane and stored mainly in the\nenterochromaffin tissue of the GIT (90%) and platelets (10%). Serotonin is found\nalso as a transmitter in many areas within the CNS. Like histamine, no clinically\nuseful drugs affect the synthesis or metabolism of 5-HT, but many drugs can act on\n5-HT receptors as agonists or antagonists."
+ },
+ {
+  "section_id": "ch04_autacoids_s019",
+  "title": "Pharmacological actions of 5-HT",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT acts on at least 7 types of receptors:"
+ },
+ {
+  "section_id": "ch04_autacoids_s020",
+  "title": "Distribution | Postreceptor Effect - mechanism",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT | CNS, cranial | Gi | Role in anxiety, cognitive function,"
+ },
+ {
+  "section_id": "ch04_autacoids_s021",
+  "title": "1A",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT | blood vessels | ↓cAMP | appetite, thermoregulation, memory,"
+ },
+ {
+  "section_id": "ch04_autacoids_s022",
+  "title": "1B",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT | nociception"
+ },
+ {
+  "section_id": "ch04_autacoids_s023",
+  "title": "1D",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT | VC of cranial BV."
+ },
+ {
+  "section_id": "ch04_autacoids_s024",
+  "title": "1E",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "5-HT | Platelets | Gq | Platelet aggregation (5HT )\n2A | 2A\n5-HT | smooth muscle, | ↑ IP3 | VC and smooth muscle contraction"
+ },
+ {
+  "section_id": "ch04_autacoids_s025",
+  "title": "2B",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "CNS\n5-HT | Hallucinations"
+ },
+ {
+  "section_id": "ch04_autacoids_s026",
+  "title": "2C",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "+\n5-HT | Area postrema, | Na ion | Nausea and vomiting\nenteric nervous | channel | Nociception (pain)\nsystem\n5-HT | CNS and enteric Gs | ↑ GIT motility and secretions\nnervous system | ↑ cAMP\n5-HT | CNS | Gi | ?"
+ },
+ {
+  "section_id": "ch04_autacoids_s027",
+  "title": "5A",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "↓cAMP\n5-HT | CNS | Gs | Anxiety, cognitive function,"
+ },
+ {
+  "section_id": "ch04_autacoids_s028",
+  "title": "6,7",
+  "level": 5,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "↑ cAMP | thermoregulation, memory, nociception"
+ },
+ {
+  "section_id": "ch04_autacoids_s029",
+  "title": "▌5-HT agonists",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "■ Buspirone: (see also CNS)\n– It activates central 5-HT receptors. It"
+ },
+ {
+  "section_id": "ch04_autacoids_s030",
+  "title": "1A",
+  "level": 5,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "is used for treatment of anxiety\ndisorders especially in elderly patients.\n– Therapeutic effect may take as long as\n2 weeks to appear."
+ },
+ {
+  "section_id": "ch04_autacoids_s031",
+  "title": "■ Triptans: sumatriptan, zolmitriptan,",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "naratriptan (see also ANS)\n– They activate 5-HT | receptors."
+ },
+ {
+  "section_id": "ch04_autacoids_s032",
+  "title": "1B/1D",
+  "level": 5,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "– The major use of triptans is the treat-\nment of acute migraine. Activation of\n5-HT receptors inhibits inflammation"
+ },
+ {
+  "section_id": "ch04_autacoids_s033",
+  "title": "1D",
+  "level": 5,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "of meninges, pain transmission, and\nrelease of VD substances e.g. calci-\ntonin gene-related peptide in trigeminal\nneurons. Activation of 5-HT receptors causes VC of the dilated cerebral ves-\n1B\nsels. About 50%–80% of patients report relief from pain within 2 hours.\n– 5-HT activity can cause coronary spasm so; these drugs are contraindicated"
+ },
+ {
+  "section_id": "ch04_autacoids_s034",
+  "title": "1B",
+  "level": 5,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "in patients with ischemic heart disease (IHD)."
+ },
+ {
+  "section_id": "ch04_autacoids_s035",
+  "title": "■ Tegaserod:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "– It is a specific 5-HT agonist. It increases GIT motility so it is used for treatment\nof irritable bowel syndrome with constipation."
+ },
+ {
+  "section_id": "ch04_autacoids_s036",
+  "title": "▌5-HT antagonists - ■ Cyproheptadine:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "– It blocks 5-HT , H , & muscarinic receptors."
+ },
+ {
+  "section_id": "ch04_autacoids_s037",
+  "title": "2 1",
+  "level": 5,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "– It is used for treatment of symptoms of carcinoid tumor and as antiallergic."
+ },
+ {
+  "section_id": "ch04_autacoids_s038",
+  "title": "■ Atypical antipsychotics: Olanzapine, risperidone (see also CNS)",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "– They block 5-HT | and dopamine D receptors in the CNS leading to"
+ },
+ {
+  "section_id": "ch04_autacoids_s039",
+  "title": "2A | 2",
+  "level": 5,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "improvement of the negative symptoms of schizophrenia.\n■ Ondansetron, granisetron: (see also GIT)\n– They selectively block 5-HT receptors centrally (CTZ) and peripherally (GIT).\n– It is used for treatment of nausea & vomiting associated with cancer chemotherapy."
+ },
+ {
+  "section_id": "ch04_autacoids_s040",
+  "title": "█ Kinins (bradykinin)",
+  "level": 2,
+  "page_start": 9,
+  "page_end": 9,
+  "text": " Kinins are potent vasodilator peptides\nformed from protein substrates called\nkininogen by the effect of kallikrein\nenzyme.\n Kinins act on at least 2 subtypes of\nreceptors: B1 and B2. Activation of B2\nreceptors causes VD and ↑ capillary\npermeability, smooth ms contraction\n(bronchoconstriction, GIT colic, etc.), and\nstimulation of sensory nerves causing pain.\n Icatibant | nd\nis a 2 generation decapeptide\nwhich acts as a selective antagonist at\nbradykinin B2 receptors. It is given by s.c.\ninjection for the symptomatic treatment of\nacute attacks of hereditary angioedema.\nIt may also be useful in drug-induced\nangioedema, ascites, and pancreatitis.\n | rd | orally\nRecently, a 3 generation of | active\nB2-receptor antagonists was developed\nand currently under study."
+ },
+ {
+  "section_id": "ch04_autacoids_s041",
+  "title": "█ Endothelins",
+  "level": 2,
+  "page_start": 9,
+  "page_end": 9,
+  "text": " Endothelin is a vasoconstricting peptide produced by the endothelium. There are\n3 isoforms. Endothelin-1 (ET-1) is one of the strongest vasoconstrictors\ncurrently studied.\n Endothelins act on at least 2 subtypes of receptors: ET and ET ."
+ },
+ {
+  "section_id": "ch04_autacoids_s042",
+  "title": "A | B",
+  "level": 5,
+  "page_start": 9,
+  "page_end": 9,
+  "text": " Most of ET-1 effects are mediated through ET receptors present in vascular\nA\nsmooth ms and other tissues. Its activation leads to potent VC, vascular smooth\nms proliferation, cardiac hypertrophy, and elevation of blood pressure.\n Increased production of ET-1 has been implicated in a variety of CVS diseases,\nincluding primary pulmonary hypertension, cardiac hypertrophy, heart failure,\natherosclerosis, and coronary artery disease.\n Bosentan is orally active nonselective blocker of ET and ET receptors, while"
+ },
+ {
+  "section_id": "ch04_autacoids_s043",
+  "title": "A | B",
+  "level": 5,
+  "page_start": 9,
+  "page_end": 9,
+  "text": "ambrisentan is a selective ET blocker. Both drugs are approved for treatment\nA\nof pulmonary hypertension."
+ },
+ {
+  "section_id": "ch04_autacoids_s044",
+  "title": "█ Purines as mediators",
+  "level": 2,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "Nucleosides (adenosine) and nucleotides (ADP and ATP) are extracellular chemical\nmediators. ATP is stored in vesicles and released by exocytosis or through tissue\ndamage. Released ATP is rapidly converted to ADP and adenosine. The three\npurines act on three main families of purine receptors and exert a wide range of\nfunctions."
+ },
+ {
+  "section_id": "ch04_autacoids_s045",
+  "title": "▌Drugs acting on purine receptors: - Adenosine",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "It is a short acting purine A receptor agonist. It is given by i.v. route to inhibit AV\nconduction and converts supraventricular tachycardia to the sinus rhythm in non-\nasthmatic patients (see CVS)."
+ },
+ {
+  "section_id": "ch04_autacoids_s046",
+  "title": "Methylxanthines",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "Caffeine, aminophylline and theophylline are purine A1 receptor antagonists. They\nare used as bronchodilators and CNS stimulants (see respiratory)."
+ },
+ {
+  "section_id": "ch04_autacoids_s047",
+  "title": "█ Fatty acid derivatives (eicosanoids)",
+  "level": 2,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "They are group of fatty acid derivatives derived from arachidonic acid (20 carbons).\nThe family of eicosanoids includes:"
+ },
+ {
+  "section_id": "ch04_autacoids_s048",
+  "title": "Prostaglandins (PGs)",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "PGs are members of fatty acid derivatives. All are derived from arachidonic acid by\nthe action of cyclooxygenase (COX) enzyme which has 3 isoforms:\n COX-1 (physiological; constitutive): is involved in synthesis of protective PGs\n(e.g. PGE , PGI ) responsible for protection of stomach from HCl, regulation of\n2 | 2\nRBF, inhibition of platelet aggregation, etc.\n COX-2 (pathological; inducible): is\ninvolved in synthesis of undesirable\nPGs (e.g. PGF , PGD ) involved in\n2α | 2\ninflammatory | reactions,\nbronchoconstriction, etc.\n COX-3 (central): it is a variant of COX-\n2 that found only in the brain and may\nbe included in synthesis of PGs\nresponsible for fever and pain\nsensation. It is selectively inhibited by\nanalgesic/antipyretic | drugs | e.g."
+ },
+ {
+  "section_id": "ch04_autacoids_s049",
+  "title": "acetaminophen (paracetamol) and",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "dipyrone."
+ },
+ {
+  "section_id": "ch04_autacoids_s050",
+  "title": "Thromboxanes (TXs)",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": " They are also products of cyclooxygenase enzyme.\n They are synthesized in high concentration in platelets.\n They are of 2 forms: TXA (the active form) and TXB (the inactive form)."
+ },
+ {
+  "section_id": "ch04_autacoids_s051",
+  "title": "2 | 2",
+  "level": 5,
+  "page_start": 11,
+  "page_end": 11,
+  "text": " TXA is the most potent endogenous stimulator of platelet aggregation."
+ },
+ {
+  "section_id": "ch04_autacoids_s052",
+  "title": "Leukotrienes (LTs)",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": " They are derived from arachidonic acid by the action of lipooxygenase enzyme.\n They are of 4 main types: LTB , LTC , LTD , and LTE ."
+ },
+ {
+  "section_id": "ch04_autacoids_s053",
+  "title": "4 | 4 | 4 | 4",
+  "level": 5,
+  "page_start": 11,
+  "page_end": 11,
+  "text": " A mixture of LTC , LTD , LTE is termed (the slow-reacting substance of"
+ },
+ {
+  "section_id": "ch04_autacoids_s054",
+  "title": "4 | 4 | 4",
+  "level": 5,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "anaphylaxis = SRS-A) that is released during inflammatory response.\n LTB is powerful bronchoconstrictor and chemotactic for leukocytes."
+ },
+ {
+  "section_id": "ch04_autacoids_s055",
+  "title": "Pharmacological actions of eicosanoids",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "PGs and other eicosanoids act on cell surface G-protein coupled receptors. These\nreceptors are termed DP1-2, EP1-4, FP, etc. The following table summarizes the\nimportant effects of different eicosanoids:"
+ },
+ {
+  "section_id": "ch04_autacoids_s056",
+  "title": "1 | 2 | 2 | 2α | 2 | 4",
+  "level": 5,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "BV | VD | VC | VD\nEdema | + | – | +++\nSevere\nBronchi | Relaxation | Constriction\nconstriction\nPregnant: contraction\nUterus | Contraction | Contraction\nNon-pregnant: relaxation\nKidney | ↑ RBF | ↓ RBF | ?\nPlatelets | ↓aggregation | ↑aggregation\n- ↓ gastric HCl and"
+ },
+ {
+  "section_id": "ch04_autacoids_s057",
+  "title": "Other",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "↑ mucus secretion | Chemotaxis"
+ },
+ {
+  "section_id": "ch04_autacoids_s058",
+  "title": "effects",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "- Hyperpyrexia"
+ },
+ {
+  "section_id": "ch04_autacoids_s059",
+  "title": "Therapeutic uses of prostaglandins - ■ PGE :",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "– PGE1 (Alprostadil) is still available as urethral inserts for treatment of erectile\ndysfunction in men: it produces VD of the vascular smooth muscle of the\ncorpus cavernosum and improves erection.\n– To maintain patency of the ductus arteriosus in infants with congenital\ncyanotic heart diseases until surgical correction is undertaken. The ductus\narteriosus in neonates and infants is highly sensitive to VD by PGE1. Patency\nof the ductus is necessary in those patients to ensure additional oxygenation\nof the blood until surgical correction of the problem is undertaken.\n– Treatment of peptic ulcer: Mesoprostol is approved for use in patients taking\nhigh doses of NSAIDs to prevent gastric ulceration."
+ },
+ {
+  "section_id": "ch04_autacoids_s060",
+  "title": "■ PGE :",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "– Induction of labor near full term (Dinoprostone).\n– Treatment of peripheral vascular disease."
+ },
+ {
+  "section_id": "ch04_autacoids_s061",
+  "title": "■ PGI (Prostacycline):",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "– To inhibit platelet aggregation and prevent thrombosis during\ncardiopulmonary bypass surgery, hemodialysis, and retinal artery occlusion.\n– Treatment of pulmonary hypertension and peripheral vascular disease."
+ },
+ {
+  "section_id": "ch04_autacoids_s062",
+  "title": "■ PGF2α:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "– Induction of labor near full term (Enzaprost).\n– Therapeutic abortion: as vaginal suppositories. It may be combined with\nPGE2 and mifepristone (anti-progesterone) to produce more powerful uterine\ncontraction.\n– Treatment of open-angle glaucoma: to dilate uveoscleral vessels and\nenhance uveoscleral outflow (↑ drainage) of aqueous humor (Latanoprost).\n■ Thromboxanes and leukotrienes: they have NO current clinical uses."
+ },
+ {
+  "section_id": "ch04_autacoids_s063",
+  "title": "█ INHIBITORS OF EICOSANOIDS",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "■ Corticosteroids: they inhibit phos-\npholipase A enzyme and conse-\nquently inhibit synthesis of ALL the\neicosanoids family (see endocrine\npharmacology)."
+ },
+ {
+  "section_id": "ch04_autacoids_s064",
+  "title": "■ Non-steroidal | anti-inflammatory",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "drugs (NSAIDs): they inhibit cy-\nclooxygenase enzyme:\n– Classical NSAIDs (e.g. aspirin)\ninhibit all COX enzyme non-\nselectively.\n– Newer NSAIDs (e.g. celecoxib) in-\nhibit COX-2 selectively."
+ },
+ {
+  "section_id": "ch04_autacoids_s065",
+  "title": "■ Leukotriene inhibitors: - Zafirlukast and Montelukast:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "– They block leukotriene receptors.\n– They are absorbed orally. Zafirlukast it is given twice daily but Montelukast is\ngiven once daily.\n– Uses: LTs receptor antagonists are new drugs to be used in the treatment of\nbronchial asthma and other inflammatory conditions."
+ },
+ {
+  "section_id": "ch04_autacoids_s066",
+  "title": "Zileuton:",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": "– It inhibits 5-lipooxygenase enzyme leading to decrease LTs synthesis.\n– Uses: treatment of bronchial asthma and other inflammatory conditions."
+ },
+ {
+  "section_id": "ch04_autacoids_s067",
+  "title": "Classification - ■ Non-selective COX inhibitors (inhibit COX-1 and COX-2):",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "– Salicylic acid derivatives: aspirin, aloxiprine, aminosalicylic acid, diflunisal,\nmethyl salicylate, etc."
+ },
+ {
+  "section_id": "ch04_autacoids_s068",
+  "title": "– Acetic acid derivatives:",
+  "level": 2,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "– Carboxylic acetic acid: indomethacin, sulindac, etodolac.\n– Phenyl acetic acid: diclofenac\n– Propionic acid derivatives: iboprufen, ketoprofen, fenoprufen, naproxen.\n– Fenamic acid derivatives: mefenamic acid, fulfenamic acid.\n– Pyrazolone derivatives: phenylbutazone, azapropazone\n– Oxicams: piroxicam, tinoxicam.\n■ Selective COX-2 inhibitors: celecoxib, etoricoxib, meloxicam."
+ },
+ {
+  "section_id": "ch04_autacoids_s069",
+  "title": "▌Acetylsalicylic acid (Aspirin) - Chemistry and pharmacokinetics",
+  "level": 2,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Oral absorption is complete; most of absorption occurs from the stomach and\nupper GIT.\n Widely distributed to all tissues including CNS.\n Metabolism of salicylates occurs by the hepatic microsomal enzymes.\n– At low doses, elimination is done by the first-order process.\n– At high doses, elimination is done by the zero-order process.\n Excretion is increased by alkalinization of urine (pH 8) because in alkaline urine,\nmost of aspirin is ionized and less re-absorbable."
+ },
+ {
+  "section_id": "ch04_autacoids_s070",
+  "title": "Mechanism and pharmacological effects",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "Aspirin is non-selective and irreversible COX inhibitor leading to inhibition of both\nPGs and TXs. This distinguishes it from other NSAIDs, which reversibly inhibit COX\nenzyme.\nAnalgesic action: for mild to moderate intensity pain (not severe pain).\nMechanism:\n– Peripheral effect: decrease PGs synthesis in the peripheral inflamed tissues.\n– Central effect: decrease PGs synthesis in the subcortical sites (thalamus and\nhypothalamus)."
+ },
+ {
+  "section_id": "ch04_autacoids_s071",
+  "title": "Antipyretic effect:",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "Aspirin is antipyretic but NOT hypothermic agent i.e. it can lower elevated body\ntemperature but not normal body temperature.\nMechanism:\n– Decrease PGE synthesis in the hypothalamus.\n– Decrease the hypothalamic response to interleukin-1 (endogenous pyrogen).\n– Cutaneous VD and increase sweating."
+ },
+ {
+  "section_id": "ch04_autacoids_s072",
+  "title": "Anti-inflammatory, anti-immunological and anti-rheumatic effects:",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "Mechanism:\nBy inhibition of COX enzyme, it ↓ synthesis of PGs and TXs, and possibly other\ninflammatory mediators leading to:\n– Decrease inflammatory cell activation and chemotaxis.\n– Decrease capillary permeability.\n– Decrease hyaluronidase enzyme and inhibits spread of inflammation.\n– Stabilize lysosomal membranes of inflammatory cells."
+ },
+ {
+  "section_id": "ch04_autacoids_s073",
+  "title": "Respiratory effects:",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "– Low toxic doses: produce metabolic acidosis → compensatory\nhyperventilation to wash excess CO → prolonged respiratory alkalosis.\n– High toxic doses: produce metabolic acidosis together with inhibition of RC →\ndeath from severe acidosis."
+ },
+ {
+  "section_id": "ch04_autacoids_s074",
+  "title": "CVS effects:",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 16,
+  "text": "– Therapeutic doses: no significant effect on the CVS.\n– Toxic doses: inhibit VMC leading to circulatory failure.\nGIT effects: salicylates can produce 2 types of gastric ulcer:\n– Acute gastric ulcer: occurs as a result of acute ingestion of large doses of\nsalicylates. The pathogenesis is related to trapping of salicylate ions inside the\ngastric mucosal cells leading to acute, painful gastric bleeding.\n– Chronic gastric ulcer: occurs as a result of chronic ingestion of salicylates. The\npathogenesis is related to chronic inhibition of the protective PGE , PGE and\n1 | 2\nPGI synthesis leading to chronic ulceration and chronic blood loss.\nHepatic effects: salicylates can produce 2 types of hepatic injury:\n– Mild hepatic injury: it is dose-dependent, reversible and asymptomatic. There\nmay be mild increase in serum transaminases (SGOT and SGPT).\n– Severe hepatic injury: “Reye’s syndrome”: it is a\nrare and fatal condition occurs if aspirin is used to\ncontrol fever of some viral infections (e.g. chicken\npox, influenza, etc.) in children below 12 years\nold. There is severe fatty infiltration of the liver,\npancreas, | and | kidney | associated | with\nencephalopathy. The etiology is unknown.\nManagement is supportive."
+ },
+ {
+  "section_id": "ch04_autacoids_s075",
+  "title": "Hematologic effects:",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "– Antiplatelet action: aspirin inhibit platelet aggregation by:\n– Irreversible inhibition of COX enzyme → ↓ TXA → ↓ platelet aggregation.\n– Irreversible acetylation of platelet cell membranes → ↓ platelet adhesions.\n– Decrease platelet ADP synthesis → decrease platelet accumulation.\n– Aspirin in high doses (> 6 gm /day) inhibits hepatic prothrombin (factor II)\nsynthesis → prolong bleeding time."
+ },
+ {
+  "section_id": "ch04_autacoids_s076",
+  "title": "Renal effects:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": "– Analgesic nephropathy: it is chronic renal\nAspirin in a dose of 75-\nfailure due to chronic abuse of analgesics,\n150mg is not thought to\nwhich produce chronic renal ischemia due to\nhave a significant effect on\ndecrease synthesis of renal PGE and PGI | plasma urate levels - the\n2 | 2.\n– | British Society for Rheu-\nSalt and water retention: due to decrease RBF\nmatology recommend it\nand increase aldosterone\nshould be continued if re-\n– Antagonize diuretic effect of diuretics and\nquired for cardiovascular\nantihypertensive effects of β-blockers: due to | prophylaxis.\ndecrease synthesis of PGE .\n– Uric acid excretion: small-to-moderate doses of\naspirin can ↓ uric acid excretion and thus contraindicated in patients with gout."
+ },
+ {
+  "section_id": "ch04_autacoids_s077",
+  "title": "Metabolic effects:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": "– High doses cause uncoupling of oxidative phosphorylation → tachycardia and\nhyperpyrexia."
+ },
+ {
+  "section_id": "ch04_autacoids_s078",
+  "title": "Uterus:",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": "– Prolongation of pregnancy and delay of\nlabor due to inhibition of PGs necessary for\nuterine contraction during labor. The use of\nNSAIDs after 20 weeks of pregnancy is not\nrecommended."
+ },
+ {
+  "section_id": "ch04_autacoids_s079",
+  "title": "Therapeutic uses of salicylates",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 18,
+  "text": " As analgesic and antipyretic: in mild-to-\nmoderate pain e.g. headache, arthritis, etc.\nIt should not be used routinely as\nantipyretic because fever may be a normal\nprotective mechanism.\n As anti-inflammatory and anti-rheumatic:\nin rheumatic fever, rheumatoid arthritis,\nosteoarthritis, etc.\n As antithrombotic: see box.\n As keratolytic and counter-irritant:\n– Salicylic acid has keratolytic action and is used for treatment of warts.\n– Methylsalicylic acid is used as a counter-irritant for local rheumatic pain."
+ },
+ {
+  "section_id": "ch04_autacoids_s080",
+  "title": "Adverse effects of salicylates",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": "GIT: | – Epigastric pain, nausea and vomiting.\n– Acute and chronic gastric ulcers (why?).\nHepatic: | – Mild reversible hepatic injury in adults.\n– Severe hepatic injury in children: “Reye’s syndrome”.\nKidney: | – Analgesic nephropathy (why?).\n– Salt and water retention.\n– ↓ the diuretic effect of loop diuretics and antihypertensive effects\nof β-blockers (why?).\n– Precipitation of acute gout in hyperurecemic patients.\nBlood: | – Increase bleeding tendency: (why?).\n– Displacement of other drugs from plasma proteins.\nUterus: | – Prolongation of pregnancy and delay of labor (why?).\nHypersensitivity – Bronchospasm (aspirin asthma) in patients with history of\nreactions: | asthma or allergic rhinitis due to accumulation of LTs."
+ },
+ {
+  "section_id": "ch04_autacoids_s081",
+  "title": "Precautions and contraindications",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": " GIT disorders: peptic ulcer, gastritis, hemorrhagic pancreatitis, etc.\n Hemorrhagic disorders: hemophilia, thrombocytopenia, etc.\n Chronic renal diseases: aspirin may aggravate renal failure\n Chronic liver diseases: (those patients have bleeding tendency).\n Uncontrolled hypertension: risk of fatal bleeding.\n Gout: small-to moderate doses may inhibit uric acid excretion.\n Before surgery: aspirin must be stopped at least 7 days before surgery.\n Children <12 years old: fear of Reye’s syndrome."
+ },
+ {
+  "section_id": "ch04_autacoids_s082",
+  "title": "Drug interactions",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": " Aspirin antagonizes the uricosuric effect of probenecid (see gout).\n Aspirin antagonizes the diuretic effect of diuretics and the antihypertensive effect\nof antihypertensives (e.g. β-blockers, ACEIs) by inhibition of PGs synthesis.\n Aspirin can displace anticoagulants (heparin and warfarin), and other drugs from\nplasma proteins leading to increase their plasma concentrations.\n Antacids decrease absorption of aspirin."
+ },
+ {
+  "section_id": "ch04_autacoids_s083",
+  "title": "▌Acute aspirin toxicity",
+  "level": 2,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "Aspirin toxicity is dose-dependent and effects are determined by plasma drug levels"
+ },
+ {
+  "section_id": "ch04_autacoids_s084",
+  "title": "Manifestations:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "– Tachypnea (hyperventilation) is the earliest sign of aspirin toxicity.\n– Tinnitus, vomiting, hematemesis.\n– Metabolic acidosis.\n– Hyperthermia, hypoglycemia, dehydration, and coma."
+ },
+ {
+  "section_id": "ch04_autacoids_s085",
+  "title": "Treatment:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "– Repeated gastric lavage with activated charcoal.\n– i.v. fluids and sodium bicarbonate to correct dehydration and acidosis.\n– Vit K 10 mg i.m. or slowly i.v. to control hemorrhage.\n– Alkalinization of urine: to enhance salicylate excretion.\n– Hemodialysis in severe cases (when blood levels > 100 mg/dl)."
+ },
+ {
+  "section_id": "ch04_autacoids_s086",
+  "title": "█ OTHER NSAIDS - Diclofenac",
+  "level": 2,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "– One of the most widely used NSAIDs.\n– Generally, it is less gastric irritant than other NSAIDs but more nephrotoxic. A\ndose of 150 mg/day can impair renal blood flow and GFR.\n– It is often combined with PGE analogue misoprostol to decrease gastric\nulceration.\n– Topical gel is available for local rheumatic pain and osteoarthritis of the knee and\nhands."
+ },
+ {
+  "section_id": "ch04_autacoids_s087",
+  "title": "Sulindac and ketorolac",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "– Both have minimal effect on platelet aggregation.\n– Sulindac is a prodrug and has long t½.\n– Ketorolac is a potent analgesic but it can cause severe GIT bleeding."
+ },
+ {
+  "section_id": "ch04_autacoids_s088",
+  "title": "Ibuprofen, fenoprofen, ketoprofen",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": "– They have no reported interactions with oral anticoagulants\n– Ibuprofen is a good alternative to aspirin in children with flu fevers.\n– Fenoprofen has been reported to induce nephrotoxic syndrome\n– Long-term use of ibuprofen is associated with an increased incidence of\nhypertension in women."
+ },
+ {
+  "section_id": "ch04_autacoids_s089",
+  "title": "Indomethacin",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": "– It is a very potent COX inhibitor but\nrelatively more toxic than other\nNSAIDs.\n– It is approved to speed the closure"
+ },
+ {
+  "section_id": "ch04_autacoids_s090",
+  "title": "of patent ductus arteriosus in",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": "premature infants (otherwise it is\nnot used in children); it inhibits the\nproduction of PGs which prevent\nclosure of the ductus."
+ },
+ {
+  "section_id": "ch04_autacoids_s091",
+  "title": "Piroxicam",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": "– It has long t½ (~ 45 hours).\n– Like aspirin and indomethacin,\nbleeding and ulceration are more\nlikely with piroxicam than with other\nNSAIDs."
+ },
+ {
+  "section_id": "ch04_autacoids_s092",
+  "title": "▌Selective COX-2 inhibitors: - Celecoxib, etoricoxib, meloxicam",
+  "level": 2,
+  "page_start": 20,
+  "page_end": 20,
+  "text": "Selective COX-2 inhibitors are newer\nforms of NSAIDs that directly target\nCOX-2 enzyme responsible for\ninflammation and pain. Celecoxib is\napproximately 30 times more potent\nat inhibiting COX-2 than COX-1.\nMeloxicam is slightly selective for\nCOX-2 than COX-1 enzyme.\nSelectivity for COX-2 reduces the\nrisk of peptic ulceration but does not\nseem to affect other adverse-effects\nof NSAIDs (especially the risk of renal\nfailure). Selective COX-2 inhibitors\nmay also increase the risk of"
+ },
+ {
+  "section_id": "ch04_autacoids_s093",
+  "title": "cardiovascular accidents (myocard-",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": "ial infarction, thrombosis and stroke)\ndue to relative increase in TXA and platelet aggregation (TXA is formed by COX-1\n2 | 2\nwhere PGI is formed by COX-2). Rofecoxib (Vioxx®) and valdecoxib were\nwithdrawn from the market in 2004 and 2005 respectively because of these potential\nadverse effects."
+ },
+ {
+  "section_id": "ch04_autacoids_s094",
+  "title": "Non-selective COX inhibitors Selective COX-2 inhibitors",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "Mechanism: | They inhibit COX-1 (non- | They inhibit COX-2\ninducible) and COX-2 | (inducible) enzyme only\n(inducible) enzymes"
+ },
+ {
+  "section_id": "ch04_autacoids_s095",
+  "title": "Pharmacological",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "Both classes have equal analgesic and antipyretic effects"
+ },
+ {
+  "section_id": "ch04_autacoids_s096",
+  "title": "effects:",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "Gastric side effects: Frequent | Less frequent\nRenal side effects: | Frequent | Frequent\nThrombotic | Decreased | Increased\ncomplications: | (due to decreased platelet | (due to increased platelet\naggregation) | aggregation)\nHypersensitivity | Frequent | Less frequent"
+ },
+ {
+  "section_id": "ch04_autacoids_s097",
+  "title": "Definition:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "It is an inflammatory disease that may develop as a complication of untreated or\npoorly treated Group A β-hemolytic streptococcal (GABHS) infection of the URT.\nIt is caused by antibody cross-reactivity (i.e. autoimmune disease)."
+ },
+ {
+  "section_id": "ch04_autacoids_s098",
+  "title": "Incidence",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " Age: 5-15 years (rare 2-5 years - never below 2 years).\n Environmental factors: poor living conditions, overcrowding.\n Genetic factors may play a role.\n No sex difference in the incidence or pathogenesis."
+ },
+ {
+  "section_id": "ch04_autacoids_s099",
+  "title": "Etiology and pathogenesis",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "The autoimmune theory (molecular mimicry): the disease usually follows URT\ninfection with GABHS. This rheumatogenic strain contain surface antigens\n(hyaluronic acid, cell wall polysaccharides, M protein, etc.) that are immunologically\nsimilar to some host's tissue. Antibodies formed against these antigens will later on\ncross-react with connective tissue antigens in the heart, synovial membranes,\ncaudate nucleus, skin and subcutaneous tissue. Repeated streptococcal infection\nis required for sensitization of the immune system."
+ },
+ {
+  "section_id": "ch04_autacoids_s100",
+  "title": "Major criteria:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "■ Polyrthritis (70%): the joints are swollen and tender. It is fleeting (migratory),\naffects large joints, and subsides without deformity.\n■ Carditis (50%): murmurs, arrhythmia, cardiomegaly, pericardial rub.\n■ Rheumatic chorea (10%): jerky limb movements and emotional instability occur\nmore in girls. It is reversible.\n■ Subcutaneous nodules (5%): painless\nnodules beside muscle tendons.\n■ Erythema marginatum (1%): red patches\nover the limbs and trunk."
+ },
+ {
+  "section_id": "ch04_autacoids_s101",
+  "title": "Minor criteria:",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " Fever.\n Arthralgia: pain in the joint.\n ↑ PR interval in the ECG.\n ↑ antistreptolysin O titre (ASO).\nAcute carditis of a child 8 years\n ↑ C-reactive protein and ESR."
+ },
+ {
+  "section_id": "ch04_autacoids_s102",
+  "title": "Diagnosis: Revised Jones criteria (1992 - update):",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "At least 2 major criteria must be present OR 1"
+ },
+ {
+  "section_id": "ch04_autacoids_s103",
+  "title": "major + 2 minor criteria PLUS evidence of",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "previous streptococcal infection:\n– History of pharyngitis confirmed by positive\nthroat culture for GABHS.\n– Elevated ASO titer > 400 U or other\nstreptococcal antibodies."
+ },
+ {
+  "section_id": "ch04_autacoids_s104",
+  "title": "■ Bed rest:",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "– 2 weeks in absence of carditis.\n– 4 weeks in presence of carditis.\n– 8 weeks in presence of heart failure or\ncardiomegaly.\n■ Diet: Salt and fluid restriction in presence of\ncarditis or heart failure to avoid volume overload.\n■ Antibiotics: to eradicate streptococcal infection\n– First choice: benzylpenicillin (1 million IU/6h i.v. or i.m.).\n– Second choice (in penicillin allergy): Co-trimoxazole or erythromycin.\n■ Anti-inflammatory drugs: to suppress acute inflammation"
+ },
+ {
+  "section_id": "ch04_autacoids_s105",
+  "title": "A. RF without carditis: salicylates (aspirin)",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "Dose: 100 mg/kg/d for 2 weeks (till clinical manifestations subside) then give\n75 mg/kg/d for 2 weeks then 50 mg/kg/d for another 2 weeks (Max 16\ntabs/d).\n– Rapid breathing (tachypnea) is the earliest sign of aspirin toxicity.\n– Naproxen is an alternative for patients who are allergic to aspirin."
+ },
+ {
+  "section_id": "ch04_autacoids_s106",
+  "title": "B. RF with severe carditis: corticosteroids (prednisolone)",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "Dose: 2 mg/kg/d for 2 weeks (till clinical manifestations subside) then reduce\nthe dose to 1mg/kg/d for one month."
+ },
+ {
+  "section_id": "ch04_autacoids_s107",
+  "title": "Why corticosteroids, but not aspirin, in presence of carditis?",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": " Aspirin produces excellent symptomatic relief of arthritis and fever but exerts\nnon-specific effect on carditis.\n Aspirin cannot prevent pericardial rub or valve deformity, but steroids can\nprevent them.\n High doses of aspirin increase myocardial O consumption and heart work and\nso precipitate valvular lesions and CHF."
+ },
+ {
+  "section_id": "ch04_autacoids_s108",
+  "title": "▌TREATMENT AFTER THE ACUTE EPISODE (PREVENTION OF RECURRENCE)",
+  "level": 4,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "■ Long-acting penicillin: benzathine penicillin.\nDose: 1,200,000 IU / 3-4 weeks by deep i.m. injection"
+ },
+ {
+  "section_id": "ch04_autacoids_s109",
+  "title": "Duration of prophylaxis?",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "– For mild or no carditis → for 3 years from last episode.\n– For moderate carditis → prophylaxis till 21 years.\n– In severe carditis or recurrent episodes of RF → lifelong prophylaxis."
+ },
+ {
+  "section_id": "ch04_autacoids_s110",
+  "title": "Precaution during treatment of ARF with other disease",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "ARF with | – Avoid using corticosteroids because they are immunosuppressant\nTB | and cause flaring of TB infection.\n– If it is necessary to use corticosteroids, it must be used under\numbrella of antituberculos drugs.\nARF with | – Fluid and salt restriction\nCHF | – If digoxin is needed, use with caution to avoid arrhythmia (the\nheart is very sensitive to digoxin during Rh activity).\nARF with | – If corticosteroids are mandatory, consider adjusting the insulin\ndiabetes | dose to avoid hyperglycemia.\n– Consider possible interaction of salicylates with other antidiabetic\ndrugs.\nARF with | – Give salicylates through multiple routes or as enteric coated\npeptic | preparations to avoid gastric irritation.\nulcer | – Give salicylates after meals with plenty of fluids.\n– Use H2 blockers or proton pump inhibitors."
+ },
+ {
+  "section_id": "ch04_autacoids_s111",
+  "title": "Definition",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "RA is a chronic inflammatory disease characterized by symmetric small joint infla-\nmmation, swelling, and deformity. Extra-articular manifestations are also common."
+ },
+ {
+  "section_id": "ch04_autacoids_s112",
+  "title": "Pathophysiology",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "The exact aetiology is unclear however; genetic factors play an important role.\nActivated T cells, B cells, polymorphonuclear leukocytes (PMLs), macrophages, and\ncomplement system lead to production of soluble mediators (lysosymes, cytokines,\ne.g. TNF-α, IL-1, etc.) that cause joint inflammation, cartilage destruction, bone\nerosion, and deformity. Why the immune system attacks the joint structures as\n\"foreign\" antigens, is unknown."
+ },
+ {
+  "section_id": "ch04_autacoids_s113",
+  "title": "Clinical manifestations - ■ Articular manifestations:",
+  "level": 3,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "The disease affects mainly small joints of\nthe hands and toes in a symmetrical\nfashion. In severe cases, large joints are\nalso affected. Affected joints are swollen,\npainful and with limited mobility.\nSymptoms are especially worse in the\nmorning. In late cases, characteristic\nforms of joint deformity are present."
+ },
+ {
+  "section_id": "ch04_autacoids_s114",
+  "title": "■ Extra-articular manifestations:",
+  "level": 2,
+  "page_start": 25,
+  "page_end": 25,
+  "text": "The spectrum of clinical manifestations of RA can extend to include systemic\norgans e.g. pleural effusion, pericarditis, anemia, vasculitis, etc."
+ },
+ {
+  "section_id": "ch04_autacoids_s115",
+  "title": "Diagnosis",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": " Serological:\n– Abnormal blood antibodies \"rheumatoid factor\" can be found in 80% of RA\npatients.\n– Detection of Cyclic Citrullinated Peptide antibodies (anti-CCP antibodies):\nmore specific than RF and can be detected up to 10 years before the\ndevelopment of RA.\n Joint X-ray can show joint swelling and bony erosions typical of RA."
+ },
+ {
+  "section_id": "ch04_autacoids_s116",
+  "title": "█ Management of RA - ▌Symptomatic treatment",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "■ NSAIDs: large doses of NSAIDs are usually required. They offer symptomatic\nrelief of pain and inflammation but don't prevent joint destruction.\n■ Corticosteroids: they are given as short-term therapy till DMARDs give their\neffect."
+ },
+ {
+  "section_id": "ch04_autacoids_s117",
+  "title": "▌Disease-Modifying Antirheumatoid Drugs (DMARDs)",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": " They are the most important and should be started as early as possible because\ntheir effect may take 3 weeks to 3 months to be evident.\n They prevent progression of the disease and slow joint destruction by modifying\nthe immune reactions.\n Combinations of two or more DMARDs are more effective than a single drug."
+ },
+ {
+  "section_id": "ch04_autacoids_s118",
+  "title": "■ Biologic DMARDs: TNF-α inhibitors",
+  "level": 2,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "TNF-α plays a crucial role in the pathogenesis of RA, and these drugs became\nthe most important DMARDs.\n– Adalimumab and infliximab: they are monoclonal antibodies that complex with\nTNF-α and prevent its interaction with T cells and macrophages.\n– Etanercept: it is a recombinant protein that interferes with TNF-α and prevents it\nfrom binding to its receptors.\n– Acute and chronic infections, live virus vaccination, demyelinating disorders,\nclass III or IV heart failure, and recent malignancies are contraindications to the\nuse of TNF inhibitors.\n– Because these drugs are expensive, recent guidelines do not recommend their\nuse until at least one nonbiologic DMARD, usually methotrexate, has been\nadministered without sufficient success."
+ },
+ {
+  "section_id": "ch04_autacoids_s119",
+  "title": "■ Methotrexate",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "– It is a folic acid antagonist with cytotoxic and immunosuppressant properties. It\nis one of the first line drugs being used in more than 60% of RA cases.\n– It inhibits multiple intracellular enzymes needed for activation of PMLs, T cells,\nand macrophages.\n– It is given once weekly orally. Folic acid 5mg must be given 24h after\nmethotrexate dose to compensate for folic acid deficiency.\n– Common adverse effects: hepatotoxicity is common (monitoring liver functions\nis essential), myelosuppression (bone marrow), teratogenicity."
+ },
+ {
+  "section_id": "ch04_autacoids_s120",
+  "title": "■ Hydroxychloroquine (antimalarial drug)",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "– It decreases synthesis of DNA and RNA in the inflammatory cells and decrease\nresponse of T cells to antigens.\n– It also stabilizes lysosomal membranes."
+ },
+ {
+  "section_id": "ch04_autacoids_s121",
+  "title": "■ Sulfasalazine",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "It is metabolized into sulfapyridine and 5-aminosalicylic acid. 5-ASA causes\ninhibition of IgA and IgM production, and suppresses T and B cell functions."
+ },
+ {
+  "section_id": "ch04_autacoids_s122",
+  "title": "■ Immunosuppressant drugs",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "– Cyclophosphamide and azathioprine: suppress immune function by their\ncytotoxic action through a variety of mechanisms, particularly inhibition of DNA\nsynthesis.\n– Cyclosporine: It is a potent and specific inhibitor of T cells. It inhibits\nphosphorylation of calcineurin, a protein that regulates nuclear transcription\nfactors in the T cells."
+ },
+ {
+  "section_id": "ch04_autacoids_s123",
+  "title": "■ Gold salts",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "Gold salts could be given i.m. or orally. Gold inhibits the functions of human\nmacrophages and decrease the release of inflammatory cytokines and growth\nfactors from inflammatory cells."
+ },
+ {
+  "section_id": "ch04_autacoids_s124",
+  "title": "■ Leflunomide",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "– It suppresses pyrimidine synthesis and suppresses T cell and B cell functions.\n– It is effective as methotrexate in inhibition of bone damage."
+ },
+ {
+  "section_id": "ch04_autacoids_s125",
+  "title": "■ Anakinra",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "– It is a competitive IL-1 receptor antagonist.\n– It has a relatively short half-life and must be administered subcutaneously daily."
+ },
+ {
+  "section_id": "ch04_autacoids_s126",
+  "title": "█ Basic information",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "Gout is a form of inflammatory arthritis due to\ndeposition of monosodium urate crystals in\nthe joint tissue. It is caused by chronic\nhyperuricemia (uric acid > 7 mg/dl = 0.42\nmmol/L)."
+ },
+ {
+  "section_id": "ch04_autacoids_s127",
+  "title": "Biochemistry",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": " Uric acid is the end product of purine\nmetabolism by xanthene oxidase enzyme.\n The majority of body’s uric acid is\nexcreted by the renal PCT. Some drugs\n(e.g. diuretics) may interfere with\nexcretion of uric acid at this segment\nleading to its retention.\n The renal excretion of uric acid is\nenhanced by alkalization of urine."
+ },
+ {
+  "section_id": "ch04_autacoids_s128",
+  "title": "Causes of hyperuricemia",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": " Decreased uric acid excretion: account\nfor 90% of cases of primary gout:\n– Drugs: e.g. diuretics, aspirin, pyrazinamide, ethambutol.\n– Kidney diseases.\n Increased uric acid production:\n– High protein diet.\n– During treatment of some hematologic malignancies (e.g. leukemia) due to\ntissue breakdown (tumor lysis syndrome).\n– Sex-linked uricaciduria (Lesch-Nyhan syndrome).\n Mixed causes: alcohol."
+ },
+ {
+  "section_id": "ch04_autacoids_s129",
+  "title": "Pathogenesis of gouty arthritis",
+  "level": 3,
+  "page_start": 28,
+  "page_end": 28,
+  "text": " When serum uric acid increases, monosodium urate crystals are selectively\nprecipitated in, and around the joint tissue causing irritation and inflammation.\n PNLs and macrophages come and phagocytose the \"foreign\" uric acid crystals\ncausing swelling and inflammation of the articular tissue.\n Leukocytes eventually die with the release of proteolytic enzymes and inflamm-\natory mediators (e.g. LTB , IL1, PGs, etc) causing severe inflammation."
+ },
+ {
+  "section_id": "ch04_autacoids_s130",
+  "title": "█ HYPOURICEMIC DRUGS - ▌Uricosuric drugs: Probenecid",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "Mechanism of action: it has biphasic action:\n In Small doses: it inhibits tubular Secretion of organic acids (e.g. uric acid,\npenicillin, rifampin) by inhibiting organic acid transporters in tubular cells.\n In laRge doses (≥500 mg twice/day): it inhibits tubular Reabsorption of uric acid\nby inhibiting the urate transporter (URAT1), leading to ↑ excretion of uric acid."
+ },
+ {
+  "section_id": "ch04_autacoids_s131",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 29,
+  "text": " As a uricosuric agent in chronic gout.\n To prolong the t½ of some acidic drugs e.g. penicillin\nand rifampicin by inhibition of their renal excretion."
+ },
+ {
+  "section_id": "ch04_autacoids_s132",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 29,
+  "page_end": 30,
+  "text": "– Gastric irritation, skin rash, and rarely interstitial nephritis and aplastic anemia.\n– If given during the acute attack, it can aggravate the inflammation because rapid\nlowering of serum uric acid during the acute attack causes mobilization of uric\nacid crystals from the tissue stores and aggravates the acute inflammation."
+ },
+ {
+  "section_id": "ch04_autacoids_s133",
+  "title": "Precautions during the use of uricosuric drugs",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": "– They should not be used during the acute attack but 2-3 weeks after the acute\nattack has been subsided.\n– Excess fluids and alkalinization of urine help uric acid excretion and prevent\nstone formation.\n– Aspirin may decrease uric acid excretion and antagonize probenecid."
+ },
+ {
+  "section_id": "ch04_autacoids_s134",
+  "title": "Mechanism of action",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": " Allopurinol is a synthetic purine analogue. It inhibits xanthine oxidase enzyme\nleading to inhibition of uric acid synthesis.\n It has long duration of action because both the parent compound and its\nmetabolite are potent inhibitors of xanthine oxidase."
+ },
+ {
+  "section_id": "ch04_autacoids_s135",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": " Recurrent attacks of gout (more than 2 attacks per year): the target uric acid\nlevel is 5 mg/dl (0.3 mmol/L). Start with 100 mg once daily then gradually\nincrease the dose every 1-2 weeks to reach 300 mg/d.\n As an adjuvant therapy during treatment of hematologic malignancies (e.g.\nleukemia) to prevent hyperuricemia resulting from tissue destruction.\n Patients with Lesch-Nyhan syndrome should receive allopurinol for life."
+ },
+ {
+  "section_id": "ch04_autacoids_s136",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": "– Gastric irritation and hypersensitivity reactions (skin rash).\n– Precipitation of acute gout at the start of therapy due to mobilization of the\ndeposited uric acid crystals from tissue stores leading to transient hyperuricemia\nPrecautions:\n– Do not give allopurinol during the acute attack of gout.\n– Give prophylactic cover with NSAIDs or colchicine to avoid exacerbation of\ngout at the start of therapy."
+ },
+ {
+  "section_id": "ch04_autacoids_s137",
+  "title": "Drug interactions",
+  "level": 3,
+  "page_start": 30,
+  "page_end": 30,
+  "text": "Mercaptopurine, azathioprine, and theophylline are metabolized by xanthine oxidase,\nand coadministration with allopurinol will dramatically increase levels of these drugs."
+ },
+ {
+  "section_id": "ch04_autacoids_s138",
+  "title": "▌Increase uric acid metabolism: Pegloticase",
+  "level": 2,
+  "page_start": 31,
+  "page_end": 31,
+  "text": " Pegloticase is a recent recombinant form of porcine uricase, the enzyme that\nconverts uric acid into the water-soluble allantoin.\n It is given as 8 mg i.v. /2 weeks. It can lower serum uric acid within 24 hours. .\n It is indicated in severe gout not responding to other agents."
+ },
+ {
+  "section_id": "ch04_autacoids_s139",
+  "title": "█ ANTI-INFLAMMATORY DRUGS - Colchicine - Mechanism of action",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 31,
+  "text": " Colchicine is a plant alkaloid. It binds to intracellular microtubular system\nleading to inhibition of leukocyte motility, phagocytosis, and cell division (mitotic\nblocker).\n It inhibits the release of LTB and other mediators by leukocytes."
+ },
+ {
+  "section_id": "ch04_autacoids_s140",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 31,
+  "text": " Acute attacks of gout:\n– It is specific for gouty arthritis. Other\narthritic pains are not relieved by | Familial Mediterranean\ncolchicine. | Fever (FMF)\n– It has slower onset than NSAIDs and\nAlso known as (recurrent\ncorticosteroids. | Reduction | of\npolyserositis) is an\ninflammation and relief from pain occur\nautosomal recessive disorder\n12–24 hours after oral administration. | which typically presents by\n– Because of its slow onset and high | the second decade. It is\ntoxicity, it is not a first-choice drug in | characterized by recurrent\nacute gouty arthritis unless the patient | episodes of abdominal pain\n(due to peritonitis), pleurisy,\nhas contraindication for NSAIDs or\npericarditis, arthritis. Attacks\ncorticosteroids.\ntypically last 1-3 days.\n– The recommended dose is 1.2 mg orally\n(2 tablets) initially followed by one tablet\n(0.6 mg)/ 12 hour until the attack resolves.\n Familial Mediterranean fever (FMF): by an unclear mechanism."
+ },
+ {
+  "section_id": "ch04_autacoids_s141",
+  "title": "Adverse effects - – The most common: diarrhea. Why?",
+  "level": 3,
+  "page_start": 31,
+  "page_end": 32,
+  "text": "Because the GIT epithelium has rapid rate of turnover. High oral doses of\ncolchicine will inhibit this continuous renewal of GIT epithelium (by inhibiting cell\ndivision) leading to accumulation of toxins and bacterial products with diarrhea.\n– The most rare: alopecia and myopathy.\n– The most serious: aplastic anemia and agranulocytosis (bone marrow\ndepression)."
+ },
+ {
+  "section_id": "ch04_autacoids_s142",
+  "title": "NSAIDs - Indomethacin and naproxen",
+  "level": 3,
+  "page_start": 32,
+  "page_end": 32,
+  "text": "– Indomethacin and naproxen are FDA approved NSAIDs for acute gouty arthritis\nalthough other NSAIDs can also work (but not aspirin).\n– They provide symptomatic relief in acute attacks faster than colchicine.\n– Their dose must be reduced if taken with probenecid because probenecid\ninhibits their renal excretion."
+ },
+ {
+  "section_id": "ch04_autacoids_s143",
+  "title": "Corticosteroids",
+  "level": 3,
+  "page_start": 32,
+  "page_end": 32,
+  "text": "– They are used as anti-inflammatory agents when colchicine and NSAIDs are not\nsufficient to control the acute attacks or when they are contraindicated.\n– For more details about the mechanism, see endocrine pharmacology."
+ },
+ {
+  "section_id": "ch04_autacoids_s144",
+  "title": "Review Questions",
+  "level": 1,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " Mention uses of H1 blockers.\n | st | nd\nMention the main differences between 1 and 2 generation antihistamines\n Mention the main differences between aspirin and celecoxib.\n Mention the main differences between aspirin and colchicine.\n Mention 2 uses of PGE , PGE , PGI , PGF .\n1 | 2 | 2 | 2α\n Mention side effects of aspirin.\n Mention side effects of colchicine.\n Mention mechanism of aspirin as antiplatelet.\n Mention precautions during the use of antigout drugs."
+ },
+ {
+  "section_id": "ch04_autacoids_s145",
+  "title": "Discuss on pharmacological basis each of the following:",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " Aspirin is contraindicated as antipyretic in children with viral infection.\n Aspirin is contraindicated in chronic liver disease.\n Allopurinol is better to be avoided during acute attack of gout.\n Aspirin (low dose) is contraindicated with uricosuric drugs.\n Diphenhydramine is contraindicated in old males with benign prostatic\nhypertrophy."
+ },
+ {
+  "section_id": "ch04_autacoids_s146",
+  "title": "Discuss the pharmacodynamic principles underlying the use of:",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 34,
+  "text": " PGI during extracorporeal shunt operations (e.g. hemodialysis).\n PGI during surgical correction of patent ductus arteriosus.\n Colchicine in acute gouty arthritis.\n Methotrexate in rheumatoid arthritis."
+ },
+ {
+  "section_id": "ch04_autacoids_s147",
+  "title": "Mention the rationale of the following combinations:",
+  "level": 3,
+  "page_start": 34,
+  "page_end": 35,
+  "text": " Mesoprostol is advised with diclofenac (NSAID).\n Colchicine is given before allopurinol in acute gout.\nOf each of the following questions, | B. To produce uterine relaxation during"
+ },
+ {
+  "section_id": "ch04_autacoids_s148",
+  "title": "select THE BEST SINGLE answer: | pregnancy",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "C. Temporary maintenance of the\n1. Which of the following | patency of ductus arteriosus in\nantihistamines has the LEAST sedation | preterm neonates\nat therapeutic dose? | D. Prevention of gastric ulceration\nA. Diphenhydramine | caused by NSAIDs\nB. Loratidine | E. Treatment of open angle glaucoma\nC. Promethazine"
+ },
+ {
+  "section_id": "ch04_autacoids_s149",
+  "title": "D. Antazoline | 7. All the following are effects of",
+  "level": 2,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "E. Cyproheptadine | serotonin EXCEPT:\nA. Increased force of cardiac contraction\n2. Cyproheptadine is an antagonist at: | B. Vasoconstriction of the arterioles of\nA. D and M receptors | the pulmonary and renal beds\n1 | 1\nB. M and N receptors | C. Stimulation of pain response\n1 | n\nC. H and 5-HT receptors | D. Contraction of bronchial smooth\nmuscles\nD. H1 and H2 receptors\nE. Relaxation of the GIT smooth muscles\nE. β1 and α1 receptors"
+ },
+ {
+  "section_id": "ch04_autacoids_s150",
+  "title": "NSAIDs are correct EXCEPT: - treatment of acute migraine by acting",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "as: | A. Diclofenac may cause permanent\nplatelet dysfunction\nA. An antagonist at β adrenergic receptors\nB. Indomethacin may cause headache\nB. A selective antagonist at H1 receptors\nC. Sulindac is a prodrug\nC. An inhibitor of prostacycline synthesis\nD. They may impair renal function\nD. An agonist at nicotinic receptors\nE. Aspirin may displace coumarin\nE. A selective agonist at 5-HT1D receptors\nanticoagulants from plasma proteins"
+ },
+ {
+  "section_id": "ch04_autacoids_s151",
+  "title": "acetylsalicylic acid include: - aspirin are correct EXCEPT:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "A. Reduction of high body temperature\nA. May cause GIT hemorrhage after a\nB. Promotion of platelet aggregation\nsingle dose\nC. Reduction of pain by stimulation of\nB. Enteric-coated tablets cause less\nPGs synthesis\ngastric bleeding\nD. Efficacy equals to that of diflunisal as\nC. May cause metabolic alkalosis in high\nanalgesic agent\ndoses\nE. Less gastric irritation than other\nD. May cause Rye’s syndrome in children\nNSAIDs\nE. Its toxicity may require treatment with\nhemodialysis"
+ },
+ {
+  "section_id": "ch04_autacoids_s152",
+  "title": "the following eicosanoids EXCEPT: - 10. In the treatment of acute rheumatic",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "A. TXA2"
+ },
+ {
+  "section_id": "ch04_autacoids_s153",
+  "title": "fever:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "B. PGE2\nA. Aspirin is used to suppress rheumatic\nC. PGF2α\ncarditis\nD. LTB4\nB. Polyarthritis never resolve without\nE. PGI2\nresidual deformity\nC. Rheumatic chorea requires intensive"
+ },
+ {
+  "section_id": "ch04_autacoids_s154",
+  "title": "6. All the following are therapeutic",
+  "level": 2,
+  "page_start": 35,
+  "page_end": 35,
+  "text": "therapy with corticosteroids"
+ },
+ {
+  "section_id": "ch04_autacoids_s155",
+  "title": "uses of prostaglandins EXCEPT:",
+  "level": 4,
+  "page_start": 35,
+  "page_end": 36,
+  "text": "D. Benzathine penicillin is used to\nA. Medical abortion\nprevent recurrent streptococcal\ninfections\nE. Erythromycin is considered the first | E. Aspirin\nline antibiotic to eradicate\nstreptococcal infection | 16. In the treatment of gout:\nA. Aspirin should be combined with a"
+ },
+ {
+  "section_id": "ch04_autacoids_s156",
+  "title": "11. Which one of the following | uricosuric",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "statements concerning Cox-2 inhibitors | B. Therapy with sulphinpyrazone should\nis correct: | be accompanied by high fluid intake\nA. They show greater analgesic activity | and alkalinization of the urine\nthan traditional NSAIDs | C. Allopurinol will provide useful relief\nB. They show anti-inflammatory activity | from an acute attack\ngreater than traditional NSAIDs | D. Colchicine can be used prophylacti-\nC. They increase platelet aggregation | caly to prevent recurrence\nD. They harm the kidney as do non- | E. Loop diuretics are indicated to wash\nselective cox inhibitors | the excess uric acid from blood\nE. They are cardio protective"
+ },
+ {
+  "section_id": "ch04_autacoids_s157",
+  "title": "12. Manifestations of acute salicylate | allopurinol:",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "intoxication include all of the following | A. It has short duration of action\nEXCEPT: | B. It can act as a uricosuric drug\nA. Hyperpyrexia | C. It may worsen acute gout\nB. Hyperpnoea | D. The parent drug but not its\nC. Hypertension | metabolites are xanthine oxidase\nD. Convulsions | inhibitors\nE. Metabolic acidosis | E. Is not recommended for patients\ntreated by anticancer drugs"
+ },
+ {
+  "section_id": "ch04_autacoids_s158",
+  "title": "13. Which of the following NSAID is",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "used to treat patent ductus arteriosus | 18. The following is true about PGF2α:\nin neonates: | A. It causes bronchodilatation\nA. Ketoprofen | B. It can be injected in the amniotic sac\nB. Mefenamic acid | to induce abortion\nC. Celecoxib | C. It increases renal blood flow\nD. Phenylbutazone | D. It increases platelet aggregation\nE. Indomethacin | E. It causes hypotension"
+ },
+ {
+  "section_id": "ch04_autacoids_s159",
+  "title": "14. Leukotrienes: | 19. All the following drugs can",
+  "level": 2,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "A. Are used for inducing labor in | decrease platelet aggregation EXCEPT:\npregnant women | A. Ketanserine\nB. May be inhibited in patients treated | B. Celecoxib\nwith aspirin and similar drugs | C. Sulphynpyrazone\nC. Are produced from amino acids and | D. Aspirin\nstored in granules | E. Epoprostenol (prostacyclin)\nD. May participate as SRS-A in asthmatic\nor anaphylactic reactions | 20. All the following drugs can be used\nE. LTB4 is powerful platelet aggregator | in the treatment of rheumatoid arthritis"
+ },
+ {
+  "section_id": "ch04_autacoids_s160",
+  "title": "include all of the following EXCEPT: | B. Gold",
+  "level": 3,
+  "page_start": 36,
+  "page_end": 36,
+  "text": "A. Indomethacin | C. Leflunomide\nB. Allopurinol | D. Prednisolone\nC. Colchicine | E. Colchicine\nD. Probenecid"
+ },
+ {
+  "section_id": "ch04_autacoids_s161",
+  "title": "colchicine therapy is: | 27. Inflammation is a complex tissue",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Agranulocytosis | reaction that includes the release of"
+ },
+ {
+  "section_id": "ch04_autacoids_s162",
+  "title": "B. Diarrhea | cytokines, leukotrienes,",
+  "level": 3,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. Alopecia | prostaglandins, and peptides."
+ },
+ {
+  "section_id": "ch04_autacoids_s163",
+  "title": "inflammatory processes are produced",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "E. Anorexia"
+ },
+ {
+  "section_id": "ch04_autacoids_s164",
+  "title": "from arachidonic acid by:",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Cyclooxygenase 1"
+ },
+ {
+  "section_id": "ch04_autacoids_s165",
+  "title": "could significantly impair the ability to | B. Cyclooxygenase 2",
+  "level": 3,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "drive an automobile? | C. Glutathione – S – transferase\nA. Diphenhydramine. | D. Lipoxygenase\nB. Ergotamine. | E. Phospholipase A2\nC. Fexofenadine.\nD. Ranitidine. | 28. A 60-year-old woman has\nglaucoma following cataract surgery.\nE. Sumatriptan."
+ },
+ {
+  "section_id": "ch04_autacoids_s166",
+  "title": "reduce intraocular pressure? - 23. Which one of the following is an",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Leukotriene LTD4 or its analogs"
+ },
+ {
+  "section_id": "ch04_autacoids_s167",
+  "title": "action of colchicine?",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "B. Prostaglandin E2 or its analogs\nA. It produce uricosuria\nC. Prostaglandin F2α or its analogs\nB. It produce constipation\nD. Slow-reacting substance of\nC. It produce polycythemia\nanaplylaxis (SRS-A)\nD. It stimulates cell division\nE. Thromboxane A2 or its analogs\nE. It inhibits leukocyte migration and\nphagocytosis"
+ },
+ {
+  "section_id": "ch04_autacoids_s168",
+  "title": "take a nonsteroidal anti-inflammatory",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Sulfasalazine"
+ },
+ {
+  "section_id": "ch04_autacoids_s169",
+  "title": "drug to relieve these symptoms and",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "B. Sulfinpyrazone"
+ },
+ {
+  "section_id": "ch04_autacoids_s170",
+  "title": "wants to avoid gastrointestinal side",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. Allopurinol"
+ },
+ {
+  "section_id": "ch04_autacoids_s171",
+  "title": "effects. Which one of the following",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Colchicine"
+ },
+ {
+  "section_id": "ch04_autacoids_s172",
+  "title": "drugs is most appropriate?",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "E. Chloroquine\nA. Aspirin\nB. Celecoxib"
+ },
+ {
+  "section_id": "ch04_autacoids_s173",
+  "title": "25. Which one of the following drugs",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. Ibuprofen"
+ },
+ {
+  "section_id": "ch04_autacoids_s174",
+  "title": "acts by blocking interleukin-1",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Indomethacin"
+ },
+ {
+  "section_id": "ch04_autacoids_s175",
+  "title": "receptors?",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "E. Piroxicam\nA. Anakinra\nB. Sulfasalazine"
+ },
+ {
+  "section_id": "ch04_autacoids_s176",
+  "title": "30. The following drug is considered a",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. Gold saults"
+ },
+ {
+  "section_id": "ch04_autacoids_s177",
+  "title": "mast cell stabilizer:",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Methotrexate\nA. Adrenaline\nE. Etanercept\nB. Salbutamol\nC. Cromoglycate"
+ },
+ {
+  "section_id": "ch04_autacoids_s178",
+  "title": "26. Which one of the following drugs",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Loratidine"
+ },
+ {
+  "section_id": "ch04_autacoids_s179",
+  "title": "acts by blocking soluble receptors of",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "E. Ondansetron"
+ },
+ {
+  "section_id": "ch04_autacoids_s180",
+  "title": "TNF-α?",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "A. Anakinra"
+ },
+ {
+  "section_id": "ch04_autacoids_s181",
+  "title": "31. The following drug blocks 5HT2A",
+  "level": 2,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "B. Sulfasalazine"
+ },
+ {
+  "section_id": "ch04_autacoids_s182",
+  "title": "receptors in the CNS and is useful in",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "C. Gold saults"
+ },
+ {
+  "section_id": "ch04_autacoids_s183",
+  "title": "relieving the negative symptoms of",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 37,
+  "text": "D. Methotrexate"
+ },
+ {
+  "section_id": "ch04_autacoids_s184",
+  "title": "schizophrenia:",
+  "level": 4,
+  "page_start": 37,
+  "page_end": 38,
+  "text": "E. Etanercept\nA. Buspirone | A. It is an acute exacerbation of joint pain\nB. Ondansetron | treated with short-term anti-\nC. Cyproheptadine | inflammatory therapy\nD. Olanzapine | B. It is a chronic disease characterized\nE. Alosetron | by acute changes within nonsynovial\njoints\nC. It is an acute disease that is"
+ },
+ {
+  "section_id": "ch04_autacoids_s185",
+  "title": "32. The toxicity spectrum of aspirin",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "characterized by rapid synovial"
+ },
+ {
+  "section_id": "ch04_autacoids_s186",
+  "title": "does not include:",
+  "level": 4,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "changes due to inflammation\nA. Increased risk of encephalopathy in\nD. It is a chronic disease characterized\nchildren with viral infections\nby acute exacerbations followed by\nB. Increased risk of peptic ulcers\nremissions with consequences\nC. Hyperprothrombinemia\nassociated with chronic inflammatory\nD. Metabolic acidosis\nchanges\nE. Respiratory alkalosis\nE. It is a joint disease characterized by a\nmarked loss of calcium from the"
+ },
+ {
+  "section_id": "ch04_autacoids_s187",
+  "title": "33. Accidental poisonings are common",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "bones and a resultant thinning of the"
+ },
+ {
+  "section_id": "ch04_autacoids_s188",
+  "title": "attack are correct EXCEPT",
+  "level": 4,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "A. Autonomic Instability\nA. The diagonosis of gout is assured by a\nB. Hepatic necrosis\ngood therapeutic response to\nC. Metabolic acidosis | colchicine because no other form of\nD. Thrombocytopenia | arthritis responds to this drug\nE. Ventricular arrhythmias | B. To be assured of the diagnosis,\nmonosodium urate crystals must be\n34. Which of the following compounds | identified in the synovial fluid of the"
+ },
+ {
+  "section_id": "ch04_autacoids_s189",
+  "title": "is most likely to lower circulating levels | affected joint",
+  "level": 4,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "of leukotrienes? | C. Attacks frequently occur in the middle\nA. Zileuton | of the night\nB. Montelukast | D. An untreated acute attack may last up\nC. Ibuprofen | to 2 weeks\nD. Aspirin | E. The first attack usually involves only\nE. Allopurinol | one joint, most frequently the big toe\n(first metatarsophalangeal joint)"
+ },
+ {
+  "section_id": "ch04_autacoids_s190",
+  "title": "its greater efficacy as an",
+  "level": 4,
+  "page_start": 38,
+  "page_end": 38,
+  "text": "antithrombotic (anti-platelet) drug is its | 38. TNF- α is an example of:\nability to | A. Eicosanoids\nA. Inhibit lipoxygenase as well as | B. Interleukins\ncyclooxygenase | C. Cytotoxic factors\nB. Selectively inhibit cyclooxygenase I | D. Interferons\nC. Inhibit leukocyte migration | E. Colony stimulating factors\nD. Promote uric acid excretion\nE. Acetylate cyclooxygenase | 39. Potential adverse effects"
+ },
+ {
+  "section_id": "ch04_autacoids_s191",
+  "title": "36. Which of the following statements | the following EXCEPT",
+  "level": 2,
+  "page_start": 38,
+  "page_end": 39,
+  "text": "best describes the usual course of | A. Gastrointestinal ulceration\nrheumatoid arthritis? | B. Renal dysfunction\nC. Enhanced methotrexate toxicity\nD. Cardiac arrhythmias\nE. Hypersensitivity asthma"
+ },
+ {
+  "section_id": "ch04_autacoids_s192",
+  "title": "other in that:",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "A. They catalyse different pathways in\nprostanoid biosynthesis\nB. COX–1 is inhibited by aspirin but not\nCOX–2\nC. COX–2 is inhibited by ibuprofen but\nnot COX–1\nD. COX–1 is constitutive while COX–2 is\ninducible\nE. COX–2 is essential for renal function"
+ },
+ {
+  "section_id": "ch04_autacoids_s193",
+  "title": "the brain?",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "A. Paracetamol\nB. Ibuprofen\nC. Aspirin\nD. Celecoxib\nE. Colchicine"
+ },
+ {
+  "section_id": "ch04_autacoids_s194",
+  "title": "42. Irritable bowel syndrome with - constipation can be treated by:",
+  "level": 2,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "A. Alosetron\nB. Tegaserod\nC. Ondansetron\nD. Olanzapine\nE. Buspirone"
+ },
+ {
+  "section_id": "ch04_autacoids_s195",
+  "title": "Answers",
+  "level": 4,
+  "page_start": 39,
+  "page_end": 39,
+  "text": "1 B | 11 C 21 A 31 D 41 A\n2 C | 12 C 22 A 32 C 42 B\n3 E | 13 E | 23 E | 33 C\n4 A | 14 D 24 B 34 A\n5 D | 15 E | 25 A 35 E\n6 B | 16 B 26 E | 36 D\n7 E | 17 C 27 B 37 D\n8 A | 18 B 28 C 38 C\n9 C | 19 B 29 B 39 D\n10 D 20 E | 30 C 40 D"
+ }
+]

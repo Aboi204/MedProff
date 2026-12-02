@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نحفظ تعريف الـ steady state، خلينا نسأل سؤال عملي بسيط: إيه اللي يخلينا نحافظ على مستوى أي مادة حيوية أو هرمون بديل جوه الجسم ثابت؟ تخيل معانا رسم بياني فيه محور أفقي للـ Time ومحور رأسي للـ Concentration، وعليه خطين متوازيين: خط سفلي بيمثل الـ minimum physiological threshold اللي لو نزلنا تحته الوظيفة بتتأثر، وخط علوي بيمثل الـ toxic threshold اللي لو عديناه بيحصل ضرر. لو الإمداد كان عشوائي، المنحنى هيتذبذب بعنف بين نقص حاد وزيادة مفرطة. لكن لو ضبطنا الفاصل الزمني للإضافة عند كل half-life بالظبط، وبافتراض إن الجسم بيتخلص من 50% من الكمية الموجودة في كل دورة، هنا بنوصل لحالة اسمها steady-state plasma concentration أو Cpss، يعني تركيز ثابت في البلازما. طب إزاي التركيز بيثبت؟ لأن ببساطة الكمية اللي بتخرج بنعوضها. تعال نمشيها بالأرقام خطوة بخطوة: لو بدأنا بإضافة 100 units، بعد مرور أول half-life الجسم هيصرف نصها ويفضل 50، ولما نضيف الـ 100 الجديدة يبقى المجموع 150. بعد تاني half-life الجسم هيصرف نص الـ 150 يعني 75، ومع إضافة 100 تانية يوصل المجموع 175. بعد تالت half-life يتبقى 87.5 وهكذا، بنلاحظ إن الجزء المفقود بيكبر تدريجيًا لحد ما يوصل لـ 100 units في كل دورة، وقتها اللي داخل يساوي اللي خارج تمامًا بعد نحو 5 half-lives، وده نفس المبدأ اللي بيفسر إن التوقف التام بيحتاج خمس فترات لحد ما يختفي الأثر تقريبًا.",
+  "pacing_guide": "Expand ~3.5x–4.0x over compressed definitions or MCQ facts: dedicate ~30% to clinical boundary framing (window and clearance/back-calculation utility), ~15% to notation decoding and plain mass-balance intuition, and ~55% to a live 2-axis graphical setup plus 3 concrete numerical cycles until convergence and the ~5-cycle cutoff become self-evident.",
+  "structural_recipe": "1. Anchor on practical control: ask how a clinician/physiologist keeps a level stable within safe bounds or tracks clearance over time. 2. Draw a 2D Time vs Concentration mental chalkboard bounded by a lower effective threshold and upper toxic ceiling, contrasting erratic spikes/dips against fixed-interval rhythmic oscillations. 3. Decode the technical symbol/abbreviation left-to-right/subscript-first and translate the textbook equilibrium sentence into plain mass-balance (\"output equals replacement\"). 4. Execute a 3-cycle numerical simulation (fixed input + constant fractional clearance per cycle, e.g., 100 units added, 50% cleared: 100 -> 50+100=150 -> 75+100=175 -> 87.5) to let the learner deduce asymptotic convergence and the ~5-cycle rule without rote memorization.",
+  "subpattern_id": "iterative_cutoff_equilibrium_proof",
+  "thinking_exemplar": "النص الأكاديمي اختصر مفهوم الـ steady state في تعريف جامد بأن معدل الإدخال يساوي الإخراج، وأورد قاعدة الـ 5 half-lives كحقيقة مجردة. لإيضاح الآلية في أي سياق فسيولوجي أو سريري، أعيد ترتيب الشرح: أبدأ بالأهمية العملية للـ half-life في ضبط الإيقاع الزمني للمستوى الحيوي بين الحد الأدنى الفعّال (minimum effective level) والحد السمّي (toxic ceiling)، مع توضيح كيف يتيح قياس التركيز والزمن تقدير الكمية الأولية أو تمام التصفية بعد خمس فترات. ثم أفك رموز التسمية، وأرسم على السبورة الذهنية محور Time مقابل Concentration لتعويض هرموني أو استقلابي ثابت (100 units كل half-life مع إزالة 50% كل دورة)، لنستنتج حسابيًا كيف يتساوى الخارج مع الداخل تدريجيًا.",
+  "title": "Clinical-Window Anchoring & Iterative Mass-Balance Proof of Equilibrium",
+  "when_to_use": "Use whenever a textbook compresses a dynamic equilibrium (rate in = rate out), fractional decay/accumulation curve, or multi-cycle cutoff (e.g., 5 half-lives, equilibration time) into a bare one-line definition or isolated MCQ trivia.",
+  "source_chapter": "ch01_general",
+  "source_video_id": "NV5uiC7tt6o",
+  "tags": [
+   "clinical_utility_first",
+   "therapeutic_window_framing",
+   "symbol_literacy",
+   "graphical_2d_chalkboard",
+   "iterative_numerical_proof",
+   "fractional_decay_equilibrium"
+  ]
+ },
+ "axis_1_reordering": "The textbook leads with an abstract one-line equilibrium definition of steady-state plasma concentration (Cpss: rate of administration equals rate of elimination) and scatters quantitative facts (reached after 5 half-lives; half-life determines time to steady state) inside separate MCQs. Dr. Fouda inverts this linear presentation: he starts with the practical clinical utility of half-life—first as the inter-dosage interval needed to keep plasma levels stable inside a safe therapeutic band, then as a bidirectional clinical clock (back-calculating an unknown ingestion dose in an emergency room coma case from current concentration + elapsed time, and forward-calculating complete elimination after 5 half-lives). Only after motivating why fixed-interval half-life dosing matters does he introduce Cpss, beginning with decoding its symbol notation, translating the equilibrium into plain replacement intuition, and proving it through a live graphical and numerical iteration.",
+ "axis_2_prerequisite": "Before stating that administration equals elimination or citing the 5 half-lives rule, he builds three missing foundations: (1) Therapeutic window boundaries—specifically distinguishing the upper ceiling (toxic level / peak) from the lower floor (Minimum Effective Concentration / Minimum Therapeutic Range / trough) and showing why irregular timing breaches both; (2) First-order fractional clearance—establishing that each half-life removes a fixed percentage (50%) of whatever amount is currently in the blood rather than a fixed absolute amount, which explains why elimination grows as accumulation builds; and (3) Symbol literacy—explicitly unpacking what the letters and subscripts in Cpss stand for before defining the concept.",
+ "axis_3_causal_deduction": "He converts static formulas and MCQ cutoffs into iterative cause-and-effect mass balance: (1) Irregular dosing intervals cause wide peak-trough oscillations that overshoot into toxicity or dip below efficacy, whereas fixed dosing every single half-life locks peak and trough inside the therapeutic band. (2) Taking 100 mg every 6 hours (where half-life = 6 hours) produces a step-by-step arithmetic cascade: 100 -> 50 remaining + 100 = 150 -> 75 remaining + 100 = 175 -> 87.5 remaining (+ 100 = 187.5). Because 50% of a rising pool yields an increasing absolute amount cleared per cycle (50 -> 75 -> 87.5 -> ~100), elimination inevitably catches up to the 100 mg input, making Cpss an automatic consequence of fractional decay rather than an arbitrary rule. (3) Similarly, multiplying half-life by 5 explains both forward total clearance (e.g., 5 x 10h = 50h) and backward dose reconstruction from a single measured plasma concentration.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic questions and thought experiments: asking what happens to plasma levels if a patient takes doses at irregular intervals versus strictly every half-life; posing a clinical emergency scenario where an unresponsive patient's initial ingested amount is unknown and guiding the learner to deduce how a measured plasma level, known time of ingestion, and half-life reconstruct the starting dose; asking when a rising concentration stops climbing and stabilizes (\"what leaves is exactly what we replace\"). Spatial mental-chalkboard cues: drawing a 2D Time (x-axis) vs Concentration (y-axis) graph, framing horizontal upper (toxic level) and lower (Minimum Effective Concentration) boundary lines to contrast erratic spikes against steady rhythmic oscillation; writing Cpss and pointing out the large C (concentration) with small pss subscript (read right-to-left as steady-state plasma concentration); stepping across consecutive half-life intervals on the board (100 -> 50+100=150 -> 75+100=175 -> 87.5) to make asymptotic convergence visually concrete.",
+ "axis_5_pacing_profile": {
+  "density_type": "iterative_quantitative_unfolding",
+  "expansion_ratio": 3.6,
+  "pacing_rule": "When a textbook compresses a dynamic equilibrium or quantitative cutoff into a single formula or MCQ fact, expand ~3.5x–4.0x: spend ~30% anchoring clinical window bounds and forward/backward time-decay utility, ~15% decoding notation and stating plain mass-balance intuition, and ~55% walking through 3+ concrete numerical iterations on a 2D Time-vs-Concentration graph until equilibrium emerges naturally."
+ },
+ "primary_archetype": "quantitative_cutoff",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "clinical_utility_first",
+  "therapeutic_window_framing",
+  "symbol_literacy",
+  "graphical_2d_chalkboard",
+  "iterative_numerical_proof",
+  "fractional_decay_equilibrium"
+ ],
+ "window_id": "NV5uiC7tt6o_w03",
+ "video_id": "NV5uiC7tt6o",
+ "chapter_key": "ch01_general",
+ "window_role": "mechanistic_core"
+}

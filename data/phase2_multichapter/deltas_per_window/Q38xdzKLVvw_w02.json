@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "عندما نتعامل مع مريض يشتكي من نزيف هضمي، نحتاج أولاً أن نفهم لماذا يختلف العرض الإكلينيكي حسب المكان. لو النزيف حصل فوق مستوى ligament of Treitz، المريض غالباً يشتكي من hematemesis أو melena أي براز أسود داكن. لماذا يتحول الدم إلى اللون الأسود رغم أن مصدره دم أحمر؟ السبب الفسيولوجي أن الدم يمر على gastric HCl فيتأكسد hemoglobin ويتحول إلى acid hematin، ثم يقضي وقتاً طويلاً أثناء عبوره في الأمعاء الدقيقة، على عكس النزيف أسفل هذا الخط في القولون حيث يخرج الدم أحمر طازجاً على هيئة hematochezia لقصر المسافة وغياب الحمض.\n\nوالسؤال المهم هنا: لماذا نقسم النزيف إلى upper وlower من الأساس؟ لأن هذا الخط التشريحي الفاصل يحدد خطة التعامل ودرجة الخطورة. النزيف فوق الخط غالباً يحمل خلفه مشكلة أعمق مثل peptic ulcer أو esophageal varices تهدد الاستقرار الدموي، وبالتالي يحتاج تقييماً أسرع ودعماً أكبر للسوائل ومنظاراً علوياً، بينما النزيف السفلي قد يكون أبسط في مساره أو مختلفاً في أولويات فحصه.\n\nوبالطبع لا نعتمد على وصف المريض وحده، بل ننتقل إلى تأكيد معملي بسيط من خلال تحاليل الدم الروتينية، ونركز على مؤشرين معاً: مستوى hemoglobin لتقدير شدة الفقد، ونسبة BUN إلى creatinine. فإذا ارتفع BUN بنسبة تتجاوز عشرين إلى واحد مقارنة بالـ creatinine، فهذا يدل أن الدم هُضم وامتصت بروتيناته في الأمعاء الدقيقة، مما يؤكد أن مصدر النزيف أعلى الخط الفاصل قبل اختيار العلاج.",
+  "pacing_guide": "Allocate ~35% of the explanation to unpacking the physiological mechanism behind key local symptoms (avoiding bare symptom lists), ~30% to drawing a spatial anatomical boundary and justifying why prognosis and management intensity diverge across that boundary, and ~35% to inserting the frontline diagnostic confirmation test with two contrasting quantitative parameters before entering specific drug regimens.",
+  "structural_recipe": "1. Symptom-to-Mechanism Unpacking: Take the textbook's bare symptom words and deduce the underlying physiological/mechanical cause (e.g., mucosal irritation -> smooth muscle spasm -> false urge without volume; or luminal acid + transit time -> hemoglobin oxidation -> dark stool). 2. Spatial Dichotomy & Teleological Pivot: Draw a horizontal anatomical dividing line separating 'upper/deep/complicated' vs 'lower/superficial/simple' presentations, and explicitly ask why clinicians divide the disease this way (linking depth to hidden structural/host risk factors, recurrence, and treatment intensity/duration). 3. Diagnostic Confirmation Bridge: Pause before listing drugs; introduce the routine confirmatory test and contrast two core parameters—one defining the primary pathology threshold and a second signaling structural/mechanical complication.",
+  "subpattern_id": "anatomical_axis_severity_to_workup_bridge",
+  "thinking_exemplar": "الكتاب يعرض تقسيمة النزيف الهضمي إلى upper GI bleeding وlower GI bleeding كقائمة أعراض متبوعة مباشرة بخطوات العلاج الدوائي والمنظار، لكنني لن أقرأ القائمة خطياً. سأبدأ أولاً بتفكيك الميكانيزم الفسيولوجي وراء تغير لون الدم في النزيف العلوي، وهو تفاعل الهيموجلوبين مع gastric HCl وتحوله إلى hematin مع طول زمن العبور المعوي. بعد ذلك أرسم على السبورة الذهنية خطاً تشريحياً فاصلاً عند ligament of Treitz، وأطرح سؤالاً هادئاً: لماذا نهتم أصلاً بهذا الفصل التشريحي؟ لأربط الموقع التشريحي باحتمالية وجود سبب خطير كـ peptic ulcer أو esophageal varices، وما يفرضه ذلك من اختلاف في سرعة التدخل وشدة العلاج. وقبل الدخول في تفاصيل الأدوية، سأضيف جسراً تشخيصياً معملياً غير مذكور في هذا المقطع، وهو قراءة BUN/creatinine ratio لاستنتاج هضم بروتينات الدم في الأمعاء الدقيقة وتأكيد مستوى النزيف.",
+  "title": "Anatomical Dichotomy -> Mechanism -> Diagnostic Bridge -> Management Scaling",
+  "when_to_use": "Use whenever a textbook presents an anatomical or severity dichotomy (e.g., upper vs lower, simple vs complicated, pre-renal vs intrinsic) as a static symptom bullet list followed immediately by specific drug/procedure regimens, without explaining why symptoms occur mechanistically, why the split governs treatment intensity, or how routine bedside labs confirm the split before therapy.",
+  "source_chapter": "ch11_antimicrobial",
+  "source_video_id": "Q38xdzKLVvw",
+  "tags": [
+   "anatomical_stratification",
+   "symptom_mechanism_deduction",
+   "chalkboard_dichotomy_map",
+   "diagnostic_bridge_before_rx",
+   "lab_threshold_interpretation",
+   "management_intensity_scaling"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading the textbook's linear sequence (definitions of upper/lower/simple/complicated UTI -> upper UTI drug list/duration/chemoprophylaxis -> Nitrofurantoin profile), Dr. Fouda reorganizes the material into a clinical workflow: (1) he finishes lower-tract symptoms (dysuria, frequency) by unpacking the mechanism behind frequency; (2) he pauses to pull management implications (recurrence risk, underlying structural/host factors, antibiotic strength, and duration) forward as the *rationale* for the upper/lower split, while deferring/omitting specific drug lists (e.g., aminoglycosides, quinolones, Nitrofurantoin); (3) he synthesizes the clinical picture into a visual binary diagram (upper vs lower across a dividing line); and (4) he inserts an unprinted clinical bridge—laboratory confirmation via routine urine analysis (pus cells and RBCs)—between clinical suspicion and drug selection.",
+ "axis_2_prerequisite": "He supplies two missing physiological and clinical foundations omitted by the textbook: (1) Pathophysiology of lower-tract urinary frequency—explaining that bladder mucosal inflammation triggers involuntary bladder spasm, producing a false urge to void ('desire كاذبة') even when the bladder holds almost no urine, distinguishing irritative frequency from true polyuria; and (2) Diagnostic urinalysis baselines and physical-injury interpretation—establishing >10 pus cells/HPF as the threshold confirming bacterial UTI versus 3–5 sporadic RBCs/HPF as normal, so markedly elevated RBCs reveal underlying mechanical mucosal friction (such as an obstructing stone).",
+ "axis_3_causal_deduction": "He converts static bullets and lab counts into causal chains: (1) Bladder inflammation -> detrusor spasm -> frequent painful urge despite minimal urine output; (2) Upper-tract location -> high probability of a hidden predisposing lesion or host defect (stone, anatomical anomaly, diabetes, immunosuppression) -> recurrent/complicated course -> necessitates a stronger bactericidal regimen and prolonged duration (~1 month), whereas lower-tract localization implies absence of structural obstruction -> simple course -> brief therapy; (3) Urinalysis cell counts -> pus cells (>10/HPF, e.g., >100) prove infection, while disproportionately high RBCs signal physical mechanical friction from a stone rather than uncomplicated mucosal inflammation alone.",
+ "axis_4_calm_socratic_chalkboard": "Spatial mental-chalkboard cue: sketching the urinary tract vertically and drawing a clear horizontal dividing line separating the upper tract (3 key features: loin pain, fever, chills -> complicated/recurrent) from the lower tract (2 key features: dysuria, frequency -> simple/brief). Calm Socratic questions & thought experiments: (1) 'Why do we bother dividing the clinical picture into upper and lower in the first place?'—guiding learners to derive that anatomical depth dictates recurrence risk and therapeutic intensity; (2) contrasting the patient's intense urge to void with finding no urine on voiding, prompting deduction of bladder spasm; (3) prompting interpretation of a routine urinalysis sheet by asking what high RBCs beyond the 3–5/HPF baseline physically indicate (mechanical friction/stone rather than infection alone). All colloquial catchphrases and viva/oral-exam framing are removed.",
+ "axis_5_pacing_profile": {
+  "density_type": "selective_mechanistic_expansion_with_diagnostic_bridge",
+  "expansion_ratio": 2.8,
+  "pacing_rule": "When moving from disease presentation to management, compress or defer rote drug tables, expand the physiological mechanism of cardinal symptoms, anchor the classification with a spatial binary diagram that justifies scaling treatment intensity, and insert the routine confirmatory test (with normal vs pathological thresholds) before prescribing."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "clinical_reasoning_case",
+ "structural_tags": [
+  "anatomical_stratification",
+  "symptom_mechanism_deduction",
+  "chalkboard_dichotomy_map",
+  "diagnostic_bridge_before_rx",
+  "lab_threshold_interpretation",
+  "management_intensity_scaling"
+ ],
+ "window_id": "Q38xdzKLVvw_w02",
+ "video_id": "Q38xdzKLVvw",
+ "chapter_key": "ch11_antimicrobial",
+ "window_role": "mechanistic_core"
+}

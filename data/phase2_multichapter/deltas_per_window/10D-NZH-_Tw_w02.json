@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نتكلم عن أي علاج لاضطرابات نظم القلب اللي بنسميها arrhythmias، محتاجين نفهم الصورة التشريحية والزمنية للنوبة نفسها. لو تخيلت القلب قدامك، إيه الفرق بين إشارة كهربية غير طبيعية بتطلع من نقطة محددة في الأذين، وبين إشارة بتنشأ أو بتوصل عبر محور مركزي فتشمل البطينين، يعني both ventricles، في نفس الوقت؟ في الحالة الأولى الخلل بيكون localized، أما في التانية التأثير بيكون widespread وبيضعف ضخ الدم للجسم كله دفعة واحدة. وعشان الصورة تفضل واضحة، إحنا بنركز في الأساس على الأنواع الرئيسية المتكررة، لكن من المهم برضه نترجم معنى الأوصاف الإكلينيكية اللي بنسمعها، زي إن المريض يحس بخفقان متسارع منتظم، أو يفقد الوعي فجأة نتيجة هبوط حاد في cardiac output؛ وساعتها المنظر الظاهري ممكن يخدع اللي حواليه ويفتكروه مجرد هبوط ضغط عادي أو stroke، مع إن السبب الأصلي اضطراب كهربي عابر. وكمان قبل ما نوصل لحالات الطوارئ، لازم نعرف إن أي نوبة ليها مسار زمني من تلات مراحل: مرحلة أولية، نقدر نسميها prodrome، المريض يحس فيها بدوخة خفيفة أو إحساس غريب في الصدر كإنذار مسبق، وبعدها تدخل المرحلة النشطة نفسها، واللي غالباً بتستمر ثواني قليلة أو دقيقة واحدة وتنتهي تلقائياً، وبعدها مرحلة الإفاقة اللي المريض بيحس فيها بإجهاد عام وممكن ما يفتكرش تفاصيل اللي حصل، ومن هنا بنفهم ليه لو النوبة طولت عن المدة القصيرة دي بتتحول لمشكلة خطيرة.",
+  "pacing_guide": "Allocate ~20% to spatial anatomical origin and spread contrast, ~35% to core-vs-peripheral classification triage with etymological decoding and clinical mimic warnings, and ~45% to the chronological 3-phase episode timeline (prodrome, active event with normal self-limiting duration, and post-event recovery) before introducing crisis duration thresholds or therapy.",
+  "structural_recipe": "1. Explicitly defer drug selection or management algorithms until clinical recognition is grounded.\n2. Contrast localized vs. widespread categories by anchoring them to anatomical origin and bilateral/systemic propagation geometry.\n3. Partition the taxonomy into a symmetric core set to master vs. secondary variants presented for completeness, translating descriptive root terms into concrete bedside phenotypes and flagging look-alike clinical mimics.\n4. Insert a 3-stage chronological episode framework (warning prodrome -> active event -> recovery state) and establish the normal self-limiting duration baseline so subsequent emergency cutoffs emerge causally.",
+  "subpattern_id": "spatial_origin_and_temporal_arc_before_therapy",
+  "thinking_exemplar": "النص في الكتاب بيقفز مباشرة من جدول تصنيف اضطرابات نظم القلب arrhythmias إلى قوائم الأدوية وتحديد حد الطوارئ sustained > 30 sec من غير ما يبني الصورة المكانية أو الزمنية للنوبة. هأجّل الأدوية تماماً دلوقتي، وأبدأ بالرسم التشريحي: الفرق الجوهري بين بؤرة موضعية في جدار الأذين focal atrial focus وبين اضطراب بينطلق من محور توصيل مركزي فيؤثر على البطينين both ventricles في نفس اللحظة. بعدها هعمل فرز معرفي: أثبّت الأنواع الأساسية المتكررة إكلينيكياً، وأشرح معنى المصطلحات الوصفية للأنواع الأقل شيوعاً مع التنبيه إنها قد تتشابه ظاهرياً مع الإغماء العصبي البسيط vasovagal syncope. أخيراً، قبل ذكر حد الخطورة، لازم أرسم الخط الزمني الطبيعي للنوبة (prodrome ثم active episode بمدتها القصيرة المعتادة ثم recovery) عشان الطالب يفهم ليه استمرارها هو اللي بيحوّلها لحالة حرجة.",
+  "title": "Spatial Origin, Core Triage, and Temporal Arc Before Management",
+  "when_to_use": "Use when a textbook compresses disease classification directly into a ranked drug/management table followed immediately by an emergency duration cutoff, omitting the anatomical spread mechanism, clinical terminology decoding, differential mimics, and the natural chronological course of an acute episode.",
+  "source_chapter": "ch10_cns",
+  "source_video_id": "10D-NZH-_Tw",
+  "tags": [
+   "premature_therapy_deferral",
+   "spatial_propagation_mapping",
+   "cognitive_triage_core_vs_peripheral",
+   "etymology_to_phenotype_decoding",
+   "clinical_mimic_disambiguation",
+   "temporal_phase_scaffolding"
+  ]
+ },
+ "axis_1_reordering": "Completely strips out and defers the textbook's ranked drug selections (Carbamazepine, Lamotrigine, Valproic acid, Ethosuximide) until clinical and visual recognition are established. Reorders the classification into a symmetric core comparison (3 focal vs. 3 core generalized types), briefly introduces 3 unmentioned secondary motor subtypes (tonic, clonic, atonic) only to explicitly triage them out of core exam scope, and inserts a chronological 3-phase clinical-course framework (pre-ictal -> ictal -> post-ictal recovery) BEFORE addressing individual seizure details or the textbook's prolonged status epilepticus cutoff.",
+ "axis_2_prerequisite": "Builds four missing foundations omitted by the textbook's summary table: (1) Spatial neuroanatomical propagation—defining generalized seizures as discharges arising in a central deep area that project simultaneously to both cerebral hemispheres; (2) Root-word motor phenomenology—decoding tonic (sustained wood-like rigidity), clonic (synchronized bilateral jerking), atonic (abrupt loss of postural tone causing head drop or full collapse), ictal (the seizure event itself), and aura (warning symptom); (3) Clinical mimic awareness—warning that sudden atonic collapse mimics cardiac arrest or stroke; and (4) Normal temporal baseline—establishing the 20-second to 2-3-minute self-limiting duration and post-ictal drowsiness before later defining prolonged crisis thresholds.",
+ "axis_3_causal_deduction": "Converts static table labels and cutoffs into causal chains: a deep central focus propagates bilaterally to both hemispheres simultaneously, explaining generalized involvement; unopposed contraction produces rigid wood-like posture (tonic), rhythmic synchronized discharge produces generalized jerking (clonic), and abrupt loss of motor tone produces segmental head drop or full collapse mimicking vascular/cardiac syncope (atonic). Pre-ictal localized excitation generates false sensory phenomena (phantom gasoline smell, light flashes) or blank staring that function causally as an early warning (aura) of impending ictal spread. Finally, establishing that physiological seizures normally self-terminate within 20 seconds to 2-3 minutes (followed by drowsy amnesia) creates the causal rationale for why prolonged failure to terminate becomes dangerous.",
+ "axis_4_calm_socratic_chalkboard": "Uses calm conceptual questions (\"what does generalized actually mean?\", \"what does tonic or aura mean?\") paired with spatial mental-chalkboard imagery: picturing a central deep focus radiating simultaneously to both hemispheres, visualizing a tonic body turning rigid like a piece of wood, and walking through concrete everyday vignettes (a person watching television whose head suddenly drops, a bystander witnessing someone collapse mid-conversation and mistaking it for a stroke, or a patient staring blankly, smelling gasoline in an empty room, or seeing flashes of light seconds before falling, then waking up drowsy and unable to recall the event). Explicitly scaffolds cognitive load by separating core must-know categories from reference-only variants before upcoming visual demonstrations.",
+ "axis_5_pacing_profile": {
+  "density_type": "tiered_taxonomic_and_temporal_scaffolding",
+  "expansion_ratio": 5,
+  "pacing_rule": "When a textbook jumps straight from a classification-to-drug table to an emergency duration cutoff, withhold pharmacotherapy entirely until you: (1) ground the classification in spatial anatomical spread, (2) triage core vs. secondary subtypes while translating Greek/Latin terms into bedside phenotypes and mimics, and (3) trace the full chronological episode arc including its normal self-limiting duration."
+ },
+ "primary_archetype": "spatial_anatomical",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "premature_therapy_deferral",
+  "spatial_propagation_mapping",
+  "cognitive_triage_core_vs_peripheral",
+  "etymology_to_phenotype_decoding",
+  "clinical_mimic_disambiguation",
+  "temporal_phase_scaffolding"
+ ],
+ "window_id": "10D-NZH-_Tw_w02",
+ "video_id": "10D-NZH-_Tw",
+ "chapter_key": "ch10_cns",
+ "window_role": "mechanistic_core"
+}

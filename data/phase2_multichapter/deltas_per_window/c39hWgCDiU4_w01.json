@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "في الجزء ده هنخصص كلامنا لتأسيس الـ Pathophysiology الخاص بـ Intracranial Hypertension عشان نفهم الصورة الكبيرة قبل ما ننتقل في المحاضرة الجاية لتفاصيل العلاج. تخيل معايا على السبورة إن الـ Cranial Vault عبارة عن صندوق عظمي مقفول وصلب بالكامل، وجواه ثلاثة مكونات فقط لا غير: نسيج المخ أو الـ Brain Parenchyma، وسائل الـ CSF، وكمية الـ Blood اللي داخل الجمجمة. لو سألنا نفسنا سؤال منطقي: ليه أي تورم بسيط أو تجمع دموي صغير جوه الجمجمة بيعمل أزمة خطيرة بسرعة بعكس البطن مثلاً؟ السبب هو قاعدة الـ Monro-Kellie Doctrine، اللي بتقول إن الحجم الكلي جوه الصندوق العظمي ثابت، فلو زاد مكون واحد لازم ينقص مكون تاني وإلا يرتفع الـ Intracranial Pressure بشكل حاد. هنا بتظهر القاعدة الأساسية للتوازن: الـ Cerebral Perfusion Pressure أو CPP بيساوي الفرق ما بين الـ Mean Arterial Pressure والـ ICP. المعنى العملي للمعادلة دي إن المخ محتاج توازن مستمر بين ضغط الدفع اللي جاي من الدورة الدموية وبين المقاومة اللي بتضغط عليه من جوه الجمجمة. لو الـ ICP علي أو الـ MAP قل، النتيجة الحتمية هي نقص تروية المخ وحدوث Brain Ischemia. ومن نفس المعادلة بنستنتج بوضوح إن أي خطة علاجية منطقية لازم تشتغل على محورين: إما إننا نحافظ على مستوى الـ MAP عشان نضمن وصول الدم، أو نقلل الـ ICP بتقليل حجم واحد من المكونات التلاتة. وبكده نقدر نربط تحت العنوان ده حالات زي الـ Brain Edema والـ Intracranial Hemorrhage والـ Hydrocephalus.",
+  "pacing_guide": "Allocate ~70-80% of the opening window to building the spatial-anatomical map, resolving the counter-intuitive physiological prerequisite, and unpacking the supply-demand (or pressure-gradient) balance equation before spending ~20-30% deducing the therapeutic levers and introducing the clinical subtype umbrella.",
+  "structural_recipe": "1. Macro-Roadmap Framing: Declare the separation between this foundational pathophysiology module and subsequent management/drug modules.\n2. Spatial Mental-Chalkboard Mapping: Trace the relevant anatomical compartment or vascular tree visually from origin to end-organ vulnerability (e.g., end-artery topology or fixed-volume compartment).\n3. Counter-Intuitive Physiological Prerequisite: Pose a Socratic paradox to resolve a hidden mechanical/hemodynamic constraint (e.g., diastolic-only perfusion due to systolic compression, or rigid-compartment volume constraint).\n4. Operational Balance Equation: Translate a terse textbook definition into a causal proportionality/gradient equation with explicit components (e.g., Work = Contractility x HR vs. O2 Supply).\n5. Bidirectional Failure & Lever Deduction: Show how either side failing produces the disease state, then deduce the two logical intervention axes before naming specific therapies.\n6. Clinical Umbrella Preview: Close by grouping the clinical phenotypes under the single unified pathophysiological umbrella as a bridge to the next unit.",
+  "subpattern_id": "foundational_anatomy_balance_to_levers",
+  "thinking_exemplar": "النص المرجعي يبدأ مباشرة بتعريف مختصر لارتفاع الضغط داخل الجمجمة (Intracranial Hypertension) وتصنيف أسبابه، مفترضاً أن الطالب يدرك العلاقة التشريحية والفسيولوجية المسبقة. لبناء فهم راسخ قبل عرض أي تدخل علاجي، نعيد ترتيب الدرس على أربع خطوات: أولاً، نضع خارطة طريق تفصل بين تأسيس الفسيولوجيا المرضية وبين التطبيقات العلاجية اللاحقة. ثانياً، نرسم سبورة ذهنية تشريحية للـ Cranial Vault بوصفه صندوقاً عظمياً صلباً غير قابل للتمدد يحتوي ثلاثة مكونات ثابتة: Brain Parenchyma، والـ CSF، والـ Blood Volume. ثالثاً، نطرح سؤالاً استكشافياً حول سبب خطورة أي زيادة طفيفة في أحد المكونات وفق قاعدة Monro-Kellie Doctrine، ثم نحول العلاقة إلى معادلة توازن سببية: Cerebral Perfusion Pressure (CPP) = MAP − ICP. أخيراً، نستنتج مباشرة محوري التدخل المنطقيين—إما الحفاظ على MAP أو خفض ICP—قبل تفريع المتلازمات السريرية.",
+  "title": "Opening Foundation: Spatial Anatomy & Balance Law to Therapeutic Levers",
+  "when_to_use": "Use at the opening of a complex disease-to-management unit when the textbook drops a terse definition and jumps immediately into clinical subtypes or drug lists without establishing the underlying anatomical vulnerability, hemodynamic timing/constraint, and supply-demand balance equation.",
+  "source_chapter": "ch05_cardio",
+  "source_video_id": "c39hWgCDiU4",
+  "tags": [
+   "macro_roadmap_framing",
+   "spatial_anatomical_chalkboard",
+   "physiological_constraint_paradox",
+   "supply_demand_equation",
+   "deduced_therapeutic_levers",
+   "phenotype_umbrella_preview"
+  ]
+ },
+ "axis_1_reordering": "Instead of accepting the textbook's abrupt sequence (fragmented definition of stable angina, bulleted Prinzmetal's variant, and immediate pharmacology/MCQs), Dr. Fouda inserts a macro-roadmap first—explicitly splitting foundational pathophysiology (this segment) from specific drug classes (upcoming segments). He skips the textbook's peripheral vascular disease fragment and defers all drug names and subtype details until the end. He builds from macroscopic coronary anatomy -> cardiac-cycle perfusion physiology -> the myocardial supply-demand balance equation -> deduced therapeutic levers -> only then opening the 3-phenotype clinical umbrella (chronic stable angina, acute coronary syndromes, Prinzmetal's angina) as a bridge to future lectures.",
+ "axis_2_prerequisite": "He constructs three foundational layers omitted by the textbook before defining ischemia clinically: (1) Coronary arterial anatomy from the left ventricle and ascending aorta into the right coronary artery (AV groove) and left main bifurcation (LAD on the interventricular septum, circumflex wrapping the LV), emphasizing that minimal posterior anastomoses make them functional end-arteries; (2) Cardiac-cycle perfusion physiology explaining why coronary arteries are the only vessels that fill during diastole rather than systole (systolic myocardial contraction compresses intramural branches); and (3) Decomposition of 'heart work' into contractility (myocardial strain) multiplied by heart rate.",
+ "axis_3_causal_deduction": "He converts the textbook's static one-line definition ('imbalance between heart work and coronary blood flow') into a dynamic causal chain: functional end-artery topology means even a small focal narrowing or thrombus cannot be bypassed by collateral anastomoses, causing regional ischemia; systolic compression restricts filling to diastole; myocardial O2 demand scales directly with Contractility x Heart Rate and must match O2 supply; therefore, any excess of demand over supply—whether from rising work or falling perfusion—triggers ischemic heart disease. From this equation alone, he deduces the two universal therapeutic strategies before mentioning any drug: either restore/increase O2 supply (often anatomically constrained) or reduce myocardial work.",
+ "axis_4_calm_socratic_chalkboard": "Uses three calm chalkboard and Socratic framing moves: (1) Spatial mental-chalkboard tracing: guiding the student step-by-step from the left ventricle up the ascending aorta to the aortic arch, branching right and left coronaries along the AV groove, interventricular septum (LAD), and lateral wall (circumflex), then tracing their small posterior anastomoses to visualize why each major branch remains functionally isolated; (2) Counter-intuitive Socratic paradox: asking why coronary blood flow cannot simply be stated as a fixed percentage of cardiac output like other organs, prompting the learner to connect systolic ejection with intramural vessel compression and diastolic filling; (3) Visual balance-scale reasoning: equating cardiac work (strain x rate) to required O2 supply so the learner immediately deduces the two treatment directions (raise supply vs. lower work) when balance breaks.",
+ "axis_5_pacing_profile": {
+  "density_type": "expansive_foundational_unpacking",
+  "expansion_ratio": 7.5,
+  "pacing_rule": "Expand terse opening disease definitions ~6-8x by dedicating most of the segment to visual anatomical mapping, resolving one counter-intuitive physiological constraint, and unpacking the governing balance equation before deducing therapeutic levers and briefly previewing clinical subtypes."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "macro_roadmap_framing",
+  "spatial_anatomical_chalkboard",
+  "physiological_constraint_paradox",
+  "supply_demand_equation",
+  "deduced_therapeutic_levers",
+  "phenotype_umbrella_preview"
+ ],
+ "window_id": "c39hWgCDiU4_w01",
+ "video_id": "c39hWgCDiU4",
+ "chapter_key": "ch05_cardio",
+ "window_role": "opening_foundation"
+}

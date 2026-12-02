@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "في الممارسة الإكلينيكية اليومية داخل قسم الباطنة أو الرعاية المركزة، لما بتستلم تقرير Electrolyte Panel لمريض بيعاني من اضطراب حاد، صعب تقرأ قيمة Serum Potassium بمعزل عن باقي الصورة. قبل ما نتكلم عن قواعد التصحيح أو المحاليل، نقدر نرسم على السبورة ثلاث دوائر متداخلة مع بعضها: الدائرة الأولى هي Serum Potassium، والتانية هي Blood pH، والتالتة هي Cardiac Membrane Excitability. أي حركة في دايرة واحدة من التلاتة بتسحب الدايرتين التانيين معاها مباشرة. نبدأ أولاً بتثبيت المرجع: النطاق الطبيعي لـ Serum Potassium في الدم هو من 3.5 لحد 5.0 mEq/L؛ تحت الرقم ده بندخل في منطقة Hypokalemia، وفوقه بنتحرك ناحية Hyperkalemia. طيب، مين اللي بيتحكم في الرقم ده؟ عندنا محورين رئيسيين: الكلى المسؤولة عن الإخراج، وغشاء الخلية المسؤول عن التبادل الأيوني اللحظي. هنا نسأل سؤال هادئ: لو كمية البوتاسيوم الكلية في الجسم ما اتغيرتش، إيه اللي ممكن يرفع نسبته في الدم فجأة؟ الإجابة مرتبطة بالدايرة التانية. لما يحصل Acidosis وتزيد أيونات Hydrogen في الدم، الخلية بتسحب جزء منها لجوه عشان تعادل الوسط، وبالمقابل بتطرد أيونات Potassium لبره في الدم، فترتفع قراءة Serum Potassium تلقائياً. وبمجرد ما يرتفع البوتاسيوم خارج خلايا عضلة القلب، بيقل فرق الجهد عبر الغشاء الخلوي، وبتتغير استثارة العضلة وسرعة التوصيل الكهربي، وده اللي بيفسر ليه بنشوف تغيرات واضحة في ECG تستدعي تدخلاً سريعاً قبل ما نستعرض خطوات العلاج بالتفصيل.",
+  "pacing_guide": "~15% bedside clinical encounter framing while deferring equipment/indication lists; ~20% visual 3-circle interdependence map; ~45% normal reference anchoring + organ/regulator-first causal classification; ~20% mechanistic bridge from primary parameter shift to end-organ/tissue consequence.",
+  "structural_recipe": "1. Open with a realistic bedside scenario where the learner receives an urgent diagnostic report (lab panel/ABG/imaging) and explicitly defer equipment trivia or memorized indication lists. 2. Draw a 3-circle interlocking mental model on the board linking the primary variable, its physiological co-regulators, and its downstream clinical target. 3. Anchor the single non-negotiable normal reference range on a bidirectional spectrum (low vs. high sides). 4. Map each regulatory label directly to its controlling organ or physiological compartment, then deduce abnormal states logically from direction rather than reading table rows linearly. 5. Bridge the primary shift mechanistically to end-organ or tissue dysfunction so upcoming therapeutic indications feel self-evident.",
+  "subpattern_id": "bedside_panel_triad_causal_bridge",
+  "thinking_exemplar": "النص الأكاديمي يبدأ مباشرة بجدول القيم المرجعية لـ Serum Potassium (3.5–5.0 mEq/L) متبوعاً بقائمة جافة لأجهزة إعطاء المحاليل ودواعي التدخل الطارئ دون رابط فسيولوجي. لتطبيق النمط التدريسي الاستنتاجي، أؤجّل تفاصيل المحاليل والمعدات وأبدأ بمشهد عملي في الطوارئ عند استلام تقرير Electrolyte Panel. أرسم على السبورة الذهنية ثلاث دوائر متداخلة: Serum K+، وAcid-Base Balance (pH)، وCardiac Membrane Excitability. أولاً، أثبّت النطاق الطبيعي كمرجع، ثم أربط التحكم بمحورين: الكلى للإخراج، والغشاء الخلوي للتبادل مع H+. ثانياً، أستنتج اتجاه الخلل سببياً بدلاً من حفظ الجدول: في Acidosis يدخل H+ للخلية ويخرج K+ للدم فيرتفع قياسه. أخيراً، أربط هذا الارتفاع بتقليل فرق الجهد عبر غشاء عضلة القلب لأفسر ميكانيكياً لماذا يظهر تغيّر ECG كإنذار سريري قبل استعراض خطة العلاج.",
+  "title": "Bedside Diagnostic Framing via Interlocking Triad & Organ-First Deduction",
+  "when_to_use": "Use when opening a clinical or diagnostic chapter where the textbook starts abruptly with fragmented lab reference tables, equipment/storage trivia, and unmotivated lists of therapeutic indications, and the learner needs a unified physiological model to interpret real patient reports.",
+  "source_chapter": "ch07_respiratory",
+  "source_video_id": "zrqaJ7yJOOc",
+  "tags": [
+   "bedside_report_framing",
+   "interlocking_triad_model",
+   "organ_to_biomarker_mapping",
+   "threshold_anchored_derivation",
+   "deferred_equipment_trivia",
+   "mechanistic_indication_bridge"
+  ]
+ },
+ "axis_1_reordering": "The textbook begins mid-table with isolated PaCO2/HCO3 reference cutoffs, jumps to Hypoxia vs. Hypoxemia definitions, moves into oxygen tank storage/delivery devices (green cylinders, concentrators, nasal cannula/face mask), and ends with a bare list of acute/chronic oxygen indications (including metabolic acidosis < 18 mmol/L without explanation). Prof. Fouda completely defers the hardware/delivery details and the indication lists in this opening foundation. Instead, he opens with a practical hospital/ICU bedside hook (facing an unstable patient whose ABG report arrives in your hands), establishes an overarching 3-circle interdependence map (pH, Blood Gases, Electrolytes), locks in the normal pH range (7.35–7.45) first, derives the four acid-base states from lung (CO2) vs. kidney (HCO3) physiology before reading lab cutoffs, and finally bridges low pH to impaired O2–hemoglobin binding and tissue hypoxia—supplying the missing rationale behind the textbook's oxygen-therapy indications.",
+ "axis_2_prerequisite": "Before interpreting ABG numbers or oxygen indications, he builds three missing physiological foundations: (1) Systemic coupling—critical ICU patients rarely have isolated hypoxemia because pH, blood gases, and electrolytes dynamically pull on one another; (2) Organ-to-parameter mapping—anchoring CO2 as the volatile acidic variable regulated by the lung and HCO3 as the non-volatile buffer regulated by the kidney around the 7.35–7.45 pH setpoint; and (3) Hemoglobin–oxygen binding modulation by pH—explaining that acidosis reduces O2 binding to hemoglobin inside red blood cells, directly causing tissue hypoxia even before discussing external oxygen delivery.",
+ "axis_3_causal_deduction": "He converts static textbook table definitions ('Low PaCO2 = respiratory alkalosis', 'Low HCO3 = metabolic acidosis') into a two-step causal diagnostic algorithm: first inspect pH direction relative to 7.35–7.45 (acidosis vs. alkalosis), then assign etiology by pairing the label with its organ controller ('respiratory' = lung/CO2; 'metabolic' = kidney/HCO3) and deducing parameter direction from acid/base logic (acidosis requires elevated acidic CO2 or depleted basic HCO3; alkalosis requires the reverse). He then turns the isolated textbook bullet listing 'metabolic acidosis (bicarbonate < 18 mmol/L)' under acute hypoxic indications into a linear causal chain: low pH (acidosis) -> decreased O2 binding to hemoglobin -> impaired O2 delivery -> tissue hypoxia.",
+ "axis_4_calm_socratic_chalkboard": "Clinical scenario anchor: Imagining an ICU patient with multi-system disturbances whose radial-artery ABG report arrives on the ward, motivating why oxygen cannot be managed without reading the basic ABG parameters. Spatial chalkboard cues: (1) Drawing three interlocking overlapping circles labeled pH, Blood Gases, and Electrolytes to illustrate that disturbing any single circle pulls the other two along; (2) Placing normal pH (7.35–7.45) as a central anchor with leftward shift labeled acidosis and rightward shift labeled alkalosis, paired with two parallel controller columns (CO2 / Lung vs. HCO3 / Kidney). Calm Socratic prompts: asking which direction pH shifts below 7.35 or above 7.45; asking which organ and parameter are responsible whenever a disturbance is labeled 'metabolic' vs. 'respiratory'; asking how to scan an incoming ABG report to pinpoint the primary culprit; and asking what happens inside the red blood cell to oxygen–hemoglobin binding when pH falls into acidosis.",
+ "axis_5_pacing_profile": {
+  "density_type": "conceptual_foundation_scaffolding",
+  "expansion_ratio": 3.1,
+  "pacing_rule": "When opening a clinically dense topic whose textbook source begins mid-table with cutoffs, device trivia, and unmotivated indication lists, defer equipment details and spend ~3x text length establishing a spatial multi-parameter triad, deriving diagnostic categories from normal setpoint + organ controllers, and bridging the lab disturbance causally to tissue physiology before listing treatments."
+ },
+ "primary_archetype": "clinical_reasoning_case",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "bedside_report_framing",
+  "interlocking_triad_model",
+  "organ_to_biomarker_mapping",
+  "threshold_anchored_derivation",
+  "deferred_equipment_trivia",
+  "mechanistic_indication_bridge"
+ ],
+ "window_id": "zrqaJ7yJOOc_w01",
+ "video_id": "zrqaJ7yJOOc",
+ "chapter_key": "ch07_respiratory",
+ "window_role": "opening_foundation"
+}

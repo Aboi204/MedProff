@@ -1,0 +1,480 @@
+{
+ "chunk_id": "VluAFc8S1fM#1",
+ "video_id": "VluAFc8S1fM",
+ "status": "passed",
+ "verbatim_ratio": 0.9911,
+ "segments": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 31.79,
+   "text": "هذا الفيديو نشاء الله سنخصصه لشرح ال adrenergic receptors يهميه قبل ما اشرحها اقولك بس two concepts قبل ما ندخل في موضوعنا ال concept الاولاني عايزك تعرف مصطلح اسمه pre synaptic vs post synaptic receptors يعني ايه pre synaptic و يعني ايه post synaptic عشان الكلمة دي هتسمعها كثير اثنين عايزين نعرف مصطلح اسمه second messenger"
+  },
+  {
+   "id": 2,
+   "start": 31.79,
+   "end": 36.14,
+   "text": "نأخذ المصطلح الأولاني"
+  },
+  {
+   "id": 3,
+   "start": 36.14,
+   "end": 38.14,
+   "text": "presynaptic و postsynaptic"
+  },
+  {
+   "id": 4,
+   "start": 38.14,
+   "end": 41.14,
+   "text": "بص لو ده اي nerve fiber"
+  },
+  {
+   "id": 5,
+   "start": 41.14,
+   "end": 44.14,
+   "text": "يعني ده nerve body"
+  },
+  {
+   "id": 6,
+   "start": 44.14,
+   "end": 47.14,
+   "text": "وعمل كونكشن مع nerve body ثانية"
+  },
+  {
+   "id": 7,
+   "start": 47.14,
+   "end": 51.14,
+   "text": "سواء في الـ CNS او peripheral"
+  },
+  {
+   "id": 8,
+   "start": 51.14,
+   "end": 53.27,
+   "text": "لو وجد receptor هنا"
+  },
+  {
+   "id": 9,
+   "start": 53.27,
+   "end": 56.27,
+   "text": "ونفس الـ receptor وليه يكون مثلا نسميه alpha2"
+  },
+  {
+   "id": 10,
+   "start": 56.27,
+   "end": 58.27,
+   "text": "أو beta2"
+  },
+  {
+   "id": 11,
+   "start": 58.27,
+   "end": 61.27,
+   "text": "ولو وجد نفس الـ receptor هنا على الناحية الثانية"
+  },
+  {
+   "id": 12,
+   "start": 61.27,
+   "end": 67.03,
+   "text": "برضو alpha 2 و beta 2 نسمي مين postsynaptic و اولا ده اسمه synapse"
+  },
+  {
+   "id": 13,
+   "start": 67.03,
+   "end": 72.31,
+   "text": "تشابك ده زي ما انت عارف اسمه synapse هنسمي مين postsynaptic و مين pre"
+  },
+  {
+   "id": 14,
+   "start": 72.31,
+   "end": 77.49,
+   "text": "synaptic هتبص على اتجاه الـ chemical transmitter ماشي منين لفين اذا"
+  },
+  {
+   "id": 15,
+   "start": 77.49,
+   "end": 82.39,
+   "text": "لقينا الـ chemical transmitter ماشي من هنا الـ direction بتاعه من هنا من"
+  },
+  {
+   "id": 16,
+   "start": 82.39,
+   "end": 87.27,
+   "text": "الـ cell دي تورد الـ cell دي او اذا كان ده tissue يعني اذا بفرض ان ده tissue"
+  },
+  {
+   "id": 17,
+   "start": 87.27,
+   "end": 98.41,
+   "text": "والإشارة ماشية كده يبقى الـ receptor اللي موجود على الـ neuron او الـ nerve terminal اللي بيطلع الـ transmitter يبقى اسمه presynaptic"
+  },
+  {
+   "id": 18,
+   "start": 98.41,
+   "end": 110.0,
+   "text": "pre علشان زي ما قلنا ده المنطقة دي اسمها synapse وبالتالي يبقى اسمه presynaptic وبالتبعية الـ receptor بقى اللي على الخلية التانية دي او على الـ tissue هنسميه postsynaptic"
+  },
+  {
+   "id": 19,
+   "start": 110.0,
+   "end": 113.25,
+   "text": "هذا من حيثه pre او post"
+  },
+  {
+   "id": 20,
+   "start": 113.25,
+   "end": 119.25,
+   "text": "طيب الوقتي لو انا قلت لك من غير ما ندخل بقى في تفاصيل الـ receptor ولسه ما شرحناش حاجة"
+  },
+  {
+   "id": 21,
+   "start": 119.25,
+   "end": 124.25,
+   "text": "لو انا قلت لك من فضلك هو الـ presynaptic receptor ده له دخل بـ tissue"
+  },
+  {
+   "id": 22,
+   "start": 124.25,
+   "end": 132.25,
+   "text": "هل له وظيفة على الـ tissue نفسه ولا وظيفته تنحصر على الـ nerve cell اللي هو عليها او على الـ nerve terminal"
+  },
+  {
+   "id": 23,
+   "start": 132.25,
+   "end": 138.25,
+   "text": "هو وظيفته تقف لحد هنا فاذا الـ presynaptic receptor اللي موجود على اي nerve terminal"
+  },
+  {
+   "id": 24,
+   "start": 138.25,
+   "end": 143.65,
+   "text": "او اللي موجود على اي neuron بتطلع transmitter هو دخله الوحيد ووظيفته الوحيدة"
+  },
+  {
+   "id": 25,
+   "start": 143.65,
+   "end": 150.61,
+   "text": "اذا قلت كلمة presynaptic انت تعني ان هذا الـ receptor بعمل وظيفته"
+  },
+  {
+   "id": 26,
+   "start": 150.61,
+   "end": 156.25,
+   "text": "to regulate release of transmitter من الـ nerve terminal او من الخليج اللي بتطلع transmitter"
+  },
+  {
+   "id": 27,
+   "start": 156.25,
+   "end": 161.05,
+   "text": "انما هو مالوش دخل بوظيفة الـ tissue نفسه او بالـ responder"
+  },
+  {
+   "id": 28,
+   "start": 161.05,
+   "end": 165.65,
+   "text": "طيب وزعكست القصة اذا قلنا ان فيه transmitter هيطلع من هنا الهنا"
+  },
+  {
+   "id": 29,
+   "start": 165.65,
+   "end": 172.85,
+   "text": "يعني الـ receptors اللي موجودة هنا دي نسميها pre والـ receptors الاخرى اسمها post"
+  },
+  {
+   "id": 30,
+   "start": 172.85,
+   "end": 177.65,
+   "text": "طيب قازنا عشان ما تتلخبطش اذا سمعت كلمة presynaptic receptor"
+  },
+  {
+   "id": 31,
+   "start": 177.65,
+   "end": 181.65,
+   "text": "من هنا لاخر الترم ان شاء الله الاخر المنهج ان شاء الله"
+  },
+  {
+   "id": 32,
+   "start": 181.65,
+   "end": 183.65,
+   "text": "كل ما تسمع كلمة presynaptic معناها"
+  },
+  {
+   "id": 33,
+   "start": 183.65,
+   "end": 187.65,
+   "text": "these are receptors located at the presynaptic membrane"
+  },
+  {
+   "id": 34,
+   "start": 187.65,
+   "end": 191.65,
+   "text": "وظيفتها to regulate transmitter release"
+  },
+  {
+   "id": 35,
+   "start": 191.65,
+   "end": 194.65,
+   "text": "بعضها بيقلل وبعضها بيزود كما هنشوف دلوقتي"
+  },
+  {
+   "id": 36,
+   "start": 194.65,
+   "end": 198.65,
+   "text": "إنما إذا سمعت كلمة presynaptic فهي وظيفتها ليس في الـ tissue"
+  },
+  {
+   "id": 37,
+   "start": 198.65,
+   "end": 201.65,
+   "text": "إنما وظيفتها regulation of transmitter release"
+  },
+  {
+   "id": 38,
+   "start": 201.65,
+   "end": 203.65,
+   "text": "هذا هو الـ Concept الأولاني"
+  },
+  {
+   "id": 39,
+   "start": 203.65,
+   "end": 205.65,
+   "text": "الـ Concept الثاني الذي سنتحدث عنه"
+  },
+  {
+   "id": 40,
+   "start": 205.65,
+   "end": 207.65,
+   "text": "حكاية الـ second messenger"
+  },
+  {
+   "id": 41,
+   "start": 207.65,
+   "end": 211.65,
+   "text": "أنت عارف أن الـ receptors التي تبقى معظمها"
+  },
+  {
+   "id": 42,
+   "start": 211.65,
+   "end": 213.65,
+   "text": "إن شاء الله سنخصص بإذن الله"
+  },
+  {
+   "id": 43,
+   "start": 213.65,
+   "end": 216.65,
+   "text": "الشابتر الـ general pharmacology فيه جزء كبير جدا"
+  },
+  {
+   "id": 44,
+   "start": 216.65,
+   "end": 218.65,
+   "text": "سنتحدث عن الـ receptors بالتفصيل"
+  },
+  {
+   "id": 45,
+   "start": 218.65,
+   "end": 220.65,
+   "text": "لكن أنت عارف أن هناك الـ receptors كثيرة جدا"
+  },
+  {
+   "id": 46,
+   "start": 220.65,
+   "end": 221.65,
+   "text": "أو غالبية الـ receptors"
+  },
+  {
+   "id": 47,
+   "start": 221.65,
+   "end": 226.67,
+   "text": "هي متى على علي الـ cell membrane"
+  }
+ ],
+ "term_fixes": [
+  {
+   "from": "ال adrenergic receptors ال adrenergic receptors ال adrenergic receptors",
+   "to": "ال adrenergic receptors"
+  },
+  {
+   "from": "بريساينبتك",
+   "to": "presynaptic"
+  },
+  {
+   "from": "وبوستساينبتك",
+   "to": "و postsynaptic"
+  },
+  {
+   "from": "نيرب فايبر",
+   "to": "nerve fiber"
+  },
+  {
+   "from": "نيرب بودي",
+   "to": "nerve body"
+  },
+  {
+   "from": "السينس",
+   "to": "الـ CNS"
+  },
+  {
+   "from": "بريفرال",
+   "to": "peripheral"
+  },
+  {
+   "from": "ريسبتور",
+   "to": "receptor"
+  },
+  {
+   "from": "الريسبتور",
+   "to": "الـ receptor"
+  },
+  {
+   "from": "ألفا تو",
+   "to": "alpha2"
+  },
+  {
+   "from": "بيتا تو",
+   "to": "beta2"
+  },
+  {
+   "from": "بوست سينابتك",
+   "to": "postsynaptic"
+  },
+  {
+   "from": "سينابس",
+   "to": "synapse"
+  },
+  {
+   "from": "بري",
+   "to": "pre"
+  },
+  {
+   "from": "سينابتك",
+   "to": "synaptic"
+  },
+  {
+   "from": "الكميكال ترانسميتر",
+   "to": "الـ chemical transmitter"
+  },
+  {
+   "from": "تيشو",
+   "to": "tissue"
+  },
+  {
+   "from": "الرسبتر",
+   "to": "الـ receptor"
+  },
+  {
+   "from": "النيورون",
+   "to": "الـ neuron"
+  },
+  {
+   "from": "النيرف ترمينال",
+   "to": "الـ nerve terminal"
+  },
+  {
+   "from": "الترانسميتر",
+   "to": "الـ transmitter"
+  },
+  {
+   "from": "بري سينابتك",
+   "to": "presynaptic"
+  },
+  {
+   "from": "التيشو",
+   "to": "الـ tissue"
+  },
+  {
+   "from": "بسط",
+   "to": "post"
+  },
+  {
+   "from": "الري سينابتك ريسبتور",
+   "to": "الـ presynaptic receptor"
+  },
+  {
+   "from": "بتتشه",
+   "to": "بـ tissue"
+  },
+  {
+   "from": "اتشه",
+   "to": "الـ tissue"
+  },
+  {
+   "from": "النيرف سيل",
+   "to": "الـ nerve cell"
+  },
+  {
+   "from": "نيرف ترمينال",
+   "to": "nerve terminal"
+  },
+  {
+   "from": "نيورم",
+   "to": "neuron"
+  },
+  {
+   "from": "ترانسيميتر",
+   "to": "transmitter"
+  },
+  {
+   "from": "بري ساينابتك",
+   "to": "presynaptic"
+  },
+  {
+   "from": "الرسيبتور",
+   "to": "الـ receptor"
+  },
+  {
+   "from": "توريجيولات الرليز اف ترانسيميتر",
+   "to": "to regulate release of transmitter"
+  },
+  {
+   "from": "النيرف تيرمينل",
+   "to": "الـ nerve terminal"
+  },
+  {
+   "from": "اتشو",
+   "to": "الـ tissue"
+  },
+  {
+   "from": "بالرسبوندر",
+   "to": "بالـ responder"
+  },
+  {
+   "from": "الريسيبتور",
+   "to": "الـ receptors"
+  },
+  {
+   "from": "بوسط",
+   "to": "post"
+  },
+  {
+   "from": "بري سينابتك ريسيبتور",
+   "to": "presynaptic receptor"
+  },
+  {
+   "from": "B synaptic",
+   "to": "presynaptic"
+  },
+  {
+   "from": "Bray Synaptic",
+   "to": "presynaptic"
+  },
+  {
+   "from": "التشو",
+   "to": "الـ tissue"
+  },
+  {
+   "from": "Regulation of Transmitter Regulations",
+   "to": "regulation of transmitter release"
+  },
+  {
+   "from": "السكة The Messenger",
+   "to": "الـ second messenger"
+  },
+  {
+   "from": "الجنرال الفرماكولوجي",
+   "to": "الـ general pharmacology"
+  },
+  {
+   "from": "السيل ممبرين",
+   "to": "الـ cell membrane"
+  }
+ ]
+}

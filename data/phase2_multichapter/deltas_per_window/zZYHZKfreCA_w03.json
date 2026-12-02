@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "إحنا مش بنحفظ أرقام الـ acid-base عشان نرددها بشكل نظري، لكن عشان نفهم إزاي الجسم بيحل معضلة عملية يومية. لو الكلية محتاجة تتخلص من أحماض زيادة وتطردها في البول، ليه الـ urine pH ما بينزلش لدرجة حادة تدمر بطانة الـ collecting duct؟ السر هنا في آلية دقيقة بنسميها diffusion trapping، وتعالوا نرسمها بهدوء على حيزين متجاورين. تخيل على الشمال خلية الـ renal tubule، والـ pH جواها ثابت عند 7.4، وعلى اليمين تجويف البول، والـ pH فيه نازل لحد 5.5، وبينهم جدار دهني هو الـ cell membrane. القاعدة الفيزيائية بتقول إن الغشاء الدهني ما بيسمحش بمرور أي جزيء شايل شحنة؛ لازم الجزيء يكون متعادل عشان يعبر. الخلية بتوفر جزيء متعادل هو الـ NH3، وبما إنه غير مشحون، بيعدي الغشاء بسهولة من الخلية إلى تجويف البول. لكن بمجرد ما يدخل الوسط الحامضي اللي الـ pH فيه 5.5، بيرتبط بأيون الهيدروجين الزائد ويتحول فوراً إلى NH4+ مشحون. في اللحظة دي الجزيء بقى محبوس؛ الشحنة الموجبة بتمنعه تماماً إنه يرجع يعبر الغشاء تاني ناحية الدم، فبيفضل محتجز جوه التجويف ويخرج مع البول. ولو سألت نفسك: طالما الجزيء بيتحبس ويخرج، إزاي الكلية بتستمر في طرد الأحماض طول اليوم من غير ما المخزون يخلص؟ الإجابة إن الخلايا بتعوض ده تدريجياً بتصنيع مستمر للـ NH3 من تكسير الـ glutamine، بحيث يفضل التدرج شغال باستمرار من غير ارتداد عكسي.",
+  "pacing_guide": "1) Clinical Boundary & Anomaly (10-15%): Reject rote numerical memorization and open with a concrete clinical/physiological puzzle across two body compartments. 2) Prerequisite Gate Rules (20%): State the membrane permeability rule (uncharged crosses, charged is blocked) and the exact quantitative values of the two compartments. 3) Spatial Two-Compartment Chalkboard Walk (45%): Trace the substance step-by-step across the barrier, showing how crossing into the second compartment flips the threshold state and traps it. 4) Paradox Resolution (20%): Explicitly answer the student's natural objection about clearance, equilibrium, or steady-state continuation.",
+  "structural_recipe": "1. Dismiss abstract textbook labeling and anchor the concept in a concrete clinical consequence or physiological paradox.\n2. Contrast two anatomical sites to isolate the active compartment where the threshold favors entry.\n3. Pose a practical consequence question before naming the formal technical term (delayed jargon reveal).\n4. Establish two prerequisites on a left-to-right spatial chalkboard: (a) charge/polarity-gated membrane permeability, and (b) the exact quantitative parameter values on both sides of the membrane.\n5. Narrate a single particle's causal journey: favorable state -> cross membrane -> sudden parameter jump in the second compartment -> state flip (ionization/conversion) -> blocked exit -> accumulation (trapping).\n6. Close by posing and resolving the logical follow-up contradiction (how systemic transit or steady-state clearance still occurs despite trapping).",
+  "subpattern_id": "compartmental_threshold_trapping",
+  "thinking_exemplar": "الهدف هنا مش إن الطالب يحفظ معادلات الـ acid-base بشكل نظري، لكن يفهم إزاي تغيّر الـ pH عبر غشاء خلوي واحد بيقلب حركة الجزيء ويسبب احتجازه. هبدأ بسؤال عملي: إزاي الكلية بتتخلص من أحماض زيادة في البول من غير ما الـ urine pH ينزل لدرجة تدمر الـ collecting duct؟ قبل ما أذكر مصطلح diffusion trapping، هأسس قاعدتين: الأولى إن الـ cell membrane بيعدي الجزيء المتعادل فقط (NH3) وبيمنع المشحون (NH4+)، والتانية هي فرق الـ pH بين الخلية (7.4) وتجويف البول (5.5). بعد كده همشي مع الجزيء خطوة بخطوة على السبورة الذهنية: يعبر حر كـ NH3، يكتسب شحنة جوه التجويف فيتحول لـ NH4+، فيتحبس ويخرج. وأخيراً هحل السؤال المتوقع: إزاي العملية بتستمر؟ بالتصنيع المستمر للـ NH3 من الـ glutamine.",
+  "title": "Two-Compartment Threshold Flip & Trapping",
+  "when_to_use": "Use whenever a biological substance (drug, ion, metabolite, gas, or fluid) crosses a semipermeable barrier into a second physiological compartment whose local quantitative parameter (pH, pKa, partial pressure, oncotic gradient, or concentration cutoff) flips the substance's physical state and prevents back-diffusion or forward exit, explaining local toxicity, excretion, or compartmental accumulation across any medical discipline.",
+  "source_chapter": "ch01_general",
+  "source_video_id": "zZYHZKfreCA",
+  "tags": [
+   "clinical_anchor_first",
+   "delayed_jargon_reveal",
+   "two_compartment_trapping",
+   "threshold_flip_across_membrane",
+   "comparative_site_filtering",
+   "paradox_resolution"
+  ]
+ },
+ "axis_1_reordering": "Instead of following the textbook's abstract introductory taxonomy (defining basic pharmacology, clinical pharmacology, and what a drug is), Dr. Fouda discards rote acid/base labeling entirely and inverts the sequence: (1) opens with a concrete clinical problem (why aspirin causes gastric ulcers, especially on an empty stomach), (2) contrasts two GI compartments (stomach vs. intestine) to isolate where mucosal entry actually occurs, (3) poses a practical dosing scenario (taking tablets before breakfast) BEFORE revealing the formal textbook term ('ion trap'), (4) walks backward into the quantitative pKa/pH mechanics across the gastric lumen-to-cell boundary, and (5) closes by resolving the apparent contradiction of how a trapped drug still reaches the bloodstream within 30 minutes.",
+ "axis_2_prerequisite": "Before explaining ion trapping or systemic absorption kinetics, he establishes three foundational premises missing from the raw excerpt: (1) physiological pH compartmentalization—gastric lumen is strongly acidic (pH 1.5), intestinal lumen flips alkaline, and intracellular gastric epithelial cytoplasm matches plasma pH (7.4) rather than the external lumen; (2) membrane permeability physics—lipid cell membranes only allow uncharged (non-ionized, non-polar) molecules to cross, while charged (ionized, polar) molecules are blocked; and (3) quantitative partitioning—a 2-unit gap below pKa (pH 1.5 vs. aspirin pKa 3.5) yields a 100:1 (99:1) unionized-to-ionized ratio, which is preserved maximally on an unbuffered empty stomach.",
+ "axis_3_causal_deduction": "He transforms static numbers (pKa 3.5, lumen pH 1.5, intracellular pH 7.4, ratio 100:1) into a branching cause-and-effect chain: (1) In the stomach lumen (pH 1.5, two units below pKa 3.5) -> 100:1 unionized fraction -> massive passive diffusion into gastric mucosal cells; (2) Inside the cell, pH abruptly jumps to 7.4 (alkaline relative to pKa 3.5) -> aspirin ionizes and acquires a charge -> polar/charged state cannot cross the basolateral lipid membrane toward blood -> intracellular accumulation ('ion trap') -> local gastric toxicity, amplified on an empty stomach; (3) Contrast branch: if aspirin reaches the alkaline intestine -> ionizes before entry -> fails to cross the membrane -> excreted harmlessly without damaging intestinal mucosa; (4) Resolution branch: trapped molecules undergo gradual intracellular chemical/metabolic changes that strip the charge bit by bit, releasing the drug into the blood in small staged fractions rather than all at once.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic Questions: (1) 'Why does a substance injure one organ compartment while passing harmlessly through the next?' (2) 'When multiple tablets are swallowed on an empty stomach before breakfast, what accumulates inside the lining cells over time?' (3) 'If the molecules become charged and trapped inside the mucosal cells, how does an oral dose still reach the bloodstream thirty minutes later?' Thought Experiments: (1) Tracing a single molecule's step-by-step crossing across two sequential membranes under shifting pH regimes; (2) Comparing an empty, unbuffered acidic lumen against an alkaline intestinal lumen. Spatial Mental-Chalkboard Cues: A three-zone horizontal boundary diagram: [Gastric Lumen: pH 1.5] --(Membrane 1: unionized crosses 100:1)--> [Gastric Epithelial Cell: pH 7.4, molecule ionizes and accumulates] --(Membrane 2: charged molecule blocked, only tiny uncharged metabolic fractions trickle through)--> [Plasma/Blood].",
+ "axis_5_pacing_profile": {
+  "density_type": "high_conceptual_expansion_with_clinical_anchoring",
+  "expansion_ratio": 6.8,
+  "pacing_rule": "Open briskly (10-15%) by dismissing rote classification and framing a clinical anomaly; spend 20% stating the membrane-permeability and numerical threshold rules; expand slowly (45%) to trace the particle across a two-compartment spatial diagram where the threshold flips; dedicate the final 20% to resolving the natural physiological paradox of steady-state clearance or systemic transit."
+ },
+ "primary_archetype": "quantitative_cutoff",
+ "secondary_archetype": "spatial_anatomical",
+ "structural_tags": [
+  "clinical_anchor_first",
+  "delayed_jargon_reveal",
+  "two_compartment_trapping",
+  "threshold_flip_across_membrane",
+  "comparative_site_filtering",
+  "paradox_resolution"
+ ],
+ "window_id": "zZYHZKfreCA_w03",
+ "video_id": "zZYHZKfreCA",
+ "chapter_key": "ch01_general",
+ "window_role": "clinical_synthesis"
+}

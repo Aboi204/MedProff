@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما ندخل في تفاصيل الـ Hypoxemic Respiratory Failure، خلينا نرسم خريطة واضحة تحدد موقع الموضوع وسط أمراض الجهاز التنفسي. أي خلل في وظيفة الرئة مش هيخرج عن أربعة أقسام رئيسية: إما مشكلة في الممرات الهوائية مثل الـ airway obstruction، أو خلل في نسيج الرئة يؤثر على الـ gas exchange، أو اضطراب في الدورة الدموية الرئوية مثل الـ pulmonary embolism، أو ضعف في المضخة التنفسية سواء في العضلات أو الـ respiratory center. وهنا نسأل نفسنا: هل كل قسم من دول معزول عن التاني؟ الحقيقة إن الأقسام دي ممكن تؤدي لبعضها مع الوقت؛ فمريض عنده انسداد مزمن في الشعب أو ضعف تدريجي في عضلات التنفس ممكن يدخل في فشل تنفسي، وتحديدك للتصنيف الأساسي هو اللي بيوجه التدخل الصح لأن علاج كل مسار مختلف. ودلوقتي خلينا نمسح مؤقتاً كلمة Hypoxemic من العنوان ونفهم معنى Respiratory Failure لوحدها: هي الحالة اللي الجهاز التنفسي فيها يعجز عن الحفاظ على تبادل غازات كافي لتلبية احتياج الجسم من الأكسجين أو التخلص من ثاني أكسيد الكربون. ونقدر نعبر عن العجز ده برقم فسيولوجي أوضح لما نلاقي الـ PaO2 نزل عن 60 mmHg. وعشان نفهم الرقم ده جه منين، لازم نفتكر من الفسيولوجيا إن وصول الأكسجين للدم بيعتمد على توازن الـ alveolar ventilation مع كفاءة الانتشار عبر الـ alveolar-capillary membrane، وأي خلل في المعادلة دي يفسر هبوط الضغط الجزئي للأكسجين.",
+  "pacing_guide": "Expand an abrupt 1-sentence textbook syndrome definition by ~15-18x during chapter openings: dedicate ~60% of the window to the 4-pillar organ map and cross-category causal links to therapy, ~15% to stripping qualifying modifiers and stating the core functional defect, and ~25% to translating that defect into a measurable physiological cutoff grounded in basic organ mechanics.",
+  "structural_recipe": "1. Orient the learner with a whole-organ macro-map dividing all pathologies of that organ into exhaustive functional buckets (structural, perfusion/ischemic, mechanical/pump, regulatory/electrical). 2. Trace bidirectional causal progression across buckets and state why each bucket demands a distinct therapeutic strategy. 3. Temporarily erase any qualifying adjective from the compound syndrome title to isolate and define the root organ failure cleanly. 4. Translate the qualitative failure definition into an objective quantitative clinical cutoff. 5. Immediately unpack the basic physiology underlying that quantitative metric (e.g., filling volumes, pressures, or exchange gradients) before introducing any treatments.",
+  "subpattern_id": "organ_taxonomy_qualifier_strip_threshold_grounding",
+  "thinking_exemplar": "الكتاب بدأ مباشرة بتعريف مختصر لـ Type I Respiratory Failure دون وضع المتعلم أمام خريطة شاملة لأمراض الجهاز التنفسي أو ربط المسمى بالفسيولوجيا الأساسية. لكي يقف الطالب على أرض صلبة، سأعيد ترتيب الشرح عبر أربع خطوات مترابطة. أولاً، أرسم خريطة تنظيمية تصنف اضطرابات التنفس إلى أربعة مسارات: انسداد الممرات الهوائية، خلل تبادل الغازات في الحويصلات، اضطراب التروية الدموية الرئوية، وضعف المضخة العضلية أو المركز العصبي للتنفس، مع توضيح كيف يتطور مسار ليؤدي إلى الآخر ويحدد خطة التدخل المناسبة. ثانياً، أجرد المصطلح المركب بحذف الصفة مؤقتاً (Hypoxemic) لنفهم معنى Respiratory Failure كعجز عن تلبية احتياج الجسم. ثالثاً، أربط التعريف الوظيفي بعتبة كمية واضحة مثل PaO2 < 60 mmHg عبر استرجاع فسيولوجيا Alveolar Ventilation وانتقال الأكسجين عبر الغشاء التنفسي.",
+  "title": "Whole-Organ Taxonomic Map with Modifier Stripping and Physiological Cutoff Grounding",
+  "when_to_use": "Use at the start of a new organ-system syndrome or management chapter when the textbook jumps straight into a terse definition or drug list without situating the syndrome among other disorders of the same organ or grounding its diagnostic threshold in basic physiology.",
+  "source_chapter": "ch05_cardio",
+  "source_video_id": "xV-sM9XSLlE",
+  "tags": [
+   "macro_organ_map",
+   "four_pillar_taxonomy",
+   "cross_category_progression",
+   "qualifier_stripping",
+   "physiological_cutoff_grounding",
+   "therapy_category_alignment"
+  ]
+ },
+ "axis_1_reordering": "The textbook ends unrelated prior-section material (verapamil/diltiazem contraindications and hypertensive emergencies) and opens the new topic abruptly with a terse 29-word definition of heart failure. Prof. Fouda completely inverts this abrupt entry: he first zooms out to map all cardiac diseases into 4 exhaustive categories while linking back to prior lectures (hypertension, ischemic heart disease) and previewing future ones (arrhythmias). Only after situating heart failure inside category 3 (mechanical pumping) and tracing cross-category progression does he zoom into the title—where he further reorders it by temporarily erasing the qualifier \"congestive\" to isolate \"heart failure\" first, states the functional definition, and pivots to an operational quantitative metric (ejection fraction < 40%) unpacked via basic diastolic filling physiology.",
+ "axis_2_prerequisite": "He constructs two essential foundations missing from the textbook excerpt before discussing any heart failure mechanism or therapy: (1) an organ-wide 4-pillar taxonomy of cardiac pathology (structural/anatomical defects such as valve stenosis/regurgitation or VSD; myocardial ischemia; mechanical pumping failure; and electrical/rhythm arrhythmias) paired with the rule that each category dictates a distinct therapeutic class; and (2) cardiac-cycle ventricular mechanics—specifically how the ventricle fills throughout diastole to reach its maximum End Diastolic Volume (EDV)—as the prerequisite needed to understand why ejection fraction < 40% defines systolic pump failure.",
+ "axis_3_causal_deduction": "Instead of presenting a static definition or isolated disease list, he builds explicit cause-and-effect chains: (1) Cross-category disease progression—showing how untreated structural lesions (aortic stenosis, mitral regurgitation, VSD), chronic myocardial ischemia, or sustained arrhythmias progressively overload or impair the myocardium into heart failure, and how heart failure in turn precipitates arrhythmias; (2) Mechanism-to-therapy deduction—arguing that treatment choice flows directly from identifying the dominant causal category (and recognizing overlapping categories in one patient); and (3) Definition-to-physiology deduction—translating \"inability to meet metabolic demands\" into insufficient cardiac output causing tissue ischemia/hypoperfusion, and grounding the cutoff ejection fraction < 40% in diastolic filling capacity (EDV).",
+ "axis_4_calm_socratic_chalkboard": "Stripping all viva/oral-exam interviewer roleplay and colloquial catchphrases, the core calm Socratic and mental-chalkboard devices are: (1) Drawing a navigational macro-map (\"putting a map to see where we stand\") before entering details; (2) Laying out a 4-bucket organ classification on the mental board and tracing progression/overlap arrows between buckets; (3) Calm Socratic causal prompts checking whether a structural lesion, prolonged ischemia, or rhythm disturbance can progressively evolve into mechanical failure (and vice versa); (4) A visual chalkboard eraser cue—temporarily crossing out the modifier letter \"C\" (\"congestive\") from Congestive Heart Failure so the learner isolates the core pump failure before re-attaching congestion; and (5) Tracing ventricular filling sequentially through diastole up to peak End Diastolic Volume.",
+ "axis_5_pacing_profile": {
+  "density_type": "high_expansion_macro_framing",
+  "expansion_ratio": 17.5,
+  "pacing_rule": "When opening a major organ-system syndrome whose textbook entry starts with a single terse definition (~30 words), expand ~15-18x (~500 words) before touching drugs: spend ~60% building a 4-pillar organ taxonomy with cross-category progression and therapy separation, ~15% stripping qualifying modifiers to define the root defect, and ~25% grounding a quantitative cutoff in basic organ physiology."
+ },
+ "primary_archetype": "comparative_classification",
+ "secondary_archetype": "disease_to_management",
+ "structural_tags": [
+  "macro_organ_map",
+  "four_pillar_taxonomy",
+  "cross_category_progression",
+  "qualifier_stripping",
+  "physiological_cutoff_grounding",
+  "therapy_category_alignment"
+ ],
+ "window_id": "xV-sM9XSLlE_w01",
+ "video_id": "xV-sM9XSLlE",
+ "chapter_key": "ch05_cardio",
+ "window_role": "opening_foundation"
+}

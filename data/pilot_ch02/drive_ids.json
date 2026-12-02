@@ -1,0 +1,29 @@
+{
+ "root": "161K7q390FpUjBojwWVFB81KxyUi1HaPv",
+ "folders": {
+  "notebooks": "1lUWVva3usEdDxb72pbMG6glOXp9W0v7q",
+  "inputs": "1Z9Np28TLXMQx8MELvmo8gEIsFX8o9cp9",
+  "inputs/audio": "1_KG53778zuVC5zcWEEQwp_1IU-qsEON8",
+  "inputs/holdout_audio": "164yrGq-MXZDRPijMSDXevqX5Ss2Qn8MX",
+  "raw_transcripts": "1FG4biaaAIno3ZmSGkudZf5YlFPQeX7qv",
+  "holdout_transcripts": "11eQt_73IF8h07TGwzRFIwb6B64mNFXcC",
+  "dataset": "1ZP902pqYpZaBXjk35DuQlw2c9lqfJevj",
+  "trained_outputs": "1O28btnPppKOfH_QG_JJtJ-_jcvX3xtiF"
+ },
+ "files": {
+  "notebooks/01_Colab_Fouda_Whisper_ASR.ipynb": "1YDShO3V2AWcOPsYHq0BgGzu0N4eZRjh5",
+  "notebooks/02_Colab_Fouda_SFT_and_DPO_Train.ipynb": "1ZXTrJ7YXYMqNMWf5V1bZ0CKGR_wx5BTR",
+  "inputs/pilot_manifest.json": "11140-F56HehOJbbG44vyoE7noKbZpAyB",
+  "inputs/ans_medical_glossary.json": "1L5En0EFToGzZKNYhnQGtGU_Mlacpm1ld",
+  "inputs/audio/2rsFkNBmkfw.opus": "1VP3RtC41HBSyT7gDWROs10cjZmfjXwqM",
+  "inputs/audio/i9pZcPXgtFo.opus": "1riM7E0AZVLC-MFpADMduNbFE_cG6qY6v",
+  "inputs/audio/kcFQQv0nqDA.opus": "1pGMQEDpl9pfUwovjYOWmMmsXRMZDJdUX",
+  "inputs/audio/VluAFc8S1fM.opus": "1oLZeY6NJ4ieAduPu5u_je4_IxDfleXiL",
+  "inputs/audio/vvwf7eJ09yU.opus": "16nFhGWhJPtgl9WCAlK4hUpjcPgdbIaZV",
+  "inputs/holdout_audio/H8rE8wl2Ybw.opus": "1Z612uvemAoGkaPRcLLLVuhcmEp72dIi-",
+  "dataset/holdout_inputs.json": "1VdKO6EWR1wo-dm0wzrHAVuKmIfOaPdVM",
+  "dataset/fouda_sft_train.jsonl": "1GqSYeUiig6XWSXcguYIG5jIxkICdFBRZ",
+  "dataset/fouda_sft_val.jsonl": "1WOVWUkMJiLsA7NgehsWw4pnWEPvCDRu7",
+  "dataset/fouda_dpo_pairs.jsonl": "1x9M7q_h7NbycdYXZi6rdIdb7njAtMAsN"
+ }
+}

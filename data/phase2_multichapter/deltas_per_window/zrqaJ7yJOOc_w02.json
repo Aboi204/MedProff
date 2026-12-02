@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نقرر إمتى نبدأ أي تدخل علاجي أو إمتى نوقفه، لازم نثبت الأول الرقم الطبيعي في الجسم. لو أخدنا مثلاً قياس hemoglobin في الدم، فالمعدل الطبيعي عندنا فوق 12 g/dL. لكن هل معنى كده إن أي عيان رقمه ينزل عن 12 نديله نقل دم فوراً؟ لأ طبعاً. التدخل الطبي دايماً محكوم بحد حرج؛ يعني في أغلب الحالات المستقرة مش بنلجأ إلى blood transfusion إلا لو الرقم نزل تحت 7 g/dL، وده بنعرفه بقياس بسيط ومباشر وبنتابعه بانتظام كل كام ساعة. طيب بمجرد ما نبدأ التدخل والرقم يبدأ يتحسن، إمتى نوقف؟ أول ما مستوى hemoglobin يطلع فوق 8 أو 9 g/dL بنوقف التدخل ونكتفي بالمتابعة. وهنا ممكن تسألني سؤال منطقي جداً: ما هو عند 9 g/dL العيان لسه عنده anemia لأن الطبيعي فوق 12؟ أيوه فعلاً، هو لسه أقل من الطبيعي، لكن الرقم ده clinically acceptable ويقدر الجسم يتعايش معاه بأمان من غير ما نزود عبء التدخل. والنقطة دي مهمة جداً لأن كل تدخل له مضاعفات مرتبطة بآليات فسيولوجية حقيقية؛ فلو فضلت تضيف حجم سوائل أو دم داخل circulation بزيادة من غير ما توقف عند الحد الآمن، الضغط الهيدروستاتيكي بيرتفع جوه الأوعية الدموية ويرجع على pulmonary capillaries فيرشح سوائل ويعمل pulmonary edema، ولذلك التوازن بين الحد الأدنى للتدخل والحد الآمن للتوقف هو أساس القرار الإكلينيكي السليم.",
+  "pacing_guide": "Open at 1x–1.5x to anchor the normal physiological baseline, then expand 4x–6x across the threshold-hysteresis decision loop (start cutoff vs stop cutoff vs acceptable buffer) and bedside measurement/delivery context, before unfolding each bulleted complication at 3x–4x via a concrete anatomical/clinical cause-and-effect chain. Pause and explicitly defer multi-step deep mechanisms (like dual-mechanism toxicity) to a dedicated follow-up segment.",
+  "structural_recipe": "1. Anchor normal physiological baseline (e.g., normal lab/vital range) before introducing any clinical cutoff. 2. Pose the initiation question (\"who actually needs intervention?\") and state the strict critical threshold rather than intervening on mild deviation. 3. Ground the measurement tool and practical delivery routes physically at the bedside. 4. State the monitoring cadence and stopping rule, then immediately voice and resolve the student's contradiction between \"sub-normal\" and \"clinically acceptable\" (threshold hysteresis). 5. Walk through adverse effects not as a flat list, but by placing each into its real clinical/histological environment (e.g., OR environment, surgical wound protection, mucociliary anatomy) to deduce why it happens and what clinicians do in response. 6. Signpost and park complex multi-mechanism toxicities for a dedicated subsequent block.",
+  "subpattern_id": "threshold_hysteresis_and_consequence_chain",
+  "thinking_exemplar": "النص الجامد يقفز مباشرة إلى قاعدة المتابعة والتوقف دون تأسيس مرجعي. لذلك لن أقرأ النقاط بالترتيب، بل سأعيد بناء التسلسل الإكلينيكي كاملاً: أولاً، التأسيس بالـ baseline physiology عبر تثبيت المعدل الطبيعي (normal Hb من 12 إلى 16 g/dL) حتى يدرك الطالب الفارق بين القيمة المثالية والقيمة الآمنة سريرياً. ثانياً، تفكيك فجوة القرار (threshold hysteresis) بطرح سؤال هادئ: متى نتدخل ومتى نتوقف؟ ثم استباق اعتراض الطالب المنطقي: إذا توقفنا عند رقم أقل من الطبيعي، ألا يزال المريض مصاباً بالخلل؟ وهنا نوضح الفرق بين القيمة الحرجة للتدخل (intervention cutoff) والقيمة المقبولة إكلينيكياً (acceptable range). ثالثاً، ربط المضاعفات ببيئتها الفسيولوجية أو السريرية في خطوة سببية واضحة بدلاً من سردها كقائمة صماء.",
+  "title": "Threshold-Gated Clinical Workflow & Mechanistic Consequence Chain",
+  "when_to_use": "Use whenever a textbook presents monitoring/stopping cutoffs alongside bulleted adverse effects or precautions without explaining the normal baseline, bedside measurement/delivery workflow, why the stopping cutoff differs from normal physiology, or the real-world clinical mechanism behind each complication.",
+  "source_chapter": "ch07_respiratory",
+  "source_video_id": "zrqaJ7yJOOc",
+  "tags": [
+   "threshold_hysteresis_logic",
+   "monitoring_stopping_loop",
+   "bedside_device_grounding",
+   "anticipatory_contradiction_resolution",
+   "clinical_environment_linkage",
+   "histological_prerequisite_insertion"
+  ]
+ },
+ "axis_1_reordering": "Completely skips the misaligned prefix (`Ipratropium bromide`) and reorganizes the oxygen therapy rules from a fragmented textbook snippet (`[Monitoring and stopping]` followed by `[Dangers, adverse effects and precautions]`) into a chronological bedside clinical workflow: (1) source & logistics (hospital cylinders vs home supply), (2) initiation criteria (who actually qualifies for O2), (3) bedside measurement tool (`pulse oximeter`), (4) monitoring frequency and de-escalation/stopping rule (`2 hours`, `> 92%`), (5) practical delivery modalities inserted from clinical knowledge (`oxygen mask`, `nasal cannula`, `oxygen tent/bubble`, `hyperbaric oxygen` deferred), and (6) adverse effects re-anchored to real clinical settings while explicitly parking `CO2 retention` at the end for deep mechanism unpacking in the next window.",
+ "axis_2_prerequisite": "Before introducing the textbook's \"2-hour monitoring\" and \"> 92% stopping\" rules, he reconstructs three missing foundations: (1) normal baseline gas physiology (`SaO2` 94–100%, `PaO2` 80–100 mmHg) so the clinical cutoffs (< 90%/92% to start, > 92% to stop) have a reference anchor; (2) physical instrumentation of oximetry—how a fingertip `pulse oximeter` uses a light beam to measure O2 bound to `red blood cells` and output a live digital reading; and (3) anatomical/environmental prerequisites for the side effects—the flammable gas environment inside operating rooms, post-surgical wound/suture mechanics, and the normal upward-sweeping `cilia` lining the `trachea` and `bronchi`.",
+ "axis_3_causal_deduction": "Converts static cutoffs and terse side-effect bullets into explicit cause-and-effect chains: (1) Threshold hysteresis deduction—resolves why stopping at `SaO2 > 92%` is safe even though normal is `> 94%` (92–93% remains mildly hypoxemic physiologically, yet is clinically `acceptable` on room air, whereas active therapy is reserved for `< 90%`); (2) OR fire causality—volatile anesthetic gases in anesthesia machines are `flammable`, so supplemental O2 acts as a potent oxidizer turning routine OR setups into explosion hazards; (3) Surgical airway causality—irritant gas + intubation traumatizes the mucosa -> reflexive coughing -> mechanical tension risks dehiscence of surgical stitches -> explains why surgeons prescribe `mucolytics` post-op; (4) Mucociliary causality—high O2 paralyzes upward-beating `cilia` -> impaired clearance -> subjective post-op `breathlessness` (air hunger).",
+ "axis_4_calm_socratic_chalkboard": "Uses calm sequential self-questions to drive clinical reasoning (\"Who needs oxygen and when do we start?\", \"How do we measure saturation?\", \"Once started, when do we stop?\") and voices the student's unspoken mathematical objection (\"You might say: at 92%, isn't the patient still hypoxemic since normal was above 94%?\") before resolving it with the distinction between physiological normality and clinical acceptability. Visually sketches a mental chalkboard of: (a) a fingertip inside a `pulse oximeter` with a light beam reading O2 bound to `red blood cells`, (b) four side-by-side delivery setups (`oxygen mask`, `nasal cannula` in the nose, whole-body `oxygen tent`/`bubble`, pressurized `hyperbaric` chamber), and (c) the `trachea` and `bronchi` lined with microscopic upward-sweeping `cilia` whose motion stalls under O2 exposure. (All colloquial catchphrases and exam-prep commentary stripped.)",
+ "axis_5_pacing_profile": {
+  "density_type": "sparse_protocol_to_clinical_workflow_expansion",
+  "expansion_ratio": 6,
+  "pacing_rule": "Expand ~6x over the covered textbook lines (~75–100 words of monitoring/stopping rules and initial hazard bullets expanded to ~635 spoken words) by inserting the omitted baseline physiology, initiation threshold, bedside device/delivery workflow, and full clinical causal chains for each bulleted adverse effect, then halting cleanly at the boundary of multi-mechanism toxicity (`CO2 retention`)."
+ },
+ "primary_archetype": "clinical_reasoning_case",
+ "secondary_archetype": "quantitative_cutoff",
+ "structural_tags": [
+  "threshold_hysteresis_logic",
+  "monitoring_stopping_loop",
+  "bedside_device_grounding",
+  "anticipatory_contradiction_resolution",
+  "clinical_environment_linkage",
+  "histological_prerequisite_insertion"
+ ],
+ "window_id": "zrqaJ7yJOOc_w02",
+ "video_id": "zrqaJ7yJOOc",
+ "chapter_key": "ch07_respiratory",
+ "window_role": "mechanistic_core"
+}

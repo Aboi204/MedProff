@@ -1,0 +1,11218 @@
+{
+ "chapters": {
+  "ch01_general": [
+   {
+    "term": "Receptors",
+    "count": 53
+   },
+   {
+    "term": "response",
+    "count": 47
+   },
+   {
+    "term": "ELIMINATION",
+    "count": 37
+   },
+   {
+    "term": "Metabolism",
+    "count": 37
+   },
+   {
+    "term": "Plasma",
+    "count": 34
+   },
+   {
+    "term": "Receptor",
+    "count": 30
+   },
+   {
+    "term": "Agonist",
+    "count": 24
+   },
+   {
+    "term": "Enzyme",
+    "count": 24
+   },
+   {
+    "term": "Absorption",
+    "count": 23
+   },
+   {
+    "term": "deficiency",
+    "count": 23
+   },
+   {
+    "term": "Antagonist",
+    "count": 22
+   },
+   {
+    "term": "concentration",
+    "count": 22
+   },
+   {
+    "term": "Ion",
+    "count": 22
+   },
+   {
+    "term": "Antagonism",
+    "count": 21
+   },
+   {
+    "term": "Aspirin",
+    "count": 19
+   },
+   {
+    "term": "Enzymes",
+    "count": 18
+   },
+   {
+    "term": "Ionized",
+    "count": 18
+   },
+   {
+    "term": "pKa",
+    "count": 18
+   },
+   {
+    "term": "administration",
+    "count": 17
+   },
+   {
+    "term": "Examples",
+    "count": 17
+   },
+   {
+    "term": "Acidic",
+    "count": 16
+   },
+   {
+    "term": "Liver",
+    "count": 16
+   },
+   {
+    "term": "Phase",
+    "count": 16
+   },
+   {
+    "term": "reactions",
+    "count": 16
+   },
+   {
+    "term": "Occurs",
+    "count": 15
+   },
+   {
+    "term": "Renal",
+    "count": 15
+   },
+   {
+    "term": "active",
+    "count": 14
+   },
+   {
+    "term": "means",
+    "count": 14
+   },
+   {
+    "term": "Risk",
+    "count": 14
+   },
+   {
+    "term": "Therapeutic",
+    "count": 14
+   },
+   {
+    "term": "Toxicity",
+    "count": 14
+   },
+   {
+    "term": "channel",
+    "count": 13
+   },
+   {
+    "term": "EXCEPT",
+    "count": 13
+   },
+   {
+    "term": "Excretion",
+    "count": 13
+   },
+   {
+    "term": "FACTORS",
+    "count": 13
+   },
+   {
+    "term": "INTERACTIONS",
+    "count": 13
+   },
+   {
+    "term": "Intracellular",
+    "count": 13
+   },
+   {
+    "term": "proteins",
+    "count": 13
+   },
+   {
+    "term": "Toxic",
+    "count": 13
+   },
+   {
+    "term": "Warfarin",
+    "count": 13
+   },
+   {
+    "term": "absorbed",
+    "count": 12
+   },
+   {
+    "term": "Distribution",
+    "count": 12
+   },
+   {
+    "term": "metabolites",
+    "count": 12
+   },
+   {
+    "term": "Constant",
+    "count": 11
+   },
+   {
+    "term": "Conversion",
+    "count": 11
+   },
+   {
+    "term": "Fetal",
+    "count": 11
+   },
+   {
+    "term": "inside",
+    "count": 11
+   },
+   {
+    "term": "site",
+    "count": 11
+   },
+   {
+    "term": "Tolerance",
+    "count": 11
+   },
+   {
+    "term": "Activation",
+    "count": 10
+   },
+   {
+    "term": "another",
+    "count": 10
+   },
+   {
+    "term": "Basic",
+    "count": 10
+   },
+   {
+    "term": "Changes",
+    "count": 10
+   },
+   {
+    "term": "CHANNELS",
+    "count": 10
+   },
+   {
+    "term": "conjugation",
+    "count": 10
+   },
+   {
+    "term": "Definition",
+    "count": 10
+   },
+   {
+    "term": "eliminated",
+    "count": 10
+   },
+   {
+    "term": "Example",
+    "count": 10
+   },
+   {
+    "term": "lead",
+    "count": 10
+   },
+   {
+    "term": "produce",
+    "count": 10
+   },
+   {
+    "term": "urine",
+    "count": 10
+   },
+   {
+    "term": "Animal",
+    "count": 9
+   },
+   {
+    "term": "Binding",
+    "count": 9
+   },
+   {
+    "term": "Calculation",
+    "count": 9
+   },
+   {
+    "term": "Efficacy",
+    "count": 9
+   },
+   {
+    "term": "Hepatic",
+    "count": 9
+   },
+   {
+    "term": "Interaction",
+    "count": 9
+   },
+   {
+    "term": "protein",
+    "count": 9
+   },
+   {
+    "term": "Studies",
+    "count": 9
+   },
+   {
+    "term": "According",
+    "count": 8
+   },
+   {
+    "term": "acid",
+    "count": 8
+   },
+   {
+    "term": "Cannot",
+    "count": 8
+   },
+   {
+    "term": "Chemical",
+    "count": 8
+   },
+   {
+    "term": "Clearance",
+    "count": 8
+   },
+   {
+    "term": "compound",
+    "count": 8
+   },
+   {
+    "term": "Disease",
+    "count": 8
+   },
+   {
+    "term": "form",
+    "count": 8
+   },
+   {
+    "term": "gives",
+    "count": 8
+   },
+   {
+    "term": "Human",
+    "count": 8
+   },
+   {
+    "term": "inactive",
+    "count": 8
+   },
+   {
+    "term": "metabolized",
+    "count": 8
+   },
+   {
+    "term": "Microsomal",
+    "count": 8
+   },
+   {
+    "term": "MOLECULES",
+    "count": 8
+   },
+   {
+    "term": "occur",
+    "count": 8
+   },
+   {
+    "term": "pregnancy",
+    "count": 8
+   },
+   {
+    "term": "reaction",
+    "count": 8
+   },
+   {
+    "term": "Reduction",
+    "count": 8
+   },
+   {
+    "term": "significance",
+    "count": 8
+   },
+   {
+    "term": "Slow",
+    "count": 8
+   },
+   {
+    "term": "true",
+    "count": 8
+   },
+   {
+    "term": "vit",
+    "count": 8
+   },
+   {
+    "term": "Amount",
+    "count": 7
+   },
+   {
+    "term": "Any",
+    "count": 7
+   },
+   {
+    "term": "Avoid",
+    "count": 7
+   },
+   {
+    "term": "BEST",
+    "count": 7
+   },
+   {
+    "term": "block",
+    "count": 7
+   },
+   {
+    "term": "Cumulation",
+    "count": 7
+   },
+   {
+    "term": "Dose-response",
+    "count": 7
+   },
+   {
+    "term": "duration",
+    "count": 7
+   },
+   {
+    "term": "ED50",
+    "count": 7
+   },
+   {
+    "term": "etc",
+    "count": 7
+   },
+   {
+    "term": "Genetic",
+    "count": 7
+   },
+   {
+    "term": "having",
+    "count": 7
+   },
+   {
+    "term": "Potency",
+    "count": 7
+   },
+   {
+    "term": "ratio",
+    "count": 7
+   },
+   {
+    "term": "reductase",
+    "count": 7
+   },
+   {
+    "term": "Acetylation",
+    "count": 6
+   },
+   {
+    "term": "act",
+    "count": 6
+   },
+   {
+    "term": "affect",
+    "count": 6
+   },
+   {
+    "term": "animals",
+    "count": 6
+   },
+   {
+    "term": "Bioavailability",
+    "count": 6
+   },
+   {
+    "term": "Bound",
+    "count": 6
+   },
+   {
+    "term": "called",
+    "count": 6
+   },
+   {
+    "term": "Change",
+    "count": 6
+   },
+   {
+    "term": "Cpss",
+    "count": 6
+   },
+   {
+    "term": "curve",
+    "count": 6
+   },
+   {
+    "term": "free",
+    "count": 6
+   },
+   {
+    "term": "important",
+    "count": 6
+   },
+   {
+    "term": "index",
+    "count": 6
+   },
+   {
+    "term": "Induction",
+    "count": 6
+   },
+   {
+    "term": "Infusion",
+    "count": 6
+   },
+   {
+    "term": "Inhibition",
+    "count": 6
+   },
+   {
+    "term": "Maximal",
+    "count": 6
+   },
+   {
+    "term": "membrane",
+    "count": 6
+   },
+   {
+    "term": "milk",
+    "count": 6
+   },
+   {
+    "term": "needed",
+    "count": 6
+   },
+   {
+    "term": "Physical",
+    "count": 6
+   },
+   {
+    "term": "Potent",
+    "count": 6
+   },
+   {
+    "term": "RELATED",
+    "count": 6
+   },
+   {
+    "term": "Resistance",
+    "count": 6
+   },
+   {
+    "term": "Reversible",
+    "count": 6
+   },
+   {
+    "term": "Safety",
+    "count": 6
+   },
+   {
+    "term": "statements",
+    "count": 6
+   },
+   {
+    "term": "Synergism",
+    "count": 6
+   },
+   {
+    "term": "Thiopurine",
+    "count": 6
+   },
+   {
+    "term": "Total",
+    "count": 6
+   },
+   {
+    "term": "Unionized",
+    "count": 6
+   },
+   {
+    "term": "water-soluble",
+    "count": 6
+   },
+   {
+    "term": "weak",
+    "count": 6
+   },
+   {
+    "term": "Withdrawal",
+    "count": 6
+   },
+   {
+    "term": "Zero-order",
+    "count": 6
+   },
+   {
+    "term": "Adequate",
+    "count": 5
+   },
+   {
+    "term": "becomes",
+    "count": 5
+   },
+   {
+    "term": "Benefit",
+    "count": 5
+   },
+   {
+    "term": "Bile",
+    "count": 5
+   },
+   {
+    "term": "bond",
+    "count": 5
+   },
+   {
+    "term": "combines",
+    "count": 5
+   },
+   {
+    "term": "Competitive",
+    "count": 5
+   },
+   {
+    "term": "CYP450",
+    "count": 5
+   },
+   {
+    "term": "depends",
+    "count": 5
+   },
+   {
+    "term": "does",
+    "count": 5
+   },
+   {
+    "term": "dosage",
+    "count": 5
+   },
+   {
+    "term": "epoxide",
+    "count": 5
+   },
+   {
+    "term": "Extracellular",
+    "count": 5
+   },
+   {
+    "term": "Failure",
+    "count": 5
+   },
+   {
+    "term": "Full",
+    "count": 5
+   },
+   {
+    "term": "G-protein",
+    "count": 5
+   },
+   {
+    "term": "G6PD",
+    "count": 5
+   },
+   {
+    "term": "harmful",
+    "count": 5
+   },
+   {
+    "term": "Increasing",
+    "count": 5
+   },
+   {
+    "term": "Irreversible",
+    "count": 5
+   },
+   {
+    "term": "isoniazid",
+    "count": 5
+   },
+   {
+    "term": "Kidney",
+    "count": 5
+   },
+   {
+    "term": "LD50",
+    "count": 5
+   },
+   {
+    "term": "Ligand",
+    "count": 5
+   },
+   {
+    "term": "likely",
+    "count": 5
+   },
+   {
+    "term": "Log",
+    "count": 5
+   },
+   {
+    "term": "monitoring",
+    "count": 5
+   },
+   {
+    "term": "number",
+    "count": 5
+   },
+   {
+    "term": "Oxidation",
+    "count": 5
+   },
+   {
+    "term": "period",
+    "count": 5
+   },
+   {
+    "term": "Pharmacokinetic",
+    "count": 5
+   },
+   {
+    "term": "Pharmacokinetics",
+    "count": 5
+   },
+   {
+    "term": "Physiological",
+    "count": 5
+   },
+   {
+    "term": "potential",
+    "count": 5
+   },
+   {
+    "term": "Potentiation",
+    "count": 5
+   },
+   {
+    "term": "present",
+    "count": 5
+   },
+   {
+    "term": "Prevention",
+    "count": 5
+   },
+   {
+    "term": "prolonged",
+    "count": 5
+   },
+   {
+    "term": "reach",
+    "count": 5
+   },
+   {
+    "term": "Serum",
+    "count": 5
+   },
+   {
+    "term": "Sex",
+    "count": 5
+   },
+   {
+    "term": "stomach",
+    "count": 5
+   },
+   {
+    "term": "Sudden",
+    "count": 5
+   },
+   {
+    "term": "tested",
+    "count": 5
+   },
+   {
+    "term": "TPMT",
+    "count": 5
+   },
+   {
+    "term": "Vitamin",
+    "count": 5
+   },
+   {
+    "term": "absorbable",
+    "count": 4
+   },
+   {
+    "term": "acetylators",
+    "count": 4
+   },
+   {
+    "term": "addition",
+    "count": 4
+   },
+   {
+    "term": "Adjust",
+    "count": 4
+   },
+   {
+    "term": "Adrenaline",
+    "count": 4
+   },
+   {
+    "term": "affecting",
+    "count": 4
+   },
+   {
+    "term": "Age",
+    "count": 4
+   },
+   {
+    "term": "alkaline",
+    "count": 4
+   },
+   {
+    "term": "alpha",
+    "count": 4
+   },
+   {
+    "term": "Aminoglycosides",
+    "count": 4
+   },
+   {
+    "term": "become",
+    "count": 4
+   },
+   {
+    "term": "beta",
+    "count": 4
+   },
+   {
+    "term": "biliary",
+    "count": 4
+   },
+   {
+    "term": "blocked",
+    "count": 4
+   },
+   {
+    "term": "breast",
+    "count": 4
+   },
+   {
+    "term": "circadian",
+    "count": 4
+   },
+   {
+    "term": "circulation",
+    "count": 4
+   },
+   {
+    "term": "Clinically",
+    "count": 4
+   },
+   {
+    "term": "Complete",
+    "count": 4
+   },
+   {
+    "term": "complexes",
+    "count": 4
+   },
+   {
+    "term": "damage",
+    "count": 4
+   },
+   {
+    "term": "death",
+    "count": 4
+   },
+   {
+    "term": "desired",
+    "count": 4
+   },
+   {
+    "term": "digoxin",
+    "count": 4
+   },
+   {
+    "term": "domain",
+    "count": 4
+   },
+   {
+    "term": "done",
+    "count": 4
+   },
+   {
+    "term": "enter",
+    "count": 4
+   },
+   {
+    "term": "excreted",
+    "count": 4
+   },
+   {
+    "term": "expected",
+    "count": 4
+   },
+   {
+    "term": "exposure",
+    "count": 4
+   },
+   {
+    "term": "fetus",
+    "count": 4
+   },
+   {
+    "term": "First-pass",
+    "count": 4
+   },
+   {
+    "term": "gastric",
+    "count": 4
+   },
+   {
+    "term": "Graded",
+    "count": 4
+   },
+   {
+    "term": "Half-life",
+    "count": 4
+   },
+   {
+    "term": "Help",
+    "count": 4
+   },
+   {
+    "term": "humans",
+    "count": 4
+   },
+   {
+    "term": "include",
+    "count": 4
+   },
+   {
+    "term": "Individuals",
+    "count": 4
+   },
+   {
+    "term": "Inhalation",
+    "count": 4
+   },
+   {
+    "term": "inhibiting",
+    "count": 4
+   },
+   {
+    "term": "inhibitors",
+    "count": 4
+   },
+   {
+    "term": "intestinal",
+    "count": 4
+   },
+   {
+    "term": "Ionization",
+    "count": 4
+   },
+   {
+    "term": "isomer",
+    "count": 4
+   },
+   {
+    "term": "kinetics",
+    "count": 4
+   },
+   {
+    "term": "Local",
+    "count": 4
+   },
+   {
+    "term": "mechanisms",
+    "count": 4
+   },
+   {
+    "term": "metabolic",
+    "count": 4
+   },
+   {
+    "term": "Methemoglobin",
+    "count": 4
+   },
+   {
+    "term": "min",
+    "count": 4
+   },
+   {
+    "term": "Molecular",
+    "count": 4
+   },
+   {
+    "term": "Multiple",
+    "count": 4
+   },
+   {
+    "term": "occurred",
+    "count": 4
+   },
+   {
+    "term": "oxidase",
+    "count": 4
+   },
+   {
+    "term": "Partial",
+    "count": 4
+   },
+   {
+    "term": "parts",
+    "count": 4
+   },
+   {
+    "term": "Phenytoin",
+    "count": 4
+   },
+   {
+    "term": "polar",
+    "count": 4
+   },
+   {
+    "term": "Presence",
+    "count": 4
+   },
+   {
+    "term": "prevent",
+    "count": 4
+   },
+   {
+    "term": "proportional",
+    "count": 4
+   },
+   {
+    "term": "Pseudocholinestrase",
+    "count": 4
+   },
+   {
+    "term": "Quantal",
+    "count": 4
+   },
+   {
+    "term": "Rapid",
+    "count": 4
+   },
+   {
+    "term": "reached",
+    "count": 4
+   },
+   {
+    "term": "Reduced",
+    "count": 4
+   },
+   {
+    "term": "relation",
+    "count": 4
+   },
+   {
+    "term": "relationship",
+    "count": 4
+   },
+   {
+    "term": "removed",
+    "count": 4
+   },
+   {
+    "term": "responsible",
+    "count": 4
+   },
+   {
+    "term": "Route",
+    "count": 4
+   },
+   {
+    "term": "science",
+    "count": 4
+   },
+   {
+    "term": "Steady",
+    "count": 4
+   },
+   {
+    "term": "stopped",
+    "count": 4
+   },
+   {
+    "term": "Succinylcholine",
+    "count": 4
+   },
+   {
+    "term": "symptoms",
+    "count": 4
+   },
+   {
+    "term": "tachycardia",
+    "count": 4
+   },
+   {
+    "term": "Tachyphylaxis",
+    "count": 4
+   },
+   {
+    "term": "taken",
+    "count": 4
+   },
+   {
+    "term": "thyroxin",
+    "count": 4
+   },
+   {
+    "term": "treated",
+    "count": 4
+   },
+   {
+    "term": "urinary",
+    "count": 4
+   },
+   {
+    "term": "variation",
+    "count": 4
+   },
+   {
+    "term": "water",
+    "count": 4
+   },
+   {
+    "term": "Would",
+    "count": 4
+   },
+   {
+    "term": "accumulation",
+    "count": 3
+   },
+   {
+    "term": "acetaldehyde",
+    "count": 3
+   },
+   {
+    "term": "ADR",
+    "count": 3
+   },
+   {
+    "term": "Adverse",
+    "count": 3
+   },
+   {
+    "term": "Albumin",
+    "count": 3
+   },
+   {
+    "term": "Alkalinization",
+    "count": 3
+   },
+   {
+    "term": "all-or-none",
+    "count": 3
+   },
+   {
+    "term": "amphetamine",
+    "count": 3
+   },
+   {
+    "term": "anatomical",
+    "count": 3
+   },
+   {
+    "term": "Apply",
+    "count": 3
+   },
+   {
+    "term": "arrhythmia",
+    "count": 3
+   },
+   {
+    "term": "asthma",
+    "count": 3
+   },
+   {
+    "term": "ATP",
+    "count": 3
+   },
+   {
+    "term": "better",
+    "count": 3
+   },
+   {
+    "term": "binds",
+    "count": 3
+   },
+   {
+    "term": "biotransformation",
+    "count": 3
+   },
+   {
+    "term": "bleeding",
+    "count": 3
+   },
+   {
+    "term": "bonds",
+    "count": 3
+   },
+   {
+    "term": "bone",
+    "count": 3
+   },
+   {
+    "term": "brain",
+    "count": 3
+   },
+   {
+    "term": "careful",
+    "count": 3
+   },
+   {
+    "term": "Carrier",
+    "count": 3
+   },
+   {
+    "term": "causing",
+    "count": 3
+   },
+   {
+    "term": "certain",
+    "count": 3
+   },
+   {
+    "term": "class",
+    "count": 3
+   },
+   {
+    "term": "Classification",
+    "count": 3
+   },
+   {
+    "term": "combination",
+    "count": 3
+   },
+   {
+    "term": "combined",
+    "count": 3
+   },
+   {
+    "term": "concentrations",
+    "count": 3
+   },
+   {
+    "term": "consists",
+    "count": 3
+   },
+   {
+    "term": "contraceptive",
+    "count": 3
+   },
+   {
+    "term": "Corticosteroids",
+    "count": 3
+   },
+   {
+    "term": "covalent",
+    "count": 3
+   },
+   {
+    "term": "Defective",
+    "count": 3
+   },
+   {
+    "term": "defects",
+    "count": 3
+   },
+   {
+    "term": "dehydrogenase",
+    "count": 3
+   },
+   {
+    "term": "described",
+    "count": 3
+   },
+   {
+    "term": "describes",
+    "count": 3
+   },
+   {
+    "term": "determine",
+    "count": 3
+   },
+   {
+    "term": "dialysis",
+    "count": 3
+   },
+   {
+    "term": "Differences",
+    "count": 3
+   },
+   {
+    "term": "different",
+    "count": 3
+   },
+   {
+    "term": "digitalis",
+    "count": 3
+   },
+   {
+    "term": "directly",
+    "count": 3
+   },
+   {
+    "term": "diseases",
+    "count": 3
+   },
+   {
+    "term": "dysfunction",
+    "count": 3
+   },
+   {
+    "term": "Effective",
+    "count": 3
+   },
+   {
+    "term": "either",
+    "count": 3
+   },
+   {
+    "term": "Emax",
+    "count": 3
+   },
+   {
+    "term": "enhance",
+    "count": 3
+   },
+   {
+    "term": "ethanol",
+    "count": 3
+   },
+   {
+    "term": "exaggerated",
+    "count": 3
+   },
+   {
+    "term": "exceed",
+    "count": 3
+   },
+   {
+    "term": "Features",
+    "count": 3
+   },
+   {
+    "term": "First-order",
+    "count": 3
+   },
+   {
+    "term": "Formation",
+    "count": 3
+   },
+   {
+    "term": "function",
+    "count": 3
+   },
+   {
+    "term": "G-6-PD",
+    "count": 3
+   },
+   {
+    "term": "GABA",
+    "count": 3
+   },
+   {
+    "term": "GIT",
+    "count": 3
+   },
+   {
+    "term": "glutathione",
+    "count": 3
+   },
+   {
+    "term": "half",
+    "count": 3
+   },
+   {
+    "term": "Hemolysis",
+    "count": 3
+   },
+   {
+    "term": "heparin",
+    "count": 3
+   },
+   {
+    "term": "histamine",
+    "count": 3
+   },
+   {
+    "term": "history",
+    "count": 3
+   },
+   {
+    "term": "hormones",
+    "count": 3
+   },
+   {
+    "term": "inhibit",
+    "count": 3
+   },
+   {
+    "term": "inhibits",
+    "count": 3
+   },
+   {
+    "term": "intestine",
+    "count": 3
+   },
+   {
+    "term": "Intolerance",
+    "count": 3
+   },
+   {
+    "term": "iron",
+    "count": 3
+   },
+   {
+    "term": "Knowing",
+    "count": 3
+   },
+   {
+    "term": "Lethal",
+    "count": 3
+   },
+   {
+    "term": "linked",
+    "count": 3
+   },
+   {
+    "term": "liters",
+    "count": 3
+   },
+   {
+    "term": "located",
+    "count": 3
+   },
+   {
+    "term": "majority",
+    "count": 3
+   },
+   {
+    "term": "MAO",
+    "count": 3
+   },
+   {
+    "term": "measure",
+    "count": 3
+   },
+   {
+    "term": "mediators",
+    "count": 3
+   },
+   {
+    "term": "metabolite",
+    "count": 3
+   },
+   {
+    "term": "methyltransferase",
+    "count": 3
+   },
+   {
+    "term": "modulated",
+    "count": 3
+   },
+   {
+    "term": "Monoamine",
+    "count": 3
+   },
+   {
+    "term": "Morphine",
+    "count": 3
+   },
+   {
+    "term": "motility",
+    "count": 3
+   },
+   {
+    "term": "never",
+    "count": 3
+   },
+   {
+    "term": "nucleus",
+    "count": 3
+   },
+   {
+    "term": "order",
+    "count": 3
+   },
+   {
+    "term": "overcome",
+    "count": 3
+   },
+   {
+    "term": "penicillin",
+    "count": 3
+   },
+   {
+    "term": "per",
+    "count": 3
+   },
+   {
+    "term": "Pharmacodynamic",
+    "count": 3
+   },
+   {
+    "term": "pharmacological",
+    "count": 3
+   },
+   {
+    "term": "Phenobarbital",
+    "count": 3
+   },
+   {
+    "term": "pills",
+    "count": 3
+   },
+   {
+    "term": "poorly",
+    "count": 3
+   },
+   {
+    "term": "population",
+    "count": 3
+   },
+   {
+    "term": "Predictable",
+    "count": 3
+   },
+   {
+    "term": "pregnant",
+    "count": 3
+   },
+   {
+    "term": "produces",
+    "count": 3
+   },
+   {
+    "term": "protamine",
+    "count": 3
+   },
+   {
+    "term": "rather",
+    "count": 3
+   },
+   {
+    "term": "reabsorbable",
+    "count": 3
+   },
+   {
+    "term": "rickets",
+    "count": 3
+   },
+   {
+    "term": "Rifampicin",
+    "count": 3
+   },
+   {
+    "term": "Routes",
+    "count": 3
+   },
+   {
+    "term": "safe",
+    "count": 3
+   },
+   {
+    "term": "saturable",
+    "count": 3
+   },
+   {
+    "term": "secretion",
+    "count": 3
+   },
+   {
+    "term": "sensitive",
+    "count": 3
+   },
+   {
+    "term": "show",
+    "count": 3
+   },
+   {
+    "term": "showed",
+    "count": 3
+   },
+   {
+    "term": "Specific",
+    "count": 3
+   },
+   {
+    "term": "state",
+    "count": 3
+   },
+   {
+    "term": "states",
+    "count": 3
+   },
+   {
+    "term": "Steady-state",
+    "count": 3
+   },
+   {
+    "term": "Stimulation",
+    "count": 3
+   },
+   {
+    "term": "stopping",
+    "count": 3
+   },
+   {
+    "term": "Sublingual",
+    "count": 3
+   },
+   {
+    "term": "substance",
+    "count": 3
+   },
+   {
+    "term": "substrate",
+    "count": 3
+   },
+   {
+    "term": "subunits",
+    "count": 3
+   },
+   {
+    "term": "suddenly",
+    "count": 3
+   },
+   {
+    "term": "sum",
+    "count": 3
+   },
+   {
+    "term": "surface",
+    "count": 3
+   }
+  ],
+  "ch04_autacoids": [
+   {
+    "term": "acid",
+    "count": 58
+   },
+   {
+    "term": "Aspirin",
+    "count": 52
+   },
+   {
+    "term": "receptors",
+    "count": 38
+   },
+   {
+    "term": "NSAIDs",
+    "count": 27
+   },
+   {
+    "term": "Uric",
+    "count": 27
+   },
+   {
+    "term": "synthesis",
+    "count": 23
+   },
+   {
+    "term": "etc",
+    "count": 21
+   },
+   {
+    "term": "Pain",
+    "count": 21
+   },
+   {
+    "term": "Gastric",
+    "count": 20
+   },
+   {
+    "term": "Histamine",
+    "count": 20
+   },
+   {
+    "term": "Inflammatory",
+    "count": 20
+   },
+   {
+    "term": "Inhibit",
+    "count": 20
+   },
+   {
+    "term": "Platelet",
+    "count": 20
+   },
+   {
+    "term": "Colchicine",
+    "count": 19
+   },
+   {
+    "term": "COX",
+    "count": 18
+   },
+   {
+    "term": "disease",
+    "count": 18
+   },
+   {
+    "term": "enzyme",
+    "count": 18
+   },
+   {
+    "term": "GIT",
+    "count": 18
+   },
+   {
+    "term": "Gout",
+    "count": 18
+   },
+   {
+    "term": "Renal",
+    "count": 18
+   },
+   {
+    "term": "CNS",
+    "count": 17
+   },
+   {
+    "term": "INHIBITORS",
+    "count": 17
+   },
+   {
+    "term": "aggregation",
+    "count": 16
+   },
+   {
+    "term": "COX-2",
+    "count": 16
+   },
+   {
+    "term": "Joint",
+    "count": 16
+   },
+   {
+    "term": "Inflammation",
+    "count": 15
+   },
+   {
+    "term": "PGs",
+    "count": 15
+   },
+   {
+    "term": "weeks",
+    "count": 15
+   },
+   {
+    "term": "arthritis",
+    "count": 14
+   },
+   {
+    "term": "Excretion",
+    "count": 14
+   },
+   {
+    "term": "inhibition",
+    "count": 14
+   },
+   {
+    "term": "inhibits",
+    "count": 14
+   },
+   {
+    "term": "Carditis",
+    "count": 13
+   },
+   {
+    "term": "prevent",
+    "count": 13
+   },
+   {
+    "term": "syndrome",
+    "count": 13
+   },
+   {
+    "term": "Selective",
+    "count": 12
+   },
+   {
+    "term": "Therapeutic",
+    "count": 12
+   },
+   {
+    "term": "Allopurinol",
+    "count": 11
+   },
+   {
+    "term": "attack",
+    "count": 11
+   },
+   {
+    "term": "Corticosteroids",
+    "count": 11
+   },
+   {
+    "term": "Hepatic",
+    "count": 11
+   },
+   {
+    "term": "Mast",
+    "count": 11
+   },
+   {
+    "term": "PGE",
+    "count": 11
+   },
+   {
+    "term": "release",
+    "count": 11
+   },
+   {
+    "term": "salicylates",
+    "count": 11
+   },
+   {
+    "term": "Allergic",
+    "count": 10
+   },
+   {
+    "term": "blockers",
+    "count": 10
+   },
+   {
+    "term": "Children",
+    "count": 10
+   },
+   {
+    "term": "derivatives",
+    "count": 10
+   },
+   {
+    "term": "EXCEPT",
+    "count": 10
+   },
+   {
+    "term": "Mention",
+    "count": 10
+   },
+   {
+    "term": "potent",
+    "count": 10
+   },
+   {
+    "term": "produce",
+    "count": 10
+   },
+   {
+    "term": "Analgesic",
+    "count": 9
+   },
+   {
+    "term": "antagonists",
+    "count": 9
+   },
+   {
+    "term": "Attacks",
+    "count": 9
+   },
+   {
+    "term": "Celecoxib",
+    "count": 9
+   },
+   {
+    "term": "Contraction",
+    "count": 9
+   },
+   {
+    "term": "EICOSANOIDS",
+    "count": 9
+   },
+   {
+    "term": "Fever",
+    "count": 9
+   },
+   {
+    "term": "Indomethacin",
+    "count": 9
+   },
+   {
+    "term": "Manifestations",
+    "count": 9
+   },
+   {
+    "term": "response",
+    "count": 9
+   },
+   {
+    "term": "smooth",
+    "count": 9
+   },
+   {
+    "term": "years",
+    "count": 9
+   },
+   {
+    "term": "acidosis",
+    "count": 8
+   },
+   {
+    "term": "Adverse",
+    "count": 8
+   },
+   {
+    "term": "Anti-inflammatory",
+    "count": 8
+   },
+   {
+    "term": "bleeding",
+    "count": 8
+   },
+   {
+    "term": "ductus",
+    "count": 8
+   },
+   {
+    "term": "factors",
+    "count": 8
+   },
+   {
+    "term": "failure",
+    "count": 8
+   },
+   {
+    "term": "infection",
+    "count": 8
+   },
+   {
+    "term": "LEAST",
+    "count": 8
+   },
+   {
+    "term": "Metabolic",
+    "count": 8
+   },
+   {
+    "term": "Methotrexate",
+    "count": 8
+   },
+   {
+    "term": "PGI",
+    "count": 8
+   },
+   {
+    "term": "toxicity",
+    "count": 8
+   },
+   {
+    "term": "urine",
+    "count": 8
+   },
+   {
+    "term": "Why",
+    "count": 8
+   },
+   {
+    "term": "act",
+    "count": 7
+   },
+   {
+    "term": "Activation",
+    "count": 7
+   },
+   {
+    "term": "Antipyretic",
+    "count": 7
+   },
+   {
+    "term": "Avoid",
+    "count": 7
+   },
+   {
+    "term": "blocking",
+    "count": 7
+   },
+   {
+    "term": "cAMP",
+    "count": 7
+   },
+   {
+    "term": "contraindicated",
+    "count": 7
+   },
+   {
+    "term": "Cyclooxygenase",
+    "count": 7
+   },
+   {
+    "term": "Cyproheptadine",
+    "count": 7
+   },
+   {
+    "term": "formed",
+    "count": 7
+   },
+   {
+    "term": "Ibuprofen",
+    "count": 7
+   },
+   {
+    "term": "mediators",
+    "count": 7
+   },
+   {
+    "term": "penicillin",
+    "count": 7
+   },
+   {
+    "term": "Relief",
+    "count": 7
+   },
+   {
+    "term": "Rheumatic",
+    "count": 7
+   },
+   {
+    "term": "streptococcal",
+    "count": 7
+   },
+   {
+    "term": "ulceration",
+    "count": 7
+   },
+   {
+    "term": "Uricosuric",
+    "count": 7
+   },
+   {
+    "term": "useful",
+    "count": 7
+   },
+   {
+    "term": "vascular",
+    "count": 7
+   },
+   {
+    "term": "antagonist",
+    "count": 6
+   },
+   {
+    "term": "Antibodies",
+    "count": 6
+   },
+   {
+    "term": "antigens",
+    "count": 6
+   },
+   {
+    "term": "arteriosus",
+    "count": 6
+   },
+   {
+    "term": "asthma",
+    "count": 6
+   },
+   {
+    "term": "block",
+    "count": 6
+   },
+   {
+    "term": "bronchial",
+    "count": 6
+   },
+   {
+    "term": "cases",
+    "count": 6
+   },
+   {
+    "term": "characterized",
+    "count": 6
+   },
+   {
+    "term": "COX-1",
+    "count": 6
+   },
+   {
+    "term": "crystals",
+    "count": 6
+   },
+   {
+    "term": "deformity",
+    "count": 6
+   },
+   {
+    "term": "Diphenhydramine",
+    "count": 6
+   },
+   {
+    "term": "diuretics",
+    "count": 6
+   },
+   {
+    "term": "Frequent",
+    "count": 6
+   },
+   {
+    "term": "Functions",
+    "count": 6
+   },
+   {
+    "term": "generation",
+    "count": 6
+   },
+   {
+    "term": "Give",
+    "count": 6
+   },
+   {
+    "term": "Gold",
+    "count": 6
+   },
+   {
+    "term": "Hypertension",
+    "count": 6
+   },
+   {
+    "term": "Injury",
+    "count": 6
+   },
+   {
+    "term": "joints",
+    "count": 6
+   },
+   {
+    "term": "labor",
+    "count": 6
+   },
+   {
+    "term": "Leukotrienes",
+    "count": 6
+   },
+   {
+    "term": "occur",
+    "count": 6
+   },
+   {
+    "term": "orally",
+    "count": 6
+   },
+   {
+    "term": "Pathogenesis",
+    "count": 6
+   },
+   {
+    "term": "Pharmacological",
+    "count": 6
+   },
+   {
+    "term": "plasma",
+    "count": 6
+   },
+   {
+    "term": "Probenecid",
+    "count": 6
+   },
+   {
+    "term": "protein",
+    "count": 6
+   },
+   {
+    "term": "purine",
+    "count": 6
+   },
+   {
+    "term": "receptor",
+    "count": 6
+   },
+   {
+    "term": "risk",
+    "count": 6
+   },
+   {
+    "term": "Selectively",
+    "count": 6
+   },
+   {
+    "term": "side",
+    "count": 6
+   },
+   {
+    "term": "TNF-alpha",
+    "count": 6
+   },
+   {
+    "term": "ulcer",
+    "count": 6
+   },
+   {
+    "term": "acts",
+    "count": 5
+   },
+   {
+    "term": "ARF",
+    "count": 5
+   },
+   {
+    "term": "Cardiac",
+    "count": 5
+   },
+   {
+    "term": "caused",
+    "count": 5
+   },
+   {
+    "term": "conditions",
+    "count": 5
+   },
+   {
+    "term": "correct",
+    "count": 5
+   },
+   {
+    "term": "criteria",
+    "count": 5
+   },
+   {
+    "term": "diseases",
+    "count": 5
+   },
+   {
+    "term": "DMARDs",
+    "count": 5
+   },
+   {
+    "term": "effective",
+    "count": 5
+   },
+   {
+    "term": "enzymes",
+    "count": 5
+   },
+   {
+    "term": "Fatty",
+    "count": 5
+   },
+   {
+    "term": "form",
+    "count": 5
+   },
+   {
+    "term": "function",
+    "count": 5
+   },
+   {
+    "term": "gouty",
+    "count": 5
+   },
+   {
+    "term": "include",
+    "count": 5
+   },
+   {
+    "term": "inducible",
+    "count": 5
+   },
+   {
+    "term": "irritation",
+    "count": 5
+   },
+   {
+    "term": "Kidney",
+    "count": 5
+   },
+   {
+    "term": "liver",
+    "count": 5
+   },
+   {
+    "term": "macrophages",
+    "count": 5
+   },
+   {
+    "term": "Metabolism",
+    "count": 5
+   },
+   {
+    "term": "occurs",
+    "count": 5
+   },
+   {
+    "term": "oxidase",
+    "count": 5
+   },
+   {
+    "term": "peptic",
+    "count": 5
+   },
+   {
+    "term": "Peripheral",
+    "count": 5
+   },
+   {
+    "term": "production",
+    "count": 5
+   },
+   {
+    "term": "Prostaglandins",
+    "count": 5
+   },
+   {
+    "term": "protective",
+    "count": 5
+   },
+   {
+    "term": "reactions",
+    "count": 5
+   },
+   {
+    "term": "Recurrent",
+    "count": 5
+   },
+   {
+    "term": "Respiratory",
+    "count": 5
+   },
+   {
+    "term": "retention",
+    "count": 5
+   },
+   {
+    "term": "rheumatoid",
+    "count": 5
+   },
+   {
+    "term": "Symptomatic",
+    "count": 5
+   },
+   {
+    "term": "Symptoms",
+    "count": 5
+   },
+   {
+    "term": "Toxic",
+    "count": 5
+   },
+   {
+    "term": "treated",
+    "count": 5
+   },
+   {
+    "term": "TXA",
+    "count": 5
+   },
+   {
+    "term": "urate",
+    "count": 5
+   },
+   {
+    "term": "agonist",
+    "count": 4
+   },
+   {
+    "term": "Alkalinization",
+    "count": 4
+   },
+   {
+    "term": "Amino",
+    "count": 4
+   },
+   {
+    "term": "analogs",
+    "count": 4
+   },
+   {
+    "term": "approved",
+    "count": 4
+   },
+   {
+    "term": "arachidonic",
+    "count": 4
+   },
+   {
+    "term": "arrhythmia",
+    "count": 4
+   },
+   {
+    "term": "associated",
+    "count": 4
+   },
+   {
+    "term": "available",
+    "count": 4
+   },
+   {
+    "term": "blocker",
+    "count": 4
+   },
+   {
+    "term": "bone",
+    "count": 4
+   },
+   {
+    "term": "bronchoconstriction",
+    "count": 4
+   },
+   {
+    "term": "capillary",
+    "count": 4
+   },
+   {
+    "term": "Carcinoid",
+    "count": 4
+   },
+   {
+    "term": "causing",
+    "count": 4
+   },
+   {
+    "term": "CVS",
+    "count": 4
+   },
+   {
+    "term": "cytokines",
+    "count": 4
+   },
+   {
+    "term": "daily",
+    "count": 4
+   },
+   {
+    "term": "destruction",
+    "count": 4
+   },
+   {
+    "term": "Diclofenac",
+    "count": 4
+   },
+   {
+    "term": "disorders",
+    "count": 4
+   },
+   {
+    "term": "Duration",
+    "count": 4
+   },
+   {
+    "term": "Fluid",
+    "count": 4
+   },
+   {
+    "term": "found",
+    "count": 4
+   },
+   {
+    "term": "Hemodialysis",
+    "count": 4
+   },
+   {
+    "term": "hours",
+    "count": 4
+   },
+   {
+    "term": "Hypersensitivity",
+    "count": 4
+   },
+   {
+    "term": "hyperuricemia",
+    "count": 4
+   },
+   {
+    "term": "immune",
+    "count": 4
+   },
+   {
+    "term": "important",
+    "count": 4
+   },
+   {
+    "term": "increases",
+    "count": 4
+   },
+   {
+    "term": "infections",
+    "count": 4
+   },
+   {
+    "term": "inhibited",
+    "count": 4
+   },
+   {
+    "term": "inhibiting",
+    "count": 4
+   },
+   {
+    "term": "inhibitor",
+    "count": 4
+   },
+   {
+    "term": "Interactions",
+    "count": 4
+   },
+   {
+    "term": "Kinins",
+    "count": 4
+   },
+   {
+    "term": "Leukocytes",
+    "count": 4
+   },
+   {
+    "term": "Loratidine",
+    "count": 4
+   },
+   {
+    "term": "LTB",
+    "count": 4
+   },
+   {
+    "term": "LTs",
+    "count": 4
+   },
+   {
+    "term": "membranes",
+    "count": 4
+   },
+   {
+    "term": "Motion",
+    "count": 4
+   },
+   {
+    "term": "muscle",
+    "count": 4
+   },
+   {
+    "term": "Naproxen",
+    "count": 4
+   },
+   {
+    "term": "non",
+    "count": 4
+   },
+   {
+    "term": "Ondansetron",
+    "count": 4
+   },
+   {
+    "term": "permeability",
+    "count": 4
+   },
+   {
+    "term": "Piroxicam",
+    "count": 4
+   },
+   {
+    "term": "Platelets",
+    "count": 4
+   },
+   {
+    "term": "Precautions",
+    "count": 4
+   },
+   {
+    "term": "pregnancy",
+    "count": 4
+   },
+   {
+    "term": "presence",
+    "count": 4
+   },
+   {
+    "term": "present",
+    "count": 4
+   },
+   {
+    "term": "process",
+    "count": 4
+   },
+   {
+    "term": "prophylaxis",
+    "count": 4
+   },
+   {
+    "term": "pulmonary",
+    "count": 4
+   },
+   {
+    "term": "Rapid",
+    "count": 4
+   },
+   {
+    "term": "RBF",
+    "count": 4
+   },
+   {
+    "term": "related",
+    "count": 4
+   },
+   {
+    "term": "Relaxation",
+    "count": 4
+   },
+   {
+    "term": "Role",
+    "count": 4
+   },
+   {
+    "term": "salicylate",
+    "count": 4
+   },
+   {
+    "term": "Salt",
+    "count": 4
+   },
+   {
+    "term": "Secretion",
+    "count": 4
+   },
+   {
+    "term": "Serotonin",
+    "count": 4
+   },
+   {
+    "term": "serum",
+    "count": 4
+   },
+   {
+    "term": "sickness",
+    "count": 4
+   },
+   {
+    "term": "specific",
+    "count": 4
+   },
+   {
+    "term": "stored",
+    "count": 4
+   },
+   {
+    "term": "Sulfasalazine",
+    "count": 4
+   },
+   {
+    "term": "Sulindac",
+    "count": 4
+   },
+   {
+    "term": "surgery",
+    "count": 4
+   },
+   {
+    "term": "till",
+    "count": 4
+   },
+   {
+    "term": "until",
+    "count": 4
+   },
+   {
+    "term": "vomiting",
+    "count": 4
+   },
+   {
+    "term": "xanthine",
+    "count": 4
+   },
+   {
+    "term": "abortion",
+    "count": 3
+   },
+   {
+    "term": "absorption",
+    "count": 3
+   },
+   {
+    "term": "accumulation",
+    "count": 3
+   },
+   {
+    "term": "Acetic",
+    "count": 3
+   },
+   {
+    "term": "acting",
+    "count": 3
+   },
+   {
+    "term": "active",
+    "count": 3
+   },
+   {
+    "term": "Adenosine",
+    "count": 3
+   },
+   {
+    "term": "ADP",
+    "count": 3
+   },
+   {
+    "term": "Adrenaline",
+    "count": 3
+   },
+   {
+    "term": "affect",
+    "count": 3
+   },
+   {
+    "term": "Affected",
+    "count": 3
+   },
+   {
+    "term": "agonists",
+    "count": 3
+   },
+   {
+    "term": "alkalosis",
+    "count": 3
+   },
+   {
+    "term": "Anakinra",
+    "count": 3
+   },
+   {
+    "term": "anemia",
+    "count": 3
+   },
+   {
+    "term": "anticoagulants",
+    "count": 3
+   },
+   {
+    "term": "antihypertensive",
+    "count": 3
+   },
+   {
+    "term": "Anxiety",
+    "count": 3
+   },
+   {
+    "term": "ATP",
+    "count": 3
+   },
+   {
+    "term": "Autacoids",
+    "count": 3
+   },
+   {
+    "term": "beta-blockers",
+    "count": 3
+   },
+   {
+    "term": "brain",
+    "count": 3
+   },
+   {
+    "term": "Buspirone",
+    "count": 3
+   },
+   {
+    "term": "Central",
+    "count": 3
+   },
+   {
+    "term": "changes",
+    "count": 3
+   },
+   {
+    "term": "combined",
+    "count": 3
+   },
+   {
+    "term": "complex",
+    "count": 3
+   },
+   {
+    "term": "constipation",
+    "count": 3
+   },
+   {
+    "term": "control",
+    "count": 3
+   },
+   {
+    "term": "Convulsions",
+    "count": 3
+   },
+   {
+    "term": "correction",
+    "count": 3
+   },
+   {
+    "term": "CYP450",
+    "count": 3
+   },
+   {
+    "term": "Cytotoxic",
+    "count": 3
+   },
+   {
+    "term": "damage",
+    "count": 3
+   },
+   {
+    "term": "derived",
+    "count": 3
+   },
+   {
+    "term": "Diagnosis",
+    "count": 3
+   },
+   {
+    "term": "Diarrhea",
+    "count": 3
+   },
+   {
+    "term": "differences",
+    "count": 3
+   },
+   {
+    "term": "different",
+    "count": 3
+   },
+   {
+    "term": "diuretic",
+    "count": 3
+   },
+   {
+    "term": "division",
+    "count": 3
+   },
+   {
+    "term": "dysfunction",
+    "count": 3
+   },
+   {
+    "term": "Edema",
+    "count": 3
+   },
+   {
+    "term": "Efficacy",
+    "count": 3
+   },
+   {
+    "term": "Endothelins",
+    "count": 3
+   },
+   {
+    "term": "enteric",
+    "count": 3
+   },
+   {
+    "term": "ET-1",
+    "count": 3
+   },
+   {
+    "term": "Etanercept",
+    "count": 3
+   },
+   {
+    "term": "Excess",
+    "count": 3
+   },
+   {
+    "term": "family",
+    "count": 3
+   },
+   {
+    "term": "fluids",
+    "count": 3
+   },
+   {
+    "term": "Folic",
+    "count": 3
+   },
+   {
+    "term": "forms",
+    "count": 3
+   },
+   {
+    "term": "GABHS",
+    "count": 3
+   },
+   {
+    "term": "glaucoma",
+    "count": 3
+   },
+   {
+    "term": "Group",
+    "count": 3
+   },
+   {
+    "term": "H1-blockers",
+    "count": 3
+   },
+   {
+    "term": "HCl",
+    "count": 3
+   },
+   {
+    "term": "Hematologic",
+    "count": 3
+   },
+   {
+    "term": "Hyperpyrexia",
+    "count": 3
+   },
+   {
+    "term": "hypertrophy",
+    "count": 3
+   },
+   {
+    "term": "hypotension",
+    "count": 3
+   },
+   {
+    "term": "Immunosuppressant",
+    "count": 3
+   },
+   {
+    "term": "impair",
+    "count": 3
+   },
+   {
+    "term": "Incidence",
+    "count": 3
+   },
+   {
+    "term": "induce",
+    "count": 3
+   },
+   {
+    "term": "infants",
+    "count": 3
+   },
+   {
+    "term": "involved",
+    "count": 3
+   },
+   {
+    "term": "Irreversible",
+    "count": 3
+   },
+   {
+    "term": "Ketoprofen",
+    "count": 3
+   },
+   {
+    "term": "last",
+    "count": 3
+   },
+   {
+    "term": "leukocyte",
+    "count": 3
+   },
+   {
+    "term": "Leukotriene",
+    "count": 3
+   },
+   {
+    "term": "mainly",
+    "count": 3
+   },
+   {
+    "term": "malignancies",
+    "count": 3
+   },
+   {
+    "term": "Meloxicam",
+    "count": 3
+   },
+   {
+    "term": "metabolized",
+    "count": 3
+   },
+   {
+    "term": "monosodium",
+    "count": 3
+   },
+   {
+    "term": "Montelukast",
+    "count": 3
+   },
+   {
+    "term": "motility",
+    "count": 3
+   },
+   {
+    "term": "muscarinic",
+    "count": 3
+   },
+   {
+    "term": "Nausea",
+    "count": 3
+   },
+   {
+    "term": "necessary",
+    "count": 3
+   },
+   {
+    "term": "neonates",
+    "count": 3
+   },
+   {
+    "term": "Nociception",
+    "count": 3
+   },
+   {
+    "term": "Non-selective",
+    "count": 3
+   },
+   {
+    "term": "Olanzapine",
+    "count": 3
+   },
+   {
+    "term": "once",
+    "count": 3
+   },
+   {
+    "term": "Patency",
+    "count": 3
+   },
+   {
+    "term": "patent",
+    "count": 3
+   },
+   {
+    "term": "Peptide",
+    "count": 3
+   },
+   {
+    "term": "peptides",
+    "count": 3
+   },
+   {
+    "term": "PGF2alpha",
+    "count": 3
+   },
+   {
+    "term": "powerful",
+    "count": 3
+   },
+   {
+    "term": "primary",
+    "count": 3
+   },
+   {
+    "term": "produced",
+    "count": 3
+   },
+   {
+    "term": "produces",
+    "count": 3
+   },
+   {
+    "term": "Promethazine",
+    "count": 3
+   },
+   {
+    "term": "proteins",
+    "count": 3
+   },
+   {
+    "term": "rare",
+    "count": 3
+   },
+   {
+    "term": "recent",
+    "count": 3
+   },
+   {
+    "term": "recommended",
+    "count": 3
+   },
+   {
+    "term": "Reduction",
+    "count": 3
+   },
+   {
+    "term": "Released",
+    "count": 3
+   },
+   {
+    "term": "responsible",
+    "count": 3
+   },
+   {
+    "term": "reversible",
+    "count": 3
+   },
+   {
+    "term": "Reye",
+    "count": 3
+   },
+   {
+    "term": "secretions",
+    "count": 3
+   },
+   {
+    "term": "Sedation",
+    "count": 3
+   },
+   {
+    "term": "show",
+    "count": 3
+   },
+   {
+    "term": "significant",
+    "count": 3
+   },
+   {
+    "term": "SINGLE",
+    "count": 3
+   },
+   {
+    "term": "skin",
+    "count": 3
+   },
+   {
+    "term": "Spasm",
+    "count": 3
+   },
+   {
+    "term": "SRS-A",
+    "count": 3
+   },
+   {
+    "term": "Start",
+    "count": 3
+   },
+   {
+    "term": "Stimulation",
+    "count": 3
+   },
+   {
+    "term": "substance",
+    "count": 3
+   },
+   {
+    "term": "substances",
+    "count": 3
+   },
+   {
+    "term": "suppress",
+    "count": 3
+   },
+   {
+    "term": "suppresses",
+    "count": 3
+   },
+   {
+    "term": "surface",
+    "count": 3
+   },
+   {
+    "term": "surgical",
+    "count": 3
+   },
+   {
+    "term": "swelling",
+    "count": 3
+   },
+   {
+    "term": "synovial",
+    "count": 3
+   },
+   {
+    "term": "temperature",
+    "count": 3
+   },
+   {
+    "term": "termed",
+    "count": 3
+   },
+   {
+    "term": "Thromboxanes",
+    "count": 3
+   },
+   {
+    "term": "TNF",
+    "count": 3
+   },
+   {
+    "term": "tubular",
+    "count": 3
+   },
+   {
+    "term": "tumor",
+    "count": 3
+   },
+   {
+    "term": "TXs",
+    "count": 3
+   },
+   {
+    "term": "uterine",
+    "count": 3
+   },
+   {
+    "term": "Uterus",
+    "count": 3
+   },
+   {
+    "term": "vessels",
+    "count": 3
+   },
+   {
+    "term": "viral",
+    "count": 3
+   },
+   {
+    "term": "ability",
+    "count": 2
+   },
+   {
+    "term": "Acetylsalicylic",
+    "count": 2
+   },
+   {
+    "term": "acids",
+    "count": 2
+   },
+   {
+    "term": "activate",
+    "count": 2
+   },
+   {
+    "term": "Activated",
+    "count": 2
+   },
+   {
+    "term": "administered",
+    "count": 2
+   },
+   {
+    "term": "affects",
+    "count": 2
+   },
+   {
+    "term": "aggravate",
+    "count": 2
+   },
+   {
+    "term": "Agranulocytosis",
+    "count": 2
+   }
+  ],
+  "ch05_cardio": [
+   {
+    "term": "Hypertension",
+    "count": 73
+   },
+   {
+    "term": "Angina",
+    "count": 47
+   },
+   {
+    "term": "Beta-blockers",
+    "count": 39
+   },
+   {
+    "term": "Myocardial",
+    "count": 38
+   },
+   {
+    "term": "Cardiac",
+    "count": 37
+   },
+   {
+    "term": "Verapamil",
+    "count": 37
+   },
+   {
+    "term": "Digoxin",
+    "count": 36
+   },
+   {
+    "term": "Arrhythmia",
+    "count": 35
+   },
+   {
+    "term": "failure",
+    "count": 34
+   },
+   {
+    "term": "Tachycardia",
+    "count": 34
+   },
+   {
+    "term": "Nitrates",
+    "count": 33
+   },
+   {
+    "term": "Digitalis",
+    "count": 32
+   },
+   {
+    "term": "Conduction",
+    "count": 31
+   },
+   {
+    "term": "Coronary",
+    "count": 29
+   },
+   {
+    "term": "min",
+    "count": 28
+   },
+   {
+    "term": "Ventricular",
+    "count": 28
+   },
+   {
+    "term": "Nifedipine",
+    "count": 27
+   },
+   {
+    "term": "Renal",
+    "count": 27
+   },
+   {
+    "term": "Quinidine",
+    "count": 25
+   },
+   {
+    "term": "Inhibitors",
+    "count": 24
+   },
+   {
+    "term": "Pulmonary",
+    "count": 24
+   },
+   {
+    "term": "receptors",
+    "count": 22
+   },
+   {
+    "term": "vascular",
+    "count": 22
+   },
+   {
+    "term": "Diuretics",
+    "count": 21
+   },
+   {
+    "term": "Reflex",
+    "count": 20
+   },
+   {
+    "term": "associated",
+    "count": 19
+   },
+   {
+    "term": "block",
+    "count": 19
+   },
+   {
+    "term": "ACE",
+    "count": 18
+   },
+   {
+    "term": "CCBs",
+    "count": 18
+   },
+   {
+    "term": "channels",
+    "count": 18
+   },
+   {
+    "term": "disease",
+    "count": 18
+   },
+   {
+    "term": "Hydralazine",
+    "count": 18
+   },
+   {
+    "term": "Pain",
+    "count": 18
+   },
+   {
+    "term": "Administration",
+    "count": 17
+   },
+   {
+    "term": "Atrial",
+    "count": 17
+   },
+   {
+    "term": "Contractility",
+    "count": 17
+   },
+   {
+    "term": "Contraindicated",
+    "count": 17
+   },
+   {
+    "term": "Hypotension",
+    "count": 17
+   },
+   {
+    "term": "Shock",
+    "count": 17
+   },
+   {
+    "term": "blockers",
+    "count": 16
+   },
+   {
+    "term": "Class",
+    "count": 16
+   },
+   {
+    "term": "Direct",
+    "count": 16
+   },
+   {
+    "term": "enzyme",
+    "count": 16
+   },
+   {
+    "term": "Smooth",
+    "count": 16
+   },
+   {
+    "term": "Systemic",
+    "count": 16
+   },
+   {
+    "term": "ACEIs",
+    "count": 15
+   },
+   {
+    "term": "Captopril",
+    "count": 15
+   },
+   {
+    "term": "Diltiazem",
+    "count": 15
+   },
+   {
+    "term": "Inhibition",
+    "count": 15
+   },
+   {
+    "term": "Sodium",
+    "count": 15
+   },
+   {
+    "term": "syndrome",
+    "count": 15
+   },
+   {
+    "term": "Adverse",
+    "count": 14
+   },
+   {
+    "term": "arteries",
+    "count": 14
+   },
+   {
+    "term": "effective",
+    "count": 14
+   },
+   {
+    "term": "etc",
+    "count": 14
+   },
+   {
+    "term": "Management",
+    "count": 14
+   },
+   {
+    "term": "Rapid",
+    "count": 14
+   },
+   {
+    "term": "Stimulation",
+    "count": 14
+   },
+   {
+    "term": "Sympathetic",
+    "count": 14
+   },
+   {
+    "term": "afterload",
+    "count": 13
+   },
+   {
+    "term": "Amiodarone",
+    "count": 13
+   },
+   {
+    "term": "Ang-II",
+    "count": 13
+   },
+   {
+    "term": "blocker",
+    "count": 13
+   },
+   {
+    "term": "formation",
+    "count": 13
+   },
+   {
+    "term": "hypertrophy",
+    "count": 13
+   },
+   {
+    "term": "Peripheral",
+    "count": 13
+   },
+   {
+    "term": "preload",
+    "count": 13
+   },
+   {
+    "term": "RAAS",
+    "count": 13
+   },
+   {
+    "term": "Antiarrhythmic",
+    "count": 12
+   },
+   {
+    "term": "Arterial",
+    "count": 12
+   },
+   {
+    "term": "CHF",
+    "count": 12
+   },
+   {
+    "term": "intracellular",
+    "count": 12
+   },
+   {
+    "term": "release",
+    "count": 12
+   },
+   {
+    "term": "Supraventricular",
+    "count": 12
+   },
+   {
+    "term": "Avoid",
+    "count": 11
+   },
+   {
+    "term": "changes",
+    "count": 11
+   },
+   {
+    "term": "channel",
+    "count": 11
+   },
+   {
+    "term": "Control",
+    "count": 11
+   },
+   {
+    "term": "edema",
+    "count": 11
+   },
+   {
+    "term": "Headache",
+    "count": 11
+   },
+   {
+    "term": "inhibit",
+    "count": 11
+   },
+   {
+    "term": "inotropic",
+    "count": 11
+   },
+   {
+    "term": "Ischemic",
+    "count": 11
+   },
+   {
+    "term": "likely",
+    "count": 11
+   },
+   {
+    "term": "Metabolism",
+    "count": 11
+   },
+   {
+    "term": "Phase",
+    "count": 11
+   },
+   {
+    "term": "retention",
+    "count": 11
+   },
+   {
+    "term": "Systolic",
+    "count": 11
+   },
+   {
+    "term": "Bradycardia",
+    "count": 10
+   },
+   {
+    "term": "cGMP",
+    "count": 10
+   },
+   {
+    "term": "Chest",
+    "count": 10
+   },
+   {
+    "term": "Choice",
+    "count": 10
+   },
+   {
+    "term": "depolarization",
+    "count": 10
+   },
+   {
+    "term": "Does",
+    "count": 10
+   },
+   {
+    "term": "EXCEPT",
+    "count": 10
+   },
+   {
+    "term": "fibrillation",
+    "count": 10
+   },
+   {
+    "term": "Lidocaine",
+    "count": 10
+   },
+   {
+    "term": "Propranolol",
+    "count": 10
+   },
+   {
+    "term": "receptor",
+    "count": 10
+   },
+   {
+    "term": "renin",
+    "count": 10
+   },
+   {
+    "term": "Risk",
+    "count": 10
+   },
+   {
+    "term": "Therapeutic",
+    "count": 10
+   },
+   {
+    "term": "toxicity",
+    "count": 10
+   },
+   {
+    "term": "Abnormal",
+    "count": 9
+   },
+   {
+    "term": "Automaticity",
+    "count": 9
+   },
+   {
+    "term": "Beta",
+    "count": 9
+   },
+   {
+    "term": "Classification",
+    "count": 9
+   },
+   {
+    "term": "dysfunction",
+    "count": 9
+   },
+   {
+    "term": "ECG",
+    "count": 9
+   },
+   {
+    "term": "flow",
+    "count": 9
+   },
+   {
+    "term": "Impulse",
+    "count": 9
+   },
+   {
+    "term": "kidney",
+    "count": 9
+   },
+   {
+    "term": "Liver",
+    "count": 9
+   },
+   {
+    "term": "mainly",
+    "count": 9
+   },
+   {
+    "term": "Nitroglycerine",
+    "count": 9
+   },
+   {
+    "term": "resistance",
+    "count": 9
+   },
+   {
+    "term": "Rest",
+    "count": 9
+   },
+   {
+    "term": "Skin",
+    "count": 9
+   },
+   {
+    "term": "Vasodilators",
+    "count": 9
+   },
+   {
+    "term": "work",
+    "count": 9
+   },
+   {
+    "term": "According",
+    "count": 8
+   },
+   {
+    "term": "aldosterone",
+    "count": 8
+   },
+   {
+    "term": "Angiotensin",
+    "count": 8
+   },
+   {
+    "term": "Any",
+    "count": 8
+   },
+   {
+    "term": "caused",
+    "count": 8
+   },
+   {
+    "term": "Combination",
+    "count": 8
+   },
+   {
+    "term": "Contraindications",
+    "count": 8
+   },
+   {
+    "term": "Dobutamine",
+    "count": 8
+   },
+   {
+    "term": "Electrical",
+    "count": 8
+   },
+   {
+    "term": "factors",
+    "count": 8
+   },
+   {
+    "term": "Increasing",
+    "count": 8
+   },
+   {
+    "term": "Mention",
+    "count": 8
+   },
+   {
+    "term": "Nitroglycerin",
+    "count": 8
+   },
+   {
+    "term": "period",
+    "count": 8
+   },
+   {
+    "term": "Plasma",
+    "count": 8
+   },
+   {
+    "term": "potential",
+    "count": 8
+   },
+   {
+    "term": "Response",
+    "count": 8
+   },
+   {
+    "term": "Salt",
+    "count": 8
+   },
+   {
+    "term": "Side",
+    "count": 8
+   },
+   {
+    "term": "Sublingual",
+    "count": 8
+   },
+   {
+    "term": "Variant",
+    "count": 8
+   },
+   {
+    "term": "venous",
+    "count": 8
+   },
+   {
+    "term": "WPW",
+    "count": 8
+   },
+   {
+    "term": "year-old",
+    "count": 8
+   },
+   {
+    "term": "alpha",
+    "count": 7
+   },
+   {
+    "term": "antihypertensive",
+    "count": 7
+   },
+   {
+    "term": "Blocks",
+    "count": 7
+   },
+   {
+    "term": "cases",
+    "count": 7
+   },
+   {
+    "term": "cerebral",
+    "count": 7
+   },
+   {
+    "term": "COP",
+    "count": 7
+   },
+   {
+    "term": "Cough",
+    "count": 7
+   },
+   {
+    "term": "creatinine",
+    "count": 7
+   },
+   {
+    "term": "Diabetic",
+    "count": 7
+   },
+   {
+    "term": "Diastolic",
+    "count": 7
+   },
+   {
+    "term": "diuretic",
+    "count": 7
+   },
+   {
+    "term": "Dopamine",
+    "count": 7
+   },
+   {
+    "term": "ERP",
+    "count": 7
+   },
+   {
+    "term": "essential",
+    "count": 7
+   },
+   {
+    "term": "Exercise",
+    "count": 7
+   },
+   {
+    "term": "HOCM",
+    "count": 7
+   },
+   {
+    "term": "INFARCTION",
+    "count": 7
+   },
+   {
+    "term": "interval",
+    "count": 7
+   },
+   {
+    "term": "loss",
+    "count": 7
+   },
+   {
+    "term": "lung",
+    "count": 7
+   },
+   {
+    "term": "Manifestations",
+    "count": 7
+   },
+   {
+    "term": "muscle",
+    "count": 7
+   },
+   {
+    "term": "nitroprusside",
+    "count": 7
+   },
+   {
+    "term": "node",
+    "count": 7
+   },
+   {
+    "term": "occur",
+    "count": 7
+   },
+   {
+    "term": "pathway",
+    "count": 7
+   },
+   {
+    "term": "pectoris",
+    "count": 7
+   },
+   {
+    "term": "Prevent",
+    "count": 7
+   },
+   {
+    "term": "Recent",
+    "count": 7
+   },
+   {
+    "term": "Reduces",
+    "count": 7
+   },
+   {
+    "term": "Relaxation",
+    "count": 7
+   },
+   {
+    "term": "slow",
+    "count": 7
+   },
+   {
+    "term": "stable",
+    "count": 7
+   },
+   {
+    "term": "vagal",
+    "count": 7
+   },
+   {
+    "term": "vessels",
+    "count": 7
+   },
+   {
+    "term": "Water",
+    "count": 7
+   },
+   {
+    "term": "wave",
+    "count": 7
+   },
+   {
+    "term": "Absorption",
+    "count": 6
+   },
+   {
+    "term": "accumulation",
+    "count": 6
+   },
+   {
+    "term": "Adenosine",
+    "count": 6
+   },
+   {
+    "term": "approved",
+    "count": 6
+   },
+   {
+    "term": "artery",
+    "count": 6
+   },
+   {
+    "term": "beats",
+    "count": 6
+   },
+   {
+    "term": "Blockade",
+    "count": 6
+   },
+   {
+    "term": "bradykinin",
+    "count": 6
+   },
+   {
+    "term": "Calcium",
+    "count": 6
+   },
+   {
+    "term": "Cardiomyopathy",
+    "count": 6
+   },
+   {
+    "term": "Combined",
+    "count": 6
+   },
+   {
+    "term": "congestion",
+    "count": 6
+   },
+   {
+    "term": "Correct",
+    "count": 6
+   },
+   {
+    "term": "CPR",
+    "count": 6
+   },
+   {
+    "term": "demand",
+    "count": 6
+   },
+   {
+    "term": "Duration",
+    "count": 6
+   },
+   {
+    "term": "evidence",
+    "count": 6
+   },
+   {
+    "term": "hrs",
+    "count": 6
+   },
+   {
+    "term": "Hypertensive",
+    "count": 6
+   },
+   {
+    "term": "III",
+    "count": 6
+   },
+   {
+    "term": "improve",
+    "count": 6
+   },
+   {
+    "term": "Increases",
+    "count": 6
+   },
+   {
+    "term": "ischemia",
+    "count": 6
+   },
+   {
+    "term": "Isosorbide",
+    "count": 6
+   },
+   {
+    "term": "lead",
+    "count": 6
+   },
+   {
+    "term": "Nodal",
+    "count": 6
+   },
+   {
+    "term": "obstructive",
+    "count": 6
+   },
+   {
+    "term": "overactivity",
+    "count": 6
+   },
+   {
+    "term": "Oxygen",
+    "count": 6
+   },
+   {
+    "term": "Paroxysmal",
+    "count": 6
+   },
+   {
+    "term": "Pharmacological",
+    "count": 6
+   },
+   {
+    "term": "Positive",
+    "count": 6
+   },
+   {
+    "term": "Precautions",
+    "count": 6
+   },
+   {
+    "term": "primarily",
+    "count": 6
+   },
+   {
+    "term": "Procainamide",
+    "count": 6
+   },
+   {
+    "term": "Reduced",
+    "count": 6
+   },
+   {
+    "term": "reduction",
+    "count": 6
+   },
+   {
+    "term": "return",
+    "count": 6
+   },
+   {
+    "term": "sinus",
+    "count": 6
+   },
+   {
+    "term": "strain",
+    "count": 6
+   },
+   {
+    "term": "symptoms",
+    "count": 6
+   },
+   {
+    "term": "tablets",
+    "count": 6
+   },
+   {
+    "term": "veins",
+    "count": 6
+   },
+   {
+    "term": "Vision",
+    "count": 6
+   },
+   {
+    "term": "A-V",
+    "count": 5
+   },
+   {
+    "term": "Amlodipine",
+    "count": 5
+   },
+   {
+    "term": "Angioedema",
+    "count": 5
+   },
+   {
+    "term": "aortic",
+    "count": 5
+   },
+   {
+    "term": "APD",
+    "count": 5
+   },
+   {
+    "term": "apoptosis",
+    "count": 5
+   },
+   {
+    "term": "ARBs",
+    "count": 5
+   },
+   {
+    "term": "arrhythmias",
+    "count": 5
+   },
+   {
+    "term": "Aspirin",
+    "count": 5
+   },
+   {
+    "term": "AT1",
+    "count": 5
+   },
+   {
+    "term": "Best",
+    "count": 5
+   },
+   {
+    "term": "Bronchial",
+    "count": 5
+   },
+   {
+    "term": "Ca2",
+    "count": 5
+   },
+   {
+    "term": "Clonidine",
+    "count": 5
+   },
+   {
+    "term": "collagen",
+    "count": 5
+   },
+   {
+    "term": "complex",
+    "count": 5
+   },
+   {
+    "term": "conditions",
+    "count": 5
+   },
+   {
+    "term": "conducting",
+    "count": 5
+   },
+   {
+    "term": "Congestive",
+    "count": 5
+   },
+   {
+    "term": "considered",
+    "count": 5
+   },
+   {
+    "term": "cyanide",
+    "count": 5
+   },
+   {
+    "term": "days",
+    "count": 5
+   },
+   {
+    "term": "degree",
+    "count": 5
+   },
+   {
+    "term": "depression",
+    "count": 5
+   },
+   {
+    "term": "dihydropyridines",
+    "count": 5
+   },
+   {
+    "term": "diseases",
+    "count": 5
+   },
+   {
+    "term": "either",
+    "count": 5
+   },
+   {
+    "term": "emergency",
+    "count": 5
+   },
+   {
+    "term": "extracellular",
+    "count": 5
+   },
+   {
+    "term": "flutter",
+    "count": 5
+   },
+   {
+    "term": "Furosemide",
+    "count": 5
+   },
+   {
+    "term": "GIT",
+    "count": 5
+   },
+   {
+    "term": "Hepatic",
+    "count": 5
+   },
+   {
+    "term": "hours",
+    "count": 5
+   },
+   {
+    "term": "Hydrochlorothiazide",
+    "count": 5
+   },
+   {
+    "term": "Hypertrophic",
+    "count": 5
+   },
+   {
+    "term": "Hypokalemia",
+    "count": 5
+   },
+   {
+    "term": "important",
+    "count": 5
+   },
+   {
+    "term": "Intermittent",
+    "count": 5
+   },
+   {
+    "term": "ions",
+    "count": 5
+   },
+   {
+    "term": "life",
+    "count": 5
+   },
+   {
+    "term": "man",
+    "count": 5
+   },
+   {
+    "term": "mechanisms",
+    "count": 5
+   },
+   {
+    "term": "Membrane",
+    "count": 5
+   },
+   {
+    "term": "minutes",
+    "count": 5
+   },
+   {
+    "term": "mmHg",
+    "count": 5
+   },
+   {
+    "term": "necrosis",
+    "count": 5
+   },
+   {
+    "term": "None",
+    "count": 5
+   },
+   {
+    "term": "Opening",
+    "count": 5
+   },
+   {
+    "term": "PDE",
+    "count": 5
+   },
+   {
+    "term": "plus",
+    "count": 5
+   },
+   {
+    "term": "Potassium",
+    "count": 5
+   },
+   {
+    "term": "Prazosin",
+    "count": 5
+   },
+   {
+    "term": "preferred",
+    "count": 5
+   },
+   {
+    "term": "Pregnancy",
+    "count": 5
+   },
+   {
+    "term": "Prinzmetal",
+    "count": 5
+   },
+   {
+    "term": "produce",
+    "count": 5
+   },
+   {
+    "term": "reduce",
+    "count": 5
+   },
+   {
+    "term": "Resting",
+    "count": 5
+   },
+   {
+    "term": "rhythm",
+    "count": 5
+   },
+   {
+    "term": "Sildenafil",
+    "count": 5
+   },
+   {
+    "term": "Specific",
+    "count": 5
+   },
+   {
+    "term": "start",
+    "count": 5
+   },
+   {
+    "term": "Stop",
+    "count": 5
+   },
+   {
+    "term": "stress",
+    "count": 5
+   },
+   {
+    "term": "synthesis",
+    "count": 5
+   },
+   {
+    "term": "taking",
+    "count": 5
+   },
+   {
+    "term": "thyrotoxicosis",
+    "count": 5
+   },
+   {
+    "term": "tolerance",
+    "count": 5
+   },
+   {
+    "term": "toxic",
+    "count": 5
+   },
+   {
+    "term": "via",
+    "count": 5
+   },
+   {
+    "term": "would",
+    "count": 5
+   },
+   {
+    "term": "years",
+    "count": 5
+   },
+   {
+    "term": "ability",
+    "count": 4
+   },
+   {
+    "term": "ACS",
+    "count": 4
+   },
+   {
+    "term": "acting",
+    "count": 4
+   },
+   {
+    "term": "Additional",
+    "count": 4
+   },
+   {
+    "term": "Adrenergic",
+    "count": 4
+   },
+   {
+    "term": "aggravate",
+    "count": 4
+   },
+   {
+    "term": "Aliskiren",
+    "count": 4
+   },
+   {
+    "term": "Alpha-methyldopa",
+    "count": 4
+   },
+   {
+    "term": "asthma",
+    "count": 4
+   },
+   {
+    "term": "attack",
+    "count": 4
+   },
+   {
+    "term": "avoided",
+    "count": 4
+   },
+   {
+    "term": "Beta-adrenergic",
+    "count": 4
+   },
+   {
+    "term": "cardioversion",
+    "count": 4
+   },
+   {
+    "term": "CCB",
+    "count": 4
+   },
+   {
+    "term": "Central",
+    "count": 4
+   },
+   {
+    "term": "claudication",
+    "count": 4
+   },
+   {
+    "term": "Contraction",
+    "count": 4
+   },
+   {
+    "term": "convert",
+    "count": 4
+   },
+   {
+    "term": "Dangerous",
+    "count": 4
+   },
+   {
+    "term": "death",
+    "count": 4
+   },
+   {
+    "term": "develop",
+    "count": 4
+   },
+   {
+    "term": "Diabetes",
+    "count": 4
+   },
+   {
+    "term": "diagnosed",
+    "count": 4
+   },
+   {
+    "term": "dilatation",
+    "count": 4
+   },
+   {
+    "term": "dinitrate",
+    "count": 4
+   },
+   {
+    "term": "done",
+    "count": 4
+   },
+   {
+    "term": "Dyspnea",
+    "count": 4
+   },
+   {
+    "term": "emergencies",
+    "count": 4
+   },
+   {
+    "term": "endothelial",
+    "count": 4
+   },
+   {
+    "term": "Endothelin",
+    "count": 4
+   },
+   {
+    "term": "endothelium",
+    "count": 4
+   },
+   {
+    "term": "enzymes",
+    "count": 4
+   },
+   {
+    "term": "Excitability",
+    "count": 4
+   },
+   {
+    "term": "Excretion",
+    "count": 4
+   },
+   {
+    "term": "exertional",
+    "count": 4
+   },
+   {
+    "term": "face",
+    "count": 4
+   },
+   {
+    "term": "filling",
+    "count": 4
+   },
+   {
+    "term": "first-line",
+    "count": 4
+   },
+   {
+    "term": "first-pass",
+    "count": 4
+   },
+   {
+    "term": "fluid",
+    "count": 4
+   },
+   {
+    "term": "free",
+    "count": 4
+   },
+   {
+    "term": "function",
+    "count": 4
+   },
+   {
+    "term": "GFR",
+    "count": 4
+   },
+   {
+    "term": "giving",
+    "count": 4
+   },
+   {
+    "term": "Hyperkalemia",
+    "count": 4
+   },
+   {
+    "term": "hyperpolarization",
+    "count": 4
+   },
+   {
+    "term": "Hypoxia",
+    "count": 4
+   },
+   {
+    "term": "imbalance",
+    "count": 4
+   },
+   {
+    "term": "impairment",
+    "count": 4
+   },
+   {
+    "term": "include",
+    "count": 4
+   },
+   {
+    "term": "influx",
+    "count": 4
+   },
+   {
+    "term": "inhibitor",
+    "count": 4
+   },
+   {
+    "term": "Initial",
+    "count": 4
+   },
+   {
+    "term": "Labetalol",
+    "count": 4
+   },
+   {
+    "term": "left",
+    "count": 4
+   },
+   {
+    "term": "light",
+    "count": 4
+   },
+   {
+    "term": "Long-term",
+    "count": 4
+   },
+   {
+    "term": "Loop",
+    "count": 4
+   },
+   {
+    "term": "Losartan",
+    "count": 4
+   },
+   {
+    "term": "lowering",
+    "count": 4
+   },
+   {
+    "term": "Maintain",
+    "count": 4
+   },
+   {
+    "term": "metabolic",
+    "count": 4
+   },
+   {
+    "term": "Milrinone",
+    "count": 4
+   },
+   {
+    "term": "Minoxidil",
+    "count": 4
+   },
+   {
+    "term": "Morphine",
+    "count": 4
+   },
+   {
+    "term": "mortality",
+    "count": 4
+   },
+   {
+    "term": "nephropathy",
+    "count": 4
+   },
+   {
+    "term": "Nicorandil",
+    "count": 4
+   },
+   {
+    "term": "Nitrate",
+    "count": 4
+   },
+   {
+    "term": "Nitric",
+    "count": 4
+   },
+   {
+    "term": "Onset",
+    "count": 4
+   },
+   {
+    "term": "orally",
+    "count": 4
+   },
+   {
+    "term": "overload",
+    "count": 4
+   },
+   {
+    "term": "oxidation",
+    "count": 4
+   },
+   {
+    "term": "oxide",
+    "count": 4
+   },
+   {
+    "term": "pFOX",
+    "count": 4
+   },
+   {
+    "term": "Phenytoin",
+    "count": 4
+   },
+   {
+    "term": "physical",
+    "count": 4
+   },
+   {
+    "term": "Primary",
+    "count": 4
+   },
+   {
+    "term": "Rash",
+    "count": 4
+   },
+   {
+    "term": "recently",
+    "count": 4
+   },
+   {
+    "term": "Refractory",
+    "count": 4
+   },
+   {
+    "term": "remodeling",
+    "count": 4
+   },
+   {
+    "term": "responsible",
+    "count": 4
+   },
+   {
+    "term": "result",
+    "count": 4
+   },
+   {
+    "term": "secondary",
+    "count": 4
+   },
+   {
+    "term": "segment",
+    "count": 4
+   },
+   {
+    "term": "showed",
+    "count": 4
+   },
+   {
+    "term": "significant",
+    "count": 4
+   },
+   {
+    "term": "similar",
+    "count": 4
+   },
+   {
+    "term": "Slows",
+    "count": 4
+   },
+   {
+    "term": "smoking",
+    "count": 4
+   },
+   {
+    "term": "Spironolactone",
+    "count": 4
+   },
+   {
+    "term": "Stage",
+    "count": 4
+   },
+   {
+    "term": "state",
+    "count": 4
+   },
+   {
+    "term": "statements",
+    "count": 4
+   },
+   {
+    "term": "Stimulates",
+    "count": 4
+   },
+   {
+    "term": "subclass",
+    "count": 4
+   },
+   {
+    "term": "SVT",
+    "count": 4
+   },
+   {
+    "term": "Taste",
+    "count": 4
+   },
+   {
+    "term": "term",
+    "count": 4
+   },
+   {
+    "term": "Thiazide",
+    "count": 4
+   }
+  ],
+  "ch07_respiratory": [
+   {
+    "term": "Asthma",
+    "count": 41
+   },
+   {
+    "term": "Oxygen",
+    "count": 31
+   },
+   {
+    "term": "Bronchial",
+    "count": 30
+   },
+   {
+    "term": "Cough",
+    "count": 24
+   },
+   {
+    "term": "Respiratory",
+    "count": 18
+   },
+   {
+    "term": "Mast",
+    "count": 16
+   },
+   {
+    "term": "agonists",
+    "count": 15
+   },
+   {
+    "term": "Inhaled",
+    "count": 15
+   },
+   {
+    "term": "Ipratropium",
+    "count": 14
+   },
+   {
+    "term": "Theophylline",
+    "count": 13
+   },
+   {
+    "term": "Inhalation",
+    "count": 12
+   },
+   {
+    "term": "inhibit",
+    "count": 11
+   },
+   {
+    "term": "mucus",
+    "count": 11
+   },
+   {
+    "term": "receptors",
+    "count": 11
+   },
+   {
+    "term": "release",
+    "count": 11
+   },
+   {
+    "term": "Mention",
+    "count": 10
+   },
+   {
+    "term": "Aminophylline",
+    "count": 9
+   },
+   {
+    "term": "beta",
+    "count": 9
+   },
+   {
+    "term": "Cardiac",
+    "count": 9
+   },
+   {
+    "term": "secretions",
+    "count": 9
+   },
+   {
+    "term": "side",
+    "count": 9
+   },
+   {
+    "term": "CO2",
+    "count": 8
+   },
+   {
+    "term": "Corticosteroids",
+    "count": 8
+   },
+   {
+    "term": "Mucolytics",
+    "count": 8
+   },
+   {
+    "term": "Adverse",
+    "count": 7
+   },
+   {
+    "term": "allergic",
+    "count": 7
+   },
+   {
+    "term": "Antitussives",
+    "count": 7
+   },
+   {
+    "term": "CNS",
+    "count": 7
+   },
+   {
+    "term": "Cromoglycate",
+    "count": 7
+   },
+   {
+    "term": "Cromolyn",
+    "count": 7
+   },
+   {
+    "term": "edema",
+    "count": 7
+   },
+   {
+    "term": "EXCEPT",
+    "count": 7
+   },
+   {
+    "term": "Leukotriene",
+    "count": 7
+   },
+   {
+    "term": "Acidosis",
+    "count": 6
+   },
+   {
+    "term": "air",
+    "count": 6
+   },
+   {
+    "term": "Arterial",
+    "count": 6
+   },
+   {
+    "term": "Beta2",
+    "count": 6
+   },
+   {
+    "term": "Block",
+    "count": 6
+   },
+   {
+    "term": "COPD",
+    "count": 6
+   },
+   {
+    "term": "Depression",
+    "count": 6
+   },
+   {
+    "term": "Enzyme",
+    "count": 6
+   },
+   {
+    "term": "Epinephrine",
+    "count": 6
+   },
+   {
+    "term": "EXPECTORANTS",
+    "count": 6
+   },
+   {
+    "term": "Hypoxemia",
+    "count": 6
+   },
+   {
+    "term": "Hypoxia",
+    "count": 6
+   },
+   {
+    "term": "Montelukast",
+    "count": 6
+   },
+   {
+    "term": "reduce",
+    "count": 6
+   },
+   {
+    "term": "saturation",
+    "count": 6
+   },
+   {
+    "term": "steroid",
+    "count": 6
+   },
+   {
+    "term": "Stimulation",
+    "count": 6
+   },
+   {
+    "term": "toxicity",
+    "count": 6
+   },
+   {
+    "term": "viscosity",
+    "count": 6
+   },
+   {
+    "term": "acting",
+    "count": 5
+   },
+   {
+    "term": "Adenosine",
+    "count": 5
+   },
+   {
+    "term": "agonist",
+    "count": 5
+   },
+   {
+    "term": "Bromhexine",
+    "count": 5
+   },
+   {
+    "term": "Bronchodilatation",
+    "count": 5
+   },
+   {
+    "term": "center",
+    "count": 5
+   },
+   {
+    "term": "Definition",
+    "count": 5
+   },
+   {
+    "term": "disease",
+    "count": 5
+   },
+   {
+    "term": "Disodium",
+    "count": 5
+   },
+   {
+    "term": "Dyspnea",
+    "count": 5
+   },
+   {
+    "term": "frequency",
+    "count": 5
+   },
+   {
+    "term": "increases",
+    "count": 5
+   },
+   {
+    "term": "Inhibition",
+    "count": 5
+   },
+   {
+    "term": "Iodides",
+    "count": 5
+   },
+   {
+    "term": "MANAGEMENT",
+    "count": 5
+   },
+   {
+    "term": "Methylxanthines",
+    "count": 5
+   },
+   {
+    "term": "Peripheral",
+    "count": 5
+   },
+   {
+    "term": "Precautions",
+    "count": 5
+   },
+   {
+    "term": "PROPHYLACTIC",
+    "count": 5
+   },
+   {
+    "term": "retention",
+    "count": 5
+   },
+   {
+    "term": "Selective",
+    "count": 5
+   },
+   {
+    "term": "Step",
+    "count": 5
+   },
+   {
+    "term": "synthesis",
+    "count": 5
+   },
+   {
+    "term": "true",
+    "count": 5
+   },
+   {
+    "term": "Water",
+    "count": 5
+   },
+   {
+    "term": "Zileuton",
+    "count": 5
+   },
+   {
+    "term": "Acetylcysteine",
+    "count": 4
+   },
+   {
+    "term": "Add",
+    "count": 4
+   },
+   {
+    "term": "airway",
+    "count": 4
+   },
+   {
+    "term": "Ambroxol",
+    "count": 4
+   },
+   {
+    "term": "arrest",
+    "count": 4
+   },
+   {
+    "term": "Arrhythmia",
+    "count": 4
+   },
+   {
+    "term": "avoid",
+    "count": 4
+   },
+   {
+    "term": "Beta-2",
+    "count": 4
+   },
+   {
+    "term": "binding",
+    "count": 4
+   },
+   {
+    "term": "bronchodilator",
+    "count": 4
+   },
+   {
+    "term": "BRONCHODILATORS",
+    "count": 4
+   },
+   {
+    "term": "caffeine",
+    "count": 4
+   },
+   {
+    "term": "cAMP",
+    "count": 4
+   },
+   {
+    "term": "Children",
+    "count": 4
+   },
+   {
+    "term": "denotes",
+    "count": 4
+   },
+   {
+    "term": "Does",
+    "count": 4
+   },
+   {
+    "term": "expectorant",
+    "count": 4
+   },
+   {
+    "term": "GIT",
+    "count": 4
+   },
+   {
+    "term": "hypoxic",
+    "count": 4
+   },
+   {
+    "term": "infection",
+    "count": 4
+   },
+   {
+    "term": "inflammatory",
+    "count": 4
+   },
+   {
+    "term": "inhibitors",
+    "count": 4
+   },
+   {
+    "term": "kPa",
+    "count": 4
+   },
+   {
+    "term": "lung",
+    "count": 4
+   },
+   {
+    "term": "mcg",
+    "count": 4
+   },
+   {
+    "term": "muscle",
+    "count": 4
+   },
+   {
+    "term": "PaO2",
+    "count": 4
+   },
+   {
+    "term": "Pulmonary",
+    "count": 4
+   },
+   {
+    "term": "reduces",
+    "count": 4
+   },
+   {
+    "term": "Salbutamol",
+    "count": 4
+   },
+   {
+    "term": "SaO2",
+    "count": 4
+   },
+   {
+    "term": "secretion",
+    "count": 4
+   },
+   {
+    "term": "Smooth",
+    "count": 4
+   },
+   {
+    "term": "Sodium",
+    "count": 4
+   },
+   {
+    "term": "status",
+    "count": 4
+   },
+   {
+    "term": "Symptoms",
+    "count": 4
+   },
+   {
+    "term": "value",
+    "count": 4
+   },
+   {
+    "term": "weeks",
+    "count": 4
+   },
+   {
+    "term": "Adequate",
+    "count": 3
+   },
+   {
+    "term": "administered",
+    "count": 3
+   },
+   {
+    "term": "Administration",
+    "count": 3
+   },
+   {
+    "term": "airways",
+    "count": 3
+   },
+   {
+    "term": "Alkalosis",
+    "count": 3
+   },
+   {
+    "term": "amount",
+    "count": 3
+   },
+   {
+    "term": "arrhythmias",
+    "count": 3
+   },
+   {
+    "term": "asthmatics",
+    "count": 3
+   },
+   {
+    "term": "Atropine",
+    "count": 3
+   },
+   {
+    "term": "bromide",
+    "count": 3
+   },
+   {
+    "term": "bronchospasm",
+    "count": 3
+   },
+   {
+    "term": "Central",
+    "count": 3
+   },
+   {
+    "term": "chest",
+    "count": 3
+   },
+   {
+    "term": "Classification",
+    "count": 3
+   },
+   {
+    "term": "Codeine",
+    "count": 3
+   },
+   {
+    "term": "concentration",
+    "count": 3
+   },
+   {
+    "term": "conditions",
+    "count": 3
+   },
+   {
+    "term": "coughing",
+    "count": 3
+   },
+   {
+    "term": "degranulation",
+    "count": 3
+   },
+   {
+    "term": "Discuss",
+    "count": 3
+   },
+   {
+    "term": "dry",
+    "count": 3
+   },
+   {
+    "term": "duration",
+    "count": 3
+   },
+   {
+    "term": "easy",
+    "count": 3
+   },
+   {
+    "term": "efficacy",
+    "count": 3
+   },
+   {
+    "term": "Excessive",
+    "count": 3
+   },
+   {
+    "term": "expel",
+    "count": 3
+   },
+   {
+    "term": "factors",
+    "count": 3
+   },
+   {
+    "term": "function",
+    "count": 3
+   },
+   {
+    "term": "Helium",
+    "count": 3
+   },
+   {
+    "term": "histamine",
+    "count": 3
+   },
+   {
+    "term": "Hydrocortisone",
+    "count": 3
+   },
+   {
+    "term": "Indicate",
+    "count": 3
+   },
+   {
+    "term": "inflammation",
+    "count": 3
+   },
+   {
+    "term": "infusion",
+    "count": 3
+   },
+   {
+    "term": "inhibits",
+    "count": 3
+   },
+   {
+    "term": "initial",
+    "count": 3
+   },
+   {
+    "term": "insomnia",
+    "count": 3
+   },
+   {
+    "term": "Irritation",
+    "count": 3
+   },
+   {
+    "term": "liquefy",
+    "count": 3
+   },
+   {
+    "term": "local",
+    "count": 3
+   },
+   {
+    "term": "mediator",
+    "count": 3
+   },
+   {
+    "term": "medications",
+    "count": 3
+   },
+   {
+    "term": "medulla",
+    "count": 3
+   },
+   {
+    "term": "metabolic",
+    "count": 3
+   },
+   {
+    "term": "mmHg",
+    "count": 3
+   },
+   {
+    "term": "Morphine",
+    "count": 3
+   },
+   {
+    "term": "mucolytic",
+    "count": 3
+   },
+   {
+    "term": "Muscarinic",
+    "count": 3
+   },
+   {
+    "term": "Nedocromil",
+    "count": 3
+   },
+   {
+    "term": "peptic",
+    "count": 3
+   },
+   {
+    "term": "poorly",
+    "count": 3
+   },
+   {
+    "term": "potent",
+    "count": 3
+   },
+   {
+    "term": "powder",
+    "count": 3
+   },
+   {
+    "term": "present",
+    "count": 3
+   },
+   {
+    "term": "prophylaxis",
+    "count": 3
+   },
+   {
+    "term": "Reflex",
+    "count": 3
+   },
+   {
+    "term": "Relaxation",
+    "count": 3
+   },
+   {
+    "term": "result",
+    "count": 3
+   },
+   {
+    "term": "rhinitis",
+    "count": 3
+   },
+   {
+    "term": "sedation",
+    "count": 3
+   },
+   {
+    "term": "serum",
+    "count": 3
+   },
+   {
+    "term": "Skeletal",
+    "count": 3
+   },
+   {
+    "term": "sputum",
+    "count": 3
+   },
+   {
+    "term": "Steam",
+    "count": 3
+   },
+   {
+    "term": "stimulates",
+    "count": 3
+   },
+   {
+    "term": "Surfactant",
+    "count": 3
+   },
+   {
+    "term": "syncope",
+    "count": 3
+   },
+   {
+    "term": "Tachycardia",
+    "count": 3
+   },
+   {
+    "term": "Terbutaline",
+    "count": 3
+   },
+   {
+    "term": "Therapeutic",
+    "count": 3
+   },
+   {
+    "term": "tightness",
+    "count": 3
+   },
+   {
+    "term": "Tincture",
+    "count": 3
+   },
+   {
+    "term": "treated",
+    "count": 3
+   },
+   {
+    "term": "Tremors",
+    "count": 3
+   },
+   {
+    "term": "Trypsin",
+    "count": 3
+   },
+   {
+    "term": "ulcer",
+    "count": 3
+   },
+   {
+    "term": "useful",
+    "count": 3
+   },
+   {
+    "term": "wall",
+    "count": 3
+   },
+   {
+    "term": "wheezing",
+    "count": 3
+   },
+   {
+    "term": "Acetylcystiene",
+    "count": 2
+   },
+   {
+    "term": "acid",
+    "count": 2
+   },
+   {
+    "term": "acts",
+    "count": 2
+   },
+   {
+    "term": "addition",
+    "count": 2
+   },
+   {
+    "term": "Afferent",
+    "count": 2
+   },
+   {
+    "term": "alveolar",
+    "count": 2
+   },
+   {
+    "term": "Aminophyline",
+    "count": 2
+   },
+   {
+    "term": "ammonium",
+    "count": 2
+   },
+   {
+    "term": "anesthetic",
+    "count": 2
+   },
+   {
+    "term": "antagonists",
+    "count": 2
+   },
+   {
+    "term": "antibiotics",
+    "count": 2
+   },
+   {
+    "term": "antihistamine",
+    "count": 2
+   },
+   {
+    "term": "arises",
+    "count": 2
+   },
+   {
+    "term": "asthmaticus",
+    "count": 2
+   },
+   {
+    "term": "attack",
+    "count": 2
+   },
+   {
+    "term": "avoided",
+    "count": 2
+   },
+   {
+    "term": "BBB",
+    "count": 2
+   },
+   {
+    "term": "benzoin",
+    "count": 2
+   },
+   {
+    "term": "BEST",
+    "count": 2
+   },
+   {
+    "term": "beta-adrenergic",
+    "count": 2
+   },
+   {
+    "term": "bicarbonate",
+    "count": 2
+   },
+   {
+    "term": "blocker",
+    "count": 2
+   },
+   {
+    "term": "breathing",
+    "count": 2
+   },
+   {
+    "term": "bronchi",
+    "count": 2
+   },
+   {
+    "term": "bronchitis",
+    "count": 2
+   },
+   {
+    "term": "calcium",
+    "count": 2
+   },
+   {
+    "term": "candidiasis",
+    "count": 2
+   },
+   {
+    "term": "capillary",
+    "count": 2
+   },
+   {
+    "term": "causing",
+    "count": 2
+   },
+   {
+    "term": "cerebral",
+    "count": 2
+   },
+   {
+    "term": "channels",
+    "count": 2
+   },
+   {
+    "term": "CHF",
+    "count": 2
+   },
+   {
+    "term": "chloride",
+    "count": 2
+   },
+   {
+    "term": "choice",
+    "count": 2
+   },
+   {
+    "term": "compound",
+    "count": 2
+   },
+   {
+    "term": "conjunctivitis",
+    "count": 2
+   },
+   {
+    "term": "constipation",
+    "count": 2
+   },
+   {
+    "term": "control",
+    "count": 2
+   },
+   {
+    "term": "convulsions",
+    "count": 2
+   },
+   {
+    "term": "cross",
+    "count": 2
+   },
+   {
+    "term": "CVS",
+    "count": 2
+   },
+   {
+    "term": "cytokines",
+    "count": 2
+   },
+   {
+    "term": "daily",
+    "count": 2
+   },
+   {
+    "term": "death",
+    "count": 2
+   },
+   {
+    "term": "Derivative",
+    "count": 2
+   },
+   {
+    "term": "different",
+    "count": 2
+   },
+   {
+    "term": "difficult",
+    "count": 2
+   },
+   {
+    "term": "directly",
+    "count": 2
+   },
+   {
+    "term": "done",
+    "count": 2
+   },
+   {
+    "term": "drive",
+    "count": 2
+   },
+   {
+    "term": "Drowsiness",
+    "count": 2
+   },
+   {
+    "term": "dryness",
+    "count": 2
+   },
+   {
+    "term": "effective",
+    "count": 2
+   },
+   {
+    "term": "either",
+    "count": 2
+   },
+   {
+    "term": "Ephedrine",
+    "count": 2
+   },
+   {
+    "term": "equal",
+    "count": 2
+   },
+   {
+    "term": "ergotamine",
+    "count": 2
+   },
+   {
+    "term": "Erythromycin",
+    "count": 2
+   },
+   {
+    "term": "etc",
+    "count": 2
+   },
+   {
+    "term": "exacerbations",
+    "count": 2
+   },
+   {
+    "term": "exceed",
+    "count": 2
+   },
+   {
+    "term": "eye",
+    "count": 2
+   },
+   {
+    "term": "facilitates",
+    "count": 2
+   },
+   {
+    "term": "factor",
+    "count": 2
+   },
+   {
+    "term": "fatigue",
+    "count": 2
+   },
+   {
+    "term": "few",
+    "count": 2
+   },
+   {
+    "term": "form",
+    "count": 2
+   },
+   {
+    "term": "gas",
+    "count": 2
+   },
+   {
+    "term": "gastric",
+    "count": 2
+   },
+   {
+    "term": "groups",
+    "count": 2
+   },
+   {
+    "term": "headache",
+    "count": 2
+   },
+   {
+    "term": "history",
+    "count": 2
+   },
+   {
+    "term": "hours",
+    "count": 2
+   },
+   {
+    "term": "hrs",
+    "count": 2
+   },
+   {
+    "term": "Hydralazine",
+    "count": 2
+   },
+   {
+    "term": "hypotension",
+    "count": 2
+   },
+   {
+    "term": "IgE",
+    "count": 2
+   },
+   {
+    "term": "immediately",
+    "count": 2
+   },
+   {
+    "term": "important",
+    "count": 2
+   },
+   {
+    "term": "impulses",
+    "count": 2
+   },
+   {
+    "term": "Indications",
+    "count": 2
+   },
+   {
+    "term": "induce",
+    "count": 2
+   },
+   {
+    "term": "infants",
+    "count": 2
+   },
+   {
+    "term": "inflamed",
+    "count": 2
+   },
+   {
+    "term": "injection",
+    "count": 2
+   },
+   {
+    "term": "iodide",
+    "count": 2
+   },
+   {
+    "term": "Ketotifen",
+    "count": 2
+   },
+   {
+    "term": "LABA",
+    "count": 2
+   },
+   {
+    "term": "lead",
+    "count": 2
+   },
+   {
+    "term": "least",
+    "count": 2
+   },
+   {
+    "term": "leukotrienes",
+    "count": 2
+   },
+   {
+    "term": "lines",
+    "count": 2
+   },
+   {
+    "term": "Loratidine",
+    "count": 2
+   },
+   {
+    "term": "lozenge",
+    "count": 2
+   },
+   {
+    "term": "LTs",
+    "count": 2
+   },
+   {
+    "term": "maintain",
+    "count": 2
+   },
+   {
+    "term": "mechanisms",
+    "count": 2
+   },
+   {
+    "term": "mediators",
+    "count": 2
+   },
+   {
+    "term": "membrane",
+    "count": 2
+   },
+   {
+    "term": "mental",
+    "count": 2
+   },
+   {
+    "term": "menthol",
+    "count": 2
+   },
+   {
+    "term": "metabolism",
+    "count": 2
+   },
+   {
+    "term": "Metaproterenol",
+    "count": 2
+   },
+   {
+    "term": "minutes",
+    "count": 2
+   },
+   {
+    "term": "Mouth",
+    "count": 2
+   },
+   {
+    "term": "mucosa",
+    "count": 2
+   },
+   {
+    "term": "mucous",
+    "count": 2
+   },
+   {
+    "term": "muscles",
+    "count": 2
+   },
+   {
+    "term": "N-Acetylcysteine",
+    "count": 2
+   },
+   {
+    "term": "Natural",
+    "count": 2
+   },
+   {
+    "term": "necessarily",
+    "count": 2
+   },
+   {
+    "term": "needed",
+    "count": 2
+   },
+   {
+    "term": "neonates",
+    "count": 2
+   },
+   {
+    "term": "nervousness",
+    "count": 2
+   },
+   {
+    "term": "Nitroglycerine",
+    "count": 2
+   },
+   {
+    "term": "Non-selective",
+    "count": 2
+   },
+   {
+    "term": "occur",
+    "count": 2
+   },
+   {
+    "term": "Omalizumab",
+    "count": 2
+   },
+   {
+    "term": "Opioid",
+    "count": 2
+   },
+   {
+    "term": "Opioids",
+    "count": 2
+   },
+   {
+    "term": "orally",
+    "count": 2
+   },
+   {
+    "term": "Oropharyngeal",
+    "count": 2
+   },
+   {
+    "term": "OTC",
+    "count": 2
+   },
+   {
+    "term": "partial",
+    "count": 2
+   },
+   {
+    "term": "particularly",
+    "count": 2
+   },
+   {
+    "term": "PDE3",
+    "count": 2
+   },
+   {
+    "term": "PDE4",
+    "count": 2
+   },
+   {
+    "term": "permeability",
+    "count": 2
+   },
+   {
+    "term": "PGs",
+    "count": 2
+   },
+   {
+    "term": "Potassium",
+    "count": 2
+   },
+   {
+    "term": "prednisolone",
+    "count": 2
+   },
+   {
+    "term": "preferred",
+    "count": 2
+   },
+   {
+    "term": "problem",
+    "count": 2
+   },
+   {
+    "term": "production",
+    "count": 2
+   },
+   {
+    "term": "productive",
+    "count": 2
+   },
+   {
+    "term": "Propranolol",
+    "count": 2
+   },
+   {
+    "term": "Quinidine",
+    "count": 2
+   },
+   {
+    "term": "range",
+    "count": 2
+   },
+   {
+    "term": "receptor",
+    "count": 2
+   },
+   {
+    "term": "recommended",
+    "count": 2
+   },
+   {
+    "term": "Recurrent",
+    "count": 2
+   },
+   {
+    "term": "reduced",
+    "count": 2
+   },
+   {
+    "term": "removal",
+    "count": 2
+   },
+   {
+    "term": "required",
+    "count": 2
+   },
+   {
+    "term": "room",
+    "count": 2
+   },
+   {
+    "term": "salivary",
+    "count": 2
+   },
+   {
+    "term": "Salmeterol",
+    "count": 2
+   },
+   {
+    "term": "short-acting",
+    "count": 2
+   },
+   {
+    "term": "single",
+    "count": 2
+   },
+   {
+    "term": "sinusitis",
+    "count": 2
+   },
+   {
+    "term": "slow",
+    "count": 2
+   },
+   {
+    "term": "stabilize",
+    "count": 2
+   },
+   {
+    "term": "stabilizers",
+    "count": 2
+   },
+   {
+    "term": "Stepwise",
+    "count": 2
+   },
+   {
+    "term": "stimulant",
+    "count": 2
+   },
+   {
+    "term": "stopped",
+    "count": 2
+   },
+   {
+    "term": "supplemental",
+    "count": 2
+   },
+   {
+    "term": "syndrome",
+    "count": 2
+   },
+   {
+    "term": "Synergistic",
+    "count": 2
+   },
+   {
+    "term": "tablets",
+    "count": 2
+   },
+   {
+    "term": "Theophyline",
+    "count": 2
+   },
+   {
+    "term": "unclear",
+    "count": 2
+   },
+   {
+    "term": "urine",
+    "count": 2
+   },
+   {
+    "term": "Using",
+    "count": 2
+   },
+   {
+    "term": "vapor",
+    "count": 2
+   },
+   {
+    "term": "Verapamil",
+    "count": 2
+   },
+   {
+    "term": "vessels",
+    "count": 2
+   },
+   {
+    "term": "Xanthines",
+    "count": 2
+   },
+   {
+    "term": "years",
+    "count": 2
+   },
+   {
+    "term": "Zafirlukast",
+    "count": 2
+   },
+   {
+    "term": "adrenaline",
+    "count": 1
+   },
+   {
+    "term": "aerosol",
+    "count": 1
+   },
+   {
+    "term": "amine",
+    "count": 1
+   },
+   {
+    "term": "Ampicillin",
+    "count": 1
+   },
+   {
+    "term": "benzoate",
+    "count": 1
+   },
+   {
+    "term": "Benzonatate",
+    "count": 1
+   },
+   {
+    "term": "Captopril",
+    "count": 1
+   },
+   {
+    "term": "carbocyseine",
+    "count": 1
+   },
+   {
+    "term": "carbocysteine",
+    "count": 1
+   },
+   {
+    "term": "cimetidine",
+    "count": 1
+   },
+   {
+    "term": "complicate",
+    "count": 1
+   },
+   {
+    "term": "cortisol",
+    "count": 1
+   },
+   {
+    "term": "cyanosis",
+    "count": 1
+   },
+   {
+    "term": "cytokine",
+    "count": 1
+   },
+   {
+    "term": "Diagnosis",
+    "count": 1
+   },
+   {
+    "term": "dilate",
+    "count": 1
+   },
+   {
+    "term": "disulfide",
+    "count": 1
+   },
+   {
+    "term": "endocrine",
+    "count": 1
+   },
+   {
+    "term": "facilitate",
+    "count": 1
+   },
+   {
+    "term": "fenoterol",
+    "count": 1
+   },
+   {
+    "term": "fibrosis",
+    "count": 1
+   },
+   {
+    "term": "formoterol",
+    "count": 1
+   },
+   {
+    "term": "glycerol",
+    "count": 1
+   },
+   {
+    "term": "hydrocodone",
+    "count": 1
+   },
+   {
+    "term": "inadequate",
+    "count": 1
+   },
+   {
+    "term": "isoprenaline",
+    "count": 1
+   },
+   {
+    "term": "Isoproterenol",
+    "count": 1
+   },
+   {
+    "term": "magnesium",
+    "count": 1
+   },
+   {
+    "term": "methylxanthine",
+    "count": 1
+   },
+   {
+    "term": "migraine",
+    "count": 1
+   },
+   {
+    "term": "mmol",
+    "count": 1
+   },
+   {
+    "term": "monoxide",
+    "count": 1
+   },
+   {
+    "term": "mucopolysaccharide",
+    "count": 1
+   },
+   {
+    "term": "narcosis",
+    "count": 1
+   },
+   {
+    "term": "Noscapine",
+    "count": 1
+   }
+  ],
+  "ch09_endocrine": [
+   {
+    "term": "Insulin",
+    "count": 123
+   },
+   {
+    "term": "Glucose",
+    "count": 38
+   },
+   {
+    "term": "receptors",
+    "count": 28
+   },
+   {
+    "term": "Adverse",
+    "count": 25
+   },
+   {
+    "term": "Glucocorticoids",
+    "count": 22
+   },
+   {
+    "term": "Therapeutic",
+    "count": 21
+   },
+   {
+    "term": "Thyroid",
+    "count": 21
+   },
+   {
+    "term": "Bone",
+    "count": 20
+   },
+   {
+    "term": "disease",
+    "count": 20
+   },
+   {
+    "term": "Mention",
+    "count": 20
+   },
+   {
+    "term": "Failure",
+    "count": 19
+   },
+   {
+    "term": "release",
+    "count": 19
+   },
+   {
+    "term": "gland",
+    "count": 18
+   },
+   {
+    "term": "Receptor",
+    "count": 18
+   },
+   {
+    "term": "Secretion",
+    "count": 18
+   },
+   {
+    "term": "side",
+    "count": 18
+   },
+   {
+    "term": "hormone",
+    "count": 17
+   },
+   {
+    "term": "Peripheral",
+    "count": 17
+   },
+   {
+    "term": "enzyme",
+    "count": 16
+   },
+   {
+    "term": "inhibit",
+    "count": 16
+   },
+   {
+    "term": "Administration",
+    "count": 14
+   },
+   {
+    "term": "Estrogen",
+    "count": 14
+   },
+   {
+    "term": "etc",
+    "count": 14
+   },
+   {
+    "term": "risk",
+    "count": 14
+   },
+   {
+    "term": "Diabetes",
+    "count": 13
+   },
+   {
+    "term": "renal",
+    "count": 13
+   },
+   {
+    "term": "resistance",
+    "count": 13
+   },
+   {
+    "term": "syndrome",
+    "count": 13
+   },
+   {
+    "term": "water",
+    "count": 13
+   },
+   {
+    "term": "Weight",
+    "count": 13
+   },
+   {
+    "term": "absorption",
+    "count": 12
+   },
+   {
+    "term": "Control",
+    "count": 12
+   },
+   {
+    "term": "Hydrocortisone",
+    "count": 12
+   },
+   {
+    "term": "injection",
+    "count": 12
+   },
+   {
+    "term": "Iodine",
+    "count": 12
+   },
+   {
+    "term": "Osteoporosis",
+    "count": 12
+   },
+   {
+    "term": "TSH",
+    "count": 12
+   },
+   {
+    "term": "Cancer",
+    "count": 11
+   },
+   {
+    "term": "Children",
+    "count": 11
+   },
+   {
+    "term": "coma",
+    "count": 11
+   },
+   {
+    "term": "Cortisol",
+    "count": 11
+   },
+   {
+    "term": "Hypertension",
+    "count": 11
+   },
+   {
+    "term": "Pregnancy",
+    "count": 11
+   },
+   {
+    "term": "stimulate",
+    "count": 11
+   },
+   {
+    "term": "Sulfonylureas",
+    "count": 11
+   },
+   {
+    "term": "synthesis",
+    "count": 11
+   },
+   {
+    "term": "women",
+    "count": 11
+   },
+   {
+    "term": "year-old",
+    "count": 11
+   },
+   {
+    "term": "acting",
+    "count": 10
+   },
+   {
+    "term": "arrhythmia",
+    "count": 10
+   },
+   {
+    "term": "Bleeding",
+    "count": 10
+   },
+   {
+    "term": "breast",
+    "count": 10
+   },
+   {
+    "term": "Contraindications",
+    "count": 10
+   },
+   {
+    "term": "Diabetic",
+    "count": 10
+   },
+   {
+    "term": "Growth",
+    "count": 10
+   },
+   {
+    "term": "Hypercalcemia",
+    "count": 10
+   },
+   {
+    "term": "Inflammatory",
+    "count": 10
+   },
+   {
+    "term": "Metabolism",
+    "count": 10
+   },
+   {
+    "term": "Propylthiouracil",
+    "count": 10
+   },
+   {
+    "term": "Synthetic",
+    "count": 10
+   },
+   {
+    "term": "years",
+    "count": 10
+   },
+   {
+    "term": "beta",
+    "count": 9
+   },
+   {
+    "term": "Fluid",
+    "count": 9
+   },
+   {
+    "term": "FSH",
+    "count": 9
+   },
+   {
+    "term": "hepatic",
+    "count": 9
+   },
+   {
+    "term": "Hormones",
+    "count": 9
+   },
+   {
+    "term": "Hypoglycemia",
+    "count": 9
+   },
+   {
+    "term": "Iodides",
+    "count": 9
+   },
+   {
+    "term": "Liver",
+    "count": 9
+   },
+   {
+    "term": "pills",
+    "count": 9
+   },
+   {
+    "term": "Replacement",
+    "count": 9
+   },
+   {
+    "term": "Shock",
+    "count": 9
+   },
+   {
+    "term": "Steroids",
+    "count": 9
+   },
+   {
+    "term": "Vitamin",
+    "count": 9
+   },
+   {
+    "term": "woman",
+    "count": 9
+   },
+   {
+    "term": "conditions",
+    "count": 8
+   },
+   {
+    "term": "Diet",
+    "count": 8
+   },
+   {
+    "term": "function",
+    "count": 8
+   },
+   {
+    "term": "Hypothyroidism",
+    "count": 8
+   },
+   {
+    "term": "inhibitors",
+    "count": 8
+   },
+   {
+    "term": "intracellular",
+    "count": 8
+   },
+   {
+    "term": "Loss",
+    "count": 8
+   },
+   {
+    "term": "mainly",
+    "count": 8
+   },
+   {
+    "term": "Manifestations",
+    "count": 8
+   },
+   {
+    "term": "Obesity",
+    "count": 8
+   },
+   {
+    "term": "PITUITARY",
+    "count": 8
+   },
+   {
+    "term": "Plasma",
+    "count": 8
+   },
+   {
+    "term": "Progesterone",
+    "count": 8
+   },
+   {
+    "term": "reduce",
+    "count": 8
+   },
+   {
+    "term": "retention",
+    "count": 8
+   },
+   {
+    "term": "sensitivity",
+    "count": 8
+   },
+   {
+    "term": "serum",
+    "count": 8
+   },
+   {
+    "term": "stimulates",
+    "count": 8
+   },
+   {
+    "term": "weeks",
+    "count": 8
+   },
+   {
+    "term": "alone",
+    "count": 7
+   },
+   {
+    "term": "Binding",
+    "count": 7
+   },
+   {
+    "term": "Calcium",
+    "count": 7
+   },
+   {
+    "term": "Contraceptive",
+    "count": 7
+   },
+   {
+    "term": "conversion",
+    "count": 7
+   },
+   {
+    "term": "Corticosteroids",
+    "count": 7
+   },
+   {
+    "term": "daily",
+    "count": 7
+   },
+   {
+    "term": "days",
+    "count": 7
+   },
+   {
+    "term": "edema",
+    "count": 7
+   },
+   {
+    "term": "effective",
+    "count": 7
+   },
+   {
+    "term": "either",
+    "count": 7
+   },
+   {
+    "term": "Endogenous",
+    "count": 7
+   },
+   {
+    "term": "excretion",
+    "count": 7
+   },
+   {
+    "term": "fever",
+    "count": 7
+   },
+   {
+    "term": "Give",
+    "count": 7
+   },
+   {
+    "term": "goiter",
+    "count": 7
+   },
+   {
+    "term": "Hyperglycemia",
+    "count": 7
+   },
+   {
+    "term": "important",
+    "count": 7
+   },
+   {
+    "term": "Infection",
+    "count": 7
+   },
+   {
+    "term": "Inhibiting",
+    "count": 7
+   },
+   {
+    "term": "Inhibition",
+    "count": 7
+   },
+   {
+    "term": "Management",
+    "count": 7
+   },
+   {
+    "term": "Metformin",
+    "count": 7
+   },
+   {
+    "term": "Morning",
+    "count": 7
+   },
+   {
+    "term": "orally",
+    "count": 7
+   },
+   {
+    "term": "prevent",
+    "count": 7
+   },
+   {
+    "term": "proteins",
+    "count": 7
+   },
+   {
+    "term": "Regular",
+    "count": 7
+   },
+   {
+    "term": "Required",
+    "count": 7
+   },
+   {
+    "term": "secreted",
+    "count": 7
+   },
+   {
+    "term": "times",
+    "count": 7
+   },
+   {
+    "term": "units",
+    "count": 7
+   },
+   {
+    "term": "Adults",
+    "count": 6
+   },
+   {
+    "term": "agonist",
+    "count": 6
+   },
+   {
+    "term": "associated",
+    "count": 6
+   },
+   {
+    "term": "Calcitonin",
+    "count": 6
+   },
+   {
+    "term": "caused",
+    "count": 6
+   },
+   {
+    "term": "condition",
+    "count": 6
+   },
+   {
+    "term": "crisis",
+    "count": 6
+   },
+   {
+    "term": "Dexamethasone",
+    "count": 6
+   },
+   {
+    "term": "DKA",
+    "count": 6
+   },
+   {
+    "term": "Estrogens",
+    "count": 6
+   },
+   {
+    "term": "Fat",
+    "count": 6
+   },
+   {
+    "term": "Fluoride",
+    "count": 6
+   },
+   {
+    "term": "GIT",
+    "count": 6
+   },
+   {
+    "term": "Glucagon",
+    "count": 6
+   },
+   {
+    "term": "GnRH",
+    "count": 6
+   },
+   {
+    "term": "Having",
+    "count": 6
+   },
+   {
+    "term": "Hepatotoxicity",
+    "count": 6
+   },
+   {
+    "term": "Human",
+    "count": 6
+   },
+   {
+    "term": "include",
+    "count": 6
+   },
+   {
+    "term": "inhibits",
+    "count": 6
+   },
+   {
+    "term": "Intestinal",
+    "count": 6
+   },
+   {
+    "term": "Intravenous",
+    "count": 6
+   },
+   {
+    "term": "likely",
+    "count": 6
+   },
+   {
+    "term": "Local",
+    "count": 6
+   },
+   {
+    "term": "mass",
+    "count": 6
+   },
+   {
+    "term": "Methimazole",
+    "count": 6
+   },
+   {
+    "term": "months",
+    "count": 6
+   },
+   {
+    "term": "ovulation",
+    "count": 6
+   },
+   {
+    "term": "pancreas",
+    "count": 6
+   },
+   {
+    "term": "potent",
+    "count": 6
+   },
+   {
+    "term": "Prolonged",
+    "count": 6
+   },
+   {
+    "term": "Protein",
+    "count": 6
+   },
+   {
+    "term": "Radioactive",
+    "count": 6
+   },
+   {
+    "term": "Salt",
+    "count": 6
+   },
+   {
+    "term": "secrete",
+    "count": 6
+   },
+   {
+    "term": "Skin",
+    "count": 6
+   },
+   {
+    "term": "Testosterone",
+    "count": 6
+   },
+   {
+    "term": "tyrosine",
+    "count": 6
+   },
+   {
+    "term": "Urine",
+    "count": 6
+   },
+   {
+    "term": "Acidosis",
+    "count": 5
+   },
+   {
+    "term": "ACTH",
+    "count": 5
+   },
+   {
+    "term": "acts",
+    "count": 5
+   },
+   {
+    "term": "administered",
+    "count": 5
+   },
+   {
+    "term": "Age",
+    "count": 5
+   },
+   {
+    "term": "Allergic",
+    "count": 5
+   },
+   {
+    "term": "Anabolic",
+    "count": 5
+   },
+   {
+    "term": "analog",
+    "count": 5
+   },
+   {
+    "term": "Antidiabetic",
+    "count": 5
+   },
+   {
+    "term": "Aromatase",
+    "count": 5
+   },
+   {
+    "term": "bound",
+    "count": 5
+   },
+   {
+    "term": "cases",
+    "count": 5
+   },
+   {
+    "term": "channels",
+    "count": 5
+   },
+   {
+    "term": "Classify",
+    "count": 5
+   },
+   {
+    "term": "combination",
+    "count": 5
+   },
+   {
+    "term": "competitive",
+    "count": 5
+   },
+   {
+    "term": "Complications",
+    "count": 5
+   },
+   {
+    "term": "concentration",
+    "count": 5
+   },
+   {
+    "term": "Definition",
+    "count": 5
+   },
+   {
+    "term": "Development",
+    "count": 5
+   },
+   {
+    "term": "diseases",
+    "count": 5
+   },
+   {
+    "term": "duration",
+    "count": 5
+   },
+   {
+    "term": "Elevated",
+    "count": 5
+   },
+   {
+    "term": "enhance",
+    "count": 5
+   },
+   {
+    "term": "EXCEPT",
+    "count": 5
+   },
+   {
+    "term": "food",
+    "count": 5
+   },
+   {
+    "term": "fractures",
+    "count": 5
+   },
+   {
+    "term": "gain",
+    "count": 5
+   },
+   {
+    "term": "GLP-1",
+    "count": 5
+   },
+   {
+    "term": "headache",
+    "count": 5
+   },
+   {
+    "term": "improve",
+    "count": 5
+   },
+   {
+    "term": "infections",
+    "count": 5
+   },
+   {
+    "term": "infusion",
+    "count": 5
+   },
+   {
+    "term": "injections",
+    "count": 5
+   },
+   {
+    "term": "insufficiency",
+    "count": 5
+   },
+   {
+    "term": "Ketoacidosis",
+    "count": 5
+   },
+   {
+    "term": "Metabolic",
+    "count": 5
+   },
+   {
+    "term": "Myxedema",
+    "count": 5
+   },
+   {
+    "term": "nasal",
+    "count": 5
+   },
+   {
+    "term": "Natural",
+    "count": 5
+   },
+   {
+    "term": "Obese",
+    "count": 5
+   },
+   {
+    "term": "occurs",
+    "count": 5
+   },
+   {
+    "term": "Pancreatic",
+    "count": 5
+   },
+   {
+    "term": "Pioglitazone",
+    "count": 5
+   },
+   {
+    "term": "Postmenopausal",
+    "count": 5
+   },
+   {
+    "term": "Potassium",
+    "count": 5
+   },
+   {
+    "term": "produced",
+    "count": 5
+   },
+   {
+    "term": "Saline",
+    "count": 5
+   },
+   {
+    "term": "state",
+    "count": 5
+   },
+   {
+    "term": "Stimulation",
+    "count": 5
+   },
+   {
+    "term": "Tachycardia",
+    "count": 5
+   },
+   {
+    "term": "taken",
+    "count": 5
+   },
+   {
+    "term": "thiouracil",
+    "count": 5
+   },
+   {
+    "term": "thrEE",
+    "count": 5
+   },
+   {
+    "term": "uptake",
+    "count": 5
+   },
+   {
+    "term": "uterine",
+    "count": 5
+   },
+   {
+    "term": "uterus",
+    "count": 5
+   },
+   {
+    "term": "vomiting",
+    "count": 5
+   },
+   {
+    "term": "Acarbose",
+    "count": 4
+   },
+   {
+    "term": "according",
+    "count": 4
+   },
+   {
+    "term": "acetate",
+    "count": 4
+   },
+   {
+    "term": "Activates",
+    "count": 4
+   },
+   {
+    "term": "Activation",
+    "count": 4
+   },
+   {
+    "term": "Adrenal",
+    "count": 4
+   },
+   {
+    "term": "Amylin",
+    "count": 4
+   },
+   {
+    "term": "Androgens",
+    "count": 4
+   },
+   {
+    "term": "anemia",
+    "count": 4
+   },
+   {
+    "term": "Animal",
+    "count": 4
+   },
+   {
+    "term": "Anti-inflammatory",
+    "count": 4
+   },
+   {
+    "term": "appetite",
+    "count": 4
+   },
+   {
+    "term": "Autoimmune",
+    "count": 4
+   },
+   {
+    "term": "Betamethasone",
+    "count": 4
+   },
+   {
+    "term": "Bisphosphonates",
+    "count": 4
+   },
+   {
+    "term": "blocker",
+    "count": 4
+   },
+   {
+    "term": "blockers",
+    "count": 4
+   },
+   {
+    "term": "Carbimazole",
+    "count": 4
+   },
+   {
+    "term": "Cerebral",
+    "count": 4
+   },
+   {
+    "term": "choice",
+    "count": 4
+   },
+   {
+    "term": "circulating",
+    "count": 4
+   },
+   {
+    "term": "complication",
+    "count": 4
+   },
+   {
+    "term": "compounds",
+    "count": 4
+   },
+   {
+    "term": "continuous",
+    "count": 4
+   },
+   {
+    "term": "contraindicated",
+    "count": 4
+   },
+   {
+    "term": "controls",
+    "count": 4
+   },
+   {
+    "term": "defect",
+    "count": 4
+   },
+   {
+    "term": "deficiency",
+    "count": 4
+   },
+   {
+    "term": "different",
+    "count": 4
+   },
+   {
+    "term": "does",
+    "count": 4
+   },
+   {
+    "term": "early",
+    "count": 4
+   },
+   {
+    "term": "emergency",
+    "count": 4
+   },
+   {
+    "term": "Evening",
+    "count": 4
+   },
+   {
+    "term": "Exogenous",
+    "count": 4
+   },
+   {
+    "term": "factor",
+    "count": 4
+   },
+   {
+    "term": "Fasting",
+    "count": 4
+   },
+   {
+    "term": "females",
+    "count": 4
+   },
+   {
+    "term": "fertilization",
+    "count": 4
+   },
+   {
+    "term": "form",
+    "count": 4
+   },
+   {
+    "term": "formation",
+    "count": 4
+   },
+   {
+    "term": "glargine",
+    "count": 4
+   },
+   {
+    "term": "globulin",
+    "count": 4
+   },
+   {
+    "term": "glucocorticoid",
+    "count": 4
+   },
+   {
+    "term": "hemorrhage",
+    "count": 4
+   },
+   {
+    "term": "HHS",
+    "count": 4
+   },
+   {
+    "term": "hirsutism",
+    "count": 4
+   },
+   {
+    "term": "HORMONAL",
+    "count": 4
+   },
+   {
+    "term": "Hyperthyroidism",
+    "count": 4
+   },
+   {
+    "term": "Hypokalemia",
+    "count": 4
+   },
+   {
+    "term": "hypotension",
+    "count": 4
+   },
+   {
+    "term": "hypothalamus",
+    "count": 4
+   },
+   {
+    "term": "increases",
+    "count": 4
+   },
+   {
+    "term": "Indications",
+    "count": 4
+   },
+   {
+    "term": "labor",
+    "count": 4
+   },
+   {
+    "term": "Malignancy",
+    "count": 4
+   },
+   {
+    "term": "meal",
+    "count": 4
+   },
+   {
+    "term": "meals",
+    "count": 4
+   },
+   {
+    "term": "Mineralocorticoids",
+    "count": 4
+   },
+   {
+    "term": "Multinodular",
+    "count": 4
+   },
+   {
+    "term": "Nausea",
+    "count": 4
+   },
+   {
+    "term": "Onset",
+    "count": 4
+   },
+   {
+    "term": "Orlistat",
+    "count": 4
+   },
+   {
+    "term": "pain",
+    "count": 4
+   },
+   {
+    "term": "postprandial",
+    "count": 4
+   },
+   {
+    "term": "Prednisolone",
+    "count": 4
+   },
+   {
+    "term": "Preparation",
+    "count": 4
+   },
+   {
+    "term": "Presence",
+    "count": 4
+   },
+   {
+    "term": "present",
+    "count": 4
+   },
+   {
+    "term": "Prevention",
+    "count": 4
+   },
+   {
+    "term": "Produce",
+    "count": 4
+   },
+   {
+    "term": "produces",
+    "count": 4
+   },
+   {
+    "term": "Propranolol",
+    "count": 4
+   },
+   {
+    "term": "PTH",
+    "count": 4
+   },
+   {
+    "term": "Rapid",
+    "count": 4
+   },
+   {
+    "term": "rapidly",
+    "count": 4
+   },
+   {
+    "term": "reactions",
+    "count": 4
+   },
+   {
+    "term": "Reducing",
+    "count": 4
+   },
+   {
+    "term": "regulation",
+    "count": 4
+   },
+   {
+    "term": "require",
+    "count": 4
+   },
+   {
+    "term": "resorption",
+    "count": 4
+   },
+   {
+    "term": "response",
+    "count": 4
+   },
+   {
+    "term": "results",
+    "count": 4
+   },
+   {
+    "term": "Sex",
+    "count": 4
+   },
+   {
+    "term": "site",
+    "count": 4
+   },
+   {
+    "term": "size",
+    "count": 4
+   },
+   {
+    "term": "Slow",
+    "count": 4
+   },
+   {
+    "term": "Start",
+    "count": 4
+   },
+   {
+    "term": "stress",
+    "count": 4
+   },
+   {
+    "term": "surgery",
+    "count": 4
+   },
+   {
+    "term": "taking",
+    "count": 4
+   },
+   {
+    "term": "Tamoxifen",
+    "count": 4
+   },
+   {
+    "term": "term",
+    "count": 4
+   },
+   {
+    "term": "Thrombotic",
+    "count": 4
+   },
+   {
+    "term": "Thyroglobulin",
+    "count": 4
+   },
+   {
+    "term": "thyroidectomy",
+    "count": 4
+   },
+   {
+    "term": "Thyrotoxic",
+    "count": 4
+   },
+   {
+    "term": "thyroxin",
+    "count": 4
+   },
+   {
+    "term": "total",
+    "count": 4
+   },
+   {
+    "term": "Toxic",
+    "count": 4
+   },
+   {
+    "term": "Triamcinolone",
+    "count": 4
+   },
+   {
+    "term": "useful",
+    "count": 4
+   },
+   {
+    "term": "utilization",
+    "count": 4
+   },
+   {
+    "term": "vascularity",
+    "count": 4
+   },
+   {
+    "term": "Vasopressin",
+    "count": 4
+   },
+   {
+    "term": "accumulated",
+    "count": 3
+   },
+   {
+    "term": "act",
+    "count": 3
+   },
+   {
+    "term": "active",
+    "count": 3
+   },
+   {
+    "term": "Addisonian",
+    "count": 3
+   },
+   {
+    "term": "Adrenocortical",
+    "count": 3
+   },
+   {
+    "term": "affect",
+    "count": 3
+   },
+   {
+    "term": "Agranulocytosis",
+    "count": 3
+   },
+   {
+    "term": "Aldosterone",
+    "count": 3
+   },
+   {
+    "term": "amino",
+    "count": 3
+   },
+   {
+    "term": "amount",
+    "count": 3
+   },
+   {
+    "term": "analogs",
+    "count": 3
+   },
+   {
+    "term": "antibodies",
+    "count": 3
+   },
+   {
+    "term": "approved",
+    "count": 3
+   },
+   {
+    "term": "arthritis",
+    "count": 3
+   },
+   {
+    "term": "available",
+    "count": 3
+   },
+   {
+    "term": "Average",
+    "count": 3
+   },
+   {
+    "term": "avoided",
+    "count": 3
+   },
+   {
+    "term": "beneficial",
+    "count": 3
+   },
+   {
+    "term": "beta-cells",
+    "count": 3
+   },
+   {
+    "term": "bind",
+    "count": 3
+   },
+   {
+    "term": "Binds",
+    "count": 3
+   },
+   {
+    "term": "block",
+    "count": 3
+   },
+   {
+    "term": "blocks",
+    "count": 3
+   },
+   {
+    "term": "bowel",
+    "count": 3
+   },
+   {
+    "term": "Bradycardia",
+    "count": 3
+   },
+   {
+    "term": "Breakthrough",
+    "count": 3
+   },
+   {
+    "term": "Calcitriol",
+    "count": 3
+   },
+   {
+    "term": "carbohydrates",
+    "count": 3
+   },
+   {
+    "term": "causing",
+    "count": 3
+   },
+   {
+    "term": "cellular",
+    "count": 3
+   },
+   {
+    "term": "changes",
+    "count": 3
+   },
+   {
+    "term": "Cholestatic",
+    "count": 3
+   },
+   {
+    "term": "contain",
+    "count": 3
+   },
+   {
+    "term": "CONTRACEPTIVES",
+    "count": 3
+   },
+   {
+    "term": "coupling",
+    "count": 3
+   },
+   {
+    "term": "CVS",
+    "count": 3
+   },
+   {
+    "term": "damage",
+    "count": 3
+   },
+   {
+    "term": "Deep",
+    "count": 3
+   },
+   {
+    "term": "Dehydration",
+    "count": 3
+   },
+   {
+    "term": "Depression",
+    "count": 3
+   },
+   {
+    "term": "develop",
+    "count": 3
+   },
+   {
+    "term": "diarrhea",
+    "count": 3
+   },
+   {
+    "term": "dietary",
+    "count": 3
+   },
+   {
+    "term": "disorders",
+    "count": 3
+   },
+   {
+    "term": "DNA",
+    "count": 3
+   },
+   {
+    "term": "Don",
+    "count": 3
+   },
+   {
+    "term": "DPP-4",
+    "count": 3
+   },
+   {
+    "term": "dysfunction",
+    "count": 3
+   },
+   {
+    "term": "elements",
+    "count": 3
+   },
+   {
+    "term": "enzymes",
+    "count": 3
+   },
+   {
+    "term": "euthyroid",
+    "count": 3
+   },
+   {
+    "term": "Exenatide",
+    "count": 3
+   },
+   {
+    "term": "Exercise",
+    "count": 3
+   },
+   {
+    "term": "exophthalmos",
+    "count": 3
+   },
+   {
+    "term": "feedback",
+    "count": 3
+   },
+   {
+    "term": "Fetal",
+    "count": 3
+   },
+   {
+    "term": "fetus",
+    "count": 3
+   },
+   {
+    "term": "fewer",
+    "count": 3
+   },
+   {
+    "term": "fluids",
+    "count": 3
+   },
+   {
+    "term": "followed",
+    "count": 3
+   },
+   {
+    "term": "gastric",
+    "count": 3
+   },
+   {
+    "term": "genes",
+    "count": 3
+   },
+   {
+    "term": "Ghrelin",
+    "count": 3
+   },
+   {
+    "term": "Glipizide",
+    "count": 3
+   },
+   {
+    "term": "gluconeogenesis",
+    "count": 3
+   },
+   {
+    "term": "glycogenolysis",
+    "count": 3
+   },
+   {
+    "term": "Hepatitis",
+    "count": 3
+   },
+   {
+    "term": "History",
+    "count": 3
+   },
+   {
+    "term": "hours",
+    "count": 3
+   },
+   {
+    "term": "hrs",
+    "count": 3
+   },
+   {
+    "term": "Hyperglycemic",
+    "count": 3
+   },
+   {
+    "term": "hypogonadism",
+    "count": 3
+   },
+   {
+    "term": "Hypoparathyroidism",
+    "count": 3
+   }
+  ],
+  "ch10_cns": [
+   {
+    "term": "Morphine",
+    "count": 55
+   },
+   {
+    "term": "Depression",
+    "count": 53
+   },
+   {
+    "term": "receptors",
+    "count": 46
+   },
+   {
+    "term": "Adverse",
+    "count": 38
+   },
+   {
+    "term": "CNS",
+    "count": 30
+   },
+   {
+    "term": "Therapeutic",
+    "count": 30
+   },
+   {
+    "term": "RESPIRATORY",
+    "count": 29
+   },
+   {
+    "term": "Dopamine",
+    "count": 28
+   },
+   {
+    "term": "anesthesia",
+    "count": 26
+   },
+   {
+    "term": "Muscle",
+    "count": 26
+   },
+   {
+    "term": "Opioid",
+    "count": 26
+   },
+   {
+    "term": "Analgesic",
+    "count": 25
+   },
+   {
+    "term": "anesthetic",
+    "count": 25
+   },
+   {
+    "term": "pain",
+    "count": 25
+   },
+   {
+    "term": "stimulation",
+    "count": 21
+   },
+   {
+    "term": "Anxiety",
+    "count": 20
+   },
+   {
+    "term": "Local",
+    "count": 20
+   },
+   {
+    "term": "Release",
+    "count": 20
+   },
+   {
+    "term": "Analgesia",
+    "count": 19
+   },
+   {
+    "term": "channels",
+    "count": 19
+   },
+   {
+    "term": "Diazepam",
+    "count": 19
+   },
+   {
+    "term": "Loss",
+    "count": 19
+   },
+   {
+    "term": "Spinal",
+    "count": 18
+   },
+   {
+    "term": "brain",
+    "count": 17
+   },
+   {
+    "term": "Toxicity",
+    "count": 17
+   },
+   {
+    "term": "Anesthetics",
+    "count": 16
+   },
+   {
+    "term": "enzyme",
+    "count": 16
+   },
+   {
+    "term": "occur",
+    "count": 16
+   },
+   {
+    "term": "seizures",
+    "count": 16
+   },
+   {
+    "term": "Selective",
+    "count": 16
+   },
+   {
+    "term": "Epilepsy",
+    "count": 15
+   },
+   {
+    "term": "Hypotension",
+    "count": 15
+   },
+   {
+    "term": "induction",
+    "count": 15
+   },
+   {
+    "term": "produce",
+    "count": 15
+   },
+   {
+    "term": "acid",
+    "count": 14
+   },
+   {
+    "term": "Benzodiazepines",
+    "count": 14
+   },
+   {
+    "term": "Block",
+    "count": 14
+   },
+   {
+    "term": "Central",
+    "count": 14
+   },
+   {
+    "term": "GABA",
+    "count": 14
+   },
+   {
+    "term": "inhibitors",
+    "count": 14
+   },
+   {
+    "term": "Side",
+    "count": 14
+   },
+   {
+    "term": "symptoms",
+    "count": 14
+   },
+   {
+    "term": "Vomiting",
+    "count": 14
+   },
+   {
+    "term": "consciousness",
+    "count": 13
+   },
+   {
+    "term": "disorder",
+    "count": 13
+   },
+   {
+    "term": "L-dopa",
+    "count": 13
+   },
+   {
+    "term": "Rapid",
+    "count": 13
+   },
+   {
+    "term": "withdrawal",
+    "count": 13
+   },
+   {
+    "term": "acting",
+    "count": 12
+   },
+   {
+    "term": "Barbiturates",
+    "count": 12
+   },
+   {
+    "term": "Cardiac",
+    "count": 12
+   },
+   {
+    "term": "cord",
+    "count": 12
+   },
+   {
+    "term": "duration",
+    "count": 12
+   },
+   {
+    "term": "inhibitor",
+    "count": 12
+   },
+   {
+    "term": "Liver",
+    "count": 12
+   },
+   {
+    "term": "Nerve",
+    "count": 12
+   },
+   {
+    "term": "choice",
+    "count": 11
+   },
+   {
+    "term": "Contraindicated",
+    "count": 11
+   },
+   {
+    "term": "dependence",
+    "count": 11
+   },
+   {
+    "term": "GIT",
+    "count": 11
+   },
+   {
+    "term": "Inhibition",
+    "count": 11
+   },
+   {
+    "term": "Nausea",
+    "count": 11
+   },
+   {
+    "term": "neuronal",
+    "count": 11
+   },
+   {
+    "term": "Opioids",
+    "count": 11
+   },
+   {
+    "term": "Recovery",
+    "count": 11
+   },
+   {
+    "term": "addiction",
+    "count": 10
+   },
+   {
+    "term": "Blocking",
+    "count": 10
+   },
+   {
+    "term": "Classification",
+    "count": 10
+   },
+   {
+    "term": "disorders",
+    "count": 10
+   },
+   {
+    "term": "Generalized",
+    "count": 10
+   },
+   {
+    "term": "occurs",
+    "count": 10
+   },
+   {
+    "term": "Partial",
+    "count": 10
+   },
+   {
+    "term": "Peripheral",
+    "count": 10
+   },
+   {
+    "term": "Physical",
+    "count": 10
+   },
+   {
+    "term": "Postural",
+    "count": 10
+   },
+   {
+    "term": "Potent",
+    "count": 10
+   },
+   {
+    "term": "Sedation",
+    "count": 10
+   },
+   {
+    "term": "amnesia",
+    "count": 9
+   },
+   {
+    "term": "cases",
+    "count": 9
+   },
+   {
+    "term": "Disease",
+    "count": 9
+   },
+   {
+    "term": "EXCEPT",
+    "count": 9
+   },
+   {
+    "term": "Hepatic",
+    "count": 9
+   },
+   {
+    "term": "hrs",
+    "count": 9
+   },
+   {
+    "term": "Inhibits",
+    "count": 9
+   },
+   {
+    "term": "Insomnia",
+    "count": 9
+   },
+   {
+    "term": "Mood",
+    "count": 9
+   },
+   {
+    "term": "neurons",
+    "count": 9
+   },
+   {
+    "term": "Phenobarbital",
+    "count": 9
+   },
+   {
+    "term": "reuptake",
+    "count": 9
+   },
+   {
+    "term": "Similar",
+    "count": 9
+   },
+   {
+    "term": "skeletal",
+    "count": 9
+   },
+   {
+    "term": "Thiopental",
+    "count": 9
+   },
+   {
+    "term": "Toxic",
+    "count": 9
+   },
+   {
+    "term": "Vagal",
+    "count": 9
+   },
+   {
+    "term": "agonist",
+    "count": 8
+   },
+   {
+    "term": "Analgesics",
+    "count": 8
+   },
+   {
+    "term": "Antidepressants",
+    "count": 8
+   },
+   {
+    "term": "Antipsychotic",
+    "count": 8
+   },
+   {
+    "term": "Aspirin",
+    "count": 8
+   },
+   {
+    "term": "associated",
+    "count": 8
+   },
+   {
+    "term": "Atypical",
+    "count": 8
+   },
+   {
+    "term": "BDZ",
+    "count": 8
+   },
+   {
+    "term": "changes",
+    "count": 8
+   },
+   {
+    "term": "characterized",
+    "count": 8
+   },
+   {
+    "term": "Does",
+    "count": 8
+   },
+   {
+    "term": "failure",
+    "count": 8
+   },
+   {
+    "term": "Hallucinations",
+    "count": 8
+   },
+   {
+    "term": "Histamine",
+    "count": 8
+   },
+   {
+    "term": "mal",
+    "count": 8
+   },
+   {
+    "term": "Metabolism",
+    "count": 8
+   },
+   {
+    "term": "metabolized",
+    "count": 8
+   },
+   {
+    "term": "Parkinsonism",
+    "count": 8
+   },
+   {
+    "term": "Pharmacological",
+    "count": 8
+   },
+   {
+    "term": "Plasma",
+    "count": 8
+   },
+   {
+    "term": "potency",
+    "count": 8
+   },
+   {
+    "term": "procedures",
+    "count": 8
+   },
+   {
+    "term": "renal",
+    "count": 8
+   },
+   {
+    "term": "TCA",
+    "count": 8
+   },
+   {
+    "term": "treat",
+    "count": 8
+   },
+   {
+    "term": "tremors",
+    "count": 8
+   },
+   {
+    "term": "Typical",
+    "count": 8
+   },
+   {
+    "term": "act",
+    "count": 7
+   },
+   {
+    "term": "Acts",
+    "count": 7
+   },
+   {
+    "term": "administered",
+    "count": 7
+   },
+   {
+    "term": "blockers",
+    "count": 7
+   },
+   {
+    "term": "Blocks",
+    "count": 7
+   },
+   {
+    "term": "Bronchoconstriction",
+    "count": 7
+   },
+   {
+    "term": "Buspirone",
+    "count": 7
+   },
+   {
+    "term": "children",
+    "count": 7
+   },
+   {
+    "term": "conditions",
+    "count": 7
+   },
+   {
+    "term": "convulsions",
+    "count": 7
+   },
+   {
+    "term": "differences",
+    "count": 7
+   },
+   {
+    "term": "dysfunction",
+    "count": 7
+   },
+   {
+    "term": "Hepatotoxicity",
+    "count": 7
+   },
+   {
+    "term": "include",
+    "count": 7
+   },
+   {
+    "term": "Inhalation",
+    "count": 7
+   },
+   {
+    "term": "mainly",
+    "count": 7
+   },
+   {
+    "term": "Management",
+    "count": 7
+   },
+   {
+    "term": "Naloxone",
+    "count": 7
+   },
+   {
+    "term": "NSAIDs",
+    "count": 7
+   },
+   {
+    "term": "receptor",
+    "count": 7
+   },
+   {
+    "term": "Reduction",
+    "count": 7
+   },
+   {
+    "term": "respiration",
+    "count": 7
+   },
+   {
+    "term": "Selegiline",
+    "count": 7
+   },
+   {
+    "term": "state",
+    "count": 7
+   },
+   {
+    "term": "Status",
+    "count": 7
+   },
+   {
+    "term": "syndrome",
+    "count": 7
+   },
+   {
+    "term": "synthesis",
+    "count": 7
+   },
+   {
+    "term": "unclear",
+    "count": 7
+   },
+   {
+    "term": "Valproic",
+    "count": 7
+   },
+   {
+    "term": "weeks",
+    "count": 7
+   },
+   {
+    "term": "abnormal",
+    "count": 6
+   },
+   {
+    "term": "Absorption",
+    "count": 6
+   },
+   {
+    "term": "agonists",
+    "count": 6
+   },
+   {
+    "term": "anaesthetic",
+    "count": 6
+   },
+   {
+    "term": "Anticholinergic",
+    "count": 6
+   },
+   {
+    "term": "areas",
+    "count": 6
+   },
+   {
+    "term": "arrhythmia",
+    "count": 6
+   },
+   {
+    "term": "Atropine",
+    "count": 6
+   },
+   {
+    "term": "Atropine-like",
+    "count": 6
+   },
+   {
+    "term": "avoid",
+    "count": 6
+   },
+   {
+    "term": "Bioavailability",
+    "count": 6
+   },
+   {
+    "term": "blockade",
+    "count": 6
+   },
+   {
+    "term": "Bradycardia",
+    "count": 6
+   },
+   {
+    "term": "Clonazepam",
+    "count": 6
+   },
+   {
+    "term": "Cocaine",
+    "count": 6
+   },
+   {
+    "term": "COMT",
+    "count": 6
+   },
+   {
+    "term": "Dantrolene",
+    "count": 6
+   },
+   {
+    "term": "Discuss",
+    "count": 6
+   },
+   {
+    "term": "effective",
+    "count": 6
+   },
+   {
+    "term": "epilepticus",
+    "count": 6
+   },
+   {
+    "term": "Fentanyl",
+    "count": 6
+   },
+   {
+    "term": "General",
+    "count": 6
+   },
+   {
+    "term": "Glutamate",
+    "count": 6
+   },
+   {
+    "term": "Highly",
+    "count": 6
+   },
+   {
+    "term": "hyperthermia",
+    "count": 6
+   },
+   {
+    "term": "important",
+    "count": 6
+   },
+   {
+    "term": "inhibit",
+    "count": 6
+   },
+   {
+    "term": "Interactions",
+    "count": 6
+   },
+   {
+    "term": "intracranial",
+    "count": 6
+   },
+   {
+    "term": "later",
+    "count": 6
+   },
+   {
+    "term": "likely",
+    "count": 6
+   },
+   {
+    "term": "Little",
+    "count": 6
+   },
+   {
+    "term": "Lorazepam",
+    "count": 6
+   },
+   {
+    "term": "MAO-B",
+    "count": 6
+   },
+   {
+    "term": "MAOIs",
+    "count": 6
+   },
+   {
+    "term": "memory",
+    "count": 6
+   },
+   {
+    "term": "Mention",
+    "count": 6
+   },
+   {
+    "term": "metabolite",
+    "count": 6
+   },
+   {
+    "term": "Microsomal",
+    "count": 6
+   },
+   {
+    "term": "min",
+    "count": 6
+   },
+   {
+    "term": "Miosis",
+    "count": 6
+   },
+   {
+    "term": "motor",
+    "count": 6
+   },
+   {
+    "term": "Neuromuscular",
+    "count": 6
+   },
+   {
+    "term": "NMDA",
+    "count": 6
+   },
+   {
+    "term": "Paracetamol",
+    "count": 6
+   },
+   {
+    "term": "prevent",
+    "count": 6
+   },
+   {
+    "term": "relaxation",
+    "count": 6
+   },
+   {
+    "term": "relieve",
+    "count": 6
+   },
+   {
+    "term": "Social",
+    "count": 6
+   },
+   {
+    "term": "Spasm",
+    "count": 6
+   },
+   {
+    "term": "Specific",
+    "count": 6
+   },
+   {
+    "term": "Synthetic",
+    "count": 6
+   },
+   {
+    "term": "Tolerance",
+    "count": 6
+   },
+   {
+    "term": "Triazolam",
+    "count": 6
+   },
+   {
+    "term": "Weak",
+    "count": 6
+   },
+   {
+    "term": "Addition",
+    "count": 5
+   },
+   {
+    "term": "Administer",
+    "count": 5
+   },
+   {
+    "term": "administration",
+    "count": 5
+   },
+   {
+    "term": "Advantages",
+    "count": 5
+   },
+   {
+    "term": "Allergic",
+    "count": 5
+   },
+   {
+    "term": "Alzheimer",
+    "count": 5
+   },
+   {
+    "term": "antagonist",
+    "count": 5
+   },
+   {
+    "term": "Antidepressant",
+    "count": 5
+   },
+   {
+    "term": "Antiepileptic",
+    "count": 5
+   },
+   {
+    "term": "Autonomic",
+    "count": 5
+   },
+   {
+    "term": "Biliary",
+    "count": 5
+   },
+   {
+    "term": "cardiovascular",
+    "count": 5
+   },
+   {
+    "term": "Codeine",
+    "count": 5
+   },
+   {
+    "term": "concentration",
+    "count": 5
+   },
+   {
+    "term": "conductance",
+    "count": 5
+   },
+   {
+    "term": "correct",
+    "count": 5
+   },
+   {
+    "term": "CVS",
+    "count": 5
+   },
+   {
+    "term": "damage",
+    "count": 5
+   },
+   {
+    "term": "Disadvantages",
+    "count": 5
+   },
+   {
+    "term": "etc",
+    "count": 5
+   },
+   {
+    "term": "Euphoria",
+    "count": 5
+   },
+   {
+    "term": "excitatory",
+    "count": 5
+   },
+   {
+    "term": "Extrapyramidal",
+    "count": 5
+   },
+   {
+    "term": "fibers",
+    "count": 5
+   },
+   {
+    "term": "Flumazenil",
+    "count": 5
+   },
+   {
+    "term": "found",
+    "count": 5
+   },
+   {
+    "term": "functions",
+    "count": 5
+   },
+   {
+    "term": "Heroin",
+    "count": 5
+   },
+   {
+    "term": "hypertension",
+    "count": 5
+   },
+   {
+    "term": "Hypnotic",
+    "count": 5
+   },
+   {
+    "term": "Increases",
+    "count": 5
+   },
+   {
+    "term": "Induce",
+    "count": 5
+   },
+   {
+    "term": "Infiltration",
+    "count": 5
+   },
+   {
+    "term": "ion",
+    "count": 5
+   },
+   {
+    "term": "Itching",
+    "count": 5
+   },
+   {
+    "term": "labor",
+    "count": 5
+   },
+   {
+    "term": "Lamotrigine",
+    "count": 5
+   },
+   {
+    "term": "lead",
+    "count": 5
+   },
+   {
+    "term": "Levodopa",
+    "count": 5
+   },
+   {
+    "term": "Lidocaine",
+    "count": 5
+   },
+   {
+    "term": "malignant",
+    "count": 5
+   },
+   {
+    "term": "MAO-A",
+    "count": 5
+   },
+   {
+    "term": "Methadone",
+    "count": 5
+   },
+   {
+    "term": "Midazolam",
+    "count": 5
+   },
+   {
+    "term": "onset",
+    "count": 5
+   },
+   {
+    "term": "paralysis",
+    "count": 5
+   },
+   {
+    "term": "Pharmacokinetics",
+    "count": 5
+   },
+   {
+    "term": "Phenytoin",
+    "count": 5
+   },
+   {
+    "term": "platelet",
+    "count": 5
+   },
+   {
+    "term": "precipitate",
+    "count": 5
+   },
+   {
+    "term": "Present",
+    "count": 5
+   },
+   {
+    "term": "Prolonged",
+    "count": 5
+   },
+   {
+    "term": "pulmonary",
+    "count": 5
+   },
+   {
+    "term": "rapidly",
+    "count": 5
+   },
+   {
+    "term": "rather",
+    "count": 5
+   },
+   {
+    "term": "reaction",
+    "count": 5
+   },
+   {
+    "term": "reduce",
+    "count": 5
+   },
+   {
+    "term": "responsible",
+    "count": 5
+   },
+   {
+    "term": "retention",
+    "count": 5
+   },
+   {
+    "term": "rigidity",
+    "count": 5
+   },
+   {
+    "term": "risk",
+    "count": 5
+   },
+   {
+    "term": "sensation",
+    "count": 5
+   },
+   {
+    "term": "Sertraline",
+    "count": 5
+   },
+   {
+    "term": "Sodium",
+    "count": 5
+   },
+   {
+    "term": "Spasmogenic",
+    "count": 5
+   },
+   {
+    "term": "SSRIs",
+    "count": 5
+   },
+   {
+    "term": "Stage",
+    "count": 5
+   },
+   {
+    "term": "Stages",
+    "count": 5
+   },
+   {
+    "term": "Stimulates",
+    "count": 5
+   },
+   {
+    "term": "Strong",
+    "count": 5
+   },
+   {
+    "term": "Sudden",
+    "count": 5
+   },
+   {
+    "term": "surgery",
+    "count": 5
+   },
+   {
+    "term": "Surgical",
+    "count": 5
+   },
+   {
+    "term": "tachycardia",
+    "count": 5
+   },
+   {
+    "term": "tension",
+    "count": 5
+   },
+   {
+    "term": "transmission",
+    "count": 5
+   },
+   {
+    "term": "accompanied",
+    "count": 4
+   },
+   {
+    "term": "adjuvant",
+    "count": 4
+   },
+   {
+    "term": "Agranulocytosis",
+    "count": 4
+   },
+   {
+    "term": "allergy",
+    "count": 4
+   },
+   {
+    "term": "alpha2",
+    "count": 4
+   },
+   {
+    "term": "Amantadine",
+    "count": 4
+   },
+   {
+    "term": "Amides",
+    "count": 4
+   },
+   {
+    "term": "amyloid",
+    "count": 4
+   },
+   {
+    "term": "Anaesthesia",
+    "count": 4
+   },
+   {
+    "term": "Anticonvulsant",
+    "count": 4
+   },
+   {
+    "term": "Antiparkinsonian",
+    "count": 4
+   },
+   {
+    "term": "antipyretic",
+    "count": 4
+   },
+   {
+    "term": "Antitussive",
+    "count": 4
+   },
+   {
+    "term": "Artificial",
+    "count": 4
+   },
+   {
+    "term": "Asthma",
+    "count": 4
+   },
+   {
+    "term": "Baclofen",
+    "count": 4
+   },
+   {
+    "term": "BBB",
+    "count": 4
+   },
+   {
+    "term": "Carbamazepine",
+    "count": 4
+   },
+   {
+    "term": "caused",
+    "count": 4
+   },
+   {
+    "term": "centers",
+    "count": 4
+   },
+   {
+    "term": "chloride",
+    "count": 4
+   },
+   {
+    "term": "Classify",
+    "count": 4
+   },
+   {
+    "term": "Clorazepate",
+    "count": 4
+   },
+   {
+    "term": "Combination",
+    "count": 4
+   },
+   {
+    "term": "Constipation",
+    "count": 4
+   },
+   {
+    "term": "Contraindications",
+    "count": 4
+   },
+   {
+    "term": "control",
+    "count": 4
+   },
+   {
+    "term": "Cox",
+    "count": 4
+   },
+   {
+    "term": "cramps",
+    "count": 4
+   },
+   {
+    "term": "Decreases",
+    "count": 4
+   },
+   {
+    "term": "Definition",
+    "count": 4
+   },
+   {
+    "term": "dementia",
+    "count": 4
+   },
+   {
+    "term": "depressive",
+    "count": 4
+   },
+   {
+    "term": "depth",
+    "count": 4
+   },
+   {
+    "term": "Direct",
+    "count": 4
+   },
+   {
+    "term": "directly",
+    "count": 4
+   },
+   {
+    "term": "disturbance",
+    "count": 4
+   },
+   {
+    "term": "Dopaminergic",
+    "count": 4
+   },
+   {
+    "term": "Dose-dependent",
+    "count": 4
+   },
+   {
+    "term": "either",
+    "count": 4
+   },
+   {
+    "term": "emergency",
+    "count": 4
+   },
+   {
+    "term": "endogenous",
+    "count": 4
+   },
+   {
+    "term": "enzymes",
+    "count": 4
+   },
+   {
+    "term": "Esters",
+    "count": 4
+   },
+   {
+    "term": "excessive",
+    "count": 4
+   },
+   {
+    "term": "Excitation",
+    "count": 4
+   },
+   {
+    "term": "facial",
+    "count": 4
+   },
+   {
+    "term": "Fast",
+    "count": 4
+   },
+   {
+    "term": "Gas",
+    "count": 4
+   },
+   {
+    "term": "Gastric",
+    "count": 4
+   },
+   {
+    "term": "Gradual",
+    "count": 4
+   },
+   {
+    "term": "grand",
+    "count": 4
+   },
+   {
+    "term": "Half-life",
+    "count": 4
+   },
+   {
+    "term": "Headache",
+    "count": 4
+   },
+   {
+    "term": "hours",
+    "count": 4
+   },
+   {
+    "term": "improvement",
+    "count": 4
+   },
+   {
+    "term": "injected",
+    "count": 4
+   },
+   {
+    "term": "injection",
+    "count": 4
+   },
+   {
+    "term": "irritability",
+    "count": 4
+   },
+   {
+    "term": "last",
+    "count": 4
+   },
+   {
+    "term": "longer",
+    "count": 4
+   },
+   {
+    "term": "mania",
+    "count": 4
+   },
+   {
+    "term": "marked",
+    "count": 4
+   },
+   {
+    "term": "Mechanisms",
+    "count": 4
+   },
+   {
+    "term": "Meperidine",
+    "count": 4
+   },
+   {
+    "term": "Metabolic",
+    "count": 4
+   },
+   {
+    "term": "metabolites",
+    "count": 4
+   },
+   {
+    "term": "Muscarinic",
+    "count": 4
+   },
+   {
+    "term": "Nalbuphine",
+    "count": 4
+   },
+   {
+    "term": "Nalorphine",
+    "count": 4
+   },
+   {
+    "term": "Nefopam",
+    "count": 4
+   },
+   {
+    "term": "Neurological",
+    "count": 4
+   },
+   {
+    "term": "nitrous",
+    "count": 4
+   },
+   {
+    "term": "oxide",
+    "count": 4
+   },
+   {
+    "term": "petit",
+    "count": 4
+   },
+   {
+    "term": "preferred",
+    "count": 4
+   },
+   {
+    "term": "Produces",
+    "count": 4
+   },
+   {
+    "term": "proteins",
+    "count": 4
+   },
+   {
+    "term": "Ramelteon",
+    "count": 4
+   },
+   {
+    "term": "reactions",
+    "count": 4
+   },
+   {
+    "term": "Reduced",
+    "count": 4
+   },
+   {
+    "term": "reduces",
+    "count": 4
+   },
+   {
+    "term": "related",
+    "count": 4
+   },
+   {
+    "term": "shock",
+    "count": 4
+   },
+   {
+    "term": "signs",
+    "count": 4
+   },
+   {
+    "term": "Skin",
+    "count": 4
+   },
+   {
+    "term": "solubility",
+    "count": 4
+   },
+   {
+    "term": "sphincter",
+    "count": 4
+   },
+   {
+    "term": "Tolcapone",
+    "count": 4
+   },
+   {
+    "term": "tone",
+    "count": 4
+   },
+   {
+    "term": "toxin",
+    "count": 4
+   },
+   {
+    "term": "Trazodone",
+    "count": 4
+   },
+   {
+    "term": "trigger",
+    "count": 4
+   },
+   {
+    "term": "Urine",
+    "count": 4
+   },
+   {
+    "term": "variety",
+    "count": 4
+   },
+   {
+    "term": "voltage-dependent",
+    "count": 4
+   },
+   {
+    "term": "voltage-gated",
+    "count": 4
+   },
+   {
+    "term": "Why",
+    "count": 4
+   },
+   {
+    "term": "Absence",
+    "count": 3
+   },
+   {
+    "term": "Absorbed",
+    "count": 3
+   },
+   {
+    "term": "accumulation",
+    "count": 3
+   },
+   {
+    "term": "Acetaminophen",
+    "count": 3
+   },
+   {
+    "term": "Acetylcysteine",
+    "count": 3
+   },
+   {
+    "term": "Acetylsalicylic",
+    "count": 3
+   },
+   {
+    "term": "acidosis",
+    "count": 3
+   },
+   {
+    "term": "active",
+    "count": 3
+   },
+   {
+    "term": "added",
+    "count": 3
+   },
+   {
+    "term": "addict",
+    "count": 3
+   },
+   {
+    "term": "addictive",
+    "count": 3
+   },
+   {
+    "term": "AEDs",
+    "count": 3
+   },
+   {
+    "term": "altered",
+    "count": 3
+   },
+   {
+    "term": "alternative",
+    "count": 3
+   },
+   {
+    "term": "Amide",
+    "count": 3
+   },
+   {
+    "term": "ANAESTHETICS",
+    "count": 3
+   },
+   {
+    "term": "ANALEPTICS",
+    "count": 3
+   },
+   {
+    "term": "ANTAGONISTS",
+    "count": 3
+   },
+   {
+    "term": "antagonize",
+    "count": 3
+   },
+   {
+    "term": "anti-inflammatory",
+    "count": 3
+   }
+  ],
+  "ch11_antimicrobial": [
+   {
+    "term": "Infections",
+    "count": 75
+   },
+   {
+    "term": "Penicillin",
+    "count": 66
+   },
+   {
+    "term": "ADVERSE",
+    "count": 59
+   },
+   {
+    "term": "Bacterial",
+    "count": 59
+   },
+   {
+    "term": "Bacteria",
+    "count": 55
+   },
+   {
+    "term": "acid",
+    "count": 50
+   },
+   {
+    "term": "synthesis",
+    "count": 47
+   },
+   {
+    "term": "Infection",
+    "count": 45
+   },
+   {
+    "term": "Active",
+    "count": 39
+   },
+   {
+    "term": "Urine",
+    "count": 39
+   },
+   {
+    "term": "Liver",
+    "count": 38
+   },
+   {
+    "term": "Renal",
+    "count": 37
+   },
+   {
+    "term": "RESISTANCE",
+    "count": 37
+   },
+   {
+    "term": "Aminoglycosides",
+    "count": 36
+   },
+   {
+    "term": "Therapeutic",
+    "count": 34
+   },
+   {
+    "term": "Gram",
+    "count": 33
+   },
+   {
+    "term": "Inhibition",
+    "count": 31
+   },
+   {
+    "term": "COMBINATION",
+    "count": 30
+   },
+   {
+    "term": "Cephalosporins",
+    "count": 29
+   },
+   {
+    "term": "Fever",
+    "count": 29
+   },
+   {
+    "term": "ANTIBIOTICS",
+    "count": 28
+   },
+   {
+    "term": "Skin",
+    "count": 27
+   },
+   {
+    "term": "enzyme",
+    "count": 26
+   },
+   {
+    "term": "Gram-positive",
+    "count": 25
+   },
+   {
+    "term": "Organisms",
+    "count": 25
+   },
+   {
+    "term": "SPECTRUM",
+    "count": 25
+   },
+   {
+    "term": "Gram-negative",
+    "count": 24
+   },
+   {
+    "term": "Sulfonamides",
+    "count": 24
+   },
+   {
+    "term": "Bactericidal",
+    "count": 23
+   },
+   {
+    "term": "effective",
+    "count": 23
+   },
+   {
+    "term": "Metronidazole",
+    "count": 23
+   },
+   {
+    "term": "Penicillins",
+    "count": 23
+   },
+   {
+    "term": "WALL",
+    "count": 23
+   },
+   {
+    "term": "Ampicillin",
+    "count": 22
+   },
+   {
+    "term": "Malaria",
+    "count": 22
+   },
+   {
+    "term": "orally",
+    "count": 22
+   },
+   {
+    "term": "INH",
+    "count": 21
+   },
+   {
+    "term": "Resistant",
+    "count": 21
+   },
+   {
+    "term": "Urinary",
+    "count": 21
+   },
+   {
+    "term": "UTI",
+    "count": 21
+   },
+   {
+    "term": "form",
+    "count": 20
+   },
+   {
+    "term": "Pseudomonas",
+    "count": 20
+   },
+   {
+    "term": "Reactions",
+    "count": 20
+   },
+   {
+    "term": "Chloroquine",
+    "count": 19
+   },
+   {
+    "term": "CSF",
+    "count": 19
+   },
+   {
+    "term": "Erythromycin",
+    "count": 19
+   },
+   {
+    "term": "etc",
+    "count": 19
+   },
+   {
+    "term": "inhibit",
+    "count": 19
+   },
+   {
+    "term": "inhibits",
+    "count": 19
+   },
+   {
+    "term": "Administration",
+    "count": 18
+   },
+   {
+    "term": "Amoxicillin",
+    "count": 18
+   },
+   {
+    "term": "colitis",
+    "count": 18
+   },
+   {
+    "term": "excreted",
+    "count": 18
+   },
+   {
+    "term": "GENERATION",
+    "count": 18
+   },
+   {
+    "term": "protein",
+    "count": 18
+   },
+   {
+    "term": "ANTIBIOTIC",
+    "count": 17
+   },
+   {
+    "term": "Ciprofloxacin",
+    "count": 17
+   },
+   {
+    "term": "Hepatic",
+    "count": 17
+   },
+   {
+    "term": "Hypersensitivity",
+    "count": 17
+   },
+   {
+    "term": "Intestinal",
+    "count": 17
+   },
+   {
+    "term": "Rifampin",
+    "count": 17
+   },
+   {
+    "term": "Tetracyclines",
+    "count": 17
+   },
+   {
+    "term": "Antibacterial",
+    "count": 16
+   },
+   {
+    "term": "bacilli",
+    "count": 16
+   },
+   {
+    "term": "Bacteriostatic",
+    "count": 16
+   },
+   {
+    "term": "choice",
+    "count": 16
+   },
+   {
+    "term": "days",
+    "count": 16
+   },
+   {
+    "term": "DNA",
+    "count": 16
+   },
+   {
+    "term": "GIT",
+    "count": 16
+   },
+   {
+    "term": "membrane",
+    "count": 16
+   },
+   {
+    "term": "meningitis",
+    "count": 16
+   },
+   {
+    "term": "Tract",
+    "count": 16
+   },
+   {
+    "term": "Vancomycin",
+    "count": 16
+   },
+   {
+    "term": "Ceftriaxone",
+    "count": 15
+   },
+   {
+    "term": "coverage",
+    "count": 15
+   },
+   {
+    "term": "Fungal",
+    "count": 15
+   },
+   {
+    "term": "Pharmacokinetics",
+    "count": 15
+   },
+   {
+    "term": "spp",
+    "count": 15
+   },
+   {
+    "term": "Pregnancy",
+    "count": 14
+   },
+   {
+    "term": "ribosomal",
+    "count": 14
+   },
+   {
+    "term": "Toxicity",
+    "count": 14
+   },
+   {
+    "term": "Bone",
+    "count": 13
+   },
+   {
+    "term": "damage",
+    "count": 13
+   },
+   {
+    "term": "difficile",
+    "count": 13
+   },
+   {
+    "term": "Duration",
+    "count": 13
+   },
+   {
+    "term": "Killing",
+    "count": 13
+   },
+   {
+    "term": "lactamase",
+    "count": 13
+   },
+   {
+    "term": "penetrate",
+    "count": 13
+   },
+   {
+    "term": "prevent",
+    "count": 13
+   },
+   {
+    "term": "single",
+    "count": 13
+   },
+   {
+    "term": "subunit",
+    "count": 13
+   },
+   {
+    "term": "Systemic",
+    "count": 13
+   },
+   {
+    "term": "Treat",
+    "count": 13
+   },
+   {
+    "term": "absorbed",
+    "count": 12
+   },
+   {
+    "term": "Absorption",
+    "count": 12
+   },
+   {
+    "term": "administered",
+    "count": 12
+   },
+   {
+    "term": "Anaerobic",
+    "count": 12
+   },
+   {
+    "term": "Binding",
+    "count": 12
+   },
+   {
+    "term": "Chloramphenicol",
+    "count": 12
+   },
+   {
+    "term": "Clindamycin",
+    "count": 12
+   },
+   {
+    "term": "Cross",
+    "count": 12
+   },
+   {
+    "term": "disease",
+    "count": 12
+   },
+   {
+    "term": "flora",
+    "count": 12
+   },
+   {
+    "term": "Fluconazole",
+    "count": 12
+   },
+   {
+    "term": "Fluoroquinolones",
+    "count": 12
+   },
+   {
+    "term": "influenza",
+    "count": 12
+   },
+   {
+    "term": "Inside",
+    "count": 12
+   },
+   {
+    "term": "intracellular",
+    "count": 12
+   },
+   {
+    "term": "organism",
+    "count": 12
+   },
+   {
+    "term": "parasite",
+    "count": 12
+   },
+   {
+    "term": "Quinine",
+    "count": 12
+   },
+   {
+    "term": "serious",
+    "count": 12
+   },
+   {
+    "term": "strains",
+    "count": 12
+   },
+   {
+    "term": "acidic",
+    "count": 11
+   },
+   {
+    "term": "alternative",
+    "count": 11
+   },
+   {
+    "term": "Antimicrobial",
+    "count": 11
+   },
+   {
+    "term": "combined",
+    "count": 11
+   },
+   {
+    "term": "Doxycycline",
+    "count": 11
+   },
+   {
+    "term": "enzymes",
+    "count": 11
+   },
+   {
+    "term": "INHIBITORS",
+    "count": 11
+   },
+   {
+    "term": "occurs",
+    "count": 11
+   },
+   {
+    "term": "Presence",
+    "count": 11
+   },
+   {
+    "term": "Prophylaxis",
+    "count": 11
+   },
+   {
+    "term": "Pseudomembranous",
+    "count": 11
+   },
+   {
+    "term": "Rapid",
+    "count": 11
+   },
+   {
+    "term": "reaction",
+    "count": 11
+   },
+   {
+    "term": "Staphylococci",
+    "count": 11
+   },
+   {
+    "term": "VIRUS",
+    "count": 11
+   },
+   {
+    "term": "vomiting",
+    "count": 11
+   },
+   {
+    "term": "Anemia",
+    "count": 10
+   },
+   {
+    "term": "Azithromycin",
+    "count": 10
+   },
+   {
+    "term": "cases",
+    "count": 10
+   },
+   {
+    "term": "caused",
+    "count": 10
+   },
+   {
+    "term": "causing",
+    "count": 10
+   },
+   {
+    "term": "except",
+    "count": 10
+   },
+   {
+    "term": "Failure",
+    "count": 10
+   },
+   {
+    "term": "falciparum",
+    "count": 10
+   },
+   {
+    "term": "highly",
+    "count": 10
+   },
+   {
+    "term": "months",
+    "count": 10
+   },
+   {
+    "term": "negative",
+    "count": 10
+   },
+   {
+    "term": "Nephrotoxicity",
+    "count": 10
+   },
+   {
+    "term": "Primaquine",
+    "count": 10
+   },
+   {
+    "term": "reach",
+    "count": 10
+   },
+   {
+    "term": "respiratory",
+    "count": 10
+   },
+   {
+    "term": "RNA",
+    "count": 10
+   },
+   {
+    "term": "Amphotericin",
+    "count": 9
+   },
+   {
+    "term": "Artemisinin",
+    "count": 9
+   },
+   {
+    "term": "associated",
+    "count": 9
+   },
+   {
+    "term": "candidiasis",
+    "count": 9
+   },
+   {
+    "term": "Co-trimoxazole",
+    "count": 9
+   },
+   {
+    "term": "concentration",
+    "count": 9
+   },
+   {
+    "term": "Contraindicated",
+    "count": 9
+   },
+   {
+    "term": "daily",
+    "count": 9
+   },
+   {
+    "term": "diarrhea",
+    "count": 9
+   },
+   {
+    "term": "eye",
+    "count": 9
+   },
+   {
+    "term": "fluids",
+    "count": 9
+   },
+   {
+    "term": "hair",
+    "count": 9
+   },
+   {
+    "term": "likely",
+    "count": 9
+   },
+   {
+    "term": "LINE",
+    "count": 9
+   },
+   {
+    "term": "Mainly",
+    "count": 9
+   },
+   {
+    "term": "Nausea",
+    "count": 9
+   },
+   {
+    "term": "necessary",
+    "count": 9
+   },
+   {
+    "term": "Nitrofurantoin",
+    "count": 9
+   },
+   {
+    "term": "once",
+    "count": 9
+   },
+   {
+    "term": "Piperacillin",
+    "count": 9
+   },
+   {
+    "term": "positive",
+    "count": 9
+   },
+   {
+    "term": "present",
+    "count": 9
+   },
+   {
+    "term": "produce",
+    "count": 9
+   },
+   {
+    "term": "rash",
+    "count": 9
+   },
+   {
+    "term": "Structure",
+    "count": 9
+   },
+   {
+    "term": "SUPERINFECTION",
+    "count": 9
+   },
+   {
+    "term": "toxic",
+    "count": 9
+   },
+   {
+    "term": "treated",
+    "count": 9
+   },
+   {
+    "term": "useful",
+    "count": 9
+   },
+   {
+    "term": "Viral",
+    "count": 9
+   },
+   {
+    "term": "act",
+    "count": 8
+   },
+   {
+    "term": "Azoles",
+    "count": 8
+   },
+   {
+    "term": "beta-lactamase",
+    "count": 8
+   },
+   {
+    "term": "cannot",
+    "count": 8
+   },
+   {
+    "term": "Children",
+    "count": 8
+   },
+   {
+    "term": "chloroquine-resistant",
+    "count": 8
+   },
+   {
+    "term": "Clarithromycin",
+    "count": 8
+   },
+   {
+    "term": "Development",
+    "count": 8
+   },
+   {
+    "term": "Ethambutol",
+    "count": 8
+   },
+   {
+    "term": "folic",
+    "count": 8
+   },
+   {
+    "term": "forms",
+    "count": 8
+   },
+   {
+    "term": "include",
+    "count": 8
+   },
+   {
+    "term": "Intravenous",
+    "count": 8
+   },
+   {
+    "term": "Itraconazole",
+    "count": 8
+   },
+   {
+    "term": "Kidney",
+    "count": 8
+   },
+   {
+    "term": "least",
+    "count": 8
+   },
+   {
+    "term": "Macrolides",
+    "count": 8
+   },
+   {
+    "term": "Mycobacteria",
+    "count": 8
+   },
+   {
+    "term": "Neomycin",
+    "count": 8
+   },
+   {
+    "term": "Neurotoxicity",
+    "count": 8
+   },
+   {
+    "term": "occur",
+    "count": 8
+   },
+   {
+    "term": "pneumonia",
+    "count": 8
+   },
+   {
+    "term": "Primarily",
+    "count": 8
+   },
+   {
+    "term": "Quinolones",
+    "count": 8
+   },
+   {
+    "term": "rapidly",
+    "count": 8
+   },
+   {
+    "term": "RELATED",
+    "count": 8
+   },
+   {
+    "term": "Side",
+    "count": 8
+   },
+   {
+    "term": "stage",
+    "count": 8
+   },
+   {
+    "term": "Tetracycline",
+    "count": 8
+   },
+   {
+    "term": "topically",
+    "count": 8
+   },
+   {
+    "term": "upset",
+    "count": 8
+   },
+   {
+    "term": "weeks",
+    "count": 8
+   },
+   {
+    "term": "years",
+    "count": 8
+   },
+   {
+    "term": "alone",
+    "count": 7
+   },
+   {
+    "term": "analogs",
+    "count": 7
+   },
+   {
+    "term": "Antimicrobials",
+    "count": 7
+   },
+   {
+    "term": "better",
+    "count": 7
+   },
+   {
+    "term": "Binds",
+    "count": 7
+   },
+   {
+    "term": "Broad-spectrum",
+    "count": 7
+   },
+   {
+    "term": "Cefoperazone",
+    "count": 7
+   },
+   {
+    "term": "Clavulanic",
+    "count": 7
+   },
+   {
+    "term": "deficiency",
+    "count": 7
+   },
+   {
+    "term": "dihydrofolate",
+    "count": 7
+   },
+   {
+    "term": "Does",
+    "count": 7
+   },
+   {
+    "term": "dysfunction",
+    "count": 7
+   },
+   {
+    "term": "Griseofulvin",
+    "count": 7
+   },
+   {
+    "term": "HCV",
+    "count": 7
+   },
+   {
+    "term": "Hemolysis",
+    "count": 7
+   },
+   {
+    "term": "hepatitis",
+    "count": 7
+   },
+   {
+    "term": "Hepatotoxicity",
+    "count": 7
+   },
+   {
+    "term": "Human",
+    "count": 7
+   },
+   {
+    "term": "Interactions",
+    "count": 7
+   },
+   {
+    "term": "lead",
+    "count": 7
+   },
+   {
+    "term": "Levofloxacin",
+    "count": 7
+   },
+   {
+    "term": "Mention",
+    "count": 7
+   },
+   {
+    "term": "metabolism",
+    "count": 7
+   },
+   {
+    "term": "MRSA",
+    "count": 7
+   },
+   {
+    "term": "Ototoxicity",
+    "count": 7
+   },
+   {
+    "term": "Production",
+    "count": 7
+   },
+   {
+    "term": "Proteus",
+    "count": 7
+   },
+   {
+    "term": "Pyrimethamine",
+    "count": 7
+   },
+   {
+    "term": "rare",
+    "count": 7
+   },
+   {
+    "term": "RBCs",
+    "count": 7
+   },
+   {
+    "term": "resulting",
+    "count": 7
+   },
+   {
+    "term": "Seizures",
+    "count": 7
+   },
+   {
+    "term": "Serum",
+    "count": 7
+   },
+   {
+    "term": "Similar",
+    "count": 7
+   },
+   {
+    "term": "simple",
+    "count": 7
+   },
+   {
+    "term": "Species",
+    "count": 7
+   },
+   {
+    "term": "symptoms",
+    "count": 7
+   },
+   {
+    "term": "syndrome",
+    "count": 7
+   },
+   {
+    "term": "teeth",
+    "count": 7
+   },
+   {
+    "term": "Trimethoprim",
+    "count": 7
+   },
+   {
+    "term": "Tuberculosis",
+    "count": 7
+   },
+   {
+    "term": "unknown",
+    "count": 7
+   },
+   {
+    "term": "vacuole",
+    "count": 7
+   },
+   {
+    "term": "vitamin",
+    "count": 7
+   },
+   {
+    "term": "worm",
+    "count": 7
+   },
+   {
+    "term": "Yes",
+    "count": 7
+   },
+   {
+    "term": "Abdominal",
+    "count": 6
+   },
+   {
+    "term": "accumulation",
+    "count": 6
+   },
+   {
+    "term": "accurate",
+    "count": 6
+   },
+   {
+    "term": "age",
+    "count": 6
+   },
+   {
+    "term": "alkaline",
+    "count": 6
+   },
+   {
+    "term": "allergic",
+    "count": 6
+   },
+   {
+    "term": "Antagonism",
+    "count": 6
+   },
+   {
+    "term": "ANTIFUNGAL",
+    "count": 6
+   },
+   {
+    "term": "atypical",
+    "count": 6
+   },
+   {
+    "term": "Aztreonam",
+    "count": 6
+   },
+   {
+    "term": "beta-lactam",
+    "count": 6
+   },
+   {
+    "term": "Biliary",
+    "count": 6
+   },
+   {
+    "term": "bind",
+    "count": 6
+   },
+   {
+    "term": "Broad",
+    "count": 6
+   },
+   {
+    "term": "compounds",
+    "count": 6
+   },
+   {
+    "term": "continued",
+    "count": 6
+   },
+   {
+    "term": "cure",
+    "count": 6
+   },
+   {
+    "term": "CYP450",
+    "count": 6
+   },
+   {
+    "term": "Diloxanide",
+    "count": 6
+   },
+   {
+    "term": "endocarditis",
+    "count": 6
+   },
+   {
+    "term": "excretion",
+    "count": 6
+   },
+   {
+    "term": "Flucytosine",
+    "count": 6
+   },
+   {
+    "term": "Formation",
+    "count": 6
+   },
+   {
+    "term": "Give",
+    "count": 6
+   },
+   {
+    "term": "infusion",
+    "count": 6
+   },
+   {
+    "term": "Interferon-alpha",
+    "count": 6
+   },
+   {
+    "term": "irreversible",
+    "count": 6
+   },
+   {
+    "term": "Ketoconazole",
+    "count": 6
+   },
+   {
+    "term": "kills",
+    "count": 6
+   },
+   {
+    "term": "Legionella",
+    "count": 6
+   },
+   {
+    "term": "Management",
+    "count": 6
+   },
+   {
+    "term": "marrow",
+    "count": 6
+   },
+   {
+    "term": "Meropenem",
+    "count": 6
+   },
+   {
+    "term": "MIC",
+    "count": 6
+   },
+   {
+    "term": "Moxifloxacin",
+    "count": 6
+   },
+   {
+    "term": "Mycoplasma",
+    "count": 6
+   },
+   {
+    "term": "Nafcillin",
+    "count": 6
+   },
+   {
+    "term": "Narrow",
+    "count": 6
+   },
+   {
+    "term": "pain",
+    "count": 6
+   },
+   {
+    "term": "Parenteral",
+    "count": 6
+   },
+   {
+    "term": "polymerase",
+    "count": 6
+   },
+   {
+    "term": "Prevention",
+    "count": 6
+   },
+   {
+    "term": "Pyrazinamide",
+    "count": 6
+   },
+   {
+    "term": "reductase",
+    "count": 6
+   },
+   {
+    "term": "relapse",
+    "count": 6
+   },
+   {
+    "term": "response",
+    "count": 6
+   },
+   {
+    "term": "sepsis",
+    "count": 6
+   },
+   {
+    "term": "solution",
+    "count": 6
+   },
+   {
+    "term": "stomach",
+    "count": 6
+   },
+   {
+    "term": "Test",
+    "count": 6
+   },
+   {
+    "term": "thrombocytopenia",
+    "count": 6
+   },
+   {
+    "term": "Ticarcillin",
+    "count": 6
+   },
+   {
+    "term": "Typhoid",
+    "count": 6
+   },
+   {
+    "term": "unchanged",
+    "count": 6
+   },
+   {
+    "term": "Upper",
+    "count": 6
+   },
+   {
+    "term": "via",
+    "count": 6
+   },
+   {
+    "term": "Voriconazole",
+    "count": 6
+   },
+   {
+    "term": "abscess",
+    "count": 5
+   },
+   {
+    "term": "Acyclovir",
+    "count": 5
+   },
+   {
+    "term": "affect",
+    "count": 5
+   },
+   {
+    "term": "Allergy",
+    "count": 5
+   },
+   {
+    "term": "alter",
+    "count": 5
+   },
+   {
+    "term": "Amantadine",
+    "count": 5
+   },
+   {
+    "term": "aminoglycoside",
+    "count": 5
+   },
+   {
+    "term": "amoebic",
+    "count": 5
+   },
+   {
+    "term": "amounts",
+    "count": 5
+   },
+   {
+    "term": "anaerobes",
+    "count": 5
+   },
+   {
+    "term": "analog",
+    "count": 5
+   },
+   {
+    "term": "Antiviral",
+    "count": 5
+   },
+   {
+    "term": "aspergillosis",
+    "count": 5
+   },
+   {
+    "term": "Avoid",
+    "count": 5
+   },
+   {
+    "term": "Benzathine",
+    "count": 5
+   },
+   {
+    "term": "bile",
+    "count": 5
+   },
+   {
+    "term": "bladder",
+    "count": 5
+   },
+   {
+    "term": "Calcium",
+    "count": 5
+   },
+   {
+    "term": "Candida",
+    "count": 5
+   },
+   {
+    "term": "Chemoprophylaxis",
+    "count": 5
+   },
+   {
+    "term": "Cholestatic",
+    "count": 5
+   },
+   {
+    "term": "CLASSIFICATION",
+    "count": 5
+   },
+   {
+    "term": "Clostridia",
+    "count": 5
+   },
+   {
+    "term": "cocci",
+    "count": 5
+   },
+   {
+    "term": "component",
+    "count": 5
+   },
+   {
+    "term": "concentrations",
+    "count": 5
+   },
+   {
+    "term": "conditions",
+    "count": 5
+   },
+   {
+    "term": "congenital",
+    "count": 5
+   },
+   {
+    "term": "Crystalluria",
+    "count": 5
+   },
+   {
+    "term": "cysts",
+    "count": 5
+   },
+   {
+    "term": "develop",
+    "count": 5
+   },
+   {
+    "term": "disturbances",
+    "count": 5
+   },
+   {
+    "term": "Diuretics",
+    "count": 5
+   },
+   {
+    "term": "Elimination",
+    "count": 5
+   },
+   {
+    "term": "enhance",
+    "count": 5
+   },
+   {
+    "term": "enhanced",
+    "count": 5
+   },
+   {
+    "term": "extracellular",
+    "count": 5
+   },
+   {
+    "term": "Fansidar",
+    "count": 5
+   },
+   {
+    "term": "few",
+    "count": 5
+   },
+   {
+    "term": "flukes",
+    "count": 5
+   },
+   {
+    "term": "Food",
+    "count": 5
+   },
+   {
+    "term": "Fosfomycin",
+    "count": 5
+   },
+   {
+    "term": "functions",
+    "count": 5
+   },
+   {
+    "term": "Gentamycin",
+    "count": 5
+   },
+   {
+    "term": "Giving",
+    "count": 5
+   },
+   {
+    "term": "gut",
+    "count": 5
+   },
+   {
+    "term": "headache",
+    "count": 5
+   },
+   {
+    "term": "history",
+    "count": 5
+   },
+   {
+    "term": "host",
+    "count": 5
+   },
+   {
+    "term": "immune",
+    "count": 5
+   },
+   {
+    "term": "inactivated",
+    "count": 5
+   },
+   {
+    "term": "inactive",
+    "count": 5
+   },
+   {
+    "term": "inhibitor",
+    "count": 5
+   },
+   {
+    "term": "injected",
+    "count": 5
+   },
+   {
+    "term": "injection",
+    "count": 5
+   },
+   {
+    "term": "jaundice",
+    "count": 5
+   },
+   {
+    "term": "limited",
+    "count": 5
+   },
+   {
+    "term": "Linezolid",
+    "count": 5
+   },
+   {
+    "term": "lumen",
+    "count": 5
+   },
+   {
+    "term": "Mefloquine",
+    "count": 5
+   },
+   {
+    "term": "minimize",
+    "count": 5
+   },
+   {
+    "term": "Mixed",
+    "count": 5
+   },
+   {
+    "term": "multiplication",
+    "count": 5
+   },
+   {
+    "term": "Muscle",
+    "count": 5
+   },
+   {
+    "term": "Nematodes",
+    "count": 5
+   },
+   {
+    "term": "neuropathy",
+    "count": 5
+   },
+   {
+    "term": "PABA",
+    "count": 5
+   },
+   {
+    "term": "Penetration",
+    "count": 5
+   },
+   {
+    "term": "persons",
+    "count": 5
+   },
+   {
+    "term": "PREPARATIONS",
+    "count": 5
+   },
+   {
+    "term": "producing",
+    "count": 5
+   },
+   {
+    "term": "Proguanil",
+    "count": 5
+   },
+   {
+    "term": "pyridoxine",
+    "count": 5
+   },
+   {
+    "term": "Ribavirin",
+    "count": 5
+   },
+   {
+    "term": "Route",
+    "count": 5
+   },
+   {
+    "term": "schizonticide",
+    "count": 5
+   },
+   {
+    "term": "sensitive",
+    "count": 5
+   },
+   {
+    "term": "slow",
+    "count": 5
+   },
+   {
+    "term": "Staphylococcal",
+    "count": 5
+   },
+   {
+    "term": "Streptococci",
+    "count": 5
+   },
+   {
+    "term": "Streptomycin",
+    "count": 5
+   },
+   {
+    "term": "Sulfadiazine",
+    "count": 5
+   },
+   {
+    "term": "susceptibility",
+    "count": 5
+   },
+   {
+    "term": "trophozoites",
+    "count": 5
+   },
+   {
+    "term": "unclear",
+    "count": 5
+   },
+   {
+    "term": "Visual",
+    "count": 5
+   },
+   {
+    "term": "According",
+    "count": 4
+   },
+   {
+    "term": "accumulates",
+    "count": 4
+   },
+   {
+    "term": "acetaldehyde",
+    "count": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "تخيل معي خريطة الكهرباء جوه القلب: لو نشأت بؤرة شاذة في جزء محدود من الـ atrium، الموجة في البداية بتبقى موضعية، تحسها بس في نبضة سريعة أو خفقان بسيط من غير ما الدورة الدموية كلها تتأثر. لكن لو الموجة دي وصلت للمحطة الوسطى، يعني الـ AV node، وعبرت منها للـ ventricles، ساعتها الاضطراب مابقاش موضعي، ده انتشر وأجبر البطينين ينقبضوا معاه، وده اللي بنسميه localized focus with secondary ventricular capture. بكده نقدر نقسم الاضطرابات الموضعية بثلاث صور واضحة: بؤرة موضعية بدون تأثير على الوعي أو الضخ، بؤرة بتعمل اضطراب مؤقت في الضخ والوعي، وبؤرة بتبدأ موضعية ثم بتعبر للـ ventricles وتعمم الاضطراب.\n\nطيب ماذا لو المشكلة ما كانتش انتشار من بؤرة، بل انقطاع كامل في التوصيل عند الـ AV node؟ فكر في المريض اللي بيبقى ماشي أو بيتكلم بشكل طبيعي تماماً، وفجأة يقف، يغيب عن الوعي لثواني معدودة، وبعدها يرجع لوعيه فجأة كأن مفيش حاجة حصلت. الموقف ده لو اتشاف من بره من غير فهم طبي، الناس بتفتكره دوخة عابرة أو قلة أكل، مع إنه علامة إكلينيكية خطيرة اسمها Stokes-Adams attack. إيه اللي حصل جوه القلب في الثواني دي؟ التوصيل بين الـ atria والـ ventricles اتقطع فجأة عند الـ AV node، فتوقف ضخ الدم للمخ لحظات، وبمجرد ما يشتغل الـ escape rhythm أو يرجع التوصيل، الدم يوصل تاني والوعي يرجع فوراً.",
+  "pacing_guide": "Defer drug/management lists entirely during syndromic unpacking (aim for ~7–8x expansion over compact classification tables). Spend ~30% tracing localized-to-widespread spatial spread and consolidating the first branch into a crisp 2-axis taxonomy (anatomical extent × functional/consciousness state), ~45% unpacking the next syndrome's bedside presentation (onset, duration, frequency, and real-world misdiagnosis traps), and ~25% linking the observable behavior back to the reversible anatomical or physiological gate.",
+  "structural_recipe": "1. Defer therapy columns and anchor the first syndrome in spatial propagation across an anatomical relay or boundary (localized focus → relay node → bilateral/systemic involvement).\n2. Pause at the taxonomic boundary to consolidate all subtypes of the completed branch along two orthogonal clinical axes (extent of spread × level of awareness/function).\n3. Introduce the contrasting syndrome through its bedside natural history (age group, brief duration, high frequency, abrupt onset/offset) and highlight how lay observers or non-specialists commonly misinterpret it.\n4. Close the causal loop by connecting the transient clinical episode directly back to a reversible circuit-level or channel-level disconnection between central control and target organ.",
+  "subpattern_id": "spatial_propagation_and_circuit_disconnection_classification",
+  "thinking_exemplar": "الجدول في الكتاب بيختصر اضطرابات التوصيل القلبي كقائمة مسميات وأرقام علاجية، وده بيخلي الطالب يحفظها من غير ما يتخيل مسار الإشارة جوه القلب. الأول هفصل العلاج خالص، وهبني الصورة المكانية على محورين: نقطة البداية وهل الإشارة عبرت الحاجز المركزي (AV node) ولا فضلت محصورة في الـ atrium. بعد ما أقفل تصنيف البؤر الموضعية بمقارنة سريعة بين البؤرة المعزولة والبؤرة اللي عبرت للـ ventricles، هنقل للنوع اللي بيحصل فيه انقطاع مفاجئ في المحطة المركزية (complete AV block). هبدأ بالمشهد الإكلينيكي الواقعي — إغماء مفاجئ لثواني ورجوع سريع للوعي ممكن يتشخص غلط على إنه إرهاق أو هبوط بسيط — وبعدها أربط المشهد ده بانقطاع التوصيل الكهربائي مؤقتاً بين الـ atria والـ ventricles.",
+  "title": "Spatial Circuit Progression & Bedside Phenotype Synthesis",
+  "when_to_use": "Use in Internal Medicine, Neurology, Cardiology, Pulmonology, Pathology, or Surgery whenever a textbook compresses spatial disease progression, circuit/pathway interruptions, and drug choices into a static classification table, and learners need to deduce bedside phenotypes and avoid diagnostic pitfalls from anatomical localization before memorizing treatments.",
+  "source_chapter": "ch10_cns",
+  "source_video_id": "10D-NZH-_Tw",
+  "tags": [
+   "spatial_propagation",
+   "drug_deferral_before_mechanism",
+   "category_boundary_consolidation",
+   "clinical_misdiagnosis_trap",
+   "circuit_disconnection_callback"
+  ]
+ },
+ "axis_1_reordering": "The textbook presents a static 2-column lookup table pairing four seizure labels directly with numbered drug choices (Carbamazepine, Lamotrigine, Valproic acid, Ethosuximide) immediately after an unrelated drug adverse-effect fragment. Prof. Fouda completely strips out and defers all drug selection, reorganizing the material strictly around spatial propagation and bedside phenomenology: (1) he finishes the focal branch by tracing how a focal limb discharge crosses central structures to generalize across the contralateral hemisphere, (2) pauses for an explicit 3-subtype synthesis of focal seizures (preserved awareness, lost awareness, secondary generalization) before crossing into generalized seizures, and (3) introduces absence seizures via pediatric age profile, daily frequency, classroom misdiagnosis consequences, and visual observation BEFORE revealing the underlying thalamocortical channel mechanism.",
+ "axis_2_prerequisite": "The textbook assumes the learner already understands what \"localized discharge,\" \"becomes widespread,\" and \"sudden onset of altered consciousness\" mean neuroanatomically. Prof. Fouda grounds the classification in two previously established spatial-physiological foundations: (1) cortical somatotopy and interhemispheric propagation (a unilateral cortical motor focus drives localized involuntary limb contraction, and only becomes generalized when the electrical wave hits the central part and crosses to the opposite hemisphere), and (2) thalamocortical consciousness gating (sustained awareness requires continuous signaling between the central brain and the cortex, which is reversibly suspended when relay-neuron calcium channels open).",
+ "axis_3_causal_deduction": "Prof. Fouda converts static textbook descriptors into two explicit cause-and-effect chains: (1) Spatial spread → Clinical evolution: localized cortical focus fires → isolated involuntary limb movement → wave reaches central structures and recruits the other hemisphere within seconds → whole-body convulsions (secondary generalization); (2) Channel gating → Circuit break → Bedside trap: sudden opening of calcium channels in thalamic relay neurons → relay neurons fire and sever the connection between the central brain and cortex → abrupt, second-long blank stare with unresponsiveness and immediate recovery plus amnesia, repeating up to ~100 times/day → clinically mimics \"daydreaming\" (سراحان), explaining why teachers and parents mistakenly punish affected children instead of recognizing epilepsy.",
+ "axis_4_calm_socratic_chalkboard": "Spatial mental-chalkboard cues: tracing an electrical wave from a single limb's cortical focus to the central relay and across into the opposite hemisphere, and visualizing the thalamocortical link between the central brain and the cortex snapping open and shut during a brief episode. Calm Socratic and observational prompts: directing attention to temporal sequence (\"notice what starts in one limb, then observe how seconds later the entire body becomes involved\"), contrasting awareness states across scenarios (preserved awareness vs. sudden disconnection), and prompting mechanistic recall (\"when a child stares blankly mid-activity, cannot answer when spoken to, and then snaps right back without remembering, what happened inside the relay circuit during those few seconds to disconnect awareness?\").",
+ "axis_5_pacing_profile": {
+  "density_type": "sparse_table_to_rich_spatial_clinical_unpacking",
+  "expansion_ratio": 8,
+  "pacing_rule": "Expand compact classification tables roughly 8x by deferring drug lists, unpacking one spatial-clinical phenotype at a time with temporal progression and real-world misdiagnosis context, consolidating completed branches at category boundaries, and closing each phenotype with its causal circuit mechanism."
+ },
+ "primary_archetype": "spatial_anatomical",
+ "secondary_archetype": "clinical_reasoning_case",
+ "structural_tags": [
+  "spatial_propagation",
+  "drug_deferral_before_mechanism",
+  "category_boundary_consolidation",
+  "clinical_misdiagnosis_trap",
+  "circuit_disconnection_callback"
+ ],
+ "window_id": "10D-NZH-_Tw_w03",
+ "video_id": "10D-NZH-_Tw",
+ "chapter_key": "ch10_cns",
+ "window_role": "clinical_synthesis"
+}

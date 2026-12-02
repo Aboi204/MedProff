@@ -1,0 +1,79 @@
+{
+ "chapter": "02_autonomic",
+ "videos": [
+  {
+   "video_id": "2rsFkNBmkfw",
+   "title": "ANS Pharmacology [01] Review of Physiology | Enhanced Quality",
+   "duration": 1761,
+   "split": "train",
+   "order": 1,
+   "audio_drive_name": "2rsFkNBmkfw.opus"
+  },
+  {
+   "video_id": "i9pZcPXgtFo",
+   "title": "ANS Pharmacology [02] Review of Physiology | Enhanced Quality",
+   "duration": 1778,
+   "split": "train",
+   "order": 2,
+   "audio_drive_name": "i9pZcPXgtFo.opus"
+  },
+  {
+   "video_id": "VluAFc8S1fM",
+   "title": "ANS Pharmacology [03] Adrenergic Receptors | Enhanced Quality",
+   "duration": 2173,
+   "split": "train",
+   "order": 3,
+   "audio_drive_name": "VluAFc8S1fM.opus"
+  },
+  {
+   "video_id": "vvwf7eJ09yU",
+   "title": "ANS Pharmacology [04] Epinephrine | Enhanced Quality",
+   "duration": 4097,
+   "split": "train",
+   "order": 4,
+   "audio_drive_name": "vvwf7eJ09yU.opus"
+  },
+  {
+   "video_id": "kcFQQv0nqDA",
+   "title": "Autonomic Pharmacology (Ar) - Lec 04 - Other direct-acting sympathomimetics",
+   "duration": 4198,
+   "split": "train",
+   "order": 5,
+   "audio_drive_name": "kcFQQv0nqDA.opus"
+  },
+  {
+   "video_id": "H8rE8wl2Ybw",
+   "title": "Autonomic Pharmacology (Ar) - Lec 06 - Alpha adrenergic blockers",
+   "duration": 2720,
+   "split": "holdout",
+   "order": 6,
+   "audio_drive_name": "H8rE8wl2Ybw.opus",
+   "topic_keywords": [
+    "alpha",
+    "blocker"
+   ]
+  }
+ ],
+ "excluded_duplicates": [
+  {
+   "video_id": "WrHuN0hSNEA",
+   "superseded_by": "2rsFkNBmkfw"
+  },
+  {
+   "video_id": "byvnvC3bX4Q",
+   "superseded_by": "i9pZcPXgtFo"
+  },
+  {
+   "video_id": "7kueifZEW-I",
+   "superseded_by": "VluAFc8S1fM"
+  },
+  {
+   "video_id": "vwXHnJznAjE",
+   "superseded_by": "vvwf7eJ09yU"
+  }
+ ],
+ "reserved_unused": [
+  "qS_wgYel4qE"
+ ],
+ "whisper_initial_prompt": "بسم الله الرحمن الرحيم، النهارده في ال autonomic pharmacology هنتكلم عن ال sympathetic وال parasympathetic، وال receptors زي alpha1 و beta2 و Beta-blockers و beta1 و Muscarinic و Alpha و Dopamine و Atropine و enzyme و AChE و block و BLOCKERS و Norepinephrine و Beta و Neostigmine و Urine و Bronchial و Cardiac و Contraction و Duration و Stimulation و hypertension و Release و retention و secretion و Vascular و Adverse و Epinephrine و Therapeutic و Agonist و Bradycardia و Central و Hypotension و Nerve و Paralysis و Peripheral و agonists و disease."
+}

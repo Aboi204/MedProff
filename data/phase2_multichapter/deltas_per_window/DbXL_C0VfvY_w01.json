@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نتكلم عن اضطرابات الكالسيوم أو طرق علاجها، لازم نبتدي بالـ physiology بتاع الـ calcium homeostasis، لأن من غير ما تفهم النظام السليم بيشتغل إزاي، مش هيكون منطقي بالنسبة لك الخلل حصل فين ولا التدخل العلاجي بيصلح إيه. إحنا مش هنشرح كل تفاصيل الـ bone physiology، لكن هناخد القدر اللي يخلينا نبني الصورة صح. تخيل قدامك صفحة مقسومة نصين: النص الشمال فيه الصورة الكبيرة من بعيد، وهو الـ homeostatic axis بتاع الكالسيوم، والنص اليمين هنركن فيه التفاصيل الدقيقة بتاعة استجابة كل نسيج لما نوصلها. إيه الفرق بين النصين؟ مفيش فرق في الموضوع نفسه، لكن النظرة من بعيد بتوريك مين القائد ومين المنفذ. القصة بتبتدي من الـ parathyroid glands الموجودة جنب الـ thyroid، واللي اسمها نفسه بيعرفك مكانها التشريحي المميز. الغدد دي بتحتوي على مستقبل حساس جداً اسمه calcium-sensing receptor أو CaSR بيقيس مستوى الـ ionized calcium في الدم لحظة بلحظة. بمجرد ما الكالسيوم يقل، هل الجسم هيستنى أيام على ما يمتص كالسيوم جديد من الأكل؟ طبعاً لا، فبيحصل تقسيم عمل منظم عشان مفيش خطوة تتعطل. في الدقايق والساعات الأولى، الـ parathyroid hormone أو PTH يتولى الإنقاذ السريع في الكلى والعظم عشان يمنع الهبوط الحاد. وفي نفس الوقت، الـ PTH بينشط إنزيم 1-alpha-hydroxylase في الكلى عشان يحول الـ vitamin D للصورة النشطة calcitriol، عشان يبدأ المرحلة التانية الممتدة ويزود امتصاص الكالسيوم من الأمعاء ويحافظ على التوازن على المدى الطويل.",
+  "pacing_guide": "Allocate a ~6x expansion factor for the opening foundation relative to terse textbook drug/disease bullets. Keep the scope strictly selective—teach only the baseline physiological command loop and temporal phases required to make downstream pathology or therapeutics obvious, while deferring fine histological or cellular minutiae to a dedicated follow-up zone.",
+  "structural_recipe": "1. Defer clinical interventions/drugs and present a brief macro roadmap placing baseline physiology first. 2. Explicitly justify why the intact physiological mechanism is required before pathology or therapeutics, while selectively scoping out irrelevant encyclopedic detail. 3. Divide the mental chalkboard into two panels: Left = Macro Control Axis (zoomed-out big picture), Right = Micro Target-Organ Timeline (detailed local changes), explicitly parking fine details in the right panel. 4. Trace the macro axis strictly top-down (sensor/command center -> intermediate relay/gland -> target effector), unpacking anatomical specificity and medical root words. 5. Frame multi-mediator regulation as a clean, non-overlapping temporal division of labor split at a sharp physiological inflection point (Phase 1 preparation/rapid rescue -> handoff -> Phase 2 trigger/sustained maintenance).",
+  "subpattern_id": "macro_axis_before_intervention_two_panel_relay",
+  "thinking_exemplar": "الكتاب بدأ مباشرة بعرض أسباب اضطراب الكالسيوم وأدوية علاجه في صورة نقاط منفصلة، لكن الطالب لن يفهم منطق الخلل المرضي أو التدخل العلاجي بدون رؤية الحلقة التنظيمية السليمة أولاً. لذلك سأؤجل التفاصيل المرضية وأبدأ بوضع خريطة فسيولوجية انتقائية تقتصر على ما يخدم الفهم الإكلينيكي لاحقاً. سأقسم اللوحة الذهنية إلى مساحتين: مساحة للصورة الكبرى توضح محور الاستشعار والاستجابة (Calcium-sensing axis)، ومساحة مجاورة للتفاصيل الزمنية على مستوى الأعضاء المستهدفة حتى لا تتداخل المستويات. سأوضح أولاً كيف يرصد الـ parathyroid gland انخفاض الـ ionized calcium عبر الـ CaSR، ثم أشرح تقسيم العمل الزمني المنطقي: كيف يتولى الـ PTH الإنقاذ السريع في الكلى والعظم، ثم يسلم المرحلة الممتدة لـ calcitriol عبر تنشيط 1-alpha-hydroxylase في الكلى لامتصاص الكالسيوم من الأمعاء.",
+  "title": "Macro Homeostatic Axis & Temporal Relay Before Clinical Intervention",
+  "when_to_use": "Use when the source textbook jumps directly into drug mechanisms, therapeutic indications, or disease perturbations of a multi-organ regulatory system (endocrine, renal, cardiovascular, hematologic, or metabolic) without first establishing the intact top-down homeostatic axis and its time-phased division of labor.",
+  "source_chapter": "ch09_endocrine",
+  "source_video_id": "DbXL_C0VfvY",
+  "tags": [
+   "macro_before_micro",
+   "physiology_before_pharmacology",
+   "two_panel_chalkboard",
+   "top_down_axis_hierarchy",
+   "temporal_division_of_labor",
+   "selective_scoping"
+  ]
+ },
+ "axis_1_reordering": "The textbook excerpt starts mid-stream with dense, fragmented bullet points on oral contraceptive mechanisms of action (-ve feedback on LH/FSH, endometrial changes, cervical mucus), jumps to an unrelated ACTH summary, and ends with clinical uses of FSH (infertility/IVF). Prof. Fouda completely inverts this linear textbook order: he withholds all drug mechanisms and clinical uses, opens with a macro curriculum roadmap (physiology -> agonists/contraceptives -> blockers/antagonists), and dedicates the entire opening segment to selectively reconstructing the intact physiological system before any pharmacological intervention is mentioned. Within physiology itself, he splits the subject into a zoomed-out control axis first and defers microscopic follicular/endometrial details to a second, separate conceptual block.",
+ "axis_2_prerequisite": "Before the textbook's '-ve feedback on LH and FSH' or 'ovulation stimulation' can make sense, he builds two essential layers: (1) The top-down neuroendocrine hierarchy: Hypothalamus (contextualized alongside appetite and thermoregulation) -> GnRH -> specifically the anterior lobe of the pituitary -> two pituitary gonadotropins (FSH and LH), including root-word unpacking ('gonado-' for testis/ovary in both sexes; '-tropin' for stimulator); and (2) The baseline 28-day (4-week) ovarian timeline, defining the progression from primordial follicle to mature Graafian follicle, mid-cycle rupture at Day 14, ovum release, and remaining follicular cells.",
+ "axis_3_causal_deduction": "Rather than listing hormone names and cycle days as isolated facts, he frames them through functional necessity and causal handoffs: (1) Physiology-to-pharmacology causality—understanding the intact control loop makes it logically predictable where drugs intervene; (2) Dual-zoom equivalence—explaining that the HPO axis and menstrual cycle are not two separate subjects to memorize, but wide-angle vs. zoomed-in views of the same process; and (3) Non-overlapping division of labor—deducing why two separate gonadotropins exist by assigning FSH sole responsibility for Weeks 1–2 (maturing the primordial follicle up to the threshold of ovulation readiness at Day 14) and handing off at mid-cycle to LH for Weeks 3–4 (triggering Graafian follicle rupture, ovum release, and governing the remnant cells).",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic inquiry and spatial chalkboard scaffolding observed (with all personal slang/catchphrases and viva/exam-level commentary removed): (1) Self-posed clarifying question: 'What is the difference between the hypothalamic-pituitary-ovarian axis and the menstrual cycle?' answered via a camera-zoom analogy (viewing the big picture from afar vs. zooming into fine local details); (2) Two-panel mental chalkboard layout: explicitly instructing the learner to visualize a single page divided into two distinct blocks—left block for the macro neuroendocrine axis, right block for detailed ovarian/menstrual events—while deliberately parking microscopic follicle details on the right panel to keep the left panel uncluttered; (3) Vertical anatomical descent: tracing the signal top-down from the brain (hypothalamus) to the anterior pituitary and down to the gonads; and (4) Sequential relay visualization: splitting the 28-day timeline cleanly at Day 14 into two consecutive phases of preparation and trigger.",
+ "axis_5_pacing_profile": {
+  "density_type": "high_scaffolding_prerequisite_foundation",
+  "expansion_ratio": 6.5,
+  "pacing_rule": "Before presenting pharmacological mechanisms, therapeutic indications, or pathological disruptions of a regulatory axis, pause to apply a ~6x expansion dedicated to the intact top-down physiological hierarchy and its temporal phases, using a two-zone (macro-axis vs. micro-timeline) spatial layout while deferring fine histological details until the macro handoffs are established."
+ },
+ "primary_archetype": "homeostatic_axis",
+ "secondary_archetype": "pathway_cascade",
+ "structural_tags": [
+  "macro_before_micro",
+  "physiology_before_pharmacology",
+  "two_panel_chalkboard",
+  "top_down_axis_hierarchy",
+  "temporal_division_of_labor",
+  "selective_scoping"
+ ],
+ "window_id": "DbXL_C0VfvY_w01",
+ "video_id": "DbXL_C0VfvY",
+ "chapter_key": "ch09_endocrine",
+ "window_role": "opening_foundation"
+}

@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما ندخل في تفاصيل أمراض الكبد وأنماط التلف الخلوي، خلينا ناخد دقيقتين نبني فيهم الأساس التشريحي والفسيولوجي اللي هيخلينا نفهم التقسيمات دي بسهولة من غير حفظ. لو أخدنا مقطع صغير في الـ liver تحت الميكروسكوب وكبرناه شوية، هنلاقي أنسجة الكبد متنظمة في وحدات متكررة، والوحدة الوظيفية اللي بتهمنا في توزيع الدم اسمها hepatic acinus. طبعاً الكبد فيه مكونات تانية زي الـ biliary tract اللي اتكلمنا عنها قبل كده، لكن وقفتنا النهاردة مع مسار الدم نفسه بين نقطتين ثابتتين: مدخل الدم عند الـ portal triad، ومخرج الدم عند الـ central vein. لو رسمنا خط مستقيم بيوصل بين المدخل والمخرج وقسمناه لتلات مناطق متتالية، هنلاقي المنطقة الأولى القريبة من المدخل اسمها Zone 1 أو periportal zone، وبعدها في النص Zone 2، وفي الطرف الأخير جنب المخرج Zone 3 أو centrilobular zone. دلوقتي اسأل نفسك سؤال بسيط من الـ physiology: الدم اللي داخل من الـ portal triad محمل بأعلى نسبة أكسجين وغذاء، وكل ما يتحرك ناحية الـ central vein الخلايا بتستهلك الأكسجين ده تدريجياً. معنى كده إن Zone 1 هي الأغنى بالأكسجين، وبالتالي هي أول محطة بتستقبل أي مواد جاية مع الدم، في حين إن Zone 3 بتوصلها أقل كمية أكسجين فتبقى أضعف منطقة لو حصل نقص في التروية الدموية ويبان فيها الـ ischemic necrosis أولاً. بعد ما رتبنا المناطق التلاتة بالمنطق المكاني ده، هننقل دلوقتي لتصنيف الأمراض اللي بتضرب كل منطقة.",
+  "pacing_guide": "Spend 2–3 minutes at the start of any organ-based classification or pharmacology topic to build the macro-to-micro spatial hierarchy before introducing a single drug table, disease list, or numerical cutoff (~2.5x–3x expansion over compressed textbook opening lines). Keep each spatial layer strictly paired with one functional output and one anchoring mnemonic/gradient, then transition cleanly to the detailed comparative table.",
+  "structural_recipe": "1. Situate the topic within the broader course roadmap and explicitly activate prior basic-science knowledge (anatomy/histology/physiology).\n2. Start at macro-organ topography and take an explicit cross-section to separate compartments.\n3. Exclude previously mastered compartments (e.g., autonomic medulla) to narrow cognitive focus onto the target layer.\n4. Magnify the target compartment into ordered concentric or sequential spatial zones (outer-to-inner or inflow-to-outflow).\n5. Map each spatial zone 1-to-1 onto its primary functional output or vulnerability using a zero-friction mnemonic or physiological gradient, clarifying exact terminology (e.g., endogenous molecule vs class name).\n6. Summarize the full spatial-functional alignment once from start to finish and bridge into the comparative textbook details.",
+  "subpattern_id": "macro_to_micro_zonal_mapping",
+  "thinking_exemplar": "النص الطبي هنا يقفز مباشرة إلى جدول تصنيف أنماط الـ hepatic necrosis دون بناء الخريطة التشريحية الميكروسكوبية. بدلاً من حفظ القائمة، سأبدأ بتموضع الموضوع داخل وحدة وظيفية واضحة عبر تقريب مكاني تدريجي: من الـ liver كعضو كامل إلى الـ hepatic acinus الممتد بين الـ portal triad والـ central vein. سأستبعد أولاً مسار الـ biliary drainage لتثبيت التركيز على التدرج الدموي، ثم أرسم على السبورة الذهنية ثلاث مناطق متتالية من مدخل الدم إلى مخرجه (Zone 1, Zone 2, Zone 3). وبدمج مبدأ فيزيولوجي معروف للطالب وهو تناقص الـ oxygen tension كلما ابتعدنا عن الـ portal triad، يستنتج الطالب تلقائياً لماذا تتأثر Zone 1 بالسموم المحمولة بالدم ولماذا تصبح Zone 3 عرضة للـ ischemic injury، قبل الانتقال لأي تصنيف مرضي.",
+  "title": "Macro-to-Micro Spatial Zoom & Zonal Function Mapping",
+  "when_to_use": "Use at the opening of a chapter or lecture when the textbook jumps directly into comparative drug tables, potency ratios, disease lists, or MCQs that presuppose the learner already visualizes the organ's macro-to-micro anatomy, histological layering, and regional functional division.",
+  "source_chapter": "ch09_endocrine",
+  "source_video_id": "31sPXCuMfu8",
+  "tags": [
+   "macro_to_micro_zoom",
+   "spatial_zonal_mapping",
+   "compartment_exclusion",
+   "paired_positional_mnemonic",
+   "foundational_histology_bridge",
+   "endogenous_vs_drug_naming"
+  ]
+ },
+ "axis_1_reordering": "The textbook excerpt opens directly with comparative glucocorticoid potency/equivalent-dose tables (dexamethasone, betamethasone, hydrocortisone, aldosterone) and MCQs. Dr. Fouda completely defers the drug comparison table and opens with a macro-to-micro inverted scaffold: (1) situating the topic within the Endocrine chapter sequence (after diabetes and thyroid, before calcium/bone/sex hormones), (2) anchoring gross anatomy (suprarenal glands above both kidneys), (3) bisecting the gland into inner medulla (explicitly deferred as already covered under autonomic catecholamines) vs outer cortex, (4) zooming into the three concentric histological layers of the cortex from outer to inner, (5) compressing the layer-to-hormone mapping via paired 3-letter mnemonics (GFR <-> ACT), and (6) only then bridging forward to the steroid classes on the next page.",
+ "axis_2_prerequisite": "Before touching any exogenous steroid pharmacology, Dr. Fouda builds three missing basic-science prerequisites absent from the textbook excerpt: (1) Gross anatomy of the paired suprarenal glands atop the right and left kidneys; (2) Anatomical-functional separation of the adrenal medulla (catecholamines: adrenaline/noradrenaline) from the adrenal cortex (steroids); (3) First-year histology of the three concentric cortical zones—zona glomerulosa, zona fasciculata, and zona reticularis—coupled with the biochemical naming distinction between endogenous cortisol (ending in -ol) and the broader drug/class label cortisone/glucocorticoids, plus specifying that reticularis secretes androgens (testosterone) rather than all sex hormones.",
+ "axis_3_causal_deduction": "Rather than presenting three Latin layer names and three steroid families as unlinked memorization lists, Dr. Fouda converts the spatial architecture into deterministic directional lookup: moving strictly from outermost to innermost aligns each histological layer 1-to-1 with its secretory product. He eliminates ambiguity by contrasting the already-known autonomic medulla against the newly examined cortex, grounds the endogenous glucocorticoid identity in its chemical suffix (-ol in cortisol vs -one in cortisone), and constructs a zero-cost positional lock by pairing a previously mastered renal acronym (GFR: Glomerulosa, Fasciculata, Reticularis) sequentially with the output acronym (ACT: Aldosterone, Cortisol/Cortisone, Testosterone) so recalling the spatial order automatically deduces the hormone.",
+ "axis_4_calm_socratic_chalkboard": "Spatial mental-chalkboard cues: (1) Visualizing left and right kidneys with two suprarenal glands perched on top; (2) Slicing a coronal/cross-section through the gland to separate the central medulla from the surrounding yellow cortex; (3) Drawing a square magnification box over the cortex and zooming in to reveal three concentric layers arranged strictly from outermost to innermost; (4) Writing two parallel three-letter anchors (G-F-R beside A-C-T) to bind layer order to hormone output. Calm Socratic prompts: inviting the learner to slice the gland mentally (\"لو أخدت cross section أو coronal section في الـ suprarenal gland هتكتشف إنها...\"), zoom into a magnified patch (\"لو ناخد المربع ده ونكبره نعمل magnification\"), recall early histology (\"لو رجعت للـ histology بتاع سنة أولى\"), and prompt each layer's identity and product sequentially before revealing the next (\"الطبقة الأولى دي لو بترسمها هتبقى اسمها إيه وهتطلع إيه؟\"). All personal catchphrases and exam-facing remarks are stripped.",
+ "axis_5_pacing_profile": {
+  "density_type": "foundational_spatial_scaffolding",
+  "expansion_ratio": 2.7,
+  "pacing_rule": "When opening a chapter whose textbook immediately presents comparative tables or high-density facts, expand the implicit anatomical and histological prerequisites by ~2.5x–3x (~550 words of calm spatial narration) to lock in a visual organ-to-zone-to-product map before introducing any quantitative table or drug comparisons."
+ },
+ "primary_archetype": "spatial_anatomical",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "macro_to_micro_zoom",
+  "spatial_zonal_mapping",
+  "compartment_exclusion",
+  "paired_positional_mnemonic",
+  "foundational_histology_bridge",
+  "endogenous_vs_drug_naming"
+ ],
+ "window_id": "31sPXCuMfu8_w01",
+ "video_id": "31sPXCuMfu8",
+ "chapter_key": "ch09_endocrine",
+ "window_role": "opening_foundation"
+}

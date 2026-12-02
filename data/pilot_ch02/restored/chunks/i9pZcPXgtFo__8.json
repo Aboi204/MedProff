@@ -1,0 +1,332 @@
+{
+ "chunk_id": "i9pZcPXgtFo#8",
+ "video_id": "i9pZcPXgtFo",
+ "status": "passed",
+ "verbatim_ratio": 0.9622,
+ "segments": [
+  {
+   "id": 504,
+   "start": 1661.7,
+   "end": 1665.79,
+   "text": "وانت عارف ان دول الـ primary transmitter"
+  },
+  {
+   "id": 505,
+   "start": 1665.79,
+   "end": 1669.79,
+   "text": "قد يوجد transmitters تانية في الـ nerve ending"
+  },
+  {
+   "id": 506,
+   "start": 1669.79,
+   "end": 1672.79,
+   "text": "سواء Sympathetic او Parasympathetic"
+  },
+  {
+   "id": 507,
+   "start": 1672.79,
+   "end": 1673.79,
+   "text": "ما هيش الـ primary"
+  },
+  {
+   "id": 508,
+   "start": 1673.79,
+   "end": 1681.79,
+   "text": "عارف مفيش اي nerve ending فيه transmitter واحد افجأك اي nerve ending بيبقى فيه transmitter"
+  },
+  {
+   "id": 509,
+   "start": 1682.49,
+   "end": 1690.86,
+   "text": "والباقي ده نسميه co-transmitters co يعني مساعدة وزفتها regulation وزفتها تساعد الـ primary transmitter"
+  },
+  {
+   "id": 510,
+   "start": 1691.86,
+   "end": 1694.86,
+   "text": "ففي حالة الـ parasympathetic system الـ primary transmitter اسمه ايه؟"
+  },
+  {
+   "id": 511,
+   "start": 1694.86,
+   "end": 1702.06,
+   "text": "المساعدين اللي جنبه دول اسمهم ايه دول اسمهم co-transmitters مين هم اهم"
+  },
+  {
+   "id": 512,
+   "start": 1702.06,
+   "end": 1706.2,
+   "text": "حاجة الـ angiotensin الـ ATP الـ purines الـ histamine الـ serotonin"
+  },
+  {
+   "id": 513,
+   "start": 1706.2,
+   "end": 1711.48,
+   "text": "substance P dopamine وغيرهم كتير طب هل دول بيخرجوا لهم receptor"
+  },
+  {
+   "id": 514,
+   "start": 1711.48,
+   "end": 1717.66,
+   "text": "الاجابة ياس لهم receptor بس الـ receptor ده هيبقى وظيفته regulatory"
+  },
+  {
+   "id": 515,
+   "start": 1717.66,
+   "end": 1723.12,
+   "text": "وظيفته ينظم حركة الـ primary transmitter يبقى اخر حاجة عشان"
+  },
+  {
+   "id": 516,
+   "start": 1723.12,
+   "end": 1738.12,
+   "text": "نلخص بقى يبقى اي عصب عندك في جسمك sympathetic او parasympathetic قد يوجد فيه transmitters اخرى غير الـ primary transmitter وفي الحالة دي نسميها co-transmitters ووظيفتها regulation of the primary transmitter"
+  },
+  {
+   "id": 517,
+   "start": 1738.12,
+   "end": 1743.12,
+   "text": "طيب واذا عندي system او tissue مفيهاش لا para ولا فيها sympathetic"
+  },
+  {
+   "id": 518,
+   "start": 1743.12,
+   "end": 1744.12,
+   "text": "هل ده ممكن؟"
+  },
+  {
+   "id": 519,
+   "start": 1744.12,
+   "end": 1748.12,
+   "text": "هنسميها NANC system زي الـ enteric nervous system اللي في الـ intestine"
+  },
+  {
+   "id": 520,
+   "start": 1748.12,
+   "end": 1752.12,
+   "text": "وفي الحالة دي ما يبقاش فيه لا acetylcholine ولا noradrenaline ولا adrenaline"
+  },
+  {
+   "id": 521,
+   "start": 1752.12,
+   "end": 1758.12,
+   "text": "انما هيبقى المجوريتي الحاجات اللي بتحركه غالبا هي الـ co-transmitters اللي موجودة دي"
+  },
+  {
+   "id": 522,
+   "start": 1758.12,
+   "end": 1760.15,
+   "text": "شوفكم ان شاء الله في الفيديو اللي جاي"
+  },
+  {
+   "id": 523,
+   "start": 1760.15,
+   "end": 1764.15,
+   "text": "اكلمك بقى على الايه على الـ cholinergic receptor بالتفصيل"
+  },
+  {
+   "id": 524,
+   "start": 1764.15,
+   "end": 1776.59,
+   "text": "بـ muscarinic M1 M2 M3 وكلمك على الـ adrenergic alpha1 و alpha2 و beta1 و beta2 و beta3 وظيفهم واماكنهم ونبني عليهم الادوية ونبتدي الـ pharmacology ان شاء الله"
+  }
+ ],
+ "term_fixes": [
+  {
+   "from": "البرامري ترانسيمتر",
+   "to": "الـ primary transmitter"
+  },
+  {
+   "from": "ترانسيمتر زتانية",
+   "to": "transmitters تانية"
+  },
+  {
+   "from": "النيرف اندنج",
+   "to": "الـ nerve ending"
+  },
+  {
+   "from": "البرامري",
+   "to": "الـ primary"
+  },
+  {
+   "from": "نيرف اندنج",
+   "to": "nerve ending"
+  },
+  {
+   "from": "ترانسمتر",
+   "to": "transmitter"
+  },
+  {
+   "from": "co-transmiters",
+   "to": "co-transmitters"
+  },
+  {
+   "from": "البرمتر",
+   "to": "الـ primary transmitter"
+  },
+  {
+   "from": "البراثيتيك سيستيمي",
+   "to": "الـ parasympathetic system"
+  },
+  {
+   "from": "كوترانسيمتر",
+   "to": "co-transmitters"
+  },
+  {
+   "from": "الانجيوتنزين",
+   "to": "الـ angiotensin"
+  },
+  {
+   "from": "الاتبي",
+   "to": "الـ ATP"
+  },
+  {
+   "from": "البيورينز",
+   "to": "الـ purines"
+  },
+  {
+   "from": "الهستامين",
+   "to": "الـ histamine"
+  },
+  {
+   "from": "السيروتونين",
+   "to": "الـ serotonin"
+  },
+  {
+   "from": "سابستانسبي",
+   "to": "substance P"
+  },
+  {
+   "from": "دوبامين",
+   "to": "dopamine"
+  },
+  {
+   "from": "ريسبتور",
+   "to": "receptor"
+  },
+  {
+   "from": "الريسبتور",
+   "to": "الـ receptor"
+  },
+  {
+   "from": "ريديولاتوري",
+   "to": "regulatory"
+  },
+  {
+   "from": "البريمري ترانسيمتر",
+   "to": "الـ primary transmitter"
+  },
+  {
+   "from": "سيباستيك",
+   "to": "sympathetic"
+  },
+  {
+   "from": "بارا سيباستيك",
+   "to": "parasympathetic"
+  },
+  {
+   "from": "ترانسيميترز",
+   "to": "transmitters"
+  },
+  {
+   "from": "كو ترانسيميترز",
+   "to": "co-transmitters"
+  },
+  {
+   "from": "ريجوليشن اوف زي بريمري ترانسيميتر",
+   "to": "regulation of the primary transmitter"
+  },
+  {
+   "from": "سيستم",
+   "to": "system"
+  },
+  {
+   "from": "تشو",
+   "to": "tissue"
+  },
+  {
+   "from": "لسبارة",
+   "to": "لا para"
+  },
+  {
+   "from": "سيبهال",
+   "to": "sympathetic"
+  },
+  {
+   "from": "نانكي سيستم",
+   "to": "NANC system"
+  },
+  {
+   "from": "الانتريك نيربا سيستم",
+   "to": "الـ enteric nervous system"
+  },
+  {
+   "from": "الانتستان",
+   "to": "الـ intestine"
+  },
+  {
+   "from": "لأسيطايل كولين",
+   "to": "لا acetylcholine"
+  },
+  {
+   "from": "نور ادرينالين",
+   "to": "noradrenaline"
+  },
+  {
+   "from": "ادرينالين",
+   "to": "adrenaline"
+  },
+  {
+   "from": "الكوترانسيميترز",
+   "to": "الـ co-transmitters"
+  },
+  {
+   "from": "الكولينيرجيك ريسبتور",
+   "to": "الـ cholinergic receptor"
+  },
+  {
+   "from": "بمسكرينك",
+   "to": "بـ muscarinic"
+  },
+  {
+   "from": "ام واحد",
+   "to": "M1"
+  },
+  {
+   "from": "ام اتنين",
+   "to": "M2"
+  },
+  {
+   "from": "ام ثلاثة",
+   "to": "M3"
+  },
+  {
+   "from": "الادرانيرجيك",
+   "to": "الـ adrenergic"
+  },
+  {
+   "from": "الفة واحد",
+   "to": "alpha1"
+  },
+  {
+   "from": "الفة اثنين",
+   "to": "alpha2"
+  },
+  {
+   "from": "بيتا واحد",
+   "to": "beta1"
+  },
+  {
+   "from": "بيتا اثنين",
+   "to": "beta2"
+  },
+  {
+   "from": "بيتا ثلاثة",
+   "to": "beta3"
+  },
+  {
+   "from": "الفرباكولوجي",
+   "to": "الـ pharmacology"
+  }
+ ]
+}
