@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "تخيل إنك واقف في الاستقبال وداخل عليك مريض بيعاني من acute dyspnea شديدة ونسبة الأكسجين عنده بتقل بسرعة. لو الأكسجين العادي ما كفاش، أول تدخل بنفكر فيه هو positive-pressure ventilation عشان نفتح الحويصلات الهوائية ونحافظ على تبادل الغازات. لكن قبل ما تاخد القرار ده، لازم تفهم القاعدة الميكانيكية الأساسية: الجهاز ده بيدفع الهواء تحت ضغط موجب جوه القفص الصدري، وده بيرفع الـ intrathoracic pressure بشكل واضح. هنا بقى يظهر السؤال الأهم: هل كل حالات ضيق التنفس الحاد سببها واحد؟ الحقيقة لأ، لأن نفس الأعراض ممكن تحصل لو المريض عنده pulmonary edema، وممكن تحصل لو عنده تمزق في الغشاء المحيط بالرئة يعني pneumothorax. تخيل إنك وصلت المريض على ضغط موجب قبل ما تفحص الصدر أو تتأكد بالأشعة إن مفيش pneumothorax؛ الهواء اللي بتدفعه هيتسرب من مكان التمزق ويتجمع جوه الـ pleural cavity المغلق كأنه بيتنفخ زي البالونة، وبدل ما تفتح الرئة هتضغط عليها وعلى الأوعية الكبيرة وتدخل المريض في obstructive shock. وبنفس المنطق السببي، لازم تسأل هل المريض عمل thoracic surgery أو منظار في المريء خلال الفترة القريبة، لأن أي غرزة أو التئام لسه ضعيف في حيز مغلق زي الصدر ممكن يتفتح تحت الضغط الموجب ويسبب تسريب هوائي خطير في الـ mediastinum. لذلك دايماً في الطوارئ بنفكر في خطوتين قبل أي تدخل: استبعاد السبب العكسي اللي ليه نفس الأعراض، وحماية التجاويف الحرجة من أي زيادة غير محسوبة في الضغط.",
+  "pacing_guide": "Allocate ~25% of the segment to establishing the therapeutic hierarchy and single core mechanistic hazard, then expand ~75% into deliberate bedside diagnostic checkpoints, temporal healing windows, and spatial 'what-if' consequence walkthroughs for each high-risk mimic or closed compartment.",
+  "structural_recipe": "1. Establish the clinical intervention hierarchy (preferred definitive/targeted option vs. fallback) and urgency window. 2. Derive the single dominant systemic/mechanical hazard directly from the intervention's mechanism. 3. Convert flat contraindications into a sequential bedside rule-out protocol: (a) rule out the acute lethal mimic that shares the same presenting symptom via opposing pathology, (b) screen the temporal healing window of recent bleeding or surgery where a fragile physiological seal can reopen, and (c) protect non-expandable critical anatomical compartments where small leaks cause catastrophic failure.",
+  "subpattern_id": "clinical_synthesis_mimic_and_contraindication_deduction",
+  "thinking_exemplar": "المحتوى العلمي بيعرض موانع استخدام التدخل العلاجي كجدول حفظ منفصل عن الفسيولوجيا والتشخيص السريري. لتدريس الحالة بعمق، هعيد ترتيب التسلسل لمنطق الطوارئ: أبدأ بالهدف الأساسي من التدخل positive-pressure ventilation مقارنة بالوسائل الأبسط، وأربطه مباشرة بالخطر الميكانيكي الوحيد اللي بيصنعه وهو رفع الضغط جوه القفص الصدري intrathoracic pressure. بعدين أبني الأساس التشريحي قبل سرد الموانع: إن التجويف الصدري حيز مغلق، وإن ضيق التنفس الحاد acute dyspnea ممكن ينتج عن فشل امتلاء الحويصلات أو عن تمزق في الغشاء البلوري. من هنا أستنتج الموانع سببياً كفحص سريري متسلسل: استبعاد الـ pneumothorax أولاً، ثم فحص تاريخ جراحات الصدر أو المريء الحديثة اللي لسه جدارها ضعيف، لأن دفع هواء بضغط موجب هيحول التسريب البسيط لانهيار رئوي وضغط على القلب.",
+  "title": "Bedside Triage & Mimic-Exclusion Contraindication Reasoning",
+  "when_to_use": "Use when teaching high-stakes medical interventions (drugs, mechanical support, or emergency procedures) where the textbook presents a flat list of contraindications or comparisons, and where an identical presenting syndrome can arise from two opposite underlying pathologies.",
+  "source_chapter": "ch06_blood",
+  "source_video_id": "N0tPfozwFzc",
+  "tags": [
+   "bedside_triage",
+   "mimic_differential",
+   "mechanism_to_contraindication",
+   "critical_compartment_risk",
+   "therapeutic_hierarchy",
+   "what_if_inversion"
+  ]
+ },
+ "axis_1_reordering": "Rather than following the textbook's static taxonomic tables (source/chemistry -> mechanism -> uses -> an organ-by-organ contraindications checklist), he reorders the material into a live emergency-room decision sequence: (1) intervention triage (PCI first when available, fibrinolytics within the <1h door-to-needle window, preferring fibrin-specific alteplase/tenecteplase over non-specific streptokinase/urokinase), (2) mechanism-to-hazard bridge (local thrombus lysis vs. systemic plasminogen activation causing systemic bleeding, plus bacterial origin causing allergy/fever/hypotension), and (3) a prioritized bedside rule-out cascade (CT to exclude hemorrhagic stroke -> 3-month hemorrhagic stroke history -> 6-month brain/eye surgery -> aortic dissection mimicking MI chest pain -> active bleeding in critical organs), compressing low-yield GI/renal/gynecological bullets while deeply expanding fatal diagnostic traps.",
+ "axis_2_prerequisite": "Before listing contraindications, he builds three foundational concepts absent from the textbook table: (1) Symptom-to-pathology non-uniqueness—identical clinical presentations (hemiplegia in stroke; central chest pain in MI) can stem from opposite vascular events (lumen occlusion by a thrombus vs. vessel rupture/hemorrhage or intimal wall tearing/aortic dissection); (2) Compartmental fragility—healed vascular sites (post-hemorrhage or post-laser eye/brain surgery) rely on fragile fibrin seals for months inside closed, non-expandable compartments (cranium, globe); and (3) Systemic vs. localized enzyme activation—circulating plasminogen throughout whole blood versus thrombus-bound fibrin specificity.",
+ "axis_3_causal_deduction": "He converts drug rankings, side effects, and contraindication lists into strict cause-and-effect chains: (1) Non-specific plasminogen activation -> circulating plasmin degrades systemic clotting factors -> widespread systemic bleeding, whereas fibrin-specific agents localize to the thrombus -> minimal systemic bleed; (2) Bacterial origin of streptokinase -> foreign-protein immune/histamine response -> allergy, fever, hypotension -> prophylactic antihistamine; (3) Any clot-dissolving agent removes hemostatic plugs -> therefore, if hemiplegia is actually hemorrhagic stroke (or recent 3-month brain bleed), or if central chest pain is actually a longitudinal tear in the aortic intima with blood dissecting between wall layers, or if the patient had brain/eye laser surgery within 6 months, dissolving the sealing plug inevitably reactivates lethal hemorrhage in a closed critical compartment.",
+ "axis_4_calm_socratic_chalkboard": "Core calm Socratic and spatial chalkboard techniques (stripped of colloquial catchphrases and MCQ/exam framing): (1) Clinical role-projection thought experiment ('Imagine you are in the ER receiving a patient with cerebral stroke or myocardial infarction and about to administer a clot-dissolving agent'); (2) Pathological inversion 'what-if' prompts ('What if the artery is not blocked by a clot, but ruptured and bleeding into the brain—what happens the moment you give an agent that dissolves clots?', and 'If you treat an MI without checking the past 3 months, how does saving the heart reopen the old brain bleed and cause hemiplegia?'); (3) Spatial mental-chalkboard imagery: contrasting an occluded cerebral lumen vs. blood leaking into parenchyma; drawing the aortic wall with a longitudinal intimal tear where blood enters between wall layers and inflates the aorta like a balloon; and picturing delicate sealed laser-surgery sites inside the closed compartments of the brain and eye reopening under fibrinolysis.",
+ "axis_5_pacing_profile": {
+  "density_type": "selective_deep_expansion",
+  "expansion_ratio": 3.2,
+  "pacing_rule": "Move briskly through therapeutic hierarchy and selectivity rationale (~25%), then slow down ~3x on high-mortality contraindications by walking step-by-step through bedside diagnostic verification, temporal vulnerability windows, and spatial 'what-if' failures while omitting low-stakes checklist items."
+ },
+ "primary_archetype": "clinical_reasoning_case",
+ "secondary_archetype": "disease_to_management",
+ "structural_tags": [
+  "bedside_triage",
+  "mimic_differential",
+  "mechanism_to_contraindication",
+  "critical_compartment_risk",
+  "therapeutic_hierarchy",
+  "what_if_inversion"
+ ],
+ "window_id": "N0tPfozwFzc_w03",
+ "video_id": "N0tPfozwFzc",
+ "chapter_key": "ch06_blood",
+ "window_role": "clinical_synthesis"
+}

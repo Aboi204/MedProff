@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نقارن بين نوعي الـ hyperbilirubinemia، خلينا نثبت قاعدة فسيولوجية مهمة جداً: تركيز الـ bilirubin الطبيعي في الدم قليل جداً، تقريباً من 0.2 إلى 1.2 mg/dL، وده معناه إن الهامش الطبيعي ضيق، وأي زيادة بسيطة فوق الحد ده بتنقل المريض بسرعة لمرحلة الـ clinical jaundice. هل الارتفاع البسيط في البداية بيعمل مشاكل في كل أجهزة الجسم؟ لأ، لأن التأثير بيفضل محصور في مسار الاستقلاب والإخراج، ومالوش علاقة مباشرة بوظيفة الـ myocardium أو الـ insulin balance مثلاً، فبنستبعد الحاجات دي تماماً من تركيزنا. دلوقتي لو تخيلنا جدول مقارنة على سبورة قدامنا، وحطينا في العمود الأول الـ unconjugated bilirubin وفي العمود التاني الـ conjugated bilirubin، مش هنحفظ الصفوف، هنبنيها خطوة بخطوة. أول صف هو أصل الحكاية: الـ unconjugated بيكون lipophilic وماسك في الـ albumin، بينما الـ conjugated بيكون water-soluble. ابني على السطر ده الآلية فوراً: بما إن الأول ماسك في الـ albumin ومش بيذوب في المية، فبالتالي مش هيعدي من الـ glomerulus ومش هيظهر في البول، على عكس التاني اللي بيترشح بسهولة وينزل في البول. نفس الأساس الكيميائي يفسر لك السطر التالت والخطورة: الـ unconjugated يقدر يعبر الـ blood-brain barrier ويعمل kernicterus في حديثي الولادة. ومن هنا نستنتج موانع التعامل الإكلينيكي: لو طفل عنده بالفعل unconjugated hyperbilirubinemia، ما ينفعش تدي له مادة تنافس الـ bilirubin على الـ albumin، لأن الإزاحة دي هتعمل augmentation للجزء الحر وتدخل المخ في سمية شديدة.",
+  "pacing_guide": "Target an expansion ratio of ~3.5x–4.5x over compressed textbook bullets/tables: spend ~15% pruning non-applicable carryover effects via magnitude/site, ~35% establishing the narrow physiological margin and deriving additive/competitive contraindications, and ~50% unfolding the two-column comparison table vertically from a single root attribute.",
+  "structural_recipe": "1. Scope Pruning via Ceiling/Site: Use the quantitative magnitude or anatomical site to explicitly exclude systemic complications common to neighboring classes. 2. Narrow Margin Anchoring: State the normal physiological range first to prove why small perturbations are clinically hazardous. 3. Causal Contraindication Derivation: Deduce contraindications from two rules—(a) additive augmentation when a baseline state or co-factor pushes the same parameter, and (b) competitive antagonism when two entities share structural homology. 4. Two-Column Chalkboard Cascade: Split the mental board into contrasting subgroups, place the single root structural/physicochemical difference in Row 1, and deduce Row 2 (mechanism/handling) and Row 3 (downstream toxicity/clinical sequelae) strictly downward from Row 1.",
+  "subpattern_id": "root_derived_comparative_cascade",
+  "thinking_exemplar": "الهدف هنا إني ماحفظش الطالب جدول مقارنة مصمت بين Unconjugated و Conjugated bilirubin، لكن أخليه يستنتج الجدول كله من خاصية جذرية واحدة. هبدأ الأول بتثبيت المرجع الفسيولوجي: نسبة الـ bilirubin الطبيعية في الدم منخفضة وضيقة جداً، فأي تراكم بسيط بيظهر إكلينيكياً بسرعة. بعدين هستبعد التغيرات اللي ملهاش علاقة بمسار الإخراج عشان أركز الانتباه. بعدها هقسم السبورة الذهنية عمودين: على اليمين Unconjugated، وعلى الشمال Conjugated. هحط في الصف الأول خاصية الذوبان (Lipophilic vs Water-soluble)، ومنها هستنتج منطقياً الصف التاني الخاص بالـ glomerular filtration والظهور في البول، والصف التالت الخاص بعبور الـ blood-brain barrier. أخيراً هبني موانع الاستخدام الإكلينيكية كاستنتاج مباشر: أي عامل إضافي يرفع النسبة الحرة في وجود baseline مرتفع هيعمل تراكم مضاعف وخطير.",
+  "title": "Root-Derived Comparative Classification & Contraindication Cascade",
+  "when_to_use": "Use whenever comparing two or more subtypes, pathways, or agents within a shared medical category whose mechanisms, clinical consequences, and contraindications all stem from one fundamental structural or physicochemical difference, particularly when textbooks present dense bullet summaries or flat comparison tables.",
+  "source_chapter": "ch03_diuretics",
+  "source_video_id": "lXp-smNY9C0",
+  "tags": [
+   "root_derived_comparison_table",
+   "narrow_physiological_margin_gating",
+   "cross_class_negative_exclusion",
+   "additive_contraindication_deduction",
+   "competitive_structural_homology",
+   "two_column_chalkboard_cascade"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading the textbook's linear bullet summary (mechanism -> net effects) or straying into adjacent unrelated blocks (colloid solutions, MCQs), Dr. Fouda inverts the 2-5% excretion ceiling into an active exclusion filter (ruling out hypovolemia, hyponatremia, and the glucose/lipid/uric acid metabolic derangements of earlier diuretics). Before reaching the textbook's end-of-chapter comparison table, he inserts a newly synthesized contraindication bridge grounded in physiology, and then converts the horizontal comparison table into a top-down causal ladder starting from chemical structure (steroid vs non-steroid).",
+ "axis_2_prerequisite": "Establishes four missing foundations prior to clinical rules: (1) normal serum K+ concentration (3.5-5 mEq/L) as a low-magnitude, narrow-margin homeostatic window where small shifts are life-threatening; (2) baseline K+ retention in chronic renal failure; (3) cross-system pharmacological context (ACE inhibitors and beta-blockers raising K+, and carbenoxolone as a steroid-like gastric cytoprotective agent); and (4) receptor/site specificity (absence of pancreatic/insulin action explaining why glucose and lipid metabolism are spared, and structural homology between steroids, aldosterone, and testosterone).",
+ "axis_3_causal_deduction": "Transforms every fact and list into explicit cause-and-effect chains: (1) 2-5% Na+ excretion ceiling -> insufficient fluid loss for hypovolemia/hyponatremia, redirecting focus to K+ and H+ retention (hyperkalemia + metabolic acidosis); (2) absence of pancreatic insulin suppression and distal site of action -> negligible impact on glucose, lipids, and uric acid; (3) narrow 3.5-5 mEq/L K+ window + CKD or ACEi/beta-blocker -> additive K+ augmentation -> dangerous hyperkalemia contraindication; (4) steroid structure of both spironolactone and carbenoxolone -> competitive receptor antagonism -> mutual loss of diuretic and gastroprotective efficacy; (5) single root trait (steroid vs non-steroid) -> mechanism (competitive aldosterone receptor antagonism vs direct non-competitive Na-channel blockade) -> endocrine profile (anti-androgenic gynecomastia/impotence vs none).",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic questions: asking whether metabolic side effects from prior classes (uric acid, glucose, lipids) still apply here and answering via site/pancreatic action; questioning whether adding a K+-retaining drug to a chronic renal failure patient or an ACE-inhibitor regimen makes physiological sense; asking why triamterene and amiloride fail to produce anti-androgenic effects despite sharing the same net electrolyte outcome. Thought experiments: stacking two K+-elevating interventions inside a narrow 3.5-5 mEq/L buffer, and co-administering two steroid-like agents (carbenoxolone and spironolactone) so they mutually cancel each other at the receptor. Mental chalkboard spatial cues: placing a conceptual underline beneath hyperkalemia as the primary anchor, then dividing the board into two side-by-side columns (spironolactone isolated on one side vs triamterene and amiloride grouped on the other) and drawing a horizontal dividing line beneath Row 1 (structure) so Rows 2 and 3 (mechanism and anti-androgenic effects) are visually derived downward.",
+ "axis_5_pacing_profile": {
+  "density_type": "compressed_textbook_to_expanded_causal_deduction",
+  "expansion_ratio": 4.2,
+  "pacing_rule": "When a textbook compresses a subgroup into a 2-5% quantitative summary, brief bulleted net effects, and a flat comparison table, expand ~4x by front-loading narrow physiological baselines, pruning non-applicable prior-class side effects, deriving contraindications from additive/competitive interactions, and walking vertically down a two-column causal table."
+ },
+ "primary_archetype": "comparative_classification",
+ "secondary_archetype": "pathway_cascade",
+ "structural_tags": [
+  "root_derived_comparison_table",
+  "narrow_physiological_margin_gating",
+  "cross_class_negative_exclusion",
+  "additive_contraindication_deduction",
+  "competitive_structural_homology",
+  "two_column_chalkboard_cascade"
+ ],
+ "window_id": "lXp-smNY9C0_w02",
+ "video_id": "lXp-smNY9C0",
+ "chapter_key": "ch03_diuretics",
+ "window_role": "mechanistic_core"
+}

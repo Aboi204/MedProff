@@ -1,0 +1,906 @@
+[
+ {
+  "section_id": "ch06_blood_s001",
+  "title": "█ Basic information",
+  "level": 2,
+  "page_start": 3,
+  "page_end": 3,
+  "text": " Lipoproteins consist of a hydrophobic lipid core (TGs or cholesterol) surrounded\nby a hydrophilic coat of phospholipids and proteins (apoproteins), which render\nthem miscible in aqueous plasma.\n There are 5 classes of lipoproteins depending on their relative proportion of the\ncore lipids, type of apoprotein, size, and density:\n The intestine is the main source of lipid precursors. The liver is the main site of\nsynthesis of lipoproteins. The adipose tissue is the main site of storage of TGs.\nFat cells don’t synthesize any lipoproteins."
+ },
+ {
+  "section_id": "ch06_blood_s002",
+  "title": "▌Lipoprotein metabolism",
+  "level": 3,
+  "page_start": 3,
+  "page_end": 4,
+  "text": "■ In the exogenous pathway, absorbed cholesterol and TGs are transported in\nplasma as chylomicrons. On the vascular endothelium, the core TGs is\nhydrolyzed by a surface-bound lipoprotein lipase into FFA which enter the tissue\nand utilized. The chylomicrons remnants (containing mainly cholesterol) pass to\nthe liver where cholesterol is stored, oxidized to bile acids, or secreted in the\nbile. Alternatively, it may enter the synthesis of VLDL.\n■ In the endogenous pathway, cholesterol and newly synthesized TGs are\nassembled as VLDL and delivered to the blood where TGs core is hydrolyzed by\nlipoprotein lipase into FFA as described above. The smaller VLDL particles\nhaving less TGs and more cholesterol are now termed LDL. Cholesterol in the\nLDL may be: (1) utilized by the tissues; (2) returns again to the liver; (3) deposited\nsubintimal in blood vessels and cause atherosclerosis.\n■ When cells die, cholesterol in their plasma membranes is returned to the liver as\nplasma HDL particles. HDL functions as scavenger lipoproteins."
+ },
+ {
+  "section_id": "ch06_blood_s003",
+  "title": "▌Classification of hyperlipidemia",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "■ Primary (familial; hereditary) hyperlipidemia: is genetically determined."
+ },
+ {
+  "section_id": "ch06_blood_s004",
+  "title": "Class | Increased lipoprotein | Synonym",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "Type I | ↑ chylomicrons | Familial chylomicronemia\nType IIa | ↑ LDL | Familial hypercholesterolemia\nIIb | ↑ LDL and VLDL | Familial combined hyperlipidemia\nType III | ↑ IDL | Familial dysbetalipoproteinemia\nType IV | ↑ VLDL | Familial hypertriglyceridemia\nType V | ↑ VLDL and chylomicrons | Familial mixed hyperlipedemia"
+ },
+ {
+  "section_id": "ch06_blood_s005",
+  "title": "■ Secondary (acquired) hyperlipidemia:",
+  "level": 3,
+  "page_start": 4,
+  "page_end": 4,
+  "text": "– Hypercholesterolemia: hypothyroidism, nephrotic syndrome, and drugs.\n– Hypertriglyceridemia: DM, alcohol, gout, chronic renal failure."
+ },
+ {
+  "section_id": "ch06_blood_s006",
+  "title": "is indicated in: - ■ Inhibitors of intestinal cholesterol absorption:",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "– | Failure of non-\nBile acid binding resins: cholestyramine, colestipol\ndrug therapy.\n– Ezetimibe\n■ Activators of plasma lipoprotein lipase: fibric acid | Primary\nderivatives | (hereditary)\n■ HMG-CoA reductase inhibitors: statins. | hyperlipidemia."
+ },
+ {
+  "section_id": "ch06_blood_s007",
+  "title": "■ Inhibitors of hepatic lipid production: nicotinic acid,",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "acipimox\n■ Other drugs: d-thyroxin, neomycin, and probucol"
+ },
+ {
+  "section_id": "ch06_blood_s008",
+  "title": "Cholestyramine and colestipol - Mechanism of action",
+  "level": 2,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "They form complexes with bile acids in the\nintestine and ↓ enterohepatic absorption of bile\nsalts and ↓ absorption of cholesterol."
+ },
+ {
+  "section_id": "ch06_blood_s009",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": " Hypercholesterolemia (type IIa): Bile acid\nsequestrants are effective in reducing\nplasma | cholesterol | (10%–20%) | in\npatients with some normal LDL receptors.\n Diarrhea due to bile acid malabsorption.\n Pruritus due to obstructive jaundice."
+ },
+ {
+  "section_id": "ch06_blood_s010",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "– GIT upset (the most common): nausea, vomiting and steatorrhea (due to ↓ fat\nabsorption).\n– ↓ absorption of fat-soluble vitamins.\n– ↓ absorption of anionic drugs e.g. digitalis and warfarin."
+ },
+ {
+  "section_id": "ch06_blood_s011",
+  "title": "Ezetimibe - Mechansism of action",
+  "level": 2,
+  "page_start": 5,
+  "page_end": 5,
+  "text": "Ezetimibe is a selective inhibitor of intestinal cholesterol absorption. It is effective\neven in the absence of dietary cholesterol because it inhibits reabsorption of\ncholesterol excreted in the bile."
+ },
+ {
+  "section_id": "ch06_blood_s012",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "Hypercholesterolemia: ezetimibe is synergistic with HMG-CoA reductase inhibitors,\nproducing decrease of 25% in LDL cholesterol."
+ },
+ {
+  "section_id": "ch06_blood_s013",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "Reversible hepatic dysfunction: liver function tests should be done at regular intervals."
+ },
+ {
+  "section_id": "ch06_blood_s014",
+  "title": "coenzyme-A (HMG-CoA) reductase → ↓ cholesterol",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "synthesis and ↑ hepatic uptake of LDL."
+ },
+ {
+  "section_id": "ch06_blood_s015",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": " Hypercholesterolemia (type II).\n With other drugs for combined hyperlipidemia."
+ },
+ {
+  "section_id": "ch06_blood_s016",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "H | : Hepatic dysfunction leading to elevation of serum transaminases.\nTherapy should be stopped if liver enzymes rise > 3-folds the upper\nnormal value."
+ },
+ {
+  "section_id": "ch06_blood_s017",
+  "title": "M | : Myopathy, myositis and rhabdomyolysis in both skeletal and cardiac",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "muscle leading to ↑ of creatine phosphokinase (CPK) enzyme.\nG | : GIT upsets: nausea, vomiting, anorexia (the most common).\nCo-A | : Cataract (lenticular Opacity) in middle-Aged individuals.\nReductase : Renal dysfunction (especially with lovastatin)."
+ },
+ {
+  "section_id": "ch06_blood_s018",
+  "title": "Mechanism of action",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": "Fibrates act on nuclear receptors called peroxisome proliferator activated\nreceptors-α (PPAR-α) leading to ↑ synthesis of lipoprotein lipase → ↑ peripheral\ncatabolism of VLDL and chylomicrons (TGs)."
+ },
+ {
+  "section_id": "ch06_blood_s019",
+  "title": "Therapeutic uses:",
+  "level": 3,
+  "page_start": 6,
+  "page_end": 6,
+  "text": " Hypertriglyceridemia (types IIb, III, IV and V).\n Fenofibrate has antidiuretic action in individuals with mild to moderate diabetes\ninsipidus."
+ },
+ {
+  "section_id": "ch06_blood_s020",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "– GIT upsets: nausea, vomiting (the most common).\n– Increase formation of cholesterol gallstones.\n– Hepatic dysfunction and elevation of serum transaminases.\n– Fibrates increase the risk of myopathy if used in combination with statins.\n– Skin rash and dermatologic reactions."
+ },
+ {
+  "section_id": "ch06_blood_s021",
+  "title": "Nicotinic acid (Niacin; vitamin B3) - Mechanism of action",
+  "level": 2,
+  "page_start": 7,
+  "page_end": 7,
+  "text": " Niacin (but not nicotinamide) inhibits lipolysis in adipose tissue and inhibits fatty\nacid synthesis by the liver → ↓ hepatic VLDL and LDL synthesis.\n This is distinct from the role of niacin as a vitamin, in which it is converted to\nnicotinamide and is used for the biosynthesis of the cofactors NAD and NADP."
+ },
+ {
+  "section_id": "ch06_blood_s022",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "In combination with other drugs for all types of hyperlipidemia (except type I which\nis mainly treated by diet control)."
+ },
+ {
+  "section_id": "ch06_blood_s023",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "– Skin flushing and burning sensation (the most common). It is harmless effect\nmediated by PGs and histamine release and can be diminished by taking aspirin\n30 minutes before taking nicotinic acid.\n– Gastric irritation (the drug should be avoided in peptic ulcer).\n– Hyperglycemia, hyperuricemia, and reversible increase in serum transaminases."
+ },
+ {
+  "section_id": "ch06_blood_s024",
+  "title": "Reductase inhibitors | ↓↓↓ | ↑ | ↓",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "Fibrates | ↓ | ↑ | ↓↓↓\nNiacin | ↓ | ↑↑↑ | ↓↓"
+ },
+ {
+  "section_id": "ch06_blood_s025",
+  "title": "█ Treatment with drug combinations",
+  "level": 3,
+  "page_start": 7,
+  "page_end": 7,
+  "text": "Hypercholesterolemia Cholestyramine + Reductase inhibitors\nHypertriglyceridemia | Niacin + Fibrates\nFamilial combined | Cholestyramine + Fibrates.\nhyperlipidemia | Cholestyramine + Niacin.\nStatins + Fibrates (this combination may ↑ risk of myopathy)."
+ },
+ {
+  "section_id": "ch06_blood_s026",
+  "title": "█ Basic information",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "Hemostasis is the spontaneous arrest of bleeding from damaged blood vessel."
+ },
+ {
+  "section_id": "ch06_blood_s027",
+  "title": "▌The coagulation system:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": "It consists of a number of plasma\nproteins (factors). Each factor\nactivates another till activation of\nfibrinogen to form fibrin.\nActivation cascade is done through 2\nsystems: the intrinsic system (can\nbe monitored by the activated partial\nthroboplastin time “APTT”) and the\nextrinsic system (can be monitored\nby prothrombin time)."
+ },
+ {
+  "section_id": "ch06_blood_s028",
+  "title": "Prevention of clotting:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": " Plasma contains a number of\nproteins that normally prevent\nclotting through inhibition of\nclotting | factors | (e.g.\nantithrombin III).\n Heparin activates antithrombin III\nthus inhibits activation of factors IX, X, XI, and XII.\n Oral anticoagulants inhibit synthesis of clotting factors by the liver."
+ },
+ {
+  "section_id": "ch06_blood_s029",
+  "title": "Dissolution of blood clots:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": " There are other plasma proteins that can dissolve blood clots (i.e. fibrinolytic\nsystem e.g. plasmin).\n There are some drugs that activate plasminogen to form the active plasmin and\nthus enhance fibrinolysis (e.g. streptokinase, urokinase, etc.).\n Aminocaproic acid is an inhibitor of fibrinolysis."
+ },
+ {
+  "section_id": "ch06_blood_s030",
+  "title": "▌Drugs can affect hemostasis and thrombosis through:",
+  "level": 3,
+  "page_start": 8,
+  "page_end": 8,
+  "text": " By modifying the integrity of the vessel wall.\n By modifying blood coagulation (clot formation).\n By modifying platelet adhesion and activation.\n By modifying fibrinolysis."
+ },
+ {
+  "section_id": "ch06_blood_s031",
+  "title": "Heparin | Warfarin (Oral anticoagulant)",
+  "level": 3,
+  "page_start": 9,
+  "page_end": 10,
+  "text": "Source & | Natural sulfated polysaccharide | Synthetic cuomarin compound\nchemistry | present in mast cells & carries –ve\ncharge\nCommercial preparations are de-\nrived from bovine lung or\nporcine intestinal extracts\nAbsorption  No because it precipitates by |  Good (bioavailability is 100%).\ngastric HCl. |  Can cross BBB and placenta.\nDistribtion |  Cannot cross BBB or placenta.\n Its action depends on the pres-  Warfarin inhibits vitamin K\nence of a natural clotting inhib- | epoxide reductase enzyme\nitor called heparin cofactor | in the liver leading to inhibition\n(antithrombin III) in plasma. | of formation of the active form\n Small quantities of heparin can | of vitamin K → ↓ synthesis of\nn\no | activate antithrombin III leading\ni | vitamin K-dependent clotting\nt\nc\na | to inhibition of several clotting | factors (II, VII, IX, and X).\nf\no | factors especially factor X & |  The action of warfarin could\nm | thrombin (factor II).\nbe antagonized by vitamin K.\ns\ni\nn\na\nh\nc\ne\nM\nOnset and Immediate and short (2-4 hrs). | Delayed for 8-12 hrs (time\nduration | needed for depletion of clotting\nfactors & vit K) and long (3-7 d)\nPharmacol  Anticoagulant in vivo & in vitro | Anticoagulant in vivo only.\neffects |  Stimulates lipoprotein lipase →\n↓↓ serum triglycerides (TGs).\nTherapeu-  Treatment of established | Warfarin is given oral 2-10\ntic uses | thrombosis: heparin is given | mg/day for prevention and\nparenteral 5000-10,000 U i.v. | treatment of:\nthen 5000 U s.c./8h to maintain – Deep vein thrombosis (DVT)\nblood coagulation 2-3 times as | – Postoperative thrombosis.\nnormal and prevent further | – Cerebral venous thrombosis.\nextension of the thrombus. | – Coronary thrombosis:\ntreatment continued for\n Prevention of thrombosis: | several years.\n5000 U s.c./8-12 hrs. | – Acute arterial & pulmonary\nembolism: anticoagulation is\ninitiated by heparin and\nmaintained by warfarin.\n– AF and artificial heart valves"
+ },
+ {
+  "section_id": "ch06_blood_s032",
+  "title": "ing of | plastin time (APTT). | International Normalized Ratio",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "therapy | It must be kept 2-3 times as the | (INR). It is the ratio of the PT in\nnormal value. | the patient to that of normal\nperson. It must be kept 2-3 times\nas the normal value.\nAdverse |  Bleeding is the most common and dangerous SE (e.g. hematuria\neffects | & major organ bleeding). It could be treated by the following:\n(a) Immediate stopping of the drug.\n(b) Fresh frozen plasma (FFP): to provide fresh clotting factors."
+ },
+ {
+  "section_id": "ch06_blood_s033",
+  "title": "(c) Protamine sulfate (Protam): | (c) Vitamin K : 10 mg slowly",
+  "level": 3,
+  "page_start": 10,
+  "page_end": 10,
+  "text": "- Protamine carries +ve charge | i.v. or i.m. to enhance\nthat combines with heparin | synthesis of clotting factors.\n(carries -ve charge) to form\nstable complex.\n- 1 mg of protamine can bind to\n100 U of heparin.\n Hematoma if given IM (so, con-  Hemorrhagic skin necrosis:\ntraindicated to give it IM). | when starting warfarin, biosyn-\n Thrombocytopenia: immune- | thesis of protein C is reduced\nmediated reaction due to for- | leading to temporary procoag-\nmation of antibodies that can | ulant state. This can lead to\nbind to platelets. Platelet count | hemorrhagic infarction of skin,\nshould be performed regularly | breast, intestine and fatty tiss-\n Osteoporosis and spontaneous | ue. normally avoided by conc-\nfractures on long-term therapy | urent heparin administration.\n Alopecia and dermatitis: rare |  Teratogenicity: abnormal bone\nand transient. | formation in early pregnancy\n(fetal warfarin syndrome).\n CNS Hemorrhage in the fetus\nif given in late pregnancy.\n Sudden withdrawal may lead\nto thrombotic catastrophes."
+ },
+ {
+  "section_id": "ch06_blood_s034",
+  "title": "Low-molecular-weight heparins - (LMWH) (Enoxaparin – Dalteparin)",
+  "level": 2,
+  "page_start": 11,
+  "page_end": 11,
+  "text": " Standard (unfractionated) heparin is a\nmixture of different molecular weight\nfractions (MW 3000-30,000 Da) that can\naffect more than one coagulation factor\nand produce thrombocytopenia (↑ risk\nof bleeding).\n LMWH has a MW less than 8000 Da\nthat makes it specific for factor X with\nminimal effects on platelets and other\nclotting factors."
+ },
+ {
+  "section_id": "ch06_blood_s035",
+  "title": "Unfractionated heparin | LMWH",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "Molecular weight range | Wide (ranges from 3000 to Less than 8000 Da\n30,000 Da)\nAnti-factor Xa activity | Less specific | More specific\nNon-specific binding to | High | Low\nvascular endothelium and\nplasma proteins\nBioavailability after s.c. | Low | High\ninjection | (due to binding to s.c.\ntissue)\nHalf-life | Short (given 3 times/d) | Long (given once/d)\nThrombocytopenia | Common (10%) | Less common (<2%)\nRisk of bleeding | High | Low\nLab monitoring | APTT | Anti-factor Xa levels\n(Essential) | (May be unnecessary)"
+ },
+ {
+  "section_id": "ch06_blood_s036",
+  "title": "Synthetic factor Xa inhibitors",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 11,
+  "text": "Fondaparinux - Synthetic polysaccharide that have the same mechanism like\nLMWH (i.e. selective inhibitor of factor Xa).\n- It is given by s.c. injection once daily (has long t½)."
+ },
+ {
+  "section_id": "ch06_blood_s037",
+  "title": "Direct thrombin inhibitors (DTIs)",
+  "level": 3,
+  "page_start": 11,
+  "page_end": 12,
+  "text": "Bivalirudin | - It is a synthetic hirudin analogue (hirudin is a direct thrombin\ninhibitor peptide present in the saliva of medicinal leech).\n- Bivalirudin is a reversible and short-acting DTI. It is given i.v.\n- It is approved as alternative to heparin to treat patients with\nheparin-induced thrombocytopenia.\n- Bleeding is the major side effect.\nArgatroban | - Synthetic compound that binds reversibly to thrombin.\n- It can be used as alternative to heparin to treat patients with\nheparin-induced thrombocytopenia.\n- It is given i.v. and has immediate onset of action.\nDabigatran | - It is the first oral DTI approved by the FDA in 2010.\n- It was found superior to warfarin in preventing the risk of stroke\nand systemic embolism in susceptible patients."
+ },
+ {
+  "section_id": "ch06_blood_s038",
+  "title": "Use of anticoagulants during pregnancy",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "– Pregnancy is a hypercoagulable state due to increase levels of coagulation\nfactors and venous stasis. Pegnancy increases the risk of venous thrombosis\nand pulmonary embolism.\n– The use of warfarin in the first trimester is associated with birth defects (5%),\nwhile its use near fullterm increases the risk of fetal hemorrhage.\n– Neither UFH nor LMWH cross the placenta; therefore, do not cause fetal\nbleeding or teratogenicity, but they can reduce bone mass density and cause\nosteoporosis if used throught pregnancy.\n– Anticoagulation is recommended in most pregnant patients with a mechanical\nheart valve. The American College of Chest Physicians (ACCP) recommends the\nuse LMWH until 13 weeks' gestation, THEN change to warfarin until the patient is\nclose to delivery (34 weeks), and THEN restart LMWH. Long-term anticoagulants\nshould be resumed postpartum."
+ },
+ {
+  "section_id": "ch06_blood_s039",
+  "title": "Contraindications of anticoagulant therapy",
+  "level": 3,
+  "page_start": 12,
+  "page_end": 12,
+  "text": "Hematological: – Hemorrhagic blood diseases e.g. hemophilia &\nthrombocytopenia.\nNeurological: | – Recent hemorrhagic stroke within 3 weeks.\n– Recent brain or eye surgery.\nCVS: | – Subacute bacterial endocarditis (SBE).\n– Uncontrolled hypertension (→ risk of cerebral bleeding).\nGIT: | – Active PU, esophageal varices, and hemorrhagic pancreatitis\n– Active inflammatory bowel disease (ulcerative colitis).\nLiver: | – Liver failure (this patient has bleeding tendency)\nRenal: | – Renal failure.\nGynecological: – Threatened abortion.\n– Warfarin is not given in the first timester."
+ },
+ {
+  "section_id": "ch06_blood_s040",
+  "title": "Drugs that potentiate warfarin | Drugs that inhibit warfarin",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": " Microsomal enzyme inhibitors |  Microsomal enzyme inducers (e.g.\n(e.g. cimetidine, chloramphenicol) ↓ | phenobarbital, rifampin) ↑\nmetabolism of warfarin. | metabolism of warfarin.\n Oral antibiotics: ↓ vit K synthesis |  Oral contraceptives and vit K. ↑\nby killing the gut flora | synthesis of clotting factors\n Liquid paraffin: ↓ vit K absorption |  Aluminum hydroxide: ↓ warfarin\n NSAIDs: displace warfarin from pp. | absorption"
+ },
+ {
+  "section_id": "ch06_blood_s041",
+  "title": "█ FIBRINOLYTIC (THROMBOLYTIC) DRUGS",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": " Normally, when a fibrin clot is formed, plasminogen gets in contact with this clot\nand becomes activated into plasmin by the help of naturally occurring tissue\nplasminogen activators (t-PAs). Plasmin causes lysis of the clot.\n These endogenous activators preferentially activate plasminogen that is bound\nto fibrin, which (in theory) confines fibrinolysis to the formed thrombus and\navoids systemic activation.\n Fibrinolytic drugs cause rapid activation of plasminogen to form plasmin, but\nunfortunately, they may activate both fibrin-bound plasminogen and circulating\nplasminogen thus, both protective hemostatic thrombi and pathogenic\nthromboemboli are broken down (→ risk of bleeding)."
+ },
+ {
+  "section_id": "ch06_blood_s042",
+  "title": "Streptokinase",
+  "level": 3,
+  "page_start": 13,
+  "page_end": 13,
+  "text": " Streptokinase is a protein (not an enzyme) that is isolated from streptococci; it\nactivates plasminogen into plasmin non-enzymatically.\n It may be antigenic (causes allergy) in some people."
+ },
+ {
+  "section_id": "ch06_blood_s043",
+  "title": "Urokinase",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Urokinase is a protease originally isolated from\nurine; the drug is now prepared in recombinant\nform from cultured kidney cells.\n It is less antigenic than streptokinase."
+ },
+ {
+  "section_id": "ch06_blood_s044",
+  "title": "Recombinant tissue plasminogen activators (t- - PAs): (Alteplase, reteplase, and tenecteplase)",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " They are recombinant human proteins produced in cultured cells.\n They are most specific to fibrin-bound plasminogen; local activation of plasmin\nat the thrombus site reduces the incidence of systemic bleeding.\n Reteplase and tenecteplase have long half-life. The long half-life permits\nadministration as a bolus i.v. injection rather than by continuous infusion. (two\ninjections i.v. separated by 30 minutes for reteplase, one single i.v. injection for\ntenecteplase)."
+ },
+ {
+  "section_id": "ch06_blood_s045",
+  "title": "Therapeutic uses of thrombolytic drugs",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " They are given by i.v. route in cases of acute myocardial infarction, ischemic\nstroke, pulmonary embolism, and arterial thrombosis.\n In cases of acute MI, they should be given within 12 h of onset. The maximum\nbenefit is obtained if treatment is given within 90 minutes of the onset of pain.\n Before thrombolysis, care should be taken to ensure there is no liability for\nbleeding in a critical site e.g. retina, CNS, etc."
+ },
+ {
+  "section_id": "ch06_blood_s046",
+  "title": "Adverse effects of thrombolytic drugs",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": "– Systemic bleeding is the major adverse effect. The risk is high with strepto-\nkinase and low with the recent recombinant tissue plasminogen activators.\n– Streptokinase can cause allergy, fever, and hypotension during i.v. infusion."
+ },
+ {
+  "section_id": "ch06_blood_s047",
+  "title": "█ ANTIPLATELET (ANTITHROMBOTIC) DRUGS - Aspirin",
+  "level": 3,
+  "page_start": 14,
+  "page_end": 14,
+  "text": " Aspirin inhibit platelet aggregation by:\n– Irreversible inhibition of COX enzyme → ↓ TXA → ↓ platelet aggregation.\n– Irreversible acetylation of platelet cell membranes → ↓ platelet adhesions.\n– Decrease platelet ADP synthesis → decrease platelet accumulation.\n At higher doses (> 325 mg/day), aspirin may decrease endothelial synthesis of\nPGI2, which inhibits platelet activity. Low doses (75-150 mg/day) ↓ synthesis of\nplatelet TXA2 more than PGI2 in endothelial cells and avoid this effect.\n Other NSAIDs do not have comparable antithrombotic activity."
+ },
+ {
+  "section_id": "ch06_blood_s048",
+  "title": "Blockers of platelet ADP receptors: - (Ticlopedine, clopidogrel, prasugrel)",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": " These drugs irreversibly\ninhibit the binding of ADP to\nits receptors on platelets\nand, thereby, inhibit the\nactivation | of | the"
+ },
+ {
+  "section_id": "ch06_blood_s049",
+  "title": "glycoprotein | IIb/IIIa",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": "receptors | required | for\nplatelets to bind to fibrinogen and to each other.\n Clopidogrel is approved for prophylaxis of thrombosis in both cerebrovascular\nand cardiovascular disease (e.g. coronary artery disease, coronary angioplasty,\nperipheral vascular disease, etc.). The maintenance dose is 75 mg/d orally.\n Clopidogrel is a prodrug, and its therapeutic efficacy relies entirely on its active\nmetabolite. Some people have genetic deficiency in the enzymes that metabolize\nclopidogrel; they are called “poor metabolizers”, and cannot benefit from this drug.\n Ticlopedine has been largely replaced by clopedogrel because of serious\nadverse effects (neutropenia and bleeding). Clopidogrel has fewer incidence of\nthese effects."
+ },
+ {
+  "section_id": "ch06_blood_s050",
+  "title": "(Abciximab, eptifibatide, tirofiban)",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": " Activation of this receptor complex is the “final common pathway” for platelet\naggregation and binding with fibrinogen. Persons lacking this receptor have a\nbleeding disorder called Glanzmann’s thrombasthenia.\n Abciximab is the Fab fragment of a monoclonal antibody that binds to gpIIb/IIIa\nand blocks binding of platelets to fibrinogen.\n Eptifibatide is a small synthetic peptide that competitively blocks gpIIb/IIIa\nreceptor.\n Tirofiban is a peptide of low MW that binds to the gpIIb/IIIa receptor.\n These drugs have been approved for use in patients undergoing percutaneous\ncoronary intervention, for unstable angina, and for post-MI."
+ },
+ {
+  "section_id": "ch06_blood_s051",
+  "title": "Dipyridamole",
+  "level": 3,
+  "page_start": 15,
+  "page_end": 15,
+  "text": " Dipyridamole inhibits phosphodiesterase (PDE) enzyme → ↑ cGMP → VD and\ninhibition of platelet activity. It also inhibits uptake of adenosine into platelets\nand RBCs leading to extracellular accumulation and prolongation of its action.\n The use of dipyridamole as an antithrombotic agent is limited to prophylaxis\n(combined with warfarin) in patients with prosthetic (mechanical) heart valves."
+ },
+ {
+  "section_id": "ch06_blood_s052",
+  "title": "▌Systemic agents",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "– Vitamin K: essential for synthesis of factors II, VII, IX, X by the liver.\n– Vitamin C and rutin: preserve the integrity of the vascular wall.\n– Fresh blood or plasma transfusion: as sources of coagulation factors."
+ },
+ {
+  "section_id": "ch06_blood_s053",
+  "title": "– Plasma fractions:",
+  "level": 2,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "– Thromboplastin (factor III): prepared from mammalian tissues.\n– Antihemophilic globulin (factor VIII): given in hemophilia A.\n– Calcium (factor IV): as a coagulation factor.\n– Aminocaproic acid and tranexamic acid: inhibitors of fibrinolytic system.\n– Ethamsylate (Dicynone): given i.m. to reduce capillary bleeding."
+ },
+ {
+  "section_id": "ch06_blood_s054",
+  "title": "▌Local agents",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": "– Physical methods: application of pressure, cooling or heat coagulation.\n– Vasoconstrictor drugs: e.g. adrenaline nasal pack in epistaxis.\n– Astringents: drugs which precipitate surface proteins e.g. alum sulphate.\n– Thrombin and thromboplastin: applied on the bleeding surface as powders.\n– Fibrin and fibrinogen: available as dried sheets and used in surgery.\n– Oxidized cellulose: it forms an adhesive mass on the bleeding surface.\n– Sclerosing agents: chemicals that cause thrombosis in veins and permanent\nobliteration, e.g. ethanolamine oleate (given i.v. for varicose veins)."
+ },
+ {
+  "section_id": "ch06_blood_s055",
+  "title": "Vitamin K",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 16,
+  "text": " Vitamin K1 (phytomenadione) is a naturally occurring fat-soluble vitamin\npresent in green vegetables. It is available clinically in oral and parenteral forms.\n Vitamin K2 is synthesized by intestinal bacteria.\n Both vitamins K1 and K2 require bile salts for absorption from the intestine.\nMechanism of action: Vitamin K is required for posttranslational modification of\nclotting factors II, VII, IX, and X by liver cells."
+ },
+ {
+  "section_id": "ch06_blood_s056",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 16,
+  "page_end": 17,
+  "text": " To reverse bleeding episodes caused by overdose of warfarin, salicylates, and\noral hypoglycemic drugs.\n To correct vitamin deficiency caused by dietary deficiency, or in patients\nreceiving oral antibiotics.\n To prevent hypothrombinemia of the newborn: all newborns should routinely\nreceive 1–2 mg of vitamin K directly after birth (especially in premature infants).\nAdverse effects: parenteral vitamin K1 is dissolved in oil; rapid i.v. administration\ncan cause dyspnea, chest pain, or even death.\nN.B. severe hepatic failure is associated with bleeding tendency (due to\nreduced synthesis of clotting factors) that does not respond to vitamin K."
+ },
+ {
+  "section_id": "ch06_blood_s057",
+  "title": "Plasma fractions",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " Deficiencies in plasma coagulation\nfactors | can | cause | bleeding.\nSpontaneous bleeding occurs when\nfactor activity is less than 5–10% of\nnormal. Factor VIII deficiency\n(classic hemophilia, or hemophilia A)\nand factor IX deficiency (Christmas\ndisease, or hemophilia B) account\nfor the most common heritable\ncoagulation defects.\n Plasma protein preparations are\navailable for treatment of these\ndisorders. They are administered i.v.\n Plasma fractions are frequently prepared from blood or plasma pooled from\nmultiple individuals; thus, they are associated with high risk of exposure to\ninfection (hepatitis and HIV). For this reason, recombinant preparations are\nrecommended whenever possible."
+ },
+ {
+  "section_id": "ch06_blood_s058",
+  "title": "Inhibitors of fibrinolysis: - (Aminocaproic acid and tranexamic acid)",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": "Aminocaproic acid is a synthetic agent that competitively inhibits plasminogen\nactivation. Tranexamic acid is more potent analogue of aminocaproic acid."
+ },
+ {
+  "section_id": "ch06_blood_s059",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 17,
+  "page_end": 17,
+  "text": " To prevent bleeding from tissues rich in\nplasminogen activators e.g. lung, prostatic\nsurgery, menorrhagia, and ocular trauma.\n Prophylaxis | for | rebleeding | from\nintracranial aneurysm.\n As adjunctive therapy in hemophilia.\n To stop bleeding caused by toxicity of\nfibrinolytic drugs."
+ },
+ {
+  "section_id": "ch06_blood_s060",
+  "title": "█ DRUGS AFFECTING BLOOD VISCOSITY - Pentoxifylline",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": " Pentoxifylline is a synthetic methylxanthine structurally similar to caffeine.\n Pentoxifylline appears to inhibit RBCs phosphodiesterase (PDE) → ↑ RBC\nmembrane flexibility and ↓ blood viscosity (rheologic modifier).\n It is approved for use to improve microvascular circulation in patients with\nintermittent claudication, diabetic angiopathy, chronic leg ulcers, and\nperipheral vascular disease."
+ },
+ {
+  "section_id": "ch06_blood_s061",
+  "title": "Part 3: | Drugs used in the treatment of anemias",
+  "level": 1,
+  "page_start": 18,
+  "page_end": 18,
+  "text": "Anemia is defined as a low hemoglobin (Hb) concentration due to reduced\nproduction or increased loss of RBC. The WHO defines anemia as Hb <13 g/dL in\nmen or <12 g/dL in women."
+ },
+ {
+  "section_id": "ch06_blood_s062",
+  "title": "█ Iron deficiency anemia (hypochromic microcytic anemia)",
+  "level": 3,
+  "page_start": 18,
+  "page_end": 18,
+  "text": " Iron deficiency is the most common cause of anemia.\n The total amount of transferrin determines the total iron-binding capacity\n(TIBC) of plasma.\n Transferrin saturation (i.e. plasma iron/TIBC) is normally 20–50% and provides\na useful index of iron status.\n In iron-deficiency states, there is ↓ in plasma iron and ↑ in TIBC, so transferrin\nsaturation is < 20%. The opposite occurs in hemochromatosis."
+ },
+ {
+  "section_id": "ch06_blood_s063",
+  "title": "Iron - ■ Absorption:",
+  "level": 2,
+  "page_start": 18,
+  "page_end": 19,
+  "text": " Iron is absorbed from upper small intestine in the ferrous state (Fe2+) more\nthan in the ferric state (Fe3+). About 10% of dietary iron is absorbed.\n Factors that ↑ absorption: pregnancy & growing infants, gastric HCl and vit C.\n Factors that ↓ absorption:\n Malabsorption syndromes: e.g. celiac disease.\n Antacids: form insoluble complexes with iron.\n Tannic acid (strong tea): precipitates iron\n Tetracyclines: chelate iron.\n■ Transport: in plasma via transferrin and stored in\nthe reticulo-endothelial system and bone marrow as\nferritin.\n■ Excretion: There is no active mechanism for excretion of iron. Small amounts are\nexcreted through stool, urine, and sweat. The main regulation of iron level in the body\nis done at the level of absorption."
+ },
+ {
+  "section_id": "ch06_blood_s064",
+  "title": "Causes of iron deficiency anemia (= Indications of iron therapy)",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Deficient intake: e.g. poor diet or malabsorption syndrome.\n Increased demand: e.g. in pregnancy and premature babies (iron & folic acid\nth\nshould be given to pregnant women from the 4 month).\n Excessive blood loss."
+ },
+ {
+  "section_id": "ch06_blood_s065",
+  "title": "Preparations of iron - ■ Oral iron:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Many oral iron preparations are available (Ferrous sulfate, ferrous gluconate,\n& ferrous fumarate) which are are effective and recommended for most\npatients. Vitamin C may be given with iron to improve absorption.\n The Hb usually reaches normal levels within 1-2 months but treatment should\nbe continued for 3-6 months to replenish iron stores."
+ },
+ {
+  "section_id": "ch06_blood_s066",
+  "title": "■ Parenteral iron: - Indications:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Inability to tolerate or absorb oral iron.\n Severe anemia or extensive blood loss cannot be corrected by oral iron."
+ },
+ {
+  "section_id": "ch06_blood_s067",
+  "title": "Administration:",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Iron dextran or iron carboxymaltose is given by slow i.v. infusion as a 1000\nmg diluted in 500 ml saline over 1-2 hours. The initial 25 ml should be\ninfused slowly (as a test dose) and the patient should be observed for\nallergic reactions.\n Other parenteral preparations should be administered according to\nproduct labeling information."
+ },
+ {
+  "section_id": "ch06_blood_s068",
+  "title": "Adverse effects of iron",
+  "level": 3,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Oral iron: GIT upset (most common): nausea, epigastric pain, abdominal\ncramps, constipation or diarrhea. These effects can be minimized by taking iron\nafter meals."
+ },
+ {
+  "section_id": "ch06_blood_s069",
+  "title": " Parenteral iron:",
+  "level": 2,
+  "page_start": 19,
+  "page_end": 19,
+  "text": " Local pain and tissue staining with i.m. injection.\n Anaphylactoid (allergic) reaction in 3% of patients. True anaphylaxis is very\nrare.\n Lymphadenopathy."
+ },
+ {
+  "section_id": "ch06_blood_s070",
+  "title": "▌Iron toxicity - ■ Acute iron toxicity:",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": "Causes: more frequent in children due to accidental ingestion of iron tablets."
+ },
+ {
+  "section_id": "ch06_blood_s071",
+  "title": "Manifestations:",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " Vomiting, hematemesis and bloody diarrhea.\n Metabolic acidosis, shock, coma & death."
+ },
+ {
+  "section_id": "ch06_blood_s072",
+  "title": "Treatment:",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " Gastric lavage by phosphate or carbonate solutions to form insoluble\ncomplexes.\n Desferrioxamine (Desferal; iron chelating compound): 1-2 gm i.m. to\nchelate systemically absorbed iron. It can cause hypersensitivity reaction.\n Supportive treatment for GIT bleeding, metabolic acidosis, and shock."
+ },
+ {
+  "section_id": "ch06_blood_s073",
+  "title": "■ Chronic iron toxicity: - Causes:",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " Excessive iron absorption: e.g. in hemochromatosis (autosomal recessive\ndisorder characterized by ↑ iron absorption; transferrin saturation is >50%)\n Excessive blood transfusion: e.g. in thalassemia major.\nManifestations: excess iron is deposited in the liver, pancreas and skin."
+ },
+ {
+  "section_id": "ch06_blood_s074",
+  "title": "Treatment:",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " Intermittent phlebotomy is the treatment of choice: one unit of blood is\nremoved every one week until the excess iron is removed.\n Periodic desferrioxamine i.m. when phlebotomy cannot be performed e.g.\nin patients with thalassemia major."
+ },
+ {
+  "section_id": "ch06_blood_s075",
+  "title": "█ Red cell deficiency anemia (Anemia of chronic renal failure)",
+  "level": 3,
+  "page_start": 20,
+  "page_end": 20,
+  "text": " Erythropoietin (EPO) is a glycoprotein secreted by interstitial cells of the renal\ncortex (90%) and 10% by the liver. It is essential for normal reticulocyte\nproduction. Patients with chronic renal failure develop red cell deficiency\nanemia due to deficiency of EPO.\n Recombinant human EPO is available (epoetin alfa, and darbepoetin) for\ntreatment of the following anemias:\n– Anemia of chronic renal failure.\n– Anemia due to bone marrow suppression e.g. cancer chemotherapy or\nzidoviodin (AZT) therapy.\n– Anemia of multiple myeloma and rheumatoid arthritis.\n EPO is given s.c. injection once weekly to target Hb level between 10-12 gm/dl."
+ },
+ {
+  "section_id": "ch06_blood_s076",
+  "title": "Adverse effects",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "– Hypertension and increased blood viscosity (due to ↑ RBC mass) leading to\nthrombotic complications especially when Hb is > 12 gm/dl.\n– Seizures and headache probably caused by rapid expansion of blood volume.\n– Iron deficiency due to rapid ↑ in RBC mass, so parenteral iron should be given\nwith EPO (N.B. in renal failure, oral iron is not effective due to poor absorption in\nsuch case)."
+ },
+ {
+  "section_id": "ch06_blood_s077",
+  "title": "█ Vitamin deficiency (megaloblastic) anemias",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": " Megaloblastic (macrocytic) anemia results\nfrom failure of DNA synthesis during RBCs\ndevelopment. Failure of DNA synthesis\nleads to continuing cell growth without\ndivision, which presents as nonfunctioning\nmacrocytosis.\n The defect in red cell DNA synthesis is most\noften due to deficiency of vitamin B12 and\n/or folic acid. Vitamin B12 is needed as a\nco-factor for conversion of dihydrofolic acid\ninto the active form (folinic acid) which is\nimportant for DNA synthesis."
+ },
+ {
+  "section_id": "ch06_blood_s078",
+  "title": "Vitamin B12 (cyanocobolamine)",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": " Vitamin B12 is essential for normal\nDNA synthesis, which is most\napparent in tissues that are actively\ndividing, such as the GI tract and\nerythroid precursors.\n Vitamin B12 is absorbed from the\ndistal ileum after binding to the\nintrinsic factor."
+ },
+ {
+  "section_id": "ch06_blood_s079",
+  "title": "Deficiency of vitamin B",
+  "level": 3,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "– Blood: megaloblastic anemia.\n– GIT: sore tongue and abnormal GIT epithelium."
+ },
+ {
+  "section_id": "ch06_blood_s080",
+  "title": "– CNS (Subacute Combined Degeneration):",
+  "level": 2,
+  "page_start": 21,
+  "page_end": 21,
+  "text": "degeneration of the brain, spinal cord and\ndemyelination of nerve sheath."
+ },
+ {
+  "section_id": "ch06_blood_s081",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " Megaloblastic and pernicious anemia:\n– If there is no neurological manifestations, it is given as 1 mg i.m. 3\ntimes/week for 2 weeks, then once every 3 months.\n– Improvement in Hb concentration is apparent in 7 days and normalizes in\n1–2 months.\n– Pernicious anemia requires life-long treatment.\n Peripheral neuropathy especially diabetic neuropathy.\n Hydroxocobalamin (variant of vit B ) can be used in cyanide poisoning. It\nacquires the CN ions and is converted into cyanocobolamine."
+ },
+ {
+  "section_id": "ch06_blood_s082",
+  "title": "Folic acid (vitamin B9; leucovorin)",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "Folic acid is composed of three subunits: pteridine, para-aminobenzoic acid (PABA),\nand one to five glutamic acid residues. Absorbed folic acid from diet requires\nreduction by dihydrofolate reductase to the active form tetrahydrofolate."
+ },
+ {
+  "section_id": "ch06_blood_s083",
+  "title": "Deficiency of folic acid",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": "– Megaloblastic anemia is more common with folic acid deficiency than vitamin\nB12 deficiecncy. It occurs after 4 months of folic acid deficiency.\n– Folic acid deficiency during pregnancy leads to neural tube defect."
+ },
+ {
+  "section_id": "ch06_blood_s084",
+  "title": "Therapeutic uses",
+  "level": 3,
+  "page_start": 22,
+  "page_end": 22,
+  "text": " Megaloblastic anemia:\nIn megaloblastic anemia there is deficiency of vit B or folic acid. If the patient\nhas combined deficiency of both agents, it is necessary to treat vitamin B12\ndeficiency first because administration of folic\nacid alone leads to utilization of all vitamin B12\nstored in tissues for developing red cells; so,\nanemia would be partially corrected but\nneurogenic | symptoms | are | aggravated\n(subacute combined degeneration)\n Pregnancy: folate requirement is increased\nfrom 400g to 800g/day to prevent fetal\nneural tube defect (spina bifida).\n To prevent toxicity of antifolate drugs: see\nbox.\n Malabsorption syndrome."
+ },
+ {
+  "section_id": "ch06_blood_s085",
+  "title": "█ Hemopoietic growth factors",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "■ Erythropoietin (EPO): see before."
+ },
+ {
+  "section_id": "ch06_blood_s086",
+  "title": "■ Granulocyte/macrophage colony stimulating factor (GM-CSF)",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "– GM-CSF is a recombinant protein expressed in yeasts. IIts principal action is to\nstimulate myelopoiesis in granulocyte–macrophage pathways as well as\nmegakaryocytic and erythroid progenitor cells."
+ },
+ {
+  "section_id": "ch06_blood_s087",
+  "title": "– Uses:",
+  "level": 2,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "– It is given i.v. in cases of neutropenia and aplastic anemia.\n– To stimulate stem cells after bone marrow transplantation."
+ },
+ {
+  "section_id": "ch06_blood_s088",
+  "title": "– Adverse effects:",
+  "level": 2,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "– Fever & Fatigue\n– Arthralgia (bone pain) & myalgia (muscle pain).\n– Capillary leak syndrome: edema, pleural and pericardial effusion."
+ },
+ {
+  "section_id": "ch06_blood_s089",
+  "title": "■ Granulocyte colony stimulating factor (G-CSF; Filgrastim)",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "– G-CSF stimulates maturation of immature neutrophils.\n– Uses: Neutropenia due to cancer chemotherapy.\n– Adverse effects: similar to GM-CSF"
+ },
+ {
+  "section_id": "ch06_blood_s090",
+  "title": "■ Megakaryocyte (platelet) growth factor",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": "– Interleukin-11 (IL-11) is a protein produced by fibroblasts and stromal cells in\nthe bone marrow. It acts on specific cell receptors to stimulate growth of\nprimitive megakaryocytes to form mature platelets.\n– Oprelvekin is a recombinant IL-11 approved for treatment of thrombocytopenia."
+ },
+ {
+  "section_id": "ch06_blood_s091",
+  "title": "█ Drug-induced aplastic anemia (bone marrow depression)",
+  "level": 3,
+  "page_start": 23,
+  "page_end": 23,
+  "text": " It is considered the most serious drug-induced hematologic effect because of\nthe high mortality rate, (> 50% of cases). It is diagnosed by presence of two of\nthe following criteria:\n– | 3\nWBC count ≤ 3500/mm ,\n– | 3\nPlatelet count ≤ 55,000/mm\n– Hb ≤ 10 g/dL\n There is fever and pharyngitis not responding to antibiotics, pallor, petechiae,\nand bleeding appear on the average about 5-6 weeks after the initiation of the\noffending agent."
+ },
+ {
+  "section_id": "ch06_blood_s092",
+  "title": "Mechanism of drug toxicity",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "Damage to the hematopoietic stem cells due to:\n– Direct, dose-dependent drug toxicity (the most common mechanism)\n– Formation of toxic metabolites (idiosyncrasy).\n– Immune reaction."
+ },
+ {
+  "section_id": "ch06_blood_s093",
+  "title": "Management",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": " Stop the offending drug.\n Give fresh blood transfusion.\n Corticosteroids to inhibit the immune reaction.\n C-CSF or GM-CSF.\n Penicillin to combat infection.\n Stem cell transplantation in severe or resistant cases."
+ },
+ {
+  "section_id": "ch06_blood_s094",
+  "title": "Drugs associated with drug-induced aplastic anemia",
+  "level": 3,
+  "page_start": 24,
+  "page_end": 24,
+  "text": "– Chloramphenicol | – Carbamazepine\n– Anti-cancer drugs | – Sulfonamides\n– Anti-thyroid drugs | – Interferone-alfa"
+ },
+ {
+  "section_id": "ch06_blood_s095",
+  "title": "Review Questions",
+  "level": 1,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "Classify hypolipidemic drugs. Mention the mechanism of action of each class.\nMention the mechanism of action and adverse effects of each of the following:\n– HMG CoA reductase inhibitors (statins).\n– Clopidogrel\n– Erythropoietin\n– Niacin"
+ },
+ {
+  "section_id": "ch06_blood_s096",
+  "title": "Mention the mechanism of action and therapeutic uses of:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "– Vitamin K1\n– Tranexamic acid\n– Warfarin"
+ },
+ {
+  "section_id": "ch06_blood_s097",
+  "title": "Mention the essential lines of the treatment of:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "– Iron toxicity\n– Heparin toxicity\n– Warfarin toxicity"
+ },
+ {
+  "section_id": "ch06_blood_s098",
+  "title": "Give the reason:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 26,
+  "text": "– vit B12 must be combined with folic acid during treatment of megaloblastic\nanemia.\n– Parenteral iron should be given during erythropoietin therapy."
+ },
+ {
+  "section_id": "ch06_blood_s099",
+  "title": "Mention 3 differences between:",
+  "level": 3,
+  "page_start": 26,
+  "page_end": 27,
+  "text": "– Streptokinase and alteplase (t-PA).\n– Standard heparin and low molecular weight heparin.\nMention the mechanism and management of drug-induced bone marrow\ndepression.\nMention the drug-drug interactions of warfarin.\nOf each of the following questions, | A. Therapy with iron should last for 6\nselect ONE BEST answer: | months to replenish iron stores\nB. Parentral iron is usually preferred than"
+ },
+ {
+  "section_id": "ch06_blood_s100",
+  "title": "1. All of the following lipid-lowering | oral iron",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "drugs are correctly matched with their | C. The patient is advised to take oral iron\nmechanism of action EXCEPT: | on an empty stomach.\nA. Cholestyramine – bile acid binding | D. Black stool is a strong indication for\nresin | discontinuation of oral iron.\nB. Niacin – inhibits lipolysis | E. Metabolic alkalosis is the major\nC. Clofibrate – HMG-CoA reductase | feature of acute iron toxicity\ninhibitor\nD. Gemfibrozil –activation of lipoprotein | 6. Vitamin B12:\nlipase | A. Is normally absorbed in the upper\nE. Lovastatin – inhibits cholesterol | small intestine\nbiosynthesis | B. Therapy by mouth is the first choice in\npernicious anemia\n2. Niacin or nicotinic acid: | C. Is good trial therapy in undiagnosed\nA. Inhibits HMG-CoA reductase | anemias\nB. Increases plasma levels of VLDL | D. Its deficiency can lead to anemia and\nC. Lowers triglycerides due to its action | neurological symptoms\nas a vitamin. | E. Is the first choice for the treatment of\nD. Should not be combined with a bile | aplastic anemia.\nacid-binding resin\nE. Inhibits the production of VLDL in the | 7. Recombinant human erythropoietin"
+ },
+ {
+  "section_id": "ch06_blood_s101",
+  "title": "liver. | has been used for the treatment of:",
+  "level": 4,
+  "page_start": 27,
+  "page_end": 27,
+  "text": "A. Aplastic anemia\n3. Simvastatin, an HMG-CoA | B. Anemia associated with renal failure\nreductase inhibitor- All are true | C. Megaloblastic anemia\nEXCEPT: | D. Sickle cell anemia\nA. Lowers low density lipoprotein (LDL) | E. Thalassemias\ncholesterol\nB. Is particularly useful in heterozygous | 8. All of the following anticoagualnt\nfamilial hypercholesterolemia | drugs are correctly matched with their\nC. Acts locally on HMG-CoA reductase in | mechanism of action EXCEPT:\nthe intestine | A. Warfaine – inhibits synthesis of vitamin\nD. May be associated with | K-dependent clotting factors in the\nrhabdomyolysis | liver\nE. Is effective if prescribed with a bile | B. Heparin – increases the activity of\nacid binding resin. | antithrombin III in plasma\nC. Bivalirudin – selectively inhibits\n4. Absorption of iron: | thrombin action\nA. Is greater in anemic man than in | D. LMWH – selectively inhibit factor IX.\nnormal one | E. Fondaparinux – selectively inhibits\nB. Is decreased by ascorbic acid. | factor X.\nC. Is more efficient when it is in ferric"
+ },
+ {
+  "section_id": "ch06_blood_s102",
+  "title": "form | 9. The anticoagulant action of heparin",
+  "level": 2,
+  "page_start": 27,
+  "page_end": 28,
+  "text": "D. Takes place mostly in the ileum. | can be effectively antagonized by:\nE. Is enhanced by co-administration of | A. Vitamin C\ndesferroxamine | B. Vitamin K\nC. EDTA\n5. In the treatment of iron deficiency | D. Thromboplastin\nanemia: | E. Protamine\n10. All the following statements about | E. Inhibition of aldosterone synthesis"
+ },
+ {
+  "section_id": "ch06_blood_s103",
+  "title": "vitamin K are correct EXCEPT:",
+  "level": 4,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "A. Is widely distributed in plants. | 15. The lowering of plasma lipids by\nB. Requires bile for its absorption | lovastatin occurs because it:\nC. Is necessary for the formation of factor | A. inhibits HMG coenzyme A (CoA)\nIX in the liver. | reductase\nD. Increases synthesis of prothrombin in | B. binds bile acids\npatients with severe liver disease. | C. it inhibits VLDL secretion\nE. Deficiency may occur as a result of | D. stimulates HMG CoA excretion\noral antibiotics. | E. increases the activity of lipoprotein\nlipase"
+ },
+ {
+  "section_id": "ch06_blood_s104",
+  "title": "11. In thrombolytic therapy, one - statement is NOT true: | 16. All of the following statements are",
+  "level": 2,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "A. Streptokinase should be given within 6 | true EXCEPT:\nhrs of coronary thrombosis. | A. Heparin acts both in vitro and in vivo\nB. Recombinant tissue plasminogen | B. Coumarin (warfarin) acts in vivo only\nactivator is superior to streptokinase | C. Heparin can enter the placenta\nC. Streptokinase is easier to use than | causing fetal bleeding\nurokinase since it is non-antigenic | D. Coumarin (warfarin) is considered a\nD. Bleeding remains the major side | vitamin K antagonist\neffects of all fibrinolytic drugs. | E. Heparin must be administered\nE. The complication of bleeding should | parenterally\nbe treated by tranexamic acid."
+ },
+ {
+  "section_id": "ch06_blood_s105",
+  "title": "12. The following statements about | is true concerning cholestyramine?",
+  "level": 2,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "platelet activity are correct EXCEPT: | A. It inhibits free fatty-acid release from\nA. Intact vascular endothelium does not | adipose tissue\nattract platelets because it synthesizes | B. It releases lipoprotein lipase\nPGI2. | C. It is an anion-exchange resin that\nB. TXA2 is synthesized mainly by | binds bile add in the intestinal lumen\nplatelets. | D. It blocks the final step in the formation\nC. Dipyridamole reduces platelet activity | of cholesterol in the body\nby increasing cAMP concentration. | E. When used in large doses, it\nD. Clopidogrel blocks platelet ADP | decreases serum cholesterol,\nreceptors. | triglycerides, and phospholipids,\nE. Aspirin is a reversible inhibitor of | possibly via an effect on synthesis.\nTXA2."
+ },
+ {
+  "section_id": "ch06_blood_s106",
+  "title": "18. Which statement regarding heparin - 13. Which of the following | is NOT true:",
+  "level": 2,
+  "page_start": 28,
+  "page_end": 28,
+  "text": "pharmacological agents activates | A. It inhibits the action of thrombin.\nplasminogen after binding to fibrin? | B. Is less effective in-patients with\nA. Streptokinase | inherited or acquired deficiency of\nB. Urokinase | antithrombin III.\nC. Alteplase (tPA) | C. Is monitored in the laboratory by\nD. Antiplasmin | measurement of activated partial\nE. Aminocaproic acid | thromboplastin time (APTT).\nD. It inhibits antithrombin III.\n14. The major untoward effect of | E. Is reversed by protamine sulfate."
+ },
+ {
+  "section_id": "ch06_blood_s107",
+  "title": "heparin is: - A. Bleeding | 19. All of the following are recognized",
+  "level": 4,
+  "page_start": 28,
+  "page_end": 29,
+  "text": "B. Crossing the placenta | adverse effects of heparin EXCEPT:\nC. Elevation of hepatic transaminases | A. Osteoporosis.\nD. Allergic reactions | B. Alopecia.\nC. Thrombocytopenia. | 25. Select the most appropriate"
+ },
+ {
+  "section_id": "ch06_blood_s108",
+  "title": "D. Allergy | hypolipidemic drug for a patient with",
+  "level": 4,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "E. Fetal cleft palate. | raised LDLcholesterol level but normal"
+ },
+ {
+  "section_id": "ch06_blood_s109",
+  "title": "activation and/or aggregation EXCEPT: | B. Clofibrate",
+  "level": 4,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "A. Warfarin | C. Probucol\nB. Eptifibatide | D. Nicotinic acid\nC. Ticlopedine | E. Thyroxin\nD. Prostacyclin (PGI2).\nE. Dipyridamole. | 26. Combined therapy with"
+ },
+ {
+  "section_id": "ch06_blood_s110",
+  "title": "vein thrombosis in her second | following:",
+  "level": 4,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "trimester of pregnancy, was treated for | A. Risk factors for coronary artery"
+ },
+ {
+  "section_id": "ch06_blood_s111",
+  "title": "7 days with intravenous unfractionated | disease",
+  "level": 4,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "heparin. Which one of the following | B. Prosthetic heart valves\ndrugs would be most appropriate | C. Chronic arteriovenous shunts for\noutpatient follow-up therapy for this | repeated haemodialysis\npatient? | D. Pulmonary embolism\nA. Warfarin. | E. Deep vein thrombosis\nB. Aspirin.\nC. Alteplase.\nD. Unfractionated heparin.\nE. Low-molecular-weight heparin | Answers\n(LMWH).\n1 C | 7 B | 13 C | 19 E | 25 A\n22. Protamine sulfate administered | 2 E | 8 D | 14 A | 20 A | 26 B\nintravenously to stop heparin-induced | 3 C | 9 E | 15 A | 21 E\nbleeding. The mechanism of protamine | 4 A | 10 D | 16 C | 22 E\nis: | 5 A | 11 C | 17 C | 23 B\nA. Degrades the heparin. | 6 D | 12 E | 18 D | 24 C\nB. Inactivates antithrombin.\nC. Activates the coagulation cascade.\nD. Activates tissue-plasminogen\nactivator.\nE. Ionically combines with heparin."
+ },
+ {
+  "section_id": "ch06_blood_s112",
+  "title": "23. The most important complication - of streptokinase therapy is:",
+  "level": 2,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "A. Hypotension\nB. Bleeding\nC. Fever\nD. Anaphylaxis\nE. Thrombosis"
+ },
+ {
+  "section_id": "ch06_blood_s113",
+  "title": "fibrinolytic agents are treated with:",
+  "level": 4,
+  "page_start": 29,
+  "page_end": 29,
+  "text": "A. Aspirin\nB. Heparin\nC. Aminocaproic acid\nD. Vitamin K\nE. Thromboplastin"
+ }
+]

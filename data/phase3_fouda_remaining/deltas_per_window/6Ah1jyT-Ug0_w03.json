@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "بعض الكتب بتعرض أنواع الـ shock الأربعة في صورة جدول أرقام للـ cardiac output والـ systemic vascular resistance وكأنها مسميات منفصلة للحفظ، لكن لو فكرنا بهدوء ومنطق هنلاقي إن كل اسم فيهم بيشرح نفسه. تخيل قدامك على السبورة دايرة الدورة الدموية كمنظومة من تلات عناصر فقط: خزان فيه سائل، ومضخة بتدفع السائل، وأنابيب بتحافظ على المقاومة عشان يوصل الـ tissue perfusion للأنسجة. أما المسارات الخلوية الدقيقة داخل الـ mitochondria فدي تفاصيل متقدمة مش محتاجينها دلوقتي لتأسيس التصنيف. تعال نسأل: لو الخزان نفسه فضي بسبب نزيف أو جفاف، يبقى إيه اللي قل؟ حجم الدم، وبالتالي منطقي نسميها hypovolemic shock، وهنا الأنابيب بتضيق تلقائياً كمحاولة تعويض. طب لو الخزان مليان بس عضلة القلب نفسها ضعفت ومش قادرة تضخ؟ يبقى العطل في المضخة، فتتسمى cardiogenic shock. أحياناً المضخة سليمة والخزان مليان، لكن فيه عائق ميكانيكي سادد طريق الخروج زي الـ cardiac tamponade، ودي اسمها obstructive shock، مع مراعاة إن بعض صورها النادرة أقل شيوعاً مقارنة بالأسباب التانية فلا تشغل ذهنك بتفاصيلها الفرعية دلوقتي. أما النوع الرابع فهو إن الخزان مليان والمضخة شغالة، لكن الأنابيب نفسها وسعت فجأة زي ما بيحصل في الـ septic shock، وهنا تتوزع السوائل في أوعية متسعة فتتسمى distributive shock. لو استوعبت الخريطة البسيطة دي، هتقدر تستنتج مباشرة إمتى المريض يحتاج سوائل وإمتى السوائل الزيادة هترهق المضخة.",
+  "pacing_guide": "Prune deep molecular or sub-specialty minutiae upfront (1 sentence). Spend steady unhurried narration mapping each high-yield subtype through a single mechanistic key to its clinical name (~65% of time). Compress rare/low-yield subtypes with explicit permission to deprioritize (~15%), and close by bridging classification directly to management choice (~20%).",
+  "structural_recipe": "1. Reframe two parallel textbook columns (arbitrary type labels vs. descriptive clinical names) as two ways of expressing the same underlying defect, while explicitly bounding out out-of-scope molecular/genetic minutiae.\n2. Reactivate one foundational mechanistic key (e.g., dominant lipid cargo, broken hemodynamic component, or primary effector) on a simple visual mental chalkboard.\n3. Walk sequentially through each class using causal deduction: [Subtype] -> [Altered component/cargo] -> [Logical clinical synonym] -> [Risk profile when combined].\n4. Apply explicit yield triage mid-walk: flag rare subtypes as low-yield so students conserve cognitive bandwidth, and highlight combined high-risk subtypes.\n5. Close by inverting the table from passive taxonomy into the diagnostic key that dictates downstream treatment selection.",
+  "subpattern_id": "mechanistic_taxonomy_deduction",
+  "thinking_exemplar": "الكتاب بيعرض جدول تصنيف الـ shock الأربعة (hypovolemic، cardiogenic، obstructive، distributive) كصفوف حفظ جافة لأرقام الـ cardiac output والـ SVR. القراءة الخطية للجدول هتخلي الطالب يحفظ القيم بدون ربط سببي. لذلك هعيد ترتيب الشرح بوضع قاعدة فسيولوجية مفقودة قبل الجدول على السبورة الذهنية: ضغط الدم والحفاظ على الـ tissue perfusion يعتمدان على ثلاث حلقات متسلسلة هي حجم الدم داخل الخزان، وقوة المضخة، وتوتر جدار الأوعية. مع استبعاد التفصيلات الجزيئية العميقة، هستنتج كل نوع وخواصه الهيموديناميكية تلقائياً من الحلقة المتعطلة: نقص الحجم، فشل المضخة، إعاقة المخرج، أو اتساع الأوعية، مع توضيح إن بعض الأسباب الثانوية النادرة لا تستحق نفس الثقل الذهني. أخيراً هربط التصنيف بالتدخل العلاجي لأن فهم الحلقة المصابة هو الذي يحدد متى نعطي سوائل ومتى نمنعها.",
+  "title": "Mechanistic Deduction of Classification Tables with Yield Triage",
+  "when_to_use": "Use when teaching any multi-class medical classification table (e.g., Fredrickson hyperlipidemias, shock states, hypersensitivity types, or renal tubular acidoses) where textbooks present numbered/lettered types alongside unfamiliar synonyms as static lookup rows.",
+  "source_chapter": "ch06_blood",
+  "source_video_id": "6Ah1jyT-Ug0",
+  "tags": [
+   "classification_derivation",
+   "cargo_to_nomenclature",
+   "scope_pruning",
+   "clinical_yield_triage",
+   "mental_chalkboard_color_coding",
+   "therapeutic_bridging"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading the Fredrickson table linearly as six disconnected rows of (Class | Lipoprotein | Synonym), Dr. Fouda restructures it in four moves: (1) he reframes the two outer columns as competing textbook naming conventions (numeric Type I–V vs. descriptive clinical synonyms); (2) he immediately prunes out-of-scope genetic minutiae (which gene on which chromosome) to postgraduate level so cognitive load stays on clinical pharmacology; (3) he turns the Synonym column from a second memorization list into a logical output derived from lipoprotein cargo; and (4) he inserts mid-table clinical yield triage—explicitly telling students they may skip Type III (rare/low-yield) while flagging Type IIb as higher risk—before closing with a forward bridge to drug selection (ignoring the unrelated trailing textbook fragments on bile acid resins and hematology MCQs).",
+ "axis_2_prerequisite": "Before decoding Types I–V, he reactivates the foundational lipoprotein-cargo map from the preceding physiology segment: each lipoprotein class carries a distinct dominant lipid payload—chylomicrons (~90% triglycerides) and VLDL (predominantly triglycerides) versus LDL (predominantly cholesterol), with IDL sitting as the intermediate particle. He also clarifies the baseline terminology that \"Familial\" simply denotes a genetic/inherited etiology, while deliberately deferring molecular genetics so students anchor purely on which lipid cargo accumulates.",
+ "axis_3_causal_deduction": "Every row of the classification table is converted into a deterministic chain: [Class] -> [Elevated Lipoprotein] -> [Dominant Lipid Cargo] -> [Logical Clinical Synonym] -> [Therapeutic Target]. Thus: Type I elevates chylomicrons (~90% triglycerides), making it a triglyceride disorder logically named Familial chylomicronemia; Type IIa isolates LDL (cholesterol), hence Hypercholesterolemia; Type IIb elevates both LDL (cholesterol) and VLDL (triglycerides), so neither single-lipid name fits and the nomenclature must be Familial combined hyperlipidemia; Type III elevates IDL (moderate cholesterol + triglycerides, Familial dysbetalipoproteinemia); Type IV elevates VLDL (triglycerides -> Familial hypertriglyceridemia); and Type V stacks two triglyceride-rich particles (VLDL + chylomicrons -> Familial mixed hyperlipidemia/hypertriglyceridemia). Finally, he deduces why this matters clinically: knowing the Type identifies the lipoprotein, which reveals whether the therapeutic problem is triglycerides or cholesterol.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic questions: (1) Boundary-setting inquiry: \"Who caused the chylomicrons to rise?\" -> answered as a genetic defect whose exact chromosomal locus is deferred so focus remains on what lipid accumulates. (2) Nomenclature deduction: \"If Type IIb raises both LDL (cholesterol) and VLDL (triglycerides), could it accurately be named hypercholesterolemia or hypertriglyceridemia? Neither—therefore it had to be called combined hyperlipidemia.\" (3) Therapeutic-bridging inquiry: \"If you do not know what is elevated in Type I versus Type II, how will you know how to treat them when a specific drug is assigned to each type?\" Spatial mental-chalkboard cues: directing attention to color-coded schematic drawings of lipoprotein spheres where one color (yellow) visually encodes cholesterol inside LDL, the contrasting color encodes triglycerides inside VLDL and chylomicrons, IDL is positioned visually in the middle, and Type V is visualized by pairing the VLDL and chylomicron spheres side-by-side. (All personal catchphrases and oral-exam/viva anecdotes removed.)",
+ "axis_5_pacing_profile": {
+  "density_type": "compact_classification_table_to_causal_taxonomy",
+  "expansion_ratio": 8.5,
+  "pacing_rule": "Expand compact multi-class lookup tables at roughly 8x–9x through calm causal narration: prune sub-specialty molecular genetics upfront, spend steady repeated cycles mapping particle -> visual cargo -> logical name for high-yield classes, compress rare entries via explicit yield triage, and finish by linking class identity to drug selection."
+ },
+ "primary_archetype": "comparative_classification",
+ "secondary_archetype": "disease_to_management",
+ "structural_tags": [
+  "classification_derivation",
+  "cargo_to_nomenclature",
+  "scope_pruning",
+  "clinical_yield_triage",
+  "mental_chalkboard_color_coding",
+  "therapeutic_bridging"
+ ],
+ "window_id": "6Ah1jyT-Ug0_w03",
+ "video_id": "6Ah1jyT-Ug0",
+ "chapter_key": "ch06_blood",
+ "window_role": "mechanistic_core"
+}

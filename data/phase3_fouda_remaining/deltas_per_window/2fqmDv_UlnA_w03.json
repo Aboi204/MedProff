@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "لما تستقبل مريض في حالة acute vascular crisis وعنده نزيف نشط أو قيء متكرر، أول سؤال منطقي نسأله: هل ينفع ندي العلاج عن طريق الفم؟ طبعاً لا، لأن المريض غير مستقر ومعدته لا تحتفظ بالدواء، وبالتالي لازم نبدأ بالـ intravenous route فوراً عشان نضمن وصول الدواء بسرعة ونحمي الغشاء المبطن من أي تهيج إضافي. بعد كده، لازم نرجع للأساس الفسيولوجي: الضغط العالي جوه الوعاء المتمدد سببه كمية الـ blood flow اللي بتتجمع فيه من الأوعية المغذية. عشان نوقف الخطر ده مؤقتاً، محتاجين نقلل الـ inflow قبل ما نفكر في أي تدخل جراحي. زمان كانوا بيستخدموا هرمون طبيعي بيشتغل بآلية direct vasoconstriction على مستقبلات الأوعية، وفعلاً كان بيقلل التدفق ويوقف التسرب، لكن مشكلته إنه non-selective؛ يعني زي ما بيضيق المنطقة المصابة، بيضيق كمان شرايين المخ والـ myocardium، وده ممكن يدخل المريض في ischemia خطيرة. ومن هنا ظهر البديل الأحدث، وهو نظير مصنع بيشتغل بشكل أكثر انتقائية على السرير الوعائي المستهدف، فيخفض الضغط الموضعي من غير ما يضغط على القلب أو الكلى. وفي مدارس تانية بتستخدم آلية indirect؛ بدل ما تحفز الانقباض مباشرة، بتمنع إفراز الـ vasodilator substances الطبيعية، فيحصل انقباض غير مباشر يؤدي لنفس النتيجة. وبمجرد ما التدفق يهدأ والحالة تستقر بنسبة كبيرة، بننتقل للخطوة الحاسمة بالمنظار أو القسطرة: بنشوف موضع الخلل مباشرة ونقفله تماماً، فيضطر الدم يدور على مسار بديل آمن وتختفي فرصة تكرار الأزمة.",
+  "pacing_guide": "1. Justify acute supportive therapy and route selection from the patient's immediate clinical state. 2. Establish the upstream hemodynamic or physiological inflow driver feeding the lesion. 3. Walk chronologically through pharmacologic evolution: legacy direct non-selective agent (efficacy vs. off-target organ ischemia) -> direct selective analogue (sparing systemic beds) -> indirect convergent pathway (blocking opposing mediators). 4. Quantify acute stabilization rate and close with a spatial walkthrough of the definitive interventional obliteration.",
+  "structural_recipe": "Acute Supportive Barrier (Route + Rationale) -> Upstream Hemodynamic Premise -> Therapeutic Evolution Matrix (Direct Non-Selective [Toxicity] -> Direct Selective [Safety] -> Indirect Convergent Mechanism) -> Stabilization Window -> Spatial Walkthrough of Definitive Interventional Closure",
+  "subpattern_id": "staged_acute_to_definitive_management_via_therapeutic_evolution",
+  "thinking_exemplar": "الكتاب يختصر تدبير الـ acute emergency في سطر علاجي واحد دون تفسير الـ route of administration أو تطور الخيارات الدوائية. لبناء فهم سريري متماسك، سأرتب الشرح كسلسلة زمنية من الطوارئ إلى التدخل النهائي:\n1. تبرير الـ IV route أولاً بدلاً من الفموي بسبب عدم استقرار المريض وحاجتنا لتأثير سريع.\n2. تأسيس المبدأ الفسيولوجي: الضغط داخل الوعاء المصاب يعتمد مباشرة على تدفق الدم القادم من السرير الوعائي المغذي.\n3. التدرج السببي للأدوية: نبدأ بعامل direct non-selective لنوضح كيف يخفض التدفق لكنه يهدد تروية الـ myocardium والـ brain، فنستنتج الحاجة إلى synthetic selective analogue، ثم نقارنه بآلية indirect تمنع الوسائط المعاكسة لتحقيق نفس النتيجة الهيموديناميكية.\n4. الانتقال بعد استقرار الحالة إلى تصور مكاني للإجراء التداخلي (definitive intervention) الذي يعيد توجيه المسار الدموي بأمان.",
+  "title": "Staged Acute-to-Definitive Management via Mechanism Evolution",
+  "when_to_use": "Use when teaching acute clinical emergencies where textbooks present a single treatment option or bare MCQ answer without explaining route selection, why older agents were replaced due to off-target toxicity, how alternative mechanisms converge on the same physiological target, and how acute stabilization bridges to definitive procedural care.",
+  "source_chapter": "ch08_git",
+  "source_video_id": "2fqmDv_UlnA",
+  "tags": [
+   "acute_to_definitive_staging",
+   "route_justification_by_pathology",
+   "therapeutic_evolution_by_selectivity",
+   "direct_vs_indirect_mechanism",
+   "vascular_inflow_reduction",
+   "endoscopic_visual_walkthrough"
+  ]
+ },
+ "axis_1_reordering": "The textbook excerpt provides no narrative management flow for variceal bleeding—only an isolated MCQ (#29) naming i.v. terlipressin alongside unrelated peptic ulcer lifestyle bullets and laxative mechanisms. Dr. Fouda discards the fragmented Q&A format and constructs a chronological, bedside-to-procedure clinical algorithm: (1) immediate mucosal protection via IV PPI for stress-induced acid, (2) acute hemodynamic control using a historical progression of splanchnic vasoconstrictors (legacy non-selective vasopressin -> selective terlipressin -> indirect octreotide), and (3) post-stabilization definitive endoscopic obliteration once active bleeding subsides.",
+ "axis_2_prerequisite": "Before introducing vasoconstrictors or dosing, he establishes two foundational premises: (a) clinical route physiology in active hematemesis—explaining why oral medications fail in a actively vomiting patient and why rapid IV acid suppression is needed to prevent further mucosal irritation; and (b) portal-splanchnic vascular drainage plus dual receptor physiology—reminding students that intestinal blood collects into the portal vein feeding the varices, and decomposing ADH/vasopressin into its renal V2 (antidiuretic) vs. vascular V1 (vasoconstrictor) receptors to set up the selectivity problem.",
+ "axis_3_causal_deduction": "Every therapeutic step and drug evolution is derived through strict cause-and-effect chains: acute physiological stress triggers HCl surge and ulceration, requiring IV omeprazole (80 mg) rather than oral delivery; stimulating splanchnic V1 receptors constricts mesenteric inflow, lowering portal blood flow and pressure to arrest bleeding (~90% of cases); native vasopressin's lack of selectivity constricts cerebral, renal, and coronary beds (causing myocardial ischemia unless buffered with nitrates), explaining why clinical practice shifted to the selective analogue terlipressin (1 mg IV q4-6h); finally, octreotide achieves the same mesenteric vasoconstriction indirectly by inhibiting endogenous vasodilator release rather than directly stimulating V1 receptors, creating a safe 90%-controlled window for permanent endoscopic varix obliteration that forces blood into alternative shunts.",
+ "axis_4_calm_socratic_chalkboard": "Uses calm Socratic grounding questions—asking why an oral agent is unusable when a patient is vomiting blood, and prompting students to connect the name 'vasopressin' to its V1 vascular receptor versus its renal V2 role and contrast direct receptor activation with blocking vasodilator release. Builds a clear spatial mental chalkboard: tracing venous blood converging from the intestine into the portal vein toward the distended varices, then guiding the student visually along the tip of the endoscope down the esophagus to inject each bleeding varix circumferentially until permanently obliterated so blood reroutes into alternative collateral shunts. All colloquialisms and oral-exam theater are stripped.",
+ "axis_5_pacing_profile": {
+  "density_type": "sparse_mcq_to_staged_clinical_algorithm",
+  "expansion_ratio": 4.5,
+  "pacing_rule": "Expand sparse exam-style treatment cues into a chronological bedside-to-procedure sequence: justify route of administration from the acute state, anchor the upstream hemodynamic driver, walk through therapeutic generations by selectivity and direct-vs-indirect mechanism, quantify acute stabilization rate, and conclude with a spatial walkthrough of definitive anatomical closure."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "acute_to_definitive_staging",
+  "route_justification_by_pathology",
+  "therapeutic_evolution_by_selectivity",
+  "direct_vs_indirect_mechanism",
+  "vascular_inflow_reduction",
+  "endoscopic_visual_walkthrough"
+ ],
+ "window_id": "2fqmDv_UlnA_w03",
+ "video_id": "2fqmDv_UlnA",
+ "chapter_key": "ch08_git",
+ "window_role": "clinical_synthesis"
+}

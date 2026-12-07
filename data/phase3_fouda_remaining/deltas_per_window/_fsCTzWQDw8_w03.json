@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نبص على قائمة الأعراض الجانبية لأي كبت هرموني جهازي زي الكورتيزول، لازم نسأل سؤال بسيط يرتب الصورة: هل مستقبلات الهرمون ده موجودة بس في الأنسجة الطرفية، ولا كمان في الـ CNS؟ إحنا أحياناً بنحصر تفكيرنا في العضو المستهدف، لكن لما مريض كبير في السن ياخد جرعة عالية أو حقنة intravenous، ويبدأ يظهر عليه صداع أو اضطراب في التركيز والمزاج، ده في حد ذاته دليل فسيولوجي إن المادة عبرت الـ blood-brain barrier وأثرت على مستقبلات مركزية، وإن كانت التأثيرات دي غالباً reversible لو خفضنا الجرعة بعكس التلف الدائم للأنسجة. ومن هنا تقدر تستنتج ثلاث قواعد سريرية لأي عيادة. أول قاعدة بتخص الحمل: حتى لو التدخل العلاجي مصنف آمناً نسبياً ومش ممنوع بشكل مطلق، طالما ثبت إنه بيعبر الحواجز الحيوية وبيأثر على الجهاز العصبي بطريقة مش مفهومة بالكامل، يبقى من باب أولى في الحامل نلجأ لعلاج local يشتغل موضعياً بدون امتصاص جهازي يقدر يعبر الـ placenta. تاني قاعدة هي التداخلات الأيضية: لما مادة تعطل إنزيمات الكبد، الخطر الحقيقي بيظهر فقط لو المريض بياخد علاج تاني له narrow therapeutic index، لأن بطء التكسير ساعتها بيرفع التركيز لمستوى سام. أما القاعدة التالتة والأهم عند تحسن المريض، فهي إن أي علاج بيكبت محور فسيولوجي داخلي زي الـ HPA axis ممنوع توقفه فجأة، لأن الإيقاف المفاجئ قبل ما الغدة تستعيد نشاطها بيعمل rebound crisis حاد، فلازم السحب دايماً يكون تدريجي.",
+  "pacing_guide": "Expand 4.5x–6.0x over telegraphic textbook complication bullets: spend ~30% bounding the core toxicities into 3–4 pillars with reversibility and host/route modifiers, and ~70% deriving and illustrating 3 transferable bedside clinical precautions (barrier-based local preference, narrow-margin interactions, and gradual tapering to prevent rebound).",
+  "structural_recipe": "1. Open with a compartment/receptor-distribution question before enumerating toxicities. 2. Bound the core complications into a compact set of pillars, explicitly separating reversible functional suppression from permanent organ injury. 3. Use reverse causal deduction from clinical phenotypes to prove barrier penetration, then pair low host reserve (elderly) with high peak delivery (IV/high dose) to define when toxicity manifests. 4. Pivot from passive complication lists to 3 actionable bedside rules: (a) Barrier-Transfer Precaution — distinguish formal baseline safety from precautionary local-first substitution in pregnancy when BBB penetration is proven; (b) Clearance Threshold Rule — warn specifically against co-administration with narrow-therapeutic-index therapies; (c) Homeostatic Withdrawal Rule — mandate gradual tapering of any agent suppressing an endogenous physiological axis to prevent rebound crisis.",
+  "subpattern_id": "adverse_profile_to_prescribing_rules",
+  "thinking_exemplar": "النص الطبي بيسرد مضاعفات الكبت الهرموني الجهازي (systemic hormone suppression) كنقاط متفرقة بدون ربط سريري. مش هقرأ القائمة بشكل خطي، بل هحولها لقواعد قرار طبي (clinical decision rules). أولاً، هبني الأساس الفسيولوجي: وجود مستقبلات مركزية في الـ CNS وتنظيم المحور العصبي الصماوي (HPA axis) عبر الـ negative feedback. ثانياً، هستنتج السببية: ظهور أعراض عصبية أو تغير المزاج مع الجرعات العالية أو الحقن الوريدي في كبار السن يثبت عبور المادة الفعالة للـ BBB ويحذر من انخفاض الاحتياطي الفسيولوجي. ثالثاً، هصيغ ثلاث قواعد عملية للممارسة السريرية: تفضيل العلاج الموضعي (local therapy) أثناء الحمل رغم عدم المنع المطلق، مراقبة التداخلات ذات الهامش العلاجي الضيق، ومنع الإيقاف المفاجئ لتجنب ارتداد الأعراض أو القصور الحاد (rebound crisis) عبر خطوات منطقية متدرجة.",
+  "title": "From Adverse-Effect Bullets to Causal Bedside Precautions",
+  "when_to_use": "When teaching compressed textbook lists of adverse effects, toxicities, or physiological complications of an intervention that must be converted into bedside clinical judgment, special-population risk stratification, interaction screening, and safe withdrawal rules across any medical specialty.",
+  "source_chapter": "ch08_git",
+  "source_video_id": "_fsCTzWQDw8",
+  "tags": [
+   "adverse_effect_to_precaution",
+   "reverse_causal_deduction",
+   "barrier_penetration_inference",
+   "reversibility_distinction",
+   "age_and_route_risk_modifier",
+   "rebound_withdrawal_prevention"
+  ]
+ },
+ "axis_1_reordering": "Replaces the textbook's flat, truncated 4-bullet adverse-effect list (which abruptly jumps to Domperidone and unrelated MCQs) with a cohesive two-stage clinical synthesis arc: (1) first bounds and consolidates the core toxicities into 4 anchor pillars while filtering out minor textbook clutter and emphasizing key qualifiers ('reversible' vs permanent injury; 'elderly + high-dose/IV' risk modifier); (2) immediately extends beyond the textbook excerpt to synthesize 3 actionable bedside prescribing precautions (pregnancy risk-hierarchy, narrow-therapeutic-index drug interactions, and tapering to avoid rebound pathology), while skipping the adjacent Domperidone/MCQ blocks.",
+ "axis_2_prerequisite": "Before enumerating CNS and systemic adverse effects as rote facts, builds four missing physiological and clinical-pharmacology foundations: (1) Neurobiological uncertainty and receptor distribution—contrasting well-known peripheral/central H1 distribution with poorly understood CNS H2 distribution (<5% of brain physiology understood); (2) Clinical phenomenology of vague terms—unpacking 'slurred speech' into concrete motor articulation/hesitation deficits; (3) Regulatory safety vs biological barrier risk—separating formal non-teratogenic classification (FDA Class B / wide safety margin) from precautionary placental-transfer reasoning; and (4) Physiological concepts of narrow therapeutic index and compensatory rebound hypersecretion upon abrupt axis withdrawal.",
+ "axis_3_causal_deduction": "Converts every bullet point into explicit cause-and-effect reasoning: (1) Reverse causal inference for CNS toxicity—if a systemic blocker produces headache, psychiatric symptoms, suicidal ideation, and slurred speech, it must cross the BBB and proves functional H2 receptors exist in the CNS; (2) Additive risk deduction—normal reserve in 20–30-year-olds masks central blockade, whereas reduced physiological reserve in the elderly combined with high peak concentrations (high dose or emergency IV injection) precipitates overt CNS toxicity; (3) Cross-barrier inference—demonstrated BBB penetration and poorly understood CNS effects imply probable placental crossing, justifying local-acting therapy in pregnancy even without absolute contraindication; (4) Enzyme-inhibition threshold—CYP450 blockade becomes catastrophic specifically when co-administered with narrow-therapeutic-index drugs due to impaired clearance; (5) Homeostatic rebound—chronic suppression of an endogenous output triggers compensatory upregulation, so abrupt cessation causes rebound ulceration.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic questions: (1) 'Is this receptor present in the central nervous system as well as the peripheral target organ, and how do we know?' (2) 'If a drug crosses into the brain and alters central function through poorly understood mechanisms, would it not also cross the placenta?' Spatial mental-chalkboard cues: (1) Contrasting two anatomical compartments side-by-side—peripheral target organ vs CNS, and later local lumen vs systemic/placental circulation; (2) Contrasting two patient profiles—healthy young outpatient on oral maintenance vs elderly emergency patient receiving an IV bolus; (3) Structuring takeaways into two clean bounded counts (4 core adverse-effect pillars, with reversible vs permanent tissue injury explicitly contrasted as a conceptual boundary, followed by 3 numbered clinical precautions). All colloquialisms, personal catchphrases, and exam-theater phrasing are removed.",
+ "axis_5_pacing_profile": {
+  "density_type": "compressed_bullets_to_clinical_synthesis",
+  "expansion_ratio": 5.5,
+  "pacing_rule": "When a textbook presents adverse effects or complications as compressed telegraphic bullets (~80 words of taught content expanded to ~490 spoken words), do not recite them linearly; bound the core toxicities into 3–4 memorable pillars with explicit reversibility and age/route modifiers, then expand ~5x–6x to derive causal mechanisms and synthesize 2–3 transferable bedside prescribing rules (vulnerable compartments/pregnancy, narrow-margin interactions, and gradual withdrawal)."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "adverse_effect_to_precaution",
+  "reverse_causal_deduction",
+  "barrier_penetration_inference",
+  "reversibility_distinction",
+  "age_and_route_risk_modifier",
+  "rebound_withdrawal_prevention"
+ ],
+ "window_id": "_fsCTzWQDw8_w03",
+ "video_id": "_fsCTzWQDw8",
+ "chapter_key": "ch08_git",
+ "window_role": "clinical_synthesis"
+}

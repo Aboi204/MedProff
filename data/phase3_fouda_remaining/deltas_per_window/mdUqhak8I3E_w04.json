@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "فاكر الحاجز اللي اتكلمنا عنه في الكلية واللي كان مسؤول عن منع تسرب الدم والبروتين في البول، اللي سميناه glomerular basement membrane؟ التركيب الدقيق ده مش موجود في الكلية لوحدها، إنما ليه نظير توأم موجود في مكان بعيد تماماً داخل الصدر، وتحديداً في جدار الحويصلات الهوائية اللي بنسميه alveolar basement membrane. المكانين دول بيشتركوا في نفس البنية الأساسية من نوع معين من البروتين اسمه type IV collagen. طيب لو تخيلنا إن جهاز المناعة كون أجسام مضادة بتهاجم النوع ده تحديداً من الكولاجين، إيه اللي هيتأثر وقتها؟ منطقياً الإصابة مش هتقف عند الكلية بس، لأن الأجسام المضادة وهي ماشية في الدورة الدموية هتلاقي نفس الهدف التوأم في الرئة وهتهاجمه بنفس الآلية، وده اللي بنشوفه في حالة الـ Goodpasture syndrome. النتيجة إن الحاجز في الكلية يتلف ويحصل للمريض hematuria وتدهور في وظائف الكلى، وفي نفس اللحظة يتكسر الحاجز الرقيق بين الدم والهواء في الرئة فيشتكي المريض من ضيق تنفس وكحة مدممة بنسميها hemoptysis، وبتزيد خطورة النزيف الرئوي ده جداً عند المدخنين لأن التدخين بيضعف الحاجز الرئوي أصلاً ويزود نفاذيته للأجسام المضادة. نسأل هنا سؤال بسيط: هل كل التهاب مناعي في الكلية لازم يعمل نفس النزيف الرئوي؟ الإجابة طبعاً لا؛ لو الأجسام المضادة في مرض تاني زي الـ IgA nephropathy بتترسب في الـ mesangium داخل الكلية فقط ومش موجهة ضد الـ type IV collagen المشترك، فالرئة بتفضل سليمة تماماً لأن النظير البنيوي التوأم ما اتصابش.",
+  "pacing_guide": "Target a 4x-5x expansion over dense textbook bullet lists: spend ~20% recalling the primary-site target and reconstructing the second organ's micro-anatomy/fluid physiology, ~35% establishing the identical twin-target mechanism and homeostatic breakdown, ~25% translating that breakdown into patient-felt symptoms and vulnerability amplifiers, and ~20% running a calm Socratic comparison to exclude look-alike entities lacking that twin target.",
+  "structural_recipe": "1. Recall the primary-site target or mechanism the learner already knows. 2. Reconstruct the prerequisite micro-anatomy and fluid/barrier physiology of the distant second organ before naming the complication. 3. Reveal the identical molecular or structural 'twin' shared across both anatomical compartments. 4. Deduce how disrupting this shared target breaks local homeostasis, then translate that failure into concrete patient-perceived symptoms and clinical amplifiers (age, organ reserve, additive insults). 5. Pose a calm Socratic comparison against a closely related entity acting on a different compartment/target to deduce why it spares the second organ, then note any broader shared trait (e.g., structural or immune class overlap).",
+  "subpattern_id": "twin_site_target_mapping_differential_exclusion",
+  "thinking_exemplar": "النص يعرض تلازم إصابة الكلى والرئة في متلازمة سريرية كقائمة أعراض جافة دون ربط تشريحي، ثم يقارنها باضطراب كلوي آخر يقتصر على الكلى. بدلاً من السرد الخطي، نبدأ باستدعاء التركيب البنيوي الذي يعرفه الطالب في الكلية: الـ glomerular basement membrane ودوره في الترشيح. قبل ذكر الأعراض، نؤسس المقدمة التشريحية المشتركة بين عضوين متباعدين، موضحين أن جدار الـ alveolus في الرئة يمتلك طبقة شقيقة مطابقة تحتوي على نفس الـ type IV collagen (alpha-3 chain). عند مهاجمة الأجسام المضادة لهذا الهدف التوأم في الموقعين معاً، ينتج استنتاج سببي مباشر لاختلال الحاجز في الكلية والرئة، فيترجم الطالب ذلك إلى hematuria و hemoptysis. أخيراً، نستخدم سؤالاً سقراطياً هادئاً لمقارنة الحالة باضطراب يترسب في الـ mesangium فقط، لنستنتج منطقياً سبب سلامة الرئة دون حفظ.",
+  "title": "Twin-Site Anatomical Target Mapping & Differential Class Exclusion",
+  "when_to_use": "Use when a medical textbook lists an off-target organ complication, multi-organ syndrome, or drug toxicity as disconnected bullets without explaining why a distant organ is involved or why a closely related drug/disease spares it (applicable across Pharmacology, Pathology, Internal Medicine, and Physiology).",
+  "source_chapter": "ch03_diuretics",
+  "source_video_id": "mdUqhak8I3E",
+  "tags": [
+   "twin_site_target_mapping",
+   "organ_prerequisite_reconstruction",
+   "symptom_translation_from_fluid_dyshomeostasis",
+   "risk_amplifier_layering",
+   "differential_class_exclusion",
+   "shared_chemical_backbone_link"
+  ]
+ },
+ "axis_1_reordering": "Closes the preceding metabolic point (insulin reduction causing both glucose and lipid disturbances), skips the fragmented ORT section, and completely inverts the textbook's Ototoxicity and Allergy bullets. Instead of starting with 'reversible hearing loss at high doses', he leads with the renal Loop of Henle NKCC transporter anchor, maps it onto the inner-ear anatomy first, derives patient-felt symptoms (tinnitus, fullness, partial/complete/potentially irreversible hearing loss), layers risk amplifiers (ethacrynic acid, old age, aminoglycosides), inserts a cross-class comparison ruling out thiazide ototoxicity, and finishes by linking both classes via their shared sulfonamide chemical backbone to hypersensitivity (up to Stevens-Johnson syndrome).",
+ "axis_2_prerequisite": "Before mentioning ototoxicity or the textbook's one-line reference to 'ion transport in the stria vascularis', he reconstructs inner-ear functional anatomy and fluid physiology: the labyrinth (cochlea and semicircular canals), the perilymph and endolymph compartments responsible for hearing and balance, and the specific secretory/homeostatic role of the stria vascularis in maintaining endolymph water and electrolyte balance via the NKCC transporter. Before explaining allergic reactions, he briefly anchors sulfonamides as an older antibiotic class notorious for severe hypersensitivity including Stevens-Johnson syndrome.",
+ "axis_3_causal_deduction": "Turns dry bullet lists into three deductive chains: (1) Twin-target deduction: inhibiting the Loop of Henle Na+-K+-Cl- transporter simultaneously inhibits its identical twin in the stria vascularis -> disrupts endolymph electrolyte/water homeostasis -> manifests clinically as tinnitus, fullness, and hearing loss (which can become irreversible with prolonged exposure or additive toxins like aminoglycosides, or reduced clearance/reserve in old age). (2) Differential exclusion: because thiazides inhibit the DCT Na+-Cl- transporter rather than the NKCC twin found in the inner ear, one deduces logically that thiazides do not cause this ototoxicity. (3) Structural-class deduction: because both loop diuretics and thiazides share chemical homology with sulfonamides, both inherit sulfonamide-type hypersensitivity.",
+ "axis_4_calm_socratic_chalkboard": "1. Anchored recall prompt: Invites the student to retrieve the already-learned renal target ('Remember the transporter in the Loop of Henle—the sodium-potassium-chloride transporter?') before introducing the distant organ toxicity. 2. Spatial mental-chalkboard twin-mapping: Places the renal tubule (Loop of Henle) and inner-ear labyrinth (cochlea, semicircular canals, stria vascularis bathed in endolymph) side-by-side and draws the exact same 'twin' transporter across both compartments, then contrasts it spatially against the distal convoluted tubule's distinct Na+-Cl- transporter. 3. Patient-perspective sensory translation: Asks 'What will the patient actually feel?' to convert abstract 'hearing loss' into concrete symptoms (ringing/tinnitus, muffled sensation of fullness, partial-to-complete hearing drop). 4. Calm Socratic differential check: Poses a direct reasoning question asking whether thiazides can cause the same ototoxicity, guiding the listener to verify the answer via transporter identity rather than rote memorization. (Personal slang, catchphrases, and exam-theater framing removed.)",
+ "axis_5_pacing_profile": {
+  "density_type": "high_expansion_spatial_and_comparative",
+  "expansion_ratio": 4.5,
+  "pacing_rule": "Expand compressed organ-toxicity bullets 4x-5x by first anchoring the shared molecular target across two distant anatomical compartments, tracing fluid/homeostatic disruption into patient-felt symptoms and amplifiers, and concluding with a cross-class Socratic exclusion before covering shared-backbone class reactions."
+ },
+ "primary_archetype": "spatial_anatomical",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "twin_site_target_mapping",
+  "organ_prerequisite_reconstruction",
+  "symptom_translation_from_fluid_dyshomeostasis",
+  "risk_amplifier_layering",
+  "differential_class_exclusion",
+  "shared_chemical_backbone_link"
+ ],
+ "window_id": "mdUqhak8I3E_w04",
+ "video_id": "mdUqhak8I3E",
+ "chapter_key": "ch03_diuretics",
+ "window_role": "clinical_synthesis"
+}

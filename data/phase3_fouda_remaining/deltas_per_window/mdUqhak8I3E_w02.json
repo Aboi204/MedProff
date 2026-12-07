@@ -1,0 +1,42 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "صحيح إن الـ crystalloids والـ packed RBCs الاتنين بيرفعوا الـ intravascular volume وبيحسنوا الـ preload، لكن بدرجات مختلفة تماماً لما الحالة تتأزم. ولو سألتك: مين سقفه أعلى في النزيف، المحاليل ولا نقل الدم؟ علشان نجاوب بدقة لازم نرسم سلم الفقد الدموي الأول. حجم الدم الطبيعي في الإنسان حوالي 5 liters. لو المريض فقد أقل من 15% بنسميها Class I، ودي الجسم بيعوضها بالـ vasoconstriction والضغط بيفضل طبيعي. لو الفقد زاد من 15 إلى 30% دي Class II، هنا النبض بيسرع والضغط الانقباضي لسه متماسك، والمحاليل بتقدر تعوض الحجم المفقود بسهولة. لكن لما الفقد يدخل بين 30 و40% دي Class III، ولما يزيد عن 40% دي Class IV الخطيرة. هنا هتسألني: ليه المحاليل لوحدها بتفشل بعد عتبة الـ 30%؟ لأن الـ crystalloids بتعوض السائل جوه الأوعية بس، إنما ما بتحملش أكسجين، ومع الفقد الكبير نقص الـ hemoglobin بيحرم الأنسجة من الـ oxygen delivery مهما زودت سوائل، وده بيعمل dilutional coagulopathy كمان. على العكس، الـ packed RBCs بتصلح الحجم وفي نفس الوقت بترجع الـ oxygen-carrying capacity للخلايا حتى في Class III وClass IV. وقبل ما نمسح الرسم ده، لاحظ إن كل وسيلة بتشتغل على هدف فسيولوجي مختلف: المحاليل بترمم الـ plasma volume، والدم بيرمم قدرة نقل الأكسجين، عشان كده في الشدة القليلة بنكتفي بالـ crystalloids، أما في النزيف الشديد فـ blood transfusion بيبقى أساسي.",
+  "pacing_guide": "Open at 1x pace to distinguish shared vs. divergent secondary mechanisms, expand 4–5x while building the missing physiological staging ladder from baseline normal down through failure stages, accelerate slightly when projecting each option's failure cutoff onto that ladder, pause briefly on the diagram to confirm distinct anatomical/functional targets, then compress into a brisk side-by-side severity matrix.",
+  "structural_recipe": "1. Anchor secondary/partial overlap with magnitude qualification (separate strong vs. weak shared effects). 2. Pose a comparative ceiling/potency question backed by quantitative baseline fractions (e.g., 25% vs. 7% capacity). 3. Pause before clinical rules to construct the missing physiological staging ladder from normal baseline across quantitative cutoffs. 4. Project each intervention's minimum functional cutoff onto the ladder to deduce where the weaker option fails and why the high-ceiling option persists. 5. Confirm distinct anatomical/molecular targets on the board diagram before erasing. 6. Transition to a two-column comparative matrix that maps ceiling differences onto mild vs. severe clinical presentations.",
+  "subpattern_id": "comparative_efficacy_across_quantitative_staging_cutoffs",
+  "thinking_exemplar": "النص يعرض أرقاماً متفرقة عن حجم الدم ومكونات الإنعاش ثم يسرد استخداماتها كنقاط منفصلة. بدلاً من القراءة الخطية، سأبني مقارنة سببية بين التدخلين انطلاقاً من قدرتهما التعويضية. أولاً أربط التشابه الجزئي في رفع الـ preload، ثم أطرح سؤال المفاضلة: أيّهما يملك سقفاً أعلى في النزيف الشديد؟ قبل تحديد عتبة الفشل، أبني الأساس الفسيولوجي المفقود وهو سلم درجات الـ hemorrhagic shock من حجم الـ 5 liters الطبيعي: أقل من 15%، ثم 15 إلى 30%، ثم 30 إلى 40%، فأكثر من 40%. بعد تثبيت السلم، أستنتج أن الـ crystalloids تفقد فعاليتها كعلاج وحيد عند عتبة 30% لأن ملء الأوعية لا يعوض نقص الـ hemoglobin، بينما تبقى الـ packed RBCs فعالة حتى المراحل الحرجة، وأختم بربط اختلاف الأهداف بجدول مقارنة حسب شدة الحالة.",
+  "title": "Comparative Intervention Stratification via Quantitative Organ-Function Cutoffs",
+  "when_to_use": "Use when comparing two or more physiological mechanisms, diagnostic modalities, or management strategies whose real-world utility diverges across quantitative organ-function cutoffs, disease stages, or severity thresholds (e.g., CKD GFR stages, hemorrhagic shock classes, LVEF cutoffs, or respiratory failure pH/PaO2 thresholds).",
+  "source_chapter": "ch03_diuretics",
+  "source_video_id": "mdUqhak8I3E",
+  "tags": [
+   "comparative_potency_ceiling",
+   "organ_function_staging_ladder",
+   "quantitative_efficacy_cutoff",
+   "target_site_separation",
+   "severity_stratified_selection"
+  ]
+ },
+ "axis_1_reordering": "Rather than reading the textbook linearly from isolated basic numbers (RBF, GFR 125 ml/min, 99% reabsorption) to separate clinical indication bullets, Dr. Fouda fuses physiology, comparative mechanism, and clinical triage into one continuous causal thread. He first closes the secondary mechanism comparison (prostaglandin-mediated vasodilation: marked in loops vs. weak in thiazides), pulls the isolated textbook GFR figure (125 ml/min) and the disconnected \"Acute renal failure\" bullet forward into a potency contrast (25% vs. 7% Na+ handling), inserts a just-in-time CKD staging ladder to anchor GFR thresholds, checks target-site separation on the nephron diagram before erasing it, and then transitions to a two-column comparative uses table starting with severity-graded edema management.",
+ "axis_2_prerequisite": "The textbook states GFR = 125 ml/min in basic physiology and lists renal failure separately without linking them. Before stating that loop diuretics work in renal failure while thiazides fail, Dr. Fouda pauses to construct the missing pathophysiological ladder: the 5-stage GFR classification of chronic renal failure starting from normal 125 ml/min (125–90 Stage 1, 90–60 Stage 2, 60–30 Stage 3, 30–15 Stage 4, <15 ml/min Stage 5 / ESRD). He also reinforces transporter uniqueness along distinct nephron segments (NKCC2 in the loop of Henle vs. distal vs. proximal transporters) so students understand why diuretic classes do not cross-inhibit one another's sites.",
+ "axis_3_causal_deduction": "He converts raw numbers and flat lists into a tight chain of quantitative deduction: (1) Magnitude qualification prevents binary confusion on shared mechanisms (both raise PGs, but only loops do so significantly enough to drive major vasodilation blocked by NSAIDs). (2) Fractional reabsorption (25% at the loop vs. 7% distally) directly explains \"high ceiling\" potency. (3) Combining \"high ceiling\" capacity with the GFR staging ladder proves why loops still force diuresis at GFR 10 ml/min (Stage 5), whereas thiazides lose efficacy below GFR 30–40 ml/min (Stage 4) due to weak fractional capacity and low delivered load. (4) Potency ceiling then deduces clinical triage for shared indications: severe edema requires a high-ceiling loop diuretic, whereas mild edema suffices with a thiazide.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic prompts frame each transition: a direct comparative question (\"Which is stronger, loop diuretics or thiazides?\") before revealing the 25% vs. 7% figures, an anticipated learner question (\"You will ask me: why use this in renal failure? Because it is high ceiling—and what does high ceiling mean?\") linking clinical use back to mechanism, and a final recall check on the transporter name before erasing the diagram. Mental-chalkboard visual cues anchor GFR 125 ml/min physically at the drawn glomerulus (\"filtrated from here per minute\"), step downward along a numerical GFR axis in 30 ml/min decrements (125 -> 90 -> 60 -> 30 -> 15 -> <15), verify spatial separation of proximal, loop, and distal transporters on the nephron sketch, and deliberately wipe the board to replace the anatomical diagram with a two-column comparative uses table (Loop diuretics | Thiazides).",
+ "axis_5_pacing_profile": {
+  "density_type": "prerequisite_ladder_then_comparative_matrix",
+  "expansion_ratio": 4.5,
+  "pacing_rule": "Expand compressed textbook numbers and clinical-use bullets 4–5x by building the underlying organ-function staging ladder first, projecting each class's quantitative failure cutoff onto that ladder, and then compressing the deduced clinical indications back into a side-by-side comparative matrix."
+ },
+ "primary_archetype": "comparative_classification",
+ "secondary_archetype": "quantitative_cutoff",
+ "structural_tags": [
+  "comparative_potency_ceiling",
+  "organ_function_staging_ladder",
+  "quantitative_efficacy_cutoff",
+  "target_site_separation",
+  "severity_stratified_selection"
+ ],
+ "window_id": "mdUqhak8I3E_w02",
+ "video_id": "mdUqhak8I3E",
+ "chapter_key": "ch03_diuretics",
+ "window_role": "mechanistic_core"
+}

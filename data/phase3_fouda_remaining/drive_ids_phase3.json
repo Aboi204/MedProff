@@ -1,0 +1,22 @@
+{
+ "root": "1C4RHqBjcSVHC78_vcH0Z7C4Be-x70wij",
+ "folders": {
+  "notebooks": "1lUWVva3usEdDxb72pbMG6glOXp9W0v7q",
+  "inputs": "180tJQyFT8VhQgC41aRwHmphsJQ3rD5d6",
+  "inputs/audio": "1vxlYgvbbM4kWdHnt8ab_hpMc3NE_D0Ib",
+  "raw_transcripts": "1ZAKVGDvOZWtwWbBBtl-3Q6RWUqTbih9K"
+ },
+ "files": {
+  "notebooks/04_Colab_Phase3_Fouda_Remaining_ASR.ipynb": "15x5-HuHrWn3JgFMh2_-KvQh41qmE_W7A",
+  "inputs/phase3_manifest.json": "15A3cv_X-QZlf0INXN9v-iI2bWuINRL5r",
+  "inputs/phase3_glossary.json": "1gFOfHaRRb3WQjHTNbkdfE6rTAEFfHm5h",
+  "inputs/audio/2fqmDv_UlnA.opus": "1QkKoVBGYw9gC3kFnDj-c0-RE5SeMxpbM",
+  "inputs/audio/6Ah1jyT-Ug0.opus": "1CCKbcupQn5QE9D04fcUk6poSjWDFnUIS",
+  "inputs/audio/8m_CEaRnwVI.opus": "1BIAihHWcOqjiDIvTSuA1jhA5KXTViDxx",
+  "inputs/audio/_fsCTzWQDw8.opus": "1NBLCXFnhLKw-k_pJ5a1G4_7qQ3tYZv-H",
+  "inputs/audio/IfvK9rG1HuU.opus": "16z5iMroYuBrJK9OrQzZWMs1ecNwgnL5k",
+  "inputs/audio/lXp-smNY9C0.opus": "11eJb4RxKZnbPRUNkkQssSRFmO620Ds8s",
+  "inputs/audio/mdUqhak8I3E.opus": "1rzQFtRNoYbKs3qfTmu5uVioSmWSiFhWs",
+  "inputs/audio/N0tPfozwFzc.opus": "19L1vPWif2RJDjBIfcgZMiydPmSeMXvZH"
+ }
+}

@@ -8,7 +8,13 @@ args = globals().get("args", {}) or {}
 PHASE2_DIR = Path(args.get("phase2_dir") or "data/phase2_multichapter")
 PEDAGOGY_DIR = Path(args.get("pedagogy_dir") or "data/pedagogy")
 WINDOWS_PATH = PHASE2_DIR / "selected_windows.json"
-GLOSSARY_PATH = PHASE2_DIR / "phase2_glossary.json"
+_g_arg = args.get("glossary_path")
+if _g_arg:
+    GLOSSARY_PATH = Path(_g_arg)
+elif (PHASE2_DIR / "phase2_glossary.json").exists():
+    GLOSSARY_PATH = PHASE2_DIR / "phase2_glossary.json"
+else:
+    GLOSSARY_PATH = PHASE2_DIR / "phase3_glossary.json"
 
 VERBATIM_GATE = 0.90
 _TASHKEEL_RE = re.compile(r"[\u064B-\u065F\u0670\u0640]")

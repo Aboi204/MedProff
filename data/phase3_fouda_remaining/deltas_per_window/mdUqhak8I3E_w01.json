@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نقسم أسباب tissue hypoxia، لازم نفرق الأول بين كلمتين قريبين من بعض: كلمة hypoxemia وكلمة hypoxia. المقطع emia دايما معناه في الدم، فكلمة hypoxemia تعني انخفاض ضغط الأكسجين داخل arterial blood، بينما hypoxia تعني إن الخلايا نفسها مش واصل لها أو مش قادرة تستخدم أكسجين كفاية. وغالبا لو الأكسجين قل في الدم هيتبعه نقص في وصوله للأنسجة، لأنهم بيتحركوا مع بعض في نفس المسار.\n\nلما نيجي نقسم المشكلة مكانيا، مش شرط الخلل يكون جوه الخلية نفسها. أحيانا الخلية سليمة تماما ومستعدة تستهلك الأكسجين، لكن الأزمة حصلت في محطة سابقة قبل ما الأكسجين يوصلها. خلينا نأجل الحالات النادرة اللي بتتعطل فيها mitochondria داخل الخلية لقسم مستقل في الآخر، ونركز دلوقتي على المحطات البعيدة عن الخلية.\n\nأول محطة هي الرئة: لو مريض عنده ضعف في alveolar ventilation، الأكسجين مش هيعبر من الحويصلات إلى الدم، وبالتالي هتشتكي الأنسجة من نقص الأكسجين. هنا لو حسّنا التهوية، هل عالجنا الخلية مباشرة؟ لأ، صلحنا بوابة الدخول في الرئة فوصل الأكسجين للأنسجة. تاني محطة هي القلب: لو cardiac output قل بسبب فشل المضخة، الدم مش هيوصل بمعدل كافي للأنسجة، ولو حسّنا انقباض القلب وزاد tissue perfusion، الأنسجة هترتاح رغم إن التدخل كان في القلب مش في النسيج نفسه. تالت محطة هي الدم كناقل: في حالات anemia بينقص hemoglobin، ولما نصلح الناقل يرتفع oxygen delivery، لأن العطل كان في وسيلة النقل مش في المصنع المستقبل.",
+  "pacing_guide": "Allocate ~10–15% of the window to etymological decoding and the core physiological coupling rule, ~15% to a two-compartment spatial split (deferring minor outliers to a later section), and ~70–75% to unfolding 2–3 upstream organ/fluid compartments as complete causal loops back to the target organ (target expansion ~4–5x over terse textbook notes).",
+  "structural_recipe": "1. Decode key terms via word roots and state the obligatory physiological coupling rule before classifying.\n2. Draw a spatial boundary separating direct target-organ mechanisms from upstream/remote compartments; explicitly defer minor or specialized subcategories to reduce cognitive load.\n3. Unpack 2–3 remote physiological compartments (e.g., pump/hemodynamic, intravascular forces, neuro-endocrine feedback) sequentially.\n4. For each compartment, trace the full chain: upstream defect -> homeostatic/physical consequence -> upstream correction -> restored target-organ output.\n5. Close each compartment with a calm Socratic check confirming that the site of action was upstream, not the target organ itself.",
+  "subpattern_id": "local_vs_upstream_compartmental_routing",
+  "thinking_exemplar": "الكتاب بيعرض تعريف tissue hypoxia مع أرقام الضغط الجزئي للأكسجين بشكل سردي، ثم ينتقل لتصنيف الأسباب. لو اتبعنا نفس الترتيب الخطي سيتحول الدرس لحفظ حالات منفصلة. الأفضل نبدأ بفك جذر المصطلح: الفرق بين hypoxia و hypoxemia، وقاعدة التلازم إن نقص أكسجين الدم يقلل وصوله للأنسجة. بعدها نقسم الخريطة مكانياً إلى خلل موضعي داخل الخلية نفسها مقابل خلل بعيد في محطات الإمداد السابقة لها، ونؤجل السموم الخلوية النادرة لنهاية الشرح. ثم نستنتج سببياً ثلاث محطات: فشل التبادل الغازي في الرئة، ضعف cardiac output، أو نقص hemoglobin. في كل محطة نسأل بهدوء: هل المشكلة في الخلية المستقبِلة أم في مسار الإمداد الذي يسبقها؟",
+  "title": "Local vs. Upstream Compartmental Causal Routing",
+  "when_to_use": "Opening foundation segments where a textbook presents terse definitions, raw physiological constants, and a local-versus-systemic classification (e.g., renal vs. extrarenal diuretics, cellular vs. pre-cellular hypoxia, hepatic vs. pre-hepatic jaundice, primary vs. secondary organ dysfunction).",
+  "source_chapter": "ch03_diuretics",
+  "source_video_id": "mdUqhak8I3E",
+  "tags": [
+   "etymological_anchoring",
+   "coupled_transport_rule",
+   "local_vs_upstream_compartmentalization",
+   "deferred_outlier_signposting",
+   "multi_organ_causal_routing",
+   "counterfactual_socratic_probing"
+  ]
+ },
+ "axis_1_reordering": "Skipped/compressed the textbook's opening block of raw quantitative physiology (RBF 1.1 L/min, GFR 125 ml/min, 180 L/day, 99% reabsorption) and inverted the textbook's terse definition-after-diagram order. Opened immediately with term etymology (diuretic vs. natriuretic) and the coupled-movement rule before introducing the macro-classification (renal vs. extrarenal). Briefly inventoried the 5 renal classes while explicitly deferring two minor classes (osmotic diuretics and carbonic anhydrase inhibitors) to a dedicated later session, then dedicated the bulk of the window to unpacking extrarenal diuretics across three systemic organ compartments.",
+ "axis_2_prerequisite": "Activated four foundational prerequisites prior to classifying or explaining interventions: (1) obligatory osmotic coupling between sodium excretion and water excretion; (2) cardiorenal hemodynamics and RAAS activation (low cardiac output -> renal ischemia -> renin release -> salt and water retention); (3) Starling intravascular-interstitial oncotic balance (hepatic albumin synthesis maintaining plasma oncotic pull against tissue edema/ascites); and (4) hypothalamic-pituitary osmolarity feedback governing ADH secretion.",
+ "axis_3_causal_deduction": "Transformed static terminology and the abstract label 'extrarenal diuretic' into explicit, multi-step cause-and-effect chains across compartments: (1) Etymology -> function ('natrio' = Na -> natriuretic increases Na excretion -> water follows Na); (2) Heart failure -> impaired pumping -> renal ischemia -> RAAS activation -> fluid retention -> positive inotrope raises contractility and cardiac output -> restored renal perfusion silences ischemia/RAAS and raises GFR -> diuresis; (3) Liver failure -> low albumin -> low plasma oncotic pressure -> fluid shifts into interstitium -> exogenous IV albumin restores plasma oncotic pull -> mobilizes tissue edema into plasma -> increases plasma volume presented to kidney -> diuresis; (4) Oral water load -> lowers plasma osmolarity -> acts on brain osmoreceptors -> suppresses posterior pituitary ADH -> water diuresis.",
+ "axis_4_calm_socratic_chalkboard": "Mental-chalkboard spatial separation contrasting 'inside the kidney' against three distant upstream compartments (heart muscle, intravascular plasma space, brain/posterior pituitary). Calm Socratic counterfactuals and thought experiments: 'Before classifying, what does the root natrio tell us?', 'In heart failure with secondary RAAS retention, if an intervention strengthens the heart muscle and silences renal ischemia, did it act on the kidney or on the heart?', 'If hypoalbuminemia pulls water into tissues, what happens to fluid direction when you restore plasma oncotic pressure with IV albumin?', and 'When drinking water triggers diuresis, did the water act on renal tubules or on brain osmolarity receptors?' Includes calm cognitive-load signposting by explicitly parking two minor classes for a later dedicated segment.",
+ "axis_5_pacing_profile": {
+  "density_type": "high_expansion_causal_unpacking",
+  "expansion_ratio": 4.5,
+  "pacing_rule": "Compress raw numerical trivia or treat it as prior anchor; spend ~15% on root definitions and a clean two-compartment roadmap (deferring outliers), and ~85% expanding each systemic compartment into a complete physiological cause-and-effect chain ending at the target organ."
+ },
+ "primary_archetype": "spatial_anatomical",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "etymological_anchoring",
+  "coupled_transport_rule",
+  "local_vs_upstream_compartmentalization",
+  "deferred_outlier_signposting",
+  "multi_organ_causal_routing",
+  "counterfactual_socratic_probing"
+ ],
+ "window_id": "mdUqhak8I3E_w01",
+ "video_id": "mdUqhak8I3E",
+ "chapter_key": "ch03_diuretics",
+ "window_role": "opening_foundation"
+}

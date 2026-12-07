@@ -1,0 +1,113 @@
+{
+ "phase": "phase3_fouda_remaining",
+ "chapters": [
+  {
+   "chapter_key": "ch03_diuretics",
+   "file_id": "1_8s92LYJONId89Z_Do6wIpQlS3TgBigi",
+   "filename": "03_Chapter_03_Diuretic_Agents_and_Volume_Balance.pdf",
+   "topic_hint": "Renal Physiology, Nephron Segments, Loop Diuretics, Thiazides, Potassium-Sparing Diuretics, Edema"
+  },
+  {
+   "chapter_key": "ch06_blood",
+   "file_id": "1Z5R8cOxbpYuLuJ28m1snPEUd2vTKx-Nr",
+   "filename": "06_Chapter_06_Pharmacology_of_the_Blood.pdf",
+   "topic_hint": "Coagulation Cascade, Anticoagulants, Heparin, Warfarin, Fibrinolytics, Hyperlipidemia, Statins"
+  },
+  {
+   "chapter_key": "ch08_git",
+   "file_id": "1y_A8uXIM4tzIpj5vrW2k2r_ZllecF5Aj",
+   "filename": "08_Chapter_08_Gastrointestinal_Pharmacology.pdf",
+   "topic_hint": "Peptic Ulcer Disease, PPIs, H2 Blockers, GERD, Hepatic Encephalopathy, Variceal Bleeding, Constipation"
+  }
+ ],
+ "videos": [
+  {
+   "video_id": "8m_CEaRnwVI",
+   "duration": 2492,
+   "chapter_key": "ch03_diuretics",
+   "target_archetype": "homeostatic_axis",
+   "title": "Renal Pharmacology (Ar) - 01 - Review of physiology and pathophysiology",
+   "order": 1,
+   "split": "train",
+   "audio_drive_name": "8m_CEaRnwVI.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Renal Physiology, Nephron Segments, Loop Diuretics, Thiazides, Potassium-Sparing Diuretics, Edema: Diuretics، Renal، EDEMA، Water، FAILURE، Fluid، Reabsorption، Spironolactone، excretion، Furosemide، Loop، URINE، plasma، loss، Liver، acid، Hyperkalemia، Metabolic، EXCEPT، acidosis، Amiloride، Sodium، Hypokalemia، Thiazides."
+  },
+  {
+   "video_id": "mdUqhak8I3E",
+   "duration": 3980,
+   "chapter_key": "ch03_diuretics",
+   "target_archetype": "spatial_anatomical",
+   "title": "Renal Pharmacology (Ar) - 02 - Loop diuretics and thiazides",
+   "order": 2,
+   "split": "train",
+   "audio_drive_name": "mdUqhak8I3E.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Renal Physiology, Nephron Segments, Loop Diuretics, Thiazides, Potassium-Sparing Diuretics, Edema: Diuretics، Renal، EDEMA، Water، FAILURE، Fluid، Reabsorption، Spironolactone، excretion، Furosemide، Loop، URINE، plasma، loss، Liver، acid، Hyperkalemia، Metabolic، EXCEPT، acidosis، Amiloride، Sodium، Hypokalemia، Thiazides."
+  },
+  {
+   "video_id": "lXp-smNY9C0",
+   "duration": 2731,
+   "chapter_key": "ch03_diuretics",
+   "target_archetype": "comparative_classification",
+   "title": "Renal Pharmacology (Ar) - 03 - K sparing and less commonly used diuretics",
+   "order": 3,
+   "split": "train",
+   "audio_drive_name": "lXp-smNY9C0.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Renal Physiology, Nephron Segments, Loop Diuretics, Thiazides, Potassium-Sparing Diuretics, Edema: Diuretics، Renal، EDEMA، Water، FAILURE، Fluid، Reabsorption، Spironolactone، excretion، Furosemide، Loop، URINE، plasma، loss، Liver، acid، Hyperkalemia، Metabolic، EXCEPT، acidosis، Amiloride، Sodium، Hypokalemia، Thiazides."
+  },
+  {
+   "video_id": "IfvK9rG1HuU",
+   "duration": 3674,
+   "chapter_key": "ch06_blood",
+   "target_archetype": "pathway_cascade",
+   "title": "Pharmacology of Blood (Ar) - Anticoagulants",
+   "order": 4,
+   "split": "train",
+   "audio_drive_name": "IfvK9rG1HuU.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Coagulation Cascade, Anticoagulants, Heparin, Warfarin, Fibrinolytics, Hyperlipidemia, Statins: Iron، acid، Vitamin، Anemia، Bleeding، Heparin، Warfarin، Deficiency، Plasma، synthesis، Factors، Absorption، Cholesterol، Factor، Inhibits، Liver، Platelet، Adverse، Bile، clotting، plasminogen، Thrombosis، Reductase، form."
+  },
+  {
+   "video_id": "N0tPfozwFzc",
+   "duration": 1530,
+   "chapter_key": "ch06_blood",
+   "target_archetype": "clinical_reasoning_case",
+   "title": "Pharmacology of Blood (Ar): Fibrinolytics (Thrombolytics)",
+   "order": 5,
+   "split": "train",
+   "audio_drive_name": "N0tPfozwFzc.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Coagulation Cascade, Anticoagulants, Heparin, Warfarin, Fibrinolytics, Hyperlipidemia, Statins: Iron، acid، Vitamin، Anemia، Bleeding، Heparin، Warfarin، Deficiency، Plasma، synthesis، Factors، Absorption، Cholesterol، Factor، Inhibits، Liver، Platelet، Adverse، Bile، clotting، plasminogen، Thrombosis، Reductase، form."
+  },
+  {
+   "video_id": "6Ah1jyT-Ug0",
+   "duration": 3232,
+   "chapter_key": "ch06_blood",
+   "target_archetype": "pathway_cascade",
+   "title": "Pharmacology of the Blood - Lec 01: Therapy of hyperlipidemia (Part 1: Physiology and biochemistry)",
+   "order": 6,
+   "split": "train",
+   "audio_drive_name": "6Ah1jyT-Ug0.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Coagulation Cascade, Anticoagulants, Heparin, Warfarin, Fibrinolytics, Hyperlipidemia, Statins: Iron، acid، Vitamin، Anemia، Bleeding، Heparin، Warfarin، Deficiency، Plasma، synthesis، Factors، Absorption، Cholesterol، Factor، Inhibits، Liver، Platelet، Adverse، Bile، clotting، plasminogen، Thrombosis، Reductase، form."
+  },
+  {
+   "video_id": "_fsCTzWQDw8",
+   "duration": 6986,
+   "chapter_key": "ch08_git",
+   "target_archetype": "disease_to_management",
+   "title": "GIT Pharmacology (Ar) - 01 - Therapy of peptic ulcer disease",
+   "order": 7,
+   "split": "train",
+   "audio_drive_name": "_fsCTzWQDw8.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Peptic Ulcer Disease, PPIs, H2 Blockers, GERD, Hepatic Encephalopathy, Variceal Bleeding, Constipation: Diarrhea، Gastric، Secretion، Acid، Adverse، receptors، intestinal، Metoclopramide، water، Cimetidine، absorption، Avoid، BLOCKERS، bowel، days، bacteria، mucosa، Omeprazole، Bile، DISEASE، motility، orally، Therapeutic، ULCER."
+  },
+  {
+   "video_id": "2fqmDv_UlnA",
+   "duration": 2285,
+   "chapter_key": "ch08_git",
+   "target_archetype": "disease_to_management",
+   "title": "GIT Pharmacology (Ar) - 03 - Hepatic encephalopathy and variceal bleeding",
+   "order": 8,
+   "split": "train",
+   "audio_drive_name": "2fqmDv_UlnA.opus",
+   "whisper_prompt": "محاضرة طبية بالعربية والإنجليزية حول Peptic Ulcer Disease, PPIs, H2 Blockers, GERD, Hepatic Encephalopathy, Variceal Bleeding, Constipation: Diarrhea، Gastric، Secretion، Acid، Adverse، receptors، intestinal، Metoclopramide، water، Cimetidine، absorption، Avoid، BLOCKERS، bowel، days، bacteria، mucosa، Omeprazole، Bile، DISEASE، motility، orally، Therapeutic، ULCER."
+  }
+ ]
+}

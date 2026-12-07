@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما ندرس الأمراض المرتبطة بخلل المناعة، لازم نفتكر سوا الفكرة الفسيولوجية ورا الـ complement system عشان نقدر نبني عليها فهمنا الباثولوجي. في الدم عندنا مجموعة بروتينات ماشية في صورة خاملة على هيئة cascade متدرج، وهنا ييجي سؤال مهم: ليه الجسم ما خلاّش عملية الـ immune lysis في إيد بروتين واحد بس يشتغل فورا؟ السبب ببساطة هو الأمان؛ لأن تدمير الخلايا قرار خطير لو حصل بشكل عشوائي هيضر أنسجة الجسم السليمة، فوجود سلسلة خطوات متتابعة بيضمن إن القرار ما يتاخدش غير بعد تأكيد متدرج. تخيل معايا على السبورة إن عندنا مسارين في البداية، لكن الاتنين لازم يصبوا في محطة مركزية واحدة. لو جسمك واجه بكتيريا ارتبطت بأجسام مضادة، يعني اتكون antigen-antibody complex، ده بيبعت إشارة للبداية في الـ classical pathway، فتبدأ البروتينات تفعل بعضها بالترتيب لحد ما توصل الإشارة لنقطة التجمع الرئيسية وهي الـ C3 convertase. بمجرد ما المحطة المركزية دي تتفعل، القرار بيتنقل للمرحلة النهائية اللي بتنتهي بتكوين الـ membrane attack complex، وده عبارة عن تركيب حلقي بيفتح قنوات فعلية في غشاء الخلية الغريبة فتدخل السوائل وتتحلل. طب لو البكتيريا دخلت من غير أجسام مضادة لسه؟ هنا سطح الميكروب نفسه يقدر ينشط مسار تاني موازي اسمه الـ alternative pathway، وده برضه في النهاية بيوصل لنفس المحطة المركزية عند الـ C3 convertase ويكمل نفس النهاية. المهم في الصورة الذهنية دي مش حفظ أسماء الخطوات الفرعية، المهم إنك شايف المسارين بيتجمعوا في نقطة واحدة قبل التنفيذ.",
+  "pacing_guide": "Expand 5-7x at lecture opening before introducing clinical pathology or drugs: 20% teleological safety rationale (why multiple steps exist), 45% end-to-end concrete trace of the primary trigger branch through the central convergence hub to the physical end-effector, 25% folding in the secondary trigger branch as a parallel feed into the exact same hub, and 10% explicit cognitive-load compression advising students to focus on the convergence architecture rather than intermediate nomenclature.",
+  "structural_recipe": "1. Suspend textbook definitions/drug lists and announce a physiological prerequisite reset. 2. Pose a teleological safety question explaining why the system uses a multi-step cascade instead of a single on/off switch. 3. Walk through one concrete trigger scenario end-to-end from stimulus -> upstream sensor -> central convergence node -> downstream effector -> tangible physical end-product. 4. Label that first path only after its mechanics are clear. 5. Introduce the alternative upstream trigger as a parallel entry feeding into the exact same central convergence node and sharing the identical final output. 6. Explicitly deprioritize secondary jargon so attention stays anchored on the shared bottleneck.",
+  "subpattern_id": "convergent_cascade_prerequisite_scaffold",
+  "thinking_exemplar": "قبل ما ندخل في أمراض الـ immune-complex أو الـ complement deficiencies، الطالب محتاج يفهم المنطق الأساسي للـ complement cascade. لو قرأت أسماء البروتينات من C1 لـ C9 بالترتيب، الطالب هيحفظ بدون فهم. هعكس الترتيب: أبدأ الأول بالسؤال الفسيولوجي؛ ليه الجسم وزّع قرار تدمير الخلية على سلسلة خطوات متتابعة بدل بروتين واحد؟ الإجابة هي الـ safety control عشان ما يحصلش تدمير عشوائي لأنسجة الجسم السليمة. بعد كده أمشي في مسار واحد واضح من بدايته لنهايته: وجود antigen-antibody complex يفعّل البداية، لحد ما نوصل لنقطة التجمع المركزية اللي هي الـ C3 convertase، ومنها لتكوين الـ membrane attack complex اللي بيخرم جدار الخلية. وفي الآخر أضيف المسار البديل كمدخل تاني بيصب في نفس النقطة المركزية، من غير ما أغرق الطالب في مسميات فرعية.",
+  "title": "Teleological Multi-Step Cascade & Convergent Bottleneck Scaffolding",
+  "when_to_use": "Use when opening any therapeutic, pathological, or clinical topic built on a multi-step physiological cascade where distinct upstream triggers converge onto a single central bottleneck and shared effector output (e.g., coagulation, complement activation, apoptosis, RAAS, or inflammatory cascades).",
+  "source_chapter": "ch06_blood",
+  "source_video_id": "IfvK9rG1HuU",
+  "tags": [
+   "prerequisite_physiology_first",
+   "teleological_safety_rationale",
+   "convergent_cascade_architecture",
+   "post_hoc_nomenclature_labeling",
+   "jargon_deprioritization",
+   "spatial_color_anchoring"
+  ]
+ },
+ "axis_1_reordering": "Completely bypasses the misaligned/preceding textbook excerpt (Lipoproteins) and refuses to open the Anticoagulants lecture with drug classes or linear textbook pharmacology. Instead, Dr. Fouda inserts a full physiological reset first. Within the coagulation cascade itself, he inverts traditional Roman-numeral listing (I-XII): he starts with the teleological purpose of having 12 factors, traces one concrete injury-triggered path from stimulus to physical clot end-product, names it (\"extrinsic pathway\") only afterward, then adds the alternate entry route (\"intrinsic pathway\") feeding into the same central hub, and explicitly instructs students not to over-invest in the extrinsic/intrinsic labels.",
+ "axis_2_prerequisite": "Reconstructs the physiological hemostasis and coagulation cascade from scratch before mentioning a single anticoagulant drug: (1) ~12 circulating coagulation factors acting as a safeguarded multi-step activation cascade; (2) the dual physiological mandate of preventing spontaneous pathological thrombosis while rapidly sealing vascular injury; (3) the tissue-injury trigger (tissue thromboplastin / Factor III -> Factor VII) vs. internal trigger (Factor XII -> XI -> IX); (4) convergence onto Factor X; and (5) the final common effector chain converting prothrombin (Factor II) to thrombin and fibrinogen (Factor I) into a physical fibrin meshwork that traps red blood cells to complete the clot.",
+ "axis_3_causal_deduction": "Transforms a 12-factor numbered list into cause-and-effect deduction through three mechanisms: (1) Teleological deduction—explaining that clotting is dangerous (risk of thrombosis), so control is distributed across 12 sequential checkpoints rather than 1–3 proteins; (2) Sequential chain-of-command deduction—each factor verifies the need to clot and passes activation forward until reaching a single executive bottleneck (Factor X), which delegates to Factor II (prothrombin -> thrombin) and Factor I (fibrinogen -> fibrin meshwork) to physically trap RBCs; and (3) Convergent compression—collapsing two seemingly separate pathways into two simple entry points (Factor VII vs. Factor XII) that share the exact same downstream bottleneck and outcome.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic & thought-experiment cues: (1) Safety-design thought experiment: \"Why was clotting not placed in the hands of just one, two, or three proteins?\"—guiding students to deduce the danger of uncontrolled thrombosis; (2) Clinical scenario thought experiment: imagining a cut on the hand causing bleeding and asking which factor first detects the tissue injury and initiates the response; (3) Cognitive-focus redirection: calmly advising students not to get bogged down in technical pathway labels (\"extrinsic\" vs. \"intrinsic\") and instead focus on the two entry triggers converging at Factor X. Spatial mental-chalkboard cues: picturing the 12 factors as a descending staircase/cascade (\"سلم أو cascade\"); visualizing two upper entry routes converging on one central Factor X hub (explicitly anchored spatially and by color on his board, e.g., drawn in blue); and picturing the final fibrin clot as spiderweb-like threads (\"خيوط زي خيوط العنكبوت\") physically entangling red blood cells. (All personal catchphrases, informal sports/office analogies, and oral-exam theater stripped.)",
+ "axis_5_pacing_profile": {
+  "density_type": "foundational_prerequisite_expansion",
+  "expansion_ratio": 6.95,
+  "pacing_rule": "At the start of a mechanism-heavy topic, spend ~6-7x expansion relative to a brief textbook paragraph to build the underlying physiological cascade before introducing drugs or pathology: anchor the safety rationale for multi-step control, trace one concrete trigger path end-to-end to its physical end-product, fold in the alternative trigger as a convergent input to the same central hub, and actively trim non-essential nomenclature."
+ },
+ "primary_archetype": "pathway_cascade",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "prerequisite_physiology_first",
+  "teleological_safety_rationale",
+  "convergent_cascade_architecture",
+  "post_hoc_nomenclature_labeling",
+  "jargon_deprioritization",
+  "spatial_color_anchoring"
+ ],
+ "window_id": "IfvK9rG1HuU_w01",
+ "video_id": "IfvK9rG1HuU",
+ "chapter_key": "ch06_blood",
+ "window_role": "opening_foundation"
+}

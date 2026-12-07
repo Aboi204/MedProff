@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نتكلم عن خطة علاج uric acid nephrolithiasis، تعالوا نرسم قاعدة كيميائية بسيطة على السبورة هتحل لنا القصة كلها. أي جزيء حمضي ضعيف في البول بيبقى موجود في صورتين: صورة غير مشحونة اسمها non-ionized uric acid ودي ذوبانها ضعيف جداً ومستعدة تترسب وتعمل حصوات، وصورة تانية مشحونة اسمها urate ion ودي بتحب المية وبتدوب فيها بسهولة. المشكلة الحقيقية مش في وجود الحمض نفسه، لكن في بقائه في الصورة غير المشحونة جوه وسط حامضي.\n\nنمسح الجزء ده من السبورة ونرتب خطة العلاج بالعقل. أول خطوة نسأل نفسنا: إيه اللي بيزود الحمل أصلاً؟ زيادة إنتاج المادة من تكسير البروتينات والـ purines. زمان كنا بنمنع المريض من أكل اللحوم بشكل صارم جداً، لكن الدراسات الحديثة وضحت إن المنع القاسي فايدته محدودة، فبقينا نعتمد على الاعتدال الغذائي مع شرب سوائل كافية لتخفيف التركيز. الخطوة التانية والأهم هي تعديل الوسط بتاع البول، يعني نرفع الـ urine pH من حامضي إلى متعادل أو قلوي خفيف. طب لما الوسط يبقى قلوي نسبياً، إيه اللي هيترتب على ده؟ أولاً، الجزيئات هتفقد بروتونات وتتحول فوراً إلى urate ion مشحون يذوب في البول بدل ما يترسب. ثانياً، لما يقل تركيز الصورة الحرة غير الذائبة، التوازن الكيميائي نفسه هيتسحب في اتجاه إذابة التجمعات الصغيرة الموجودة بالفعل. وأخيراً، مع تدفق البول المستمر الناتج عن السوائل، تخرج هذه الأيونات الذائبة بأمان تام.",
+  "pacing_guide": "Allocate ~25% to the governing biophysical/chemical binary prerequisite on the chalkboard, ~25% to etiology-based source control with evidence-updated numerical limits, and ~50% to a single-lever mechanistic cascade (\"what follows from this?\") ending in physical clearance/gradient reversal.",
+  "structural_recipe": "1. Establish a simple binary chemical or physical state on the chalkboard (e.g., uncharged permeable/insoluble species vs charged trapped/soluble species) that governs clinical pathology. 2. Clear space on the mental board to transition cleanly from mechanism to management. 3. Ask what upstream source feeds the pathology, explain the logical source-control measure, and briefly recalibrate any outdated strict dogma against modern clinical evidence to justify the practical target. 4. Introduce the cornerstone intervention as a single environmental shift (e.g., changing compartment pH or pressure) rather than a memorized list. 5. Prompt with a Socratic question to derive 3-4 sequential downstream consequences (microbial/structural suppression, ionization/solubility shift, concentration-gradient reversal, and final bulk washout).",
+  "subpattern_id": "binary_state_to_single_lever_cascade",
+  "thinking_exemplar": "نبدأ بمراجعة النص الطبي: غالباً ما يسرُد المرجع خطوات علاج uric acid nephrolithiasis كقائمة منفصلة (تعديل الغذاء، زيادة السوائل، تعديل urine pH) دون ربطها بفيزياء الذوبانية. لو شرحناها خطياً سيتحول الدرس إلى حفظ أرقام وتوصيات. الخطة البيداغوجية: (1) نُمهّد بأساس كيميائي بسيط على السبورة يوضح الفرق بين non-ionized uric acid عديم الشحنة والذوبان، وبين urate ion المشحون القابل للذوبان في الماء. (2) نعيد ترتيب العلاج انطلاقاً من مصدر المشكلة: تقليل العبء الغذائي مع تصحيح المبالغات التاريخية في المنع الغذائي الصارم، ثم زيادة حجم البول. (3) نُقدّم رفع urine pH كمفتاح واحد تتفرع منه نتائج متسلسلة: فقدان البروتون يرفع نسبة الـ urate الذائبة، مما يمنع تكوّن البلورات ويعكس التوازن نحو الإذابة المستمرة مع التدفق البولي.",
+  "title": "Binary State Prerequisite to Single-Lever Management Cascade",
+  "when_to_use": "Use whenever a clinical condition's management depends on shifting a chemical, acid-base, solubility, or membrane-permeability equilibrium (e.g., hepatic encephalopathy, weak-acid toxicology, nephrolithiasis, electrolyte shifts, or compartment-trapping disorders), especially when textbooks list therapeutic measures as disconnected bullets.",
+  "source_chapter": "ch08_git",
+  "source_video_id": "2fqmDv_UlnA",
+  "tags": [
+   "etiology_to_therapy",
+   "binary_state_prerequisite",
+   "single_lever_cascade",
+   "acid_base_ion_trapping",
+   "gradient_reversal",
+   "evidence_recalibration"
+  ]
+ },
+ "axis_1_reordering": "Note first that the aligned raw textbook snippet covers adjacent GIT topics (antacids/PPI adverse effects and non-drug constipation therapy), whereas Dr. Fouda's spoken window teaches the management of hepatic (portosystemic) encephalopathy. Rather than presenting treatment as a linear textbook bullet list (dietary restriction -> lactulose -> adjunctive agents), he inverts and restructures the flow into an etiology-and-mechanism-first sequence: (1) foundational chemistry distinguishing uncharged BBB-permeable NH3 from charged non-absorbable NH4+, (2) an explicit chalkboard reset to transition into management, (3) tracing pathology back to colonic bacterial protein fermentation to justify dietary modification while updating old strict animal-protein bans with modern evidence (40 g/day total protein), and (4) compressing Lactulose's entire pharmacology into one root event (colonic acidification) from which four sequential downstream effects unfold.",
+ "axis_2_prerequisite": "Before naming any therapy, he builds two prerequisite foundations from basic chemistry and microbiology: (1) Valence and ionization chemistry—explaining that nitrogen normally forms three covalent bonds (NH3, uncharged, lipid-soluble, able to cross the blood-brain barrier to cause neurotoxicity and cerebral edema), whereas a four-bonded ammonium ion (NH4+) is forced to carry a positive charge, making it ionized and non-absorbable; and (2) Acid-base and gut ecology basics—establishing that normal colonic flora are adapted to an alkaline medium and recalling the high-school definition of an acid as a hydrogen-ion (H+) donor.",
+ "axis_3_causal_deduction": "He converts numbers, dietary rules, and multi-bullet drug mechanisms into pure cause-and-effect reasoning: (1) Dietary rule (40 g/day): rather than stating a bare cutoff, he links protein intake to colonic bacterial fermentation and ammonia production, explains why vegetable protein was historically favored over meat, and deductively updates the rule based on modern clinical outcome studies showing insignificant benefit from protein-type restriction—arriving rationally at a flexible 40 g/day allowance. (2) Lactulose cascade: he reduces the drug to a single trigger—a non-digestible saccharide converted by gut flora into acetic acid and lactic acid, lowering luminal pH—and explicitly asks \"what follows from this?\" to deduce four chained effects: bacterial killing in an intolerable acidic medium, protonation of NH3 into trapped non-absorbable NH4+, reversal of the blood-to-intestine diffusion gradient as luminal NH3 drops, and eventual osmotic laxative clearance.",
+ "axis_4_calm_socratic_chalkboard": "Calm Socratic questions (stripped of personal catchphrases and oral-exam roleplay): (1) \"What is actually causing the encephalopathy?\"—guiding students to identify intestinal bacterial fermentation as the upstream source before selecting therapy. (2) \"Is the normal intestinal pH supposed to be alkaline or acidic?\"—prompting students to recognize why acidifying the lumen destabilizes ammonia-producing flora. (3) \"What does an acidic medium mean? Doesn't 'acid' mean a substance that donates hydrogen?\"—leading students to deduce NH3 + H+ -> NH4+ ion trapping themselves. Mental-chalkboard and thought-experiment cues: sketching neutral 3-bond NH3 versus charged 4-bond NH4+ to visualize barrier crossing vs trapping; verbally wiping part of the chalkboard to separate biochemical prerequisites from the structured treatment plan; and visualizing the gut-blood interface as a bidirectional balance whose flow direction reverses once luminal NH3 is depleted into NH4+.",
+ "axis_5_pacing_profile": {
+  "density_type": "mechanistic_elaboration_with_prerequisite_scaffolding",
+  "expansion_ratio": 3,
+  "pacing_rule": "Spend ~25% of the teaching window establishing the governing chemical/physiological binary state on the chalkboard, ~25% tracing upstream disease etiology with evidence-updated clinical limits, and ~50% unfolding the cornerstone intervention as a single-lever causal cascade."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "pathway_cascade",
+ "structural_tags": [
+  "etiology_to_therapy",
+  "binary_state_prerequisite",
+  "single_lever_cascade",
+  "acid_base_ion_trapping",
+  "gradient_reversal",
+  "evidence_recalibration"
+ ],
+ "window_id": "2fqmDv_UlnA_w02",
+ "video_id": "2fqmDv_UlnA",
+ "chapter_key": "ch08_git",
+ "window_role": "mechanistic_core"
+}

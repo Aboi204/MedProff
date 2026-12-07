@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "لما نيجي نتكلم عن الـ pulmonary edema، أول خطوة مهمة إننا منفرقش في البداية بين الأسباب الفرعية على حساب الفهم العام، لأن سواء المشكلة في الـ left ventricle أو في نفاذية الشعيرات الدموية، النتيجة النهائية واحدة وهي تجمع السوائل في مساحة الهواء. وعشان نفهم أي خطوة علاجية جاية من غير حفظ، خلينا نرجع خطوة لورا للـ physiology ونسأل سؤال بسيط: إزاي الرئة بتفضل جافة في الشخص الطبيعي رغم مرور الدم فيها باستمرار؟ السر كله إن السائل جوه الـ capillary واقع بين قوتين متعاكستين. القوة الأولى قوة دفع بتطرد السائل لبره الوعاء الدموي، ودي بنسميها الـ hydrostatic pressure، واللي بتزيد لو الضغط ارتد من القلب. في المقابل، فيه قوة حماية بتسحب السائل وتثبته جوه الدم وهي الـ plasma oncotic pressure اللي بتعتمد على الـ albumin، ومعاها نظام تصريف مستمر اسمه الـ lymphatic drainage بيشفط أي سائل زيادة يخرج بره المسار الطبيعي. لو تخيلنا المقطع الدقيق تحت الميكروسكوب، هنلاقي جدار الـ pulmonary capillary ماشي جنب جدار الـ alveolus وبينهم مسافة رفيعة هي الـ interstitial space. طول ما القوتين في تعادل، المسافة دي بتفضل رفيعة والهواء بيعدي بسهولة. لكن متى ما زادت قوة الدفع أو ضعفت قوة السحب والتصريف، السائل يتسرب تدريجياً للـ interstitium ومنه لداخل الـ alveoli ويعطل تبادل الغازات. ومن هنا تبقى كل فكرة في التدخل العلاجي بعد كده واضحة، وهدفها الأساسي استعادة التوازن بين القوتين.",
+  "pacing_guide": "Spend ~20% unifying clinical sub-labels into one management entity, ~40% establishing the two-force homeostatic axis and dynamic feedback triggers, and ~40% sketching the microscopic tissue compartment and effector cell locations before introducing any treatment classes.",
+  "structural_recipe": "1. Unify Nomenclature: Collapse anatomical or etiological sub-labels when initial pathophysiology and management principles converge. 2. Pose Causal Anchor: Ask why healthy tissue stays protected despite continuous exposure to injurious stress. 3. Build Two-Force Axis: Contrast aggressive/injurious drivers against endogenous defense/compensatory mechanisms, converting static physiological numbers into reactive thresholds. 4. Draw Microscopic Target Map: Sketch the local tissue architecture and place each effector cell or anatomical layer beside its physiological product. 5. Bridge to Management: Frame all forthcoming interventions strictly as restoring balance on one side of the two-force axis.",
+  "subpattern_id": "equilibrium_before_intervention_foundation",
+  "thinking_exemplar": "الطالب لو دخل مباشرة على جداول الـ diuretics والـ vasodilators في الـ pulmonary edema هيحفظ أسماء أدوية وتأثيرات جانبية من غير ما يفهم المنطق العلاجي. عشان كده لازم أبدأ بتوحيد المصطلح السريري: سواء المشكلة بدأتها الـ left ventricle أو زيادة الـ permeability، النتيجة النهائية واحدة وهي تراكم السوائل داخل الـ alveoli. قبل أي علاج، هسأل سؤال هادئ: ليه الرئة بتفضل جافة في الشخص الطبيعي رغم مرور الدم فيها باستمرار؟ هنا أبني محور التوازن بين قوتين: قوة طاردة للسائل للخارج هي الـ hydrostatic pressure، وقوة حافظة له بالداخل هي الـ plasma oncotic pressure ومعاها الـ lymphatic drainage. بعدها أرسم على السبورة الذهنية المقطع الدقيق للـ alveolar-capillary unit لتحديد مصدر الخلل، فينفتح الطريق منطقياً لفهم أي تدخل علاجي كإعادة للتوازن.",
+  "title": "Two-Force Equilibrium & Cellular Origin Before Management",
+  "when_to_use": "Use when opening any clinical or pharmacological chapter whose textbook begins with dense drug tables, lists of contraindications, or fragmented management bullets, across any medical specialty (Internal Medicine, Surgery, Pathology, Physiology, Pharmacology).",
+  "source_chapter": "ch08_git",
+  "source_video_id": "_fsCTzWQDw8",
+  "tags": [
+   "nomenclature_unification",
+   "two_force_equilibrium",
+   "prerequisite_histology",
+   "chalkboard_microanatomy",
+   "feedback_threshold_deduction",
+   "deferred_drug_memorization"
+  ]
+ },
+ "axis_1_reordering": "Completely suppresses and defers the textbook's fragmented drug-level details (antacid absorption, electrolyte rebound, sucralfate aluminum accumulation, adverse effects). Opens instead by unifying nomenclature—collapsing Gastric Ulcer (GU) and Duodenal Ulcer (DU) into one management umbrella (Peptic Ulcer Disease) and compressing minor pathological/prognostic differences that do not alter core therapy—then inverts the sequence to: Clinical Scope Unification -> Two-Force Pathogenesis -> Microscopic Cellular Map -> Therapeutic Leverage Points.",
+ "axis_2_prerequisite": "Constructs two missing pre-therapeutic layers before mentioning a single drug: (1) the physiological/pathophysiological equilibrium of the stomach (normal pH 1.5–3.5; invasive drivers [HCl, pepsin, NSAIDs/smoking, H. pylori] vs. mucosal defense [thick mucus coat, reactive bicarbonate secretion, mucosal blood flow]); and (2) microscopic histology of the gastric mucosa and gastric gland, mapping parietal cells (HCl), chief cells (pepsinogen -> pepsin), and G cells (locally acting gastrin across stomach, duodenum, and pancreas) as concrete targets for all upcoming pharmacology.",
+ "axis_3_causal_deduction": "Converts static lists and physiological numbers into pure cause-and-effect deduction anchored on one equilibrium rule: ulceration occurs whenever invasive force exceeds defensive capacity. Turns the pH range (1.5–3.5) into a feedback trigger (dropping below 1.5 threatens the mucosa and induces gastric cells to secrete bicarbonate to neutralize HCl), links mucosal ischemia directly to rapid ulceration via collapse of defense, explains zymogen activation (pepsinogen -> pepsin) alongside neighboring cell topology, and deduces every drug mechanism as restoring this two-force balance.",
+ "axis_4_calm_socratic_chalkboard": "Uses calm diagnostic inquiry—asking why ulceration happens only in some people despite continuous acid exposure, and who the patient is that develops it—to frame disease as loss of equilibrium. Pairs this with two spatial mental-chalkboard visuals: (1) positioning the organ between two opposing forces (invasive vs. defensive vectors), and (2) drawing the gastric mucosa under a microscope dipping into a gastric gland invagination, then placing and color-coding parietal cells (red, HCl), adjacent chief cells (pepsinogen/pepsin), and adjacent G cells (locally acting gastrin, extending to duodenum and pancreas). All colloquialisms and exam-focus remarks are stripped.",
+ "axis_5_pacing_profile": {
+  "density_type": "high_expansion_foundational_scaffolding",
+  "expansion_ratio": 4,
+  "pacing_rule": "At chapter openings, invest ~4x expansion relative to compressed drug tables to unify clinical terms, establish the two-force pathophysiological equilibrium, and map microscopic effector cells before introducing any pharmacological list."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "homeostatic_axis",
+ "structural_tags": [
+  "nomenclature_unification",
+  "two_force_equilibrium",
+  "prerequisite_histology",
+  "chalkboard_microanatomy",
+  "feedback_threshold_deduction",
+  "deferred_drug_memorization"
+ ],
+ "window_id": "_fsCTzWQDw8_w01",
+ "video_id": "_fsCTzWQDw8",
+ "chapter_key": "ch08_git",
+ "window_role": "opening_foundation"
+}

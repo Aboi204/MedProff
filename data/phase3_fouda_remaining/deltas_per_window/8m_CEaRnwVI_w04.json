@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "لو تتبعنا مسار السوائل على طول الـ gastrointestinal tract، هنلاقي إن الـ jejunum مسؤول عن امتصاص حوالي ستين في المية من الحمل اليومي للماء والأملاح، وبعده الـ ileum بيمتص حوالي عشرين في المية، أما امتصاص المعادن زي الـ iron فده تفصيل جانبي هنوضحه بعدين عشان نحافظ على خط الفكرة. لما نوصل للـ colon، وظيفته يسحب آخر عشرة في المية من الماء والـ sodium ويطرد قصادهم potassium و bicarbonate. لو تعطل النظام ده، النتيجة بتتعكس فوراً: بدل ما نسحب sodium ومية هنفقدهم في الـ lumen، وبدل ما نطرد potassium هنحتفظ بيه. دلوقتي لو سألتك: أي إصابة تسبب جفاف أسرع، تعطيل الـ jejunum ولا الـ colon؟ الإجابة بتطلع من الأرقام تلقائياً، لأن فقدان محطة بتشيل ستين في المية أشد بكتير من محطة بتتعامل مع عشرة في المية. ولو فكرنا ليه الـ stomach مش داخل في الترتيب ده رغم إنه بيستقبل سوائل كتير، فالسبب إن جداره مش مصمم لنقل الماء الصافي. قبل ما نمسح السبورة وننتقل للأمراض، خلينا نبص على خلية الـ enterocyte نفسها: ليها طرف luminal بيواجه محتوى الأمعاء، وطرف basolateral باللون الأحمر بيواجه الـ portal blood. لأنها واقعة بين وسطين مختلفين، أي مادة بتمتصها بتدخل الدم فوراً، وأي سموم في التجويف أو في الدم بتواجهها من الاتجاهين، وده بيفسر ليه خلايا الأمعاء من أكتر خلايا الجسم حساسية للتلف.",
+  "pacing_guide": "Expand compressed overview tables or diagram captions ~5x into sequential station-by-station storytelling: attach a fractional load and coupled exchange to each anatomical site, defer side exceptions, pause for a one-line Socratic potency ranking, rule out negative-space sites, and close with a zoomed-in cellular interface bridge before transitioning to specific pathologies or therapies.",
+  "structural_recipe": "1. Walk sequentially along the anatomical/homeostatic axis, stating each station's fractional contribution to total load and explicitly deferring secondary exceptions. 2. For stations with coupled counter-transport, trace normal exchange and invert both arrows under blockade/dysfunction. 3. Ask a calm Socratic ranking question whose answer follows automatically from the fractional loads. 4. Exclude high-volume negative-space segments that lack the target transport mechanism. 5. Zoom into a two-sided cellular chalkboard model (luminal/apical pole vs. blood-facing basolateral pole) to deduce organ vulnerability or toxicity before erasing the board for downstream clinical topics.",
+  "subpattern_id": "subpattern_axis_fraction_ranking_and_interface_polarity",
+  "thinking_exemplar": "الكتاب اختصر حركة السوائل في القناة الهضمية في أرقام عامة للـ total daily load من غير ما يربط كل منطقة بوزنها الفعلي أو يفسر حساسية الخلايا المبطنة. بدل السرد الخطي، همشي على الـ gastrointestinal axis بالترتيب التشريحي: أحدد نسبة الامتصاص في كل محطة وأؤجل التفاصيل الجانبية زي امتصاص الـ iron عشان أحافظ على خط الفكرة. عند المحطة البعيدة هوضح الـ coupled ion exchange اللي بياخد Na+ ويرمي K+ أو HCO3-، عشان لما يتعطل نستنتج فوراً فقدان الماء واضطراب الأملاح. بعدين أسأل سؤال هادئ يرتب شدة الخلل تلقائياً من النسب المئوية، وأستبعد المعدة كـ negative space لامتصاص الماء. أخيراً هرسم على السبورة قطبية الـ enterocyte بين الـ luminal pole والـ basolateral border الملامس للدم عشان أستنتج حساسية الميكوزا للسموم والأدوية.",
+  "title": "Sequential Axis Fraction Ranking, Exchange Inversion & Cellular Polarity Bridge",
+  "when_to_use": "Use when a textbook summarizes an organ system as bulk total-day numbers, arrow equations, and a multi-site diagram (e.g., GI absorption segments, renal tubular sites, respiratory zones, or endocrine axes) where students would otherwise memorize clinical potency rankings and organ toxicities by rote.",
+  "source_chapter": "ch03_diuretics",
+  "source_video_id": "8m_CEaRnwVI",
+  "tags": [
+   "fractional_load_ranking",
+   "coupled_ion_exchange",
+   "mechanism_inversion",
+   "negative_space_exclusion",
+   "apical_basolateral_polarity",
+   "toxicity_from_exposure"
+  ]
+ },
+ "axis_1_reordering": "Instead of reading the textbook's macro bulk numbers (RBF 1.1 L/min, GFR 125 ml/min, 180 L/day, 99% reabsorbed) and compressed arrow equation linearly, Dr. Fouda unpacks the static diagram caption (\"sites of action of 3 types of diuretics\") into a sequential downstream walk along the nephron: Thiazides at the DCT (7% NaCl cotransporter, explicitly deferring calcium handling for later) followed by aldosterone/potassium-sparing action at the late DCT (5% Na+/water in exchange for K+/H+). He immediately turns those segment percentages into a comparative potency hierarchy (25% Loop > 7% Thiazide > 2-5% K+-sparing), explicitly resolves the negative space (why none of these three families act effectively on the PCT), and finally pivots from macro nephron segments to micro-anatomical tubular cell polarity (basolateral vs. apical/luminal poles) to explain nephrotoxicity before erasing the board to begin the formal pharmacology of the three classes.",
+ "axis_2_prerequisite": "Builds two missing physiological/micro-anatomical foundations before formal drug classification: (1) segmental fractional sodium load and coupled ion-exchange architecture (specifically that late-DCT aldosterone couples 5% Na+/water reabsorption to obligatory K+ and H+ secretion); and (2) tubular epithelial cell polarity, establishing that every tubular cell is a two-sided interface with an apical/luminal pole facing tubular fluid/urine and a basolateral pole facing blood, enabling bidirectional transport (reabsorption into blood and secretion into urine) and creating dual exposure to circulating drugs and concentrated urinary solutes.",
+ "axis_3_causal_deduction": "Turns static numbers, drug names, and clinical toxicities into first-principles causal chains: (1) Potency from fractional physiology—because blocking a transporter prevents reabsorption of that segment's exact sodium fraction (and obligatory osmotic water), efficacy ranks automatically as 25% > 7% > 2-5%; (2) Coupled-exchange reversal—inhibiting aldosterone halts Na+/water uptake and therefore stops the coupled secretion of K+ and H+, reversing net balance to Na+/water loss with K+/H+ retention and directly explaining the term \"potassium-sparing\"; (3) Geometry to toxicity—because tubular cells sit simultaneously exposed to blood-borne solutes on their basolateral border and urinary solutes on their luminal border, high bidirectional drug/toxin traffic makes them uniquely susceptible to nephrotoxicity.",
+ "axis_4_calm_socratic_chalkboard": "Guided comparative Socratic prompt asking the learner to deduce the strongest class from the physiological load (\"Which of the three is strongest? It follows automatically from the percentage of sodium load blocked\"); directional arrow-flip thought experiment on the coupled exchange (normally taking in Na+/water and excreting K+/H+, then inverting both directions under blockade); calm negative-space boundary check explaining why the three major classes do not act on the PCT; and a color-coded mental chalkboard sketch of a single tubular epithelial cell with a red basolateral border facing blood and an opposite apical/luminal border facing urine, plus an explicit \"erasing the board\" transition cue separating physiological background from drug classes. (All slang expressions and oral-exam/viva interviewer framing stripped.)",
+ "axis_5_pacing_profile": {
+  "density_type": "compressed_diagram_to_causal_synthesis",
+  "expansion_ratio": 5,
+  "pacing_rule": "When a textbook condenses a multi-site physiological axis into macro bulk numbers and a diagram caption, expand ~5x to walk sequentially along the anatomical stations, derive clinical potency rankings directly from fractional loads, defer secondary branches (e.g., Ca2+ handling), rule out negative-space segments, and insert a zoomed-in cellular-polarity bridge to deduce organ toxicity before starting individual clinical topics."
+ },
+ "primary_archetype": "homeostatic_axis",
+ "secondary_archetype": "comparative_classification",
+ "structural_tags": [
+  "fractional_load_ranking",
+  "coupled_ion_exchange",
+  "mechanism_inversion",
+  "negative_space_exclusion",
+  "apical_basolateral_polarity",
+  "toxicity_from_exposure"
+ ],
+ "window_id": "8m_CEaRnwVI_w04",
+ "video_id": "8m_CEaRnwVI",
+ "chapter_key": "ch03_diuretics",
+ "window_role": "clinical_synthesis"
+}

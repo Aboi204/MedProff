@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نبدأ في تفاصيل الوقاية طويلة المدى لأي مريض عنده احتقان مزمن أو ضعف في كفاءة الأنسجة، لازم نبقى فاهمين إن الإجراءات دي هدفها منع المضاعفات المتكررة وتثبيت الحالة لحد ما يتعالج السبب الأساسي. أول محور بنشتغل عليه هو تقليل الضغط داخل السرير الوعائي المصاب. فاكر لما اتكلمنا في فسيولوجيا الدورة الدموية عن دور الأوردة كخزان مرن للدم؟ لما نزود السعة في الـ venous capacitance vessels، جزء أكبر من حجم الدم بيتوزع في الجانب الوريدي، وده بيقلل الـ venous return اللي راجع للقلب، وبالتالي بيقلل الـ cardiac output والـ hydrostatic pressure اللي واصل للأعضاء المحتقنة، فيقل النزيف أو الرشح الوعائي.\n\nتاني محور هو حماية الـ mucosal barrier من التآكل والالتهاب الميكانيكي. المريض اللي بيعاني من ضعف الـ motility أو ركود السوائل، المحتوى لما يركن فترة طويلة بيحفز إفرازات حامضية ومهيجة، ومع الاستلقاء في الـ supine position أثناء النوم الجاذبية مابتساعدش على التفريغ، فبيحصل reflux يزود إصابة الجدار الضعيف أصلاً. علشان كده بنبدأ بتحسين التفريغ الحركي وتعديل التوقيت بحيث التجويف يبقى فاضي قبل النوم مباشرة، وبعدها بنقلل شدة الإفرازات الحامضية نفسها علشان نمنع التآكل الموضعي. لما تجمع المحاور دي مع بعض، بتتحول خطة المتابعة اليومية للمريض من مجرد عناصر متفرقة لمنظومة مترابطة بتقفل كل مسار ممكن يرجع منه الانتكاس.",
+  "pacing_guide": "Open concisely by framing the clinical ceiling (preventive stabilization vs definitive cure), compress any previously taught first-line mechanism into a brief anchor, expand 4-6x to rebuild cross-system physiological prerequisites and sequential causal chains (including nocturnal/postural timing rationale), and conclude with a consolidated, mechanism-linked daily management plan.",
+  "structural_recipe": "1. Establish the therapeutic ceiling upfront: distinguish complication prevention from definitive cure of the underlying disease.\n2. Briefly anchor already-mastered primary interventions without repeating prior detail.\n3. Activate a cross-system physiological prerequisite (e.g., vascular capacitance or compartment fluid dynamics) and deduce step-by-step how systemic redistribution lowers target-organ pressure.\n4. Reorder local protective measures causally so upstream mechanical/postural triggers (stasis, supine reflux) precede downstream chemical/barrier neutralization.\n5. Derive dosing schedule or administration timing directly from the physiological trigger (e.g., bedtime administration to counter supine stasis).\n6. Synthesize all isolated textbook items into a unified, numbered outpatient regimen where each component maps explicitly to its protective mechanism.",
+  "subpattern_id": "cross_system_prophylaxis_synthesis",
+  "thinking_exemplar": "الهدف هنا مش سرد قائمة إجراءات وقائية للحفظ، لكن بناء خطة متكاملة تمنع الانتكاس. أولاً لازم نحدد سقف التدخل: إحنا بنقلل المضاعفات ونحمي المريض لحد ما السبب الجذري يتعالج، مش بنعالج الأصل. ثانياً، نربط المفهوم بمبدأ فسيولوجي سابق في الدورة الدموية: إزاي توزيع الدم ناحية الـ venous capacitance system بيقلل الـ venous return والـ preload، وبالتالي يخفض الضغط الهيدروستاتيكي في الأنسجة الاحتقانية. ثالثاً، نعيد ترتيب الحماية الموضعية حسب التسلسل السببي: الركود الميكانيكي والوضع الأفقي أثناء النوم هما اللي بيزودوا الارتجاع والتعرض للمواد المهيجة، فإفراغ المحتوى قبل النوم يسبق تقليل الحموضة أو الالتهاب. أخيراً، نجمع كل الخطوات في خطة متابعة يومية واضحة، كل عنصر فيها مرتبط بآلية فسيولوجية محددة.",
+  "title": "Cross-System Prerequisite Bridging to Multi-Target Prophylaxis Synthesis",
+  "when_to_use": "Use when teaching any multi-component prophylactic or chronic outpatient management regimen whose rationale spans distinct physiological systems (e.g., systemic hemodynamics + local mechanical/chemical protection) and where textbook bullets list isolated effects without explaining upstream cascades or timing.",
+  "source_chapter": "ch08_git",
+  "source_video_id": "2fqmDv_UlnA",
+  "tags": [
+   "cross_system_prerequisite_bridge",
+   "causal_chain_deduction",
+   "compartmental_mental_model",
+   "chrono_therapeutic_rationale",
+   "outpatient_regimen_synthesis",
+   "clinical_ceiling_framing"
+  ]
+ },
+ "axis_1_reordering": "Instead of linearly reading the textbook's fragmented 3-bullet prophylaxis list (beta-blockers, H2/PPIs, metoclopramide, surrounded by unrelated gastric defense excerpts and garbled table OCR), Prof. Fouda restructures the flow into a clinically logical 4-step synthesis: (1) frames the therapeutic ceiling first (temporizing complication prevention rather than definitive cure), (2) compresses the already-taught beta-blocker into a brief anchor slot, (3) integrates nitrates from cardiovascular pharmacology as slot 2 to complete the hemodynamic unloading story, (4) flips the textbook's order of PPI and metoclopramide so that the upstream motility/stasis problem precedes acid suppression, and (5) closes by consolidating all four agents into an actionable, dose- and timing-specific outpatient discharge regimen.",
+ "axis_2_prerequisite": "Before justifying the prophylactic agents, he activates two missing physiological foundations not explained in the textbook prophylaxis bullets: (1) Systemic-to-splanchnic hemodynamic coupling from cardiovascular physiology—how preferential venodilation shifts circulating blood volume into the venous capacitance compartment, reducing venous return, cardiac output, and effective organ/intestinal blood flow to unload esophageal varices; and (2) Stasis-acid-reflux pathophysiology in portal-hypertensive patients—how baseline dyspepsia and delayed gastric emptying cause food retention, reactive HCl secretion, and supine nocturnal regurgitation that mechanically and chemically erode fragile varices.",
+ "axis_3_causal_deduction": "He converts static textbook bullet phrases (\"↓ COP → ↓ portal blood flow\", \"to prevent gastroduodenal erosions\", \"to enhance gastric evacuation and LES pressure\") and raw drug dosages into uninterrupted cause-and-effect chains: (a) Hemodynamic chain: venodilation -> blood pooling in the venous side -> ↓ venous return -> ↓ cardiac output -> ↓ effective splanchnic/intestinal perfusion -> ↓ flow/pressure through varices -> ↓ recurrent bleeding; (b) Local mucosal chain: dyspepsia/delayed emptying -> food stagnation in stomach -> ↑ HCl secretion + supine sleep posture -> nocturnal regurgitation & acid erosion of varices -> bleeding. This causal chain directly deduces both the pairing of prokinetic + PPI and the specific bedtime timing of metoclopramide, turning rote drug lists into a cohesive clinical prescription.",
+ "axis_4_calm_socratic_chalkboard": "Cross-topic Socratic retrieval prompt: calmly invites the learner to recall a previously mastered mechanism (\"remember when we discussed in the cardiovascular chapter how nitrates dilate the venous side more than the arterial side?\") and transfer it to a new anatomical bed. Spatial mental-chalkboard cues: (1) compartmental fluid-shift visualization—picturing total circulating blood redistributed into the venous reservoir so less effective volume reaches the intestinal/variceal bed; (2) mechanical stomach-reservoir visualization—picturing food sitting stagnant in the stomach, triggering acid accumulation, and regurgitating upward when the patient lies flat at night unless emptied beforehand. Calm clinical synthesis framing: ties every element of the final 4-part discharge plan directly to its protective physiological role. (All slang catchphrases and viva/examiner roleplay stripped.)",
+ "axis_5_pacing_profile": {
+  "density_type": "prerequisite_bridged_causal_synthesis",
+  "expansion_ratio": 5,
+  "pacing_rule": "Compress already-taught mechanisms into a brief numbered anchor, expand 4-6x to rebuild cross-system prerequisites and step-by-step causal cascades (including postural/timing logic), and close by consolidating scattered textbook bullets into a single mechanism-linked management plan."
+ },
+ "primary_archetype": "disease_to_management",
+ "secondary_archetype": "pathway_cascade",
+ "structural_tags": [
+  "cross_system_prerequisite_bridge",
+  "causal_chain_deduction",
+  "compartmental_mental_model",
+  "chrono_therapeutic_rationale",
+  "outpatient_regimen_synthesis",
+  "clinical_ceiling_framing"
+ ],
+ "window_id": "2fqmDv_UlnA_w04",
+ "video_id": "2fqmDv_UlnA",
+ "chapter_key": "ch08_git",
+ "window_role": "clinical_synthesis"
+}

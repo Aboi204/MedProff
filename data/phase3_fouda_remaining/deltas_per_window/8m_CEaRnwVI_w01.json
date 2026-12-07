@@ -1,0 +1,44 @@
+{
+ "abstracted_subpattern": {
+  "lecture_exemplar": "قبل ما نتكلم عن تشخيص وعلاج الـ pleural effusion في الباطنة، لازم نفهم الأول القوانين الفسيولوجية اللي بتحكم وجود السائل في الفراغ البلوري. تخيل معايا مقطع عرضي بسيط: على ناحية عندنا الشعيرات الدموية في الـ parietal pleura، وعلى الناحية التانية عندنا الـ pleural space نفسه، وتحته شبكة تصريف لمفاوية مستمرة. في الوضع الطبيعي، فيه اتزان دقيق بين قوتين متعاكستين؛ قوة بتطرد السائل لبره وهي الـ capillary hydrostatic pressure، وقوة بتشده لجوه الوعاء الدموي وهي الـ plasma oncotic pressure. وهنا نسأل: مين المسؤول الحقيقي عن القوة الجاذبة دي؟ الأيونات الصغيرة زي الصوديوم بتعدي بحرية عبر الغشاء فملهاش أثر مستقر، إنما البروتينات الكبيرة المحبوسة جوه الدم وعلى رأسها الـ albumin هي اللي بتعمل الفرق. لما مستوى الـ albumin ينزل تحت العتبة الحرجة، السائل يتحرك تلقائياً تجاه الحيز الأعلى ضغطاً أسموزياً. طيب إمتى كمان الاتزان ده ينهار؟ لو زاد الضغط الهيدروستاتيكي في الشعيرات زي ما بيحصل في فشل القلب، أو لو التهاب موضعي فتح المسافات البينية وزود الـ capillary permeability، أو لو انسدت القنوات اللمفاوية اللي بتسحب السائل الزايد. من الخريطة المكانية دي، نقدر نميز بوضوح بين السائل الصافي الفقير بالبروتين في الاضطرابات الجهازية المعممة، والسائل الغني بالبروتين في الالتهابات الموضعية. وبكده نفهم إن أي قرار علاجي بعد كده مش حفظ أسماء، لكنه محاولة لإرجاع التوازن بين الحيزين حسب القوة اللي اختلت.",
+  "pacing_guide": "Expand 3.5x-5x relative to the covered textbook definition/list when laying the opening spatial and physical foundation; pause to verify quantitative thresholds and any omitted clearance limb before compressing into classification and deferring specific clinical etiologies or treatments to the subsequent segment.",
+  "structural_recipe": "1. Scope & Justification: Map the chapter architecture and explain why mastering the underlying physiological imbalance is mandatory before studying interventions.\n2. Spatial Chalkboard Setup: Sketch the two adjacent anatomical compartments, the separating barrier/membrane, and the clearance/drainage pathway.\n3. Homeostatic Baseline: Define the normal dynamic equilibrium between opposing physiological forces across the barrier.\n4. Socratic Causal Derivation: Ask what breaks the equilibrium and deduce each perturbation vector from physics/physiology—contrasting trapped macromolecules (with their critical quantitative cutoff) against freely diffusible ions, barrier permeability failure, and clearance obstruction.\n5. Mechanistic Classification Bridge: Split the resulting imbalance into localized (barrier-driven, high-macromolecule) vs generalized (systemic force-driven) phenotypes to anchor subsequent disease and management teaching.",
+  "subpattern_id": "two_compartment_homeostatic_vector_derivation",
+  "thinking_exemplar": "النص المعروض يبدأ مباشرة بتعريف ظاهري وقائمة أسباب جامدة لاختلال التوازن الفسيولوجي، وهذا الأسلوب يدفع الطالب للحفظ السطحي دون فهم القوى الفيزيائية الحاكمة. قبل أن أذكر أي تصنيف مرضي أو علاج، سأبدأ برسم خريطة مكانية مبسطة للحيزين التشريحيين المتجاورين مع مسار التصريف، ثم أثبت قاعدة الاتزان الطبيعي (homeostatic baseline) بينهما. بعد ذلك سأطرح سؤالاً استنتاجياً هادئاً: متى ينكسر هذا الاتزان ويتحرك العنصر في اتجاه غير طبيعي؟ ومن مبادئ الفيزياء والفسيولوجيا الأساسية، وهي تدرج الضغط، ودور الجزيئات المحبوسة ذات الوزن الجزيئي الكبير مقارنة بالأيونات الحرة، وسلامة الحاجز الغشائي، وكفاءة التصريف، سنستنتج الأسباب الأربعة منطقياً. كما سأبرز العتبة الكمية الحرجة التي ينهار عندها التعويض وتظهر الأعراض السريرية، ثم أميز الموضعي عن المعمم تمهيداً لربطهما بالتدخل السريري لاحقاً.",
+  "title": "Two-Compartment Homeostatic Axis & Perturbation Derivation",
+  "when_to_use": "Use when a textbook introduces a clinical condition or therapeutic class via a bare definition and compressed bulleted etiologies without first establishing the anatomical compartments, normal steady-state equilibrium, and physical forces governing flux across the barrier.",
+  "source_chapter": "ch03_diuretics",
+  "source_video_id": "8m_CEaRnwVI",
+  "tags": [
+   "chapter_roadmap_framing",
+   "spatial_compartment_diagram",
+   "homeostatic_baseline_first",
+   "physics_causal_deduction",
+   "quantitative_cutoff_anchoring",
+   "omitted_mechanism_completion"
+  ]
+ },
+ "axis_1_reordering": "Replaces the textbook's abrupt start ('Edema is defined as...') with a macro-to-micro framing sequence: (1) maps the entire Renal Pharmacology chapter into two parts (Diuretics vs Fluid/Electrolyte Replacement), (2) justifies why Edema must be mastered before Diuretics, (3) establishes the normal anatomical and homeostatic baseline before introducing pathology, (4) expands the textbook's 3-bullet causes into a complete 4-mechanism physical model (adding lymphatic obstruction absent from the excerpt), and (5) defers the textbook's disease list (CHF, liver cirrhosis, nephrotic syndrome) until after anchoring the localized/exudative vs generalized/transudative classification.",
+ "axis_2_prerequisite": "Builds four missing prerequisites before analyzing the textbook definition: (1) a spatial anatomical map contrasting the intravascular compartment, the surrounding interstitial space, and lymphatic drainage channels; (2) the normal homeostatic steady-state balancing fluid movement across the capillary wall; (3) the biophysical distinction between freely diffusible electrolytes (Na+, Ca2+, K+) that cannot sustain a transcapillary osmotic gradient versus trapped plasma proteins (specifically albumin: normal 4-4.5 g/dL, critical cutoff < 2.5 g/dL) that maintain plasma oncotic pressure, paired with the physical rule that water moves toward the higher osmotic pressure; and (4) pathology recall linking inflammation to vasodilatation and opening of capillary wall pores/slits.",
+ "axis_3_causal_deduction": "Transforms the textbook's static 3-item bullet list and binary exudative/transudative labels into directional cause-and-effect deductions around a two-compartment equilibrium: (1) elevated intravascular hydrostatic pressure pushes water outward; (2) albumin dropping below 2.5 g/dL reduces plasma oncotic pressure below tissue oncotic pressure, reversing the net osmotic pull into the interstitium; (3) inflammatory vasodilatation widens capillary slits, mechanically increasing permeability and allowing protein-rich exudative fluid to escape locally; and (4) blocking the lymphatic drainage conduits prevents clearance of filtered interstitial fluid. Exudative high-protein composition is thus deduced from slit opening rather than memorized as a definition.",
+ "axis_4_calm_socratic_chalkboard": "Spatial mental-chalkboard cues: drawing a cross-section of a blood vessel (intravascular compartment) surrounded by tissue (interstitial space), tracing fluid vectors shifting across the capillary wall, visualizing vascular wall pores/slits opening during vasodilatation, and picturing lymphatic vessels as drainage conduits returning tissue fluid to the circulation. Calm Socratic questions: asking why edema must be understood before diuretics, asking when the normal steady-state balance breaks so water shifts from the vascular compartment into tissue, prompting the contrast between small ions and trapped albumin in maintaining oncotic pressure, and framing the localized-versus-generalized split as a logical consequence of where the barrier fails.",
+ "axis_5_pacing_profile": {
+  "density_type": "high_expansion_foundational",
+  "expansion_ratio": 4.8,
+  "pacing_rule": "Expand ~4.5x-5x over compressed introductory textbook bullets (~110 covered words expanded to ~520 spoken words) whenever spatial compartments, physical driving laws, quantitative physiological cutoffs, and omitted clearance limbs must be constructed from scratch; hold back downstream disease-specific lists until the mechanistic classification frame is complete."
+ },
+ "primary_archetype": "homeostatic_axis",
+ "secondary_archetype": "spatial_anatomical",
+ "structural_tags": [
+  "chapter_roadmap_framing",
+  "spatial_compartment_diagram",
+  "homeostatic_baseline_first",
+  "physics_causal_deduction",
+  "quantitative_cutoff_anchoring",
+  "omitted_mechanism_completion"
+ ],
+ "window_id": "8m_CEaRnwVI_w01",
+ "video_id": "8m_CEaRnwVI",
+ "chapter_key": "ch03_diuretics",
+ "window_role": "opening_foundation"
+}
