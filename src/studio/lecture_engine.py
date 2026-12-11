@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import logging
+import math
 import re
 import time
 from pathlib import Path
@@ -9,6 +11,8 @@ from typing import Any
 
 from src.studio.pdf_parser import enrich_pdf_visuals_with_vision
 from src.studio.tts_engine import extract_spoken_lecture, parse_api_keys
+
+logger = logging.getLogger(__name__)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PEDAGOGY_DIR = REPO_ROOT / "data" / "pedagogy"
@@ -308,6 +312,8 @@ def _call_gemini_with_model_info(
     json_mode: bool = False,
     max_retries: int = 2,
     temperature: float = 0.65,
+    timeout_seconds: int = 95,
+    http_retry_attempts: int = 2,
 ) -> tuple[str, str]:
     from google import genai
     from google.genai import types
@@ -326,12 +332,12 @@ def _call_gemini_with_model_info(
     last_exc: Exception | None = None
 
     for m_name in models_to_try:
-        for key in keys:
+        for key_idx, key in enumerate(keys):
             client = genai.Client(
                 api_key=key,
                 http_options=types.HttpOptions(
-                    timeout=95000,
-                    retry_options=types.HttpRetryOptions(attempts=2),
+                    timeout=max(5, int(timeout_seconds)) * 1000,
+                    retry_options=types.HttpRetryOptions(attempts=max(1, int(http_retry_attempts))),
                 ),
             )
             for attempt in range(max_retries):
@@ -348,11 +354,20 @@ def _call_gemini_with_model_info(
                 except Exception as exc:
                     last_exc = exc
                     msg = str(exc).lower()
+                    logger.warning(
+                        "Gemini model %s (key #%d, attempt %d) failed: %s",
+                        m_name,
+                        key_idx + 1,
+                        attempt + 1,
+                        exc,
+                    )
                     if any(k in msg for k in ("perday", "429", "resource_exhausted", "quota", "404", "not_found")):
                         break
-                    if any(k in msg for k in ("503", "unavailable", "rate", "deadline", "timed out")):
-                        time.sleep(min(8, 3 * (attempt + 1)))
-                        continue
+                    if any(k in msg for k in ("503", "unavailable", "rate", "deadline", "timed out", "timeout")):
+                        if attempt + 1 < max_retries:
+                            time.sleep(min(8, 3 * (attempt + 1)))
+                            continue
+                        break
                     raise
 
     raise RuntimeError(f"Gemini call failed across {models_to_try}: {last_exc}")
@@ -592,8 +607,11 @@ def audit_grounding_and_abbreviations(
             json_mode=False,
             max_retries=1,
             temperature=0.1,
+            timeout_seconds=35,
+            http_retry_attempts=1,
         )
-    except Exception:
+    except Exception as exc:
+        logger.warning("Grounding audit failed (%s); falling back to cleaned draft.", exc)
         return lecture_text, {
             "ran": True,
             "status": "fallback_on_error",
@@ -609,6 +627,11 @@ def audit_grounding_and_abbreviations(
     )
     ratio = len(candidate) / max(1, len(original))
     if not candidate or ratio < 0.75 or ratio > 1.25:
+        logger.warning(
+            "Grounding audit rejected candidate (length ratio=%.2f, model=%s); keeping cleaned draft.",
+            ratio,
+            used_model,
+        )
         return lecture_text, {
             "ran": True,
             "status": "fallback_truncated",
@@ -622,6 +645,39 @@ def audit_grounding_and_abbreviations(
         "changed": candidate.strip() != original,
         "model": used_model,
     }
+
+
+def compute_dynamic_segment_bounds(
+    num_pages: int,
+    total_words: int,
+    depth: str,
+    visual_pages_count: int = 0,
+) -> tuple[int, int]:
+    """Compute realistic (min_segments, max_segments) from PDF size, effective content, and depth."""
+    n_pages = max(1, int(num_pages or 1))
+    raw_words = max(0, int(total_words or 0))
+    vis_cnt = max(0, int(visual_pages_count or 0))
+    depth_key = depth if depth in DEPTH_PRESETS else "standard"
+    preset = DEPTH_PRESETS[depth_key]
+
+    eff_words = max(raw_words, vis_cnt * 250) if (vis_cnt > 0 and raw_words < vis_cnt * 120) else raw_words
+
+    if n_pages <= 2 or eff_words < 650:
+        return (1, 1) if depth_key == "quick" else (1, 2)
+
+    if n_pages <= 6:
+        if depth_key == "quick":
+            return (1, 3)
+        if depth_key == "deep":
+            return (3, 5)
+        return (2, 4)
+
+    lo = int(preset["min_segments"])
+    hi = int(preset["max_segments"])
+    word_cap = max(2, math.ceil(eff_words / max(250.0, preset["words_per_seg"] * 0.6)))
+    scaled_hi = min(hi, max(lo, min(n_pages, word_cap)))
+    scaled_lo = min(lo, scaled_hi)
+    return max(1, scaled_lo), max(scaled_lo, scaled_hi)
 
 
 def plan_lecture(
@@ -643,13 +699,19 @@ def plan_lecture(
     preset = DEPTH_PRESETS[depth_key]
     ped = load_pedagogy_knowledge()
     pdf_excerpt = _build_planner_input(pdf_data, max_chars=120000)
+    min_segs, max_segs = compute_dynamic_segment_bounds(
+        pdf_data.get("total_pages", 1),
+        pdf_data.get("total_words", 0),
+        depth_key,
+        len(pdf_data.get("visual_pages", [])),
+    )
 
     prompt = (
         "أنت أستاذ طب جامعي خبير تتبع المنهجية الاستنباطية لأ.د. عبد المتعال فودة في شرح أي مادة طبية "
         "(باطنة، جراحة، فسيولوجي، باثولوجي، تشريح، ميكروبيولوجي، فارماكولوجي، أو تفكير إكلينيكي).\n"
         f"عنوان الملف: {pdf_data['title']} (إجمالي الصفحات: {pdf_data['total_pages']}، الكلمات: {pdf_data['total_words']}).\n"
         f"مستوى العمق المطلوب: {preset['label']} "
-        f"(قسّم المحاضرة إلى عدد مقاطع بين {preset['min_segments']} و {preset['max_segments']} مقطعاً، "
+        f"(قسّم المحاضرة إلى عدد مقاطع بين {min_segs} و {max_segs} مقطعاً، "
         f"بمتوسط حوالي {preset['words_per_seg']} كلمة منطوقة لكل مقطع، مع تغطية كل صفحات الملف من 1 حتى {pdf_data['total_pages']} دون إسقاط).\n\n"
         "قواعد التخطيط الصارمة:\n"
         "1. التزم تماماً بموضوع الملف وتخصصه العلمي ولا تقحم أدوية أو فارماكولوجي إذا لم تكن في المحتوى.\n"

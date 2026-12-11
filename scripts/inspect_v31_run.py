@@ -122,8 +122,11 @@ def _resolve_target_dirs(lecture_arg: str | None, latest_n: int) -> list[Path]:
 
     if not LECTURES_DIR.exists():
         return []
-    candidates = [d for d in sorted(LECTURES_DIR.iterdir(), reverse=True) if d.is_dir() and (d / "plan.json").exists()]
-    return candidates[: max(1, latest_n)]
+    candidates = [d for d in LECTURES_DIR.iterdir() if d.is_dir() and (d / "plan.json").exists()]
+    candidates.sort(key=lambda d: d.stat().st_mtime, reverse=True)
+    non_demo = [d for d in candidates if not d.name.startswith("demo_")]
+    ordered = non_demo if non_demo else candidates
+    return ordered[: max(1, latest_n)]
 
 
 def main() -> int:

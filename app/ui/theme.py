@@ -284,6 +284,23 @@ def inject_css() -> None:
             margin-top: 2px;
         }}
 
+        /* Symmetric RTL/LTR pill buttons inside segmented control */
+        [data-testid="stButtonGroup"] {{
+            width: 100%;
+        }}
+        [data-testid="stButtonGroup"] > div {{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            width: 100%;
+        }}
+        [data-testid="stButtonGroup"] button {{
+            border-radius: 9999px !important;
+            border: 1px solid var(--mp-border) !important;
+            padding: 6px 16px !important;
+            font-weight: 500 !important;
+        }}
+
         @media (max-width: 768px) {{
             header[data-testid="stHeader"] {{
                 direction: ltr;

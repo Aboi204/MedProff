@@ -12,6 +12,7 @@ from src.studio.lecture_engine import (
     _build_thinking_instruction,
     _clamp_asymmetric_target_words,
     audit_grounding_and_abbreviations,
+    compute_dynamic_segment_bounds,
     import_demo_alpha_blockers_lecture,
     init_concept_ledger,
     load_lecture_bundle,
@@ -546,3 +547,84 @@ def test_v31_telemetry_inspector_and_tts_meta_persistence(tmp_path: Path):
     assert "gemini-3.8-flash-tts (switched=False)" in report
     assert "`MS`" in report and "`q8h`" in report and "`IV`" in report
     assert find_ambiguous_abbreviations("No abbrevs here, only ECG.") == []
+
+
+def test_v311_dynamic_segment_bounds():
+    # Small 1-2 page PDF -> 1-2 segments max, NEVER 3 or 5
+    assert compute_dynamic_segment_bounds(2, 120, "quick", visual_pages_count=2) == (1, 1)
+    assert compute_dynamic_segment_bounds(2, 0, "standard", visual_pages_count=2) == (1, 2)
+    assert compute_dynamic_segment_bounds(1, 300, "deep", visual_pages_count=0) == (1, 2)
+
+    # Medium 3-6 page PDF
+    assert compute_dynamic_segment_bounds(4, 1500, "quick") == (1, 3)
+    assert compute_dynamic_segment_bounds(4, 1500, "standard") == (2, 4)
+    assert compute_dynamic_segment_bounds(5, 2500, "deep") == (3, 5)
+
+    # Large PDF
+    lo, hi = compute_dynamic_segment_bounds(24, 9000, "standard")
+    assert 5 <= lo <= hi <= 8
+
+
+def test_v311_scanned_pdf_detection(tmp_path: Path):
+    doc = pymupdf.open()
+    scan_pix = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 400, 500), False)
+    scan_pix.set_rect(scan_pix.irect, (240, 240, 240))
+    scan_bytes = scan_pix.tobytes("png")
+
+    for _ in range(2):
+        page = doc.new_page()
+        page.insert_image(pymupdf.Rect(20, 20, 560, 760), stream=scan_bytes)
+
+    pdf_file = tmp_path / "scanned_2pages.pdf"
+    doc.save(str(pdf_file))
+    doc.close()
+
+    res = extract_pdf_pages(pdf_file)
+    assert res["total_pages"] == 2
+    assert res["total_words"] == 0
+    assert res["visual_pages"] == [1, 2]
+    assert all(p["is_scanned_page"] is True for p in res["pages"])
+
+
+def test_v311_job_cancel_and_latest_mtime_sort(tmp_path: Path, monkeypatch):
+    import json
+    import os
+    import scripts.inspect_v31_run as insp
+    import app.ui.jobs as jobs
+
+    # 1. Test mtime sort & skipping demo_* when real lectures exist
+    demo_dir = tmp_path / "demo_alpha_blockers"
+    old_dir = tmp_path / "20261201_old"
+    new_dir = tmp_path / "20261211_new"
+    for d in (demo_dir, old_dir, new_dir):
+        d.mkdir(parents=True)
+        (d / "plan.json").write_text(json.dumps({"lecture_title": d.name, "segments": []}), encoding="utf-8")
+
+    os.utime(old_dir, (1000, 1000))
+    os.utime(new_dir, (2000, 2000))
+    os.utime(demo_dir, (9999, 9999))  # even if demo has highest name/mtime, non-demo takes priority
+
+    monkeypatch.setattr(insp, "LECTURES_DIR", tmp_path)
+    targets = insp._resolve_target_dirs(None, 2)
+    assert [t.name for t in targets] == ["20261211_new", "20261201_old"]
+
+    # 2. Test request_cancel stops _run cleanly with status == "cancelled"
+    job = jobs.Job(id="test_cancel_1", kind="resume", lecture_id="20261211_new", with_audio=False)
+    reg = jobs._registry()
+    with reg["lock"]:
+        reg["jobs"][job.id] = job
+    try:
+        assert jobs.request_cancel(job.id) is True
+        assert job.cancel_event.is_set() is True
+        import src.studio.lecture_engine as le
+        monkeypatch.setattr(jobs, "LECTURES_DIR", tmp_path)
+        monkeypatch.setattr(le, "LECTURES_DIR", tmp_path)
+        (new_dir / "plan.json").write_text(
+            json.dumps({"lecture_title": "Test", "segments": [{"segment_id": "seg_01"}]}),
+            encoding="utf-8",
+        )
+        jobs._run(job, api_key="k1", model="gemini-3-flash-preview", voice="Charon", with_audio=False)
+        assert job.status == "cancelled"
+    finally:
+        with reg["lock"]:
+            reg["jobs"].pop(job.id, None)

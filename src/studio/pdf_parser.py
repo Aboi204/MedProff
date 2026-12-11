@@ -82,18 +82,25 @@ def _looks_garbled_overlap(plain_text: str) -> bool:
 
 
 def detect_visual_pages(doc: pymupdf.Document, pages: list[dict[str, Any]]) -> list[int]:
-    """Identify pages containing meaningful diagrams, flowcharts, or embedded figures (ignoring repeated logos)."""
+    """Identify pages containing scanned content, meaningful diagrams, flowcharts, or embedded figures."""
     xref_pages: Counter[int] = Counter()
-    page_images_meta: list[list[tuple[int, int, int]]] = []
+    page_images_meta: list[list[tuple[int, int, int, float]]] = []
 
     for idx in range(len(doc)):
         page = doc[idx]
+        page_area = max(1.0, float(page.rect.width * page.rect.height))
         seen_on_page: set[int] = set()
-        metas: list[tuple[int, int, int]] = []
+        metas: list[tuple[int, int, int, float]] = []
         for im in page.get_images(full=True):
             xref = int(im[0])
             w, h = int(im[2]), int(im[3])
-            metas.append((xref, w, h))
+            area_frac = 0.0
+            try:
+                for rect in page.get_image_rects(xref):
+                    area_frac = max(area_frac, float(rect.width * rect.height) / page_area)
+            except Exception:
+                pass
+            metas.append((xref, w, h, area_frac))
             if xref not in seen_on_page:
                 xref_pages[xref] += 1
                 seen_on_page.add(xref)
@@ -107,15 +114,22 @@ def detect_visual_pages(doc: pymupdf.Document, pages: list[dict[str, Any]]) -> l
 
         significant_imgs = [
             (xref, w, h)
-            for xref, w, h in page_images_meta[idx]
+            for xref, w, h, _ in page_images_meta[idx]
             if xref_pages[xref] < 3 and w >= 180 and h >= 140
         ]
         large_unique_img = any(w >= 200 and h >= 150 for _, w, h in significant_imgs)
+        has_scanned_img = any(
+            (w >= 250 and h >= 250) or area_frac >= 0.20
+            for _, w, h, area_frac in page_images_meta[idx]
+        )
+        is_scanned_page = words < 40 and has_scanned_img
         sparse_visual = words < 55 and (drawings_count >= 20 or len(significant_imgs) > 0)
         dense_vector_diagram = drawings_count >= 90 and words <= 240
 
-        is_visual = bool(large_unique_img or sparse_visual or dense_vector_diagram)
+        is_visual = bool(is_scanned_page or large_unique_img or sparse_visual or dense_vector_diagram)
         priority = 0
+        if is_scanned_page:
+            priority += 100
         if large_unique_img:
             priority += 50 + len(significant_imgs) * 15
         if sparse_visual:
@@ -123,6 +137,8 @@ def detect_visual_pages(doc: pymupdf.Document, pages: list[dict[str, Any]]) -> l
         if dense_vector_diagram:
             priority += min(45, drawings_count // 3)
 
+        pdata["digital_words"] = words
+        pdata["is_scanned_page"] = is_scanned_page
         pdata["drawings_count"] = drawings_count
         pdata["unique_images_count"] = len(significant_imgs)
         pdata["has_visual_diagram"] = is_visual
@@ -203,9 +219,24 @@ def enrich_pdf_visuals_with_vision(
         pdf_data["visuals_enriched"] = True
         return pdf_data
 
-    candidates.sort(key=lambda p: (p.get("visual_priority", 0), -p["page_num"]), reverse=True)
-    selected = sorted(candidates[:max_visual_pages], key=lambda p: p["page_num"])
-    selected_nums = [p["page_num"] for p in selected]
+    scanned_candidates = [
+        p
+        for p in candidates
+        if p.get("is_scanned_page") or p.get("digital_words", p.get("words", 0)) < 40
+    ]
+    diagram_candidates = [p for p in candidates if p not in scanned_candidates]
+
+    scanned_selected = sorted(
+        sorted(scanned_candidates, key=lambda p: p["page_num"])[: max(max_visual_pages, 16)],
+        key=lambda p: p["page_num"],
+    )
+    diagram_selected = sorted(
+        sorted(diagram_candidates, key=lambda p: (p.get("visual_priority", 0), -p["page_num"]), reverse=True)[:max_visual_pages],
+        key=lambda p: p["page_num"],
+    )
+    scanned_nums = [p["page_num"] for p in scanned_selected]
+    diagram_nums = [p["page_num"] for p in diagram_selected]
+    selected_nums = sorted(set(scanned_nums + diagram_nums))
 
     from google import genai
     from google.genai import types
@@ -221,27 +252,19 @@ def enrich_pdf_visuals_with_vision(
 
     doc, _ = _open_pdf_doc(source, filename=pdf_data.get("title", "lecture.pdf"))
     page_images: dict[int, bytes] = {}
+    scanned_set = set(scanned_nums)
     try:
         for pnum in selected_nums:
-            pix = doc[pnum - 1].get_pixmap(dpi=140)
+            dpi = 180 if pnum in scanned_set else 140
+            pix = doc[pnum - 1].get_pixmap(dpi=dpi)
             page_images[pnum] = pix.tobytes("png")
     finally:
         doc.close()
 
     enriched_notes: dict[int, str] = {}
-    batch_size = 4
-    for i in range(0, len(selected_nums), batch_size):
-        batch_nums = selected_nums[i : i + batch_size]
-        parts: list[Any] = [
-            (
-                "هذه صفحات من محاضرة طبية تحتوي على مخططات بصرية أو رسومات أو جداول تدفق. "
-                f"أرقام الصفحات بالترتيب: {batch_nums}.\n"
-                "استخرج لكل صفحة **فقط** المعلومات البصرية المهمة التي قد لا تظهر بوضوح في النص العادي "
-                "(مثل اتجاهات الأسهم، العلاقات في المخططات Flowcharts، تسميات الأجزاء التشريحية، أعمدة المقارنات، أو منحنيات).\n"
-                "أعد JSON فقط بصيغة: "
-                '{"page_notes": {"<page_num>": "وصف بصري علمي مركز بالعربية مع المصطلحات الإنجليزية في سطرين أو 3"}}'
-            )
-        ]
+
+    def _run_vision_batch(batch_nums: list[int], prompt_text: str) -> None:
+        parts: list[Any] = [prompt_text]
         for pnum in batch_nums:
             parts.append(f"Page {pnum}:")
             parts.append(types.Part.from_bytes(data=page_images[pnum], mime_type="image/png"))
@@ -283,7 +306,32 @@ def enrich_pdf_visuals_with_vision(
                     if note_clean and p_idx in batch_nums:
                         enriched_notes[p_idx] = note_clean
             except Exception:
-                continue
+                pass
+
+    for i in range(0, len(scanned_nums), 2):
+        batch_nums = scanned_nums[i : i + 2]
+        ocr_prompt = (
+            "هذه صفحات طبية مصوَّرة (Scanned PDF) من محاضرة أو كتاب أو ملزمة وتفتقر للنص الرقمي. "
+            f"أرقام الصفحات بالترتيب: {batch_nums}.\n"
+            "نفّذ **تفريغاً طبياً كاملاً (Full Medical OCR)** لكل صفحة بأمانة تامة دون اختصار أو تلخيص:\n"
+            "- استخرج كل العناوين الرئيسية والفرعية، كل الفقرات والنقاط، وكل الجداول بكامل صفوفها وأعمدتها.\n"
+            "- انقل جميع الأرقام والجرعات والمعايير والمصطلحات الإنجليزية والتسميات التشريحية واتجاهات الأسهم بدقة.\n"
+            "أعد JSON فقط بصيغة: "
+            '{"page_notes": {"<page_num>": "التفريغ الكامل الدقيق لنص ومحتوى الصفحة"}}'
+        )
+        _run_vision_batch(batch_nums, ocr_prompt)
+
+    for i in range(0, len(diagram_nums), 4):
+        batch_nums = diagram_nums[i : i + 4]
+        diag_prompt = (
+            "هذه صفحات من محاضرة طبية تحتوي على مخططات بصرية أو رسومات أو جداول تدفق. "
+            f"أرقام الصفحات بالترتيب: {batch_nums}.\n"
+            "استخرج لكل صفحة **فقط** المعلومات البصرية المهمة التي قد لا تظهر بوضوح في النص العادي "
+            "(مثل اتجاهات الأسهم، العلاقات في المخططات Flowcharts، تسميات الأجزاء التشريحية، أعمدة المقارنات، أو منحنيات).\n"
+            "أعد JSON فقط بصيغة: "
+            '{"page_notes": {"<page_num>": "وصف بصري علمي مركز بالعربية مع المصطلحات الإنجليزية في سطرين أو 3"}}'
+        )
+        _run_vision_batch(batch_nums, diag_prompt)
 
     if enriched_notes:
         pages_by_num = {p["page_num"]: p for p in pdf_data.get("pages", [])}
@@ -291,12 +339,16 @@ def enrich_pdf_visuals_with_vision(
             if pnum in pages_by_num:
                 p = pages_by_num[pnum]
                 p["visual_notes"] = note
-                marker = f"[محتوى بصري/مخطط في صفحة {pnum}]: {note}"
+                if pnum in scanned_set:
+                    marker = f"[تفريغ بصري كامل لصفحة مصوَّرة {pnum}]:\n{note}"
+                else:
+                    marker = f"[محتوى بصري/مخطط في صفحة {pnum}]: {note}"
                 if marker not in p["text"]:
                     p["text"] = f"{p['text']}\n{marker}".strip()
                     p["words"] = len(p["text"].split())
         pdf_data["full_text"] = _rebuild_full_text(pdf_data["pages"])
         pdf_data["total_words"] = sum(p["words"] for p in pdf_data["pages"])
+        pdf_data["non_empty_pages"] = sum(1 for p in pdf_data["pages"] if p.get("text"))
 
     pdf_data["visuals_enriched"] = True
     pdf_data["enriched_page_nums"] = sorted(enriched_notes.keys())
