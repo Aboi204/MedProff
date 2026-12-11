@@ -6,12 +6,17 @@ from pathlib import Path
 import pymupdf
 
 from src.studio.lecture_engine import (
+    DEFAULT_EPISTEMIC_MODE,
+    EPISTEMIC_MODES,
     _build_segment_cognitive_brief,
+    _build_thinking_instruction,
     _clamp_asymmetric_target_words,
+    audit_grounding_and_abbreviations,
     import_demo_alpha_blockers_lecture,
     init_concept_ledger,
     load_lecture_bundle,
     load_pedagogy_knowledge,
+    normalize_epistemic_mode,
     sanitize_and_complete_lecture,
     select_archetype_exemplars,
     update_concept_ledger,
@@ -252,3 +257,106 @@ def test_v3_cognitive_engines_and_asymmetric_helpers():
     assert "pH=7 is not universal neutrality" in brief
     assert "Henderson-Hasselbalch" in brief
     assert "Two-compartment ion trapping" in brief
+
+
+def test_v31_epistemic_mode_normalization_and_adaptive_brief():
+    assert set(EPISTEMIC_MODES.keys()) == {
+        "mechanistic_deductive",
+        "spatial_morphological",
+        "clinical_algorithmic",
+        "taxonomic_contrastive",
+    }
+    for mode in EPISTEMIC_MODES:
+        assert normalize_epistemic_mode(mode) == mode
+    assert normalize_epistemic_mode(None) == DEFAULT_EPISTEMIC_MODE
+    assert normalize_epistemic_mode("") == DEFAULT_EPISTEMIC_MODE
+    assert normalize_epistemic_mode("unknown_mode") == DEFAULT_EPISTEMIC_MODE
+
+    spatial_brief = _build_segment_cognitive_brief(
+        {
+            "epistemic_mode": "spatial_morphological",
+            "cognitive_role": "core_deduction",
+            "misconception_to_destroy": "",
+            "generative_law": "",
+            "paradox_or_safety_gate": "",
+        }
+    )
+    assert "spatial_morphological" in spatial_brief
+    assert "قوانين فيزيائية وهمية" in spatial_brief
+    assert "التصور المغلوط" not in spatial_brief
+    assert "القانون المولّد" not in spatial_brief
+    assert "المفارقة" not in spatial_brief
+
+    spatial_think = _build_thinking_instruction("spatial_morphological")
+    clinical_think = _build_thinking_instruction("clinical_algorithmic")
+    taxo_think = _build_thinking_instruction("taxonomic_contrastive")
+    mech_think = _build_thinking_instruction("mechanistic_deductive")
+    assert "Macro-to-Micro" in spatial_think and "قوانين فيزيائية وهمية" in spatial_think
+    assert "Red Flags" in clinical_think and "Gold Standard" in clinical_think
+    assert "Contrastive Anchoring" in taxo_think
+    assert "السداسية" in mech_think
+
+    capped = select_archetype_exemplars(["pathway_cascade"], max_k=2, max_chars=4800)
+    assert 100 < len(capped) <= 4800
+
+
+def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
+    import src.studio.lecture_engine as le
+
+    original = (
+        "خلينا نفهم الحالة السريرية دي بهدوء من أول خطوة عشان نربط الأعراض بالتدبير الصح. "
+        "العيان عنده MS مع أعراض PE خطيرة وظهرت عليه علامات احتقان حادة في الرئة وضيق نفس واضح، "
+        "وعشان كده في البروتوكول الإكلينيكي لازم نبدأ بجرعة IV 50 mg كل q8h مع متابعة قراءة ECG بانتظام "
+        "وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية."
+    )
+    source = "Patient has Mitral Stenosis with Pulmonary Embolism; give 40 mg intravenous q8h and monitor ECG."
+
+    # (a) Successful grounding correction + spoken abbreviation expansion
+    def fake_call_ok(**kwargs):
+        assert kwargs.get("temperature") == 0.1
+        return (
+            "<fouda_lecture>\n"
+            "خلينا نفهم الحالة السريرية دي بهدوء من أول خطوة عشان نربط الأعراض بالتدبير الصح. "
+            "العيان عنده Mitral Stenosis مع أعراض Pulmonary Embolism خطيرة وظهرت عليه علامات احتقان حادة في الرئة وضيق نفس واضح، "
+            "وعشان كده في البروتوكول الإكلينيكي لازم نبدأ بجرعة intravenous 40 mg كل every 8 hours مع متابعة قراءة ECG بانتظام "
+            "وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية.\n"
+            "</fouda_lecture>",
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_ok)
+    audited, meta = audit_grounding_and_abbreviations(original, source, ["k1"])
+    assert meta["ran"] is True
+    assert meta["status"] == "ok"
+    assert meta["changed"] is True
+    assert "Mitral Stenosis" in audited and "40 mg" in audited and "ECG" in audited
+
+    # (b) Fail-safe fallback on API exception
+    def fake_call_err(**kwargs):
+        raise RuntimeError("503 service unavailable")
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_err)
+    audited_err, meta_err = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_err["ran"] is True
+    assert meta_err["status"] == "fallback_on_error"
+    assert meta_err["changed"] is False
+    assert audited_err == original
+
+    # (c) Reject abnormally truncated (< 75%) or bloated (> 125%) outputs
+    def fake_call_trunc(**kwargs):
+        return "<fouda_lecture>نص مقصوص قصير جداً.</fouda_lecture>", "gemini-3-flash-preview"
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_trunc)
+    audited_trunc, meta_trunc = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_trunc["ran"] is True
+    assert meta_trunc["status"] == "fallback_truncated"
+    assert meta_trunc["changed"] is False
+    assert audited_trunc == original
+
+    def fake_call_bloated(**kwargs):
+        return f"<fouda_lecture>{original * 2}</fouda_lecture>", "gemini-3-flash-preview"
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_bloated)
+    audited_bloat, meta_bloat = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_bloat["status"] == "fallback_truncated"
+    assert audited_bloat == original
