@@ -103,29 +103,6 @@ def prepare_for_tts(spoken_text: str) -> str:
     t = re.sub(r"\bbeats/min\b", " beats per minute ", t, flags=re.IGNORECASE)
     t = re.sub(r"\bbpm\b", " beats per minute ", t, flags=re.IGNORECASE)
 
-    # Disambiguating Arabic medical diacritics (preserve prepositions like 'حول الموضوع' / 'حول العين')
-    t = re.sub(
-        r"(?<!\w)([وبكف]?)الحول(?!\w)",
-        lambda m: f"{m.group(1)}الحَوَل",
-        t,
-    )
-    t = re.sub(
-        r"(?<!\w)حول(?=\s+(?:إنسي|انسي|وحشي|متزامن|شللي|كاذب|ظاهر|كامن|رأسي|عمودي|الأطفال|الاطفال)(?!\w))",
-        "حَوَل",
-        t,
-    )
-    for word_plain, word_diac in (
-        ("الشلل", "الشَّلَل"),
-        ("الصرع", "الصَّرَع"),
-        ("الورم", "الوَرَم"),
-        ("العصب", "العَصَب"),
-    ):
-        t = re.sub(
-            rf"(?<!\w)([وبكف]?){word_plain}(?!\w)",
-            lambda m, wd=word_diac: f"{m.group(1)}{wd}",
-            t,
-        )
-
     replacements = [
         ("α1A", "alpha 1 A"),
         ("α1D", "alpha 1 D"),

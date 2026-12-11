@@ -706,22 +706,98 @@ def test_v32_heading_fidelity_shorthand_and_continuity(monkeypatch):
     assert "Other Classification ← Orthoptic Treatment" in captured_prompts[-1]
 
 
-def test_v32_arabic_medical_diacritics():
-    src = (
-        "سنتحدث اليوم حول الموضوع التالي، وحول العين توجد عضلات قد تسبب الحول أو حول إنسي "
-        "أو حول وحشي أو حول متزامن، وكذلك قد يرتبط الأمر مع الشلل أو الصرع أو الورم أو العصب."
-    )
-    out = prepare_for_tts(src)
-    assert "حول الموضوع" in out
-    assert "حول العين" in out
-    assert "الحَوَل" in out
-    assert "حَوَل إنسي" in out
-    assert "حَوَل وحشي" in out
-    assert "حَوَل متزامن" in out
-    assert "الشَّلَل" in out
-    assert "الصَّرَع" in out
-    assert "الوَرَم" in out
-    assert "العَصَب" in out
+def test_v32_english_medical_terminology_enforcement(monkeypatch):
+    import src.studio.lecture_engine as le
+
+    ped = load_pedagogy_knowledge()
+    const = ped["constitution"]
+    assert "Strict English Medical & Anatomical Terminology" in const
+    assert "Anterior / Posterior / Superior / Inferior" in const
+
+    captured: list[str] = []
+
+    def fake_call(**kwargs):
+        captured.append(kwargs["prompt"])
+        if kwargs.get("temperature") == 0.1:
+            return (
+                "<fouda_lecture>\n"
+                + (
+                    "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial Rectus مقابل Lateral Rectus "
+                    "مع وضوح الـ Prognosis وخطة Orthoptic Treatment بشكل عملي متصل ومباشر." * 3
+                )
+                + "\n</fouda_lecture>",
+                "gemini-3-flash-preview",
+            )
+        return (
+            "<pedagogical_thinking>1. خطة سببية</pedagogical_thinking>\n"
+            "<fouda_lecture>\n"
+            + (
+                "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial Rectus مقابل Lateral Rectus "
+                "مع وضوح الـ Prognosis وخطة Orthoptic Treatment بشكل عملي متصل ومباشر." * 3
+            )
+            + "\n</fouda_lecture>\n"
+            '<segment_ledger>{"covered_concepts": ["Esotropia"], "used_analogies": []}</segment_ledger>',
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call)
+    plan = {
+        "lecture_title": "Comitant Squint",
+        "medical_subject": "Ophthalmology",
+        "segments": [
+            {
+                "segment_id": "seg_01",
+                "title": "Comitant Squint & Classification",
+                "archetypes": ["clinical_reasoning_case"],
+                "epistemic_mode": "clinical_algorithmic",
+                "assigned_headings": ["Classification", "Orthoptic Treatment"],
+                "prerequisite_note": "Start from ocular alignment",
+                "source_excerpt": "Comitant Squint: Esotropia vs Exotropia, Medial vs Lateral rectus, Prognosis.",
+                "target_words": 700,
+            }
+        ],
+    }
+    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    assert len(captured) == 2
+    assert "Strict English Medical & Anatomical Terminology" in captured[0]
+    assert "No Cliffhangers" in captured[0]
+    assert "Anterior/Posterior/Superior/Inferior" in captured[0]
+    assert "Strict English Medical Terminology" in captured[1]
+    assert "Anterior/Posterior/Superior/Inferior" in captured[1]
+    assert res["grounding_audit"]["status"] == "ok"
+
+    # Confirm no Arabic diacritics regex touches words in prepare_for_tts
+    assert "الحول إنسي" in prepare_for_tts("الحول إنسي")
+
+
+def test_v32_tts_keys_rotate_within_model_before_fallback(tmp_path: Path, monkeypatch):
+    import src.studio.tts_engine as te
+
+    call_log: list[tuple[str, str]] = []
+
+    def fake_encode(wav_path: Path, mp3_path: Path) -> None:
+        mp3_path.write_bytes(b"ID3" + b"\xaa" * 2048)
+
+    def fake_merge(mp3_paths: list[Path], target_mp3: Path, pause_ms: int = 350) -> Path:
+        target_mp3.write_bytes(mp3_paths[0].read_bytes())
+        return target_mp3
+
+    def fake_request(api_key: str, tts_model: str, text_chunk: str, voice_name: str):
+        call_log.append((tts_model, api_key))
+        if tts_model == TTS_MODELS[0] and api_key == "k1":
+            raise RuntimeError("429 quota exceeded")
+        return b"\x03\x00" * 1600
+
+    monkeypatch.setattr(te, "_encode_wav_to_mp3", fake_encode)
+    monkeypatch.setattr(te, "merge_audio_segments", fake_merge)
+    monkeypatch.setattr(te, "_request_tts_chunk_raw", fake_request)
+
+    meta: dict = {}
+    out_mp3 = tmp_path / "key_rotate.mp3"
+    synthesize_gemini_tts("شرح Esotropia بشكل واضح ومباشر.", out_mp3, api_key="k1,k2", meta_out=meta)
+    assert call_log == [(TTS_MODELS[0], "k1"), (TTS_MODELS[0], "k2")]
+    assert meta["models_used"] == [TTS_MODELS[0]]
+    assert meta["model_switched"] is False
 
 
 def test_v32_unified_merge_loudnorm_and_single_file(tmp_path: Path, monkeypatch):
