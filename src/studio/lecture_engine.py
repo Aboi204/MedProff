@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import logging
+import math
 import re
 import time
 from pathlib import Path
@@ -9,6 +11,8 @@ from typing import Any
 
 from src.studio.pdf_parser import enrich_pdf_visuals_with_vision
 from src.studio.tts_engine import extract_spoken_lecture, parse_api_keys
+
+logger = logging.getLogger(__name__)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PEDAGOGY_DIR = REPO_ROOT / "data" / "pedagogy"
@@ -19,6 +23,39 @@ HOLDOUT_INPUTS_PATH = REPO_ROOT / "data" / "pilot_ch02" / "dataset" / "holdout_i
 
 FULL_FLASH_MODELS = ("gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash")
 LITE_MODEL = "gemini-flash-lite-latest"
+
+DEFAULT_EPISTEMIC_MODE = "mechanistic_deductive"
+
+EPISTEMIC_MODES: dict[str, dict[str, Any]] = {
+    "mechanistic_deductive": {
+        "label": "استنباطي آلي (فيسيولوجي / فارما / باثوفسيولوجي)",
+        "directive": "شغّل منظومة المحركات السبعة والتسلسل السداسي الكامل من الفيزياء والميكانيكا حتى بوابة السلامة.",
+        "exemplar_max_k": 2,
+    },
+    "spatial_morphological": {
+        "label": "مكاني تشريحي (أناتومي / هستوباثولوجي / أشعة)",
+        "directive": "ابنِ خريطة علاقات مكانية وطبقات ومعالم تشريحية وربطاً إكلينيكياً واضحاً؛ ويُمنع افتعال قوانين فيزيائية وهمية.",
+        "exemplar_max_k": 1,
+    },
+    "clinical_algorithmic": {
+        "label": "خوارزمي سريري (باطنة / جراحة / أطفال)",
+        "directive": "ركّز على التفكير الاحتمالي وعلامات الخطر Red Flags والفحص الأولي مقابل المؤكِّد First-line vs Gold Standard وتسلسل التدبير.",
+        "exemplar_max_k": 1,
+    },
+    "taxonomic_contrastive": {
+        "label": "تصنيفي تبايني (ميكروبيولوجي / تصنيفات / جداول كثيفة)",
+        "directive": "ركّز على الفروق الحاسمة Contrastive Anchoring والمفتاح المميّز لكل مجموعة بدون حشو إنشائي أو افتعال قوانين فيزيائية.",
+        "exemplar_max_k": 1,
+    },
+}
+
+
+def normalize_epistemic_mode(raw_mode: Any) -> str:
+    """Validate and normalize a segment's epistemic_mode with safe backward-compatible default."""
+    key = str(raw_mode or "").strip()
+    if key in EPISTEMIC_MODES:
+        return key
+    return DEFAULT_EPISTEMIC_MODE
 
 DEPTH_PRESETS: dict[str, dict[str, Any]] = {
     "quick": {
@@ -59,9 +96,18 @@ _FORBIDDEN_SCRUB_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"الممتحن\s+اللئيم"), "التقييم السريري الدقيق"),
     (re.compile(r"(?:في|من)\s+الامتحان\s+(?:ال)?شفوي"), "في التقييم الإكلينيكي"),
     (re.compile(r"(?:في|لو)\s+(?:ال)?شفوي"), "في التطبيق الإكلينيكي"),
+    (re.compile(r"(?:،\s*)?\bيا\s+دكاترة\b(?:\s*،)?"), " "),
     (re.compile(r"(?:في|من)\s+آخر\s+السلايد"), "في ختام هذه الجزئية"),
     (re.compile(r"(?:في|من|على)\s+السلايد(?:\s+ده|\s+دي)?"), "في هذه الجزئية"),
     (re.compile(r"السلايد\s+الجاي"), "الجزئية التالية"),
+    (re.compile(r"أول\s+عنوان\s+معانا\s+في\s+الماتيريال\s+هو"), "نبدأ أولاً مع"),
+    (re.compile(r"العنوان\s+التالي\s+(?:في\s+الماتيريال\s+)?هو"), "وننتقل دلوقتي إلى"),
+    (re.compile(r"الجدول\s+اللي\s+قدامنا\s+في\s+الماتيريال"), "المقارنة المهمة دي"),
+    (re.compile(r"الماتيريال\s+بتوضح"), "القاعدة هنا بتوضح"),
+    (re.compile(r"في\s+المقطع\s+(?:الجاي|القادم)"), "لاحقاً"),
+    (re.compile(r"في\s+المقطع\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
+    (re.compile(r"في\s+الجزء\s+(?:الجاي|القادم)"), "لاحقاً"),
+    (re.compile(r"في\s+الجزء\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
 ]
 
 
@@ -132,6 +178,7 @@ def select_archetype_exemplars(
     archetype_ids: list[str] | None,
     max_k: int = 2,
     context_text: str = "",
+    max_chars: int | None = None,
 ) -> str:
     """Select the Top-K matching domain-agnostic sub-patterns (or base archetypes) for prompt conditioning."""
     ped = load_pedagogy_knowledge()
@@ -184,16 +231,25 @@ def select_archetype_exemplars(
                 f"- نموذج تفكير (<pedagogical_thinking>): {sp['thinking_exemplar']}\n"
                 f"- نموذج شرح متصل: {sp['lecture_exemplar']}"
             )
-        return "\n\n".join(blocks)
+    else:
+        for arch in chosen[:max_k]:
+            blocks.append(
+                f"### نمط: {arch['name']} (`{arch['id']}`)\n"
+                f"- الوصفة البنائية: {arch['structural_recipe']}\n"
+                f"- نموذج تفكير (<pedagogical_thinking>): {arch['thinking_exemplar']}\n"
+                f"- نموذج شرح متصل: {arch['lecture_exemplar']}"
+            )
 
-    for arch in chosen[:max_k]:
-        blocks.append(
-            f"### نمط: {arch['name']} (`{arch['id']}`)\n"
-            f"- الوصفة البنائية: {arch['structural_recipe']}\n"
-            f"- نموذج تفكير (<pedagogical_thinking>): {arch['thinking_exemplar']}\n"
-            f"- نموذج شرح متصل: {arch['lecture_exemplar']}"
-        )
-    return "\n\n".join(blocks)
+    out = "\n\n".join(blocks)
+    if max_chars is not None and max_chars > 3 and len(out) > max_chars:
+        budget = max_chars - 3
+        cut = out.rfind("\n", 0, budget)
+        if cut < int(budget * 0.6):
+            cut = out.rfind(" ", 0, budget)
+        if cut < int(budget * 0.5):
+            cut = budget
+        out = out[:cut].rstrip() + "..."
+    return out
 
 
 def init_concept_ledger() -> dict[str, list[str]]:
@@ -264,6 +320,9 @@ def _call_gemini_with_model_info(
     system_instruction: str | None = None,
     json_mode: bool = False,
     max_retries: int = 2,
+    temperature: float = 0.65,
+    timeout_seconds: int = 95,
+    http_retry_attempts: int = 2,
 ) -> tuple[str, str]:
     from google import genai
     from google.genai import types
@@ -272,7 +331,7 @@ def _call_gemini_with_model_info(
     if not keys:
         raise ValueError("أدخل مفتاح GEMINI_API_KEY أولاً.")
 
-    cfg_kwargs: dict[str, Any] = {"temperature": 0.65}
+    cfg_kwargs: dict[str, Any] = {"temperature": temperature}
     if system_instruction:
         cfg_kwargs["system_instruction"] = system_instruction
     if json_mode:
@@ -282,12 +341,12 @@ def _call_gemini_with_model_info(
     last_exc: Exception | None = None
 
     for m_name in models_to_try:
-        for key in keys:
+        for key_idx, key in enumerate(keys):
             client = genai.Client(
                 api_key=key,
                 http_options=types.HttpOptions(
-                    timeout=95000,
-                    retry_options=types.HttpRetryOptions(attempts=2),
+                    timeout=max(5, int(timeout_seconds)) * 1000,
+                    retry_options=types.HttpRetryOptions(attempts=max(1, int(http_retry_attempts))),
                 ),
             )
             for attempt in range(max_retries):
@@ -304,11 +363,20 @@ def _call_gemini_with_model_info(
                 except Exception as exc:
                     last_exc = exc
                     msg = str(exc).lower()
+                    logger.warning(
+                        "Gemini model %s (key #%d, attempt %d) failed: %s",
+                        m_name,
+                        key_idx + 1,
+                        attempt + 1,
+                        exc,
+                    )
                     if any(k in msg for k in ("perday", "429", "resource_exhausted", "quota", "404", "not_found")):
                         break
-                    if any(k in msg for k in ("503", "unavailable", "rate", "deadline", "timed out")):
-                        time.sleep(min(8, 3 * (attempt + 1)))
-                        continue
+                    if any(k in msg for k in ("503", "unavailable", "rate", "deadline", "timed out", "timeout")):
+                        if attempt + 1 < max_retries:
+                            time.sleep(min(8, 3 * (attempt + 1)))
+                            continue
+                        break
                     raise
 
     raise RuntimeError(f"Gemini call failed across {models_to_try}: {last_exc}")
@@ -435,7 +503,8 @@ def _clamp_asymmetric_target_words(raw_target: Any, base_words: int, cognitive_r
 
 
 def _build_segment_cognitive_brief(seg: dict[str, Any]) -> str:
-    """Format optional cognitive blueprint fields into a concise Arabic prompt block."""
+    """Format optional epistemic/cognitive blueprint fields without inventing fake rules for empty fields."""
+    raw_mode = str(seg.get("epistemic_mode") or "").strip()
     role = str(seg.get("cognitive_role") or "").strip()
     misconception = str(seg.get("misconception_to_destroy") or "").strip()
     law = str(seg.get("generative_law") or "").strip()
@@ -448,6 +517,11 @@ def _build_segment_cognitive_brief(seg: dict[str, Any]) -> str:
     }
 
     lines: list[str] = []
+    if raw_mode:
+        mode_key = normalize_epistemic_mode(raw_mode)
+        mode_cfg = EPISTEMIC_MODES[mode_key]
+        lines.append(f"- النمط المعرفي للمقطع: {mode_cfg['label']} (`{mode_key}`)")
+        lines.append(f"- قاعدة التوجيه المعرفي: {mode_cfg['directive']}")
     if role:
         lines.append(f"- الدور المعرفي للمقطع: {role_labels.get(role, role)}")
     if misconception:
@@ -460,6 +534,199 @@ def _build_segment_cognitive_brief(seg: dict[str, Any]) -> str:
     if not lines:
         return ""
     return "## المخطط المعرفي لهذا المقطع:\n" + "\n".join(lines) + "\n"
+
+
+def _build_thinking_instruction(epistemic_mode: str) -> str:
+    """Build mode-aware instructions for the hidden <pedagogical_thinking> block."""
+    mode = normalize_epistemic_mode(epistemic_mode)
+    if mode == "spatial_morphological":
+        return (
+            "1. `<pedagogical_thinking>...</pedagogical_thinking>`: نظّم الخريطة المكانية للمقطع بوضوح: "
+            "(1) الفرز القاسي وتحديد المعالم الأساسية مقابل التفاصيل الثانوية، "
+            "(2) تثبيت الحدود والطبقات والمسار المكاني (`Macro-to-Micro` / ثلاثي الأبعاد)، "
+            "(3) الربط بين البنية والوظيفة أو الدلالة الإكلينيكية أو الأشعة، "
+            "(4) تأجيل المصطلح الثقيل بعد رسم الصورة وجملة الإغلاق المرحلي "
+            "(ممنوع اختلاق قوانين فيزيائية وهمية، وممنوع كتابة أسماء وسوم XML داخل هذا القسم!).\n"
+        )
+    if mode == "clinical_algorithmic":
+        return (
+            "1. `<pedagogical_thinking>...</pedagogical_thinking>`: خطّط للاستدلال السريري المنضبط: "
+            "(1) ترتيب الفرز الاحتمالي والأنماط السريرية الحاكمة، "
+            "(2) علامات الخطورة (`Red Flags`) ونفي المقلدات القاتلة (`Mimics`)، "
+            "(3) مفاضلة الفحص الأولي مقابل المؤكِّد (`First-line vs Gold Standard`)، "
+            "(4) تسلسل أولوية التدبير السريري وجملة الإغلاق المرحلي "
+            "(تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
+        )
+    if mode == "taxonomic_contrastive":
+        return (
+            "1. `<pedagogical_thinking>...</pedagogical_thinking>`: اضغط التصنيف بذكاء دون حشو: "
+            "(1) عزل النواة الثابتة المشتركة مرة واحدة، "
+            "(2) اختيار الممثل القياسي (`Prototype`) أو الفروق الحاسمة (`Contrastive Anchoring`) بين كل عنصر وشقيقه، "
+            "(3) تطبيق قاعدة «النواة + الاستثناء المفرد» دون اختراع قوانين فيزيائية قسرية، "
+            "(4) الإغلاق المرحلي السريع (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
+        )
+    return (
+        "1. `<pedagogical_thinking>...</pedagogical_thinking>`: نفّذ خطة التفكير المعرفية السداسية بوضوح: "
+        "(1) الفرز القاسي للحشو وتحديد ما يُضغط وما يُوسّع، "
+        "(2) هدم المغالطة وتجريد المصطلح، "
+        "(3) المحرك المولّد والسبورة المكانية أو البرهان الرقمي البسيط، "
+        "(4) مسار الاستنتاج الصفر-حفظ وتأجيل المصطلح الثقيل، "
+        "(5) المفارقة وبوابة السلامة السريرية ونفي المقلدات، "
+        "(6) جملة الإغلاق المرحلي قبل الانتقال (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
+    )
+
+
+def audit_grounding_and_abbreviations(
+    lecture_text: str,
+    source_excerpt: str,
+    api_keys: str | list[str] | None,
+    preferred_model: str | None = None,
+) -> tuple[str, dict[str, Any]]:
+    """Apply surgical JSON patches for factual errors, ambiguous abbreviations, and literal calques while preserving Egyptian flow."""
+    original = (lecture_text or "").strip()
+    source = (source_excerpt or "").strip()
+
+    if isinstance(api_keys, (list, tuple)):
+        api_key_str = ",".join(str(k).strip() for k in api_keys if str(k).strip())
+    else:
+        api_key_str = str(api_keys or "").strip()
+
+    if not original or not source or not parse_api_keys(api_key_str):
+        return lecture_text, {
+            "ran": False,
+            "status": "skipped",
+            "changed": False,
+            "model": "",
+            "patches_applied": 0,
+        }
+
+    target_model = (preferred_model or FULL_FLASH_MODELS[0]).strip() or FULL_FLASH_MODELS[0]
+    audit_prompt = (
+        "أنت مدقق علمي ولغوي جراحي. راجع نص المحاضرة أدناه مقارنةً بالنص المصدري، "
+        "وأرجع **JSON فقط** بالهيكل التالي دون إعادة كتابة النص أو تغيير أسلوب الأستاذ المصري أو عاميته الدافئة:\n"
+        '{"patches": [{"find": "النص الحرفي الدقيق الموجود داخل المحاضرة", "replace": "التصحيح الدقيق فقط", "reason": "factual|abbrev|calque"}]}\n'
+        'وإذا لم توجد أخطاء تستحق التدخل أرجع فقط: {"patches": []}\n\n'
+        "يُسمح لك بإصدار باتش فقط في الحالات الثلاث التالية (وممنوع تماماً المساس بصياغة الجمل السليمة):\n"
+        "1. `factual`: تصحيح خطأ علمي أو رقمي صريح يناقض `source_excerpt`.\n"
+        "2. `abbrev`: فك اختصار إكلينيكي ملتبس للنطق حسب السياق (`MS` -> `Mitral Stenosis` أو `Multiple Sclerosis`, `PE` -> `Pulmonary Embolism`, `IV` -> `intravenous`, `PO` -> `oral`, `q8h` -> `every 8 hours`, `CN VII` -> `Cranial Nerve seven`) مع إبقاء `ECG`, `MRI`, `DNA`, `ATP`, `pH` كما هي.\n"
+        "3. `calque`: استبدال ترجمة عربية حرفية متكلفة لمصطلح طبي قياسي بالإنجليزية المقابلة (مثل: «الإنذار» -> `Prognosis`, «الحول الإنسي» -> `Esotropia`, «الحول الوحشي» -> `Exotropia`, «الحول المتزامن» -> `Comitant Squint`).\n\n"
+        f"=== النص المصدري للمقطع ===\n{source[:12000]}\n\n"
+        f"=== نص المحاضرة للمراجعة ===\n{original}"
+    )
+
+    try:
+        raw_aud, used_model = _call_gemini_with_model_info(
+            api_key=api_key_str,
+            model_name=target_model,
+            prompt=audit_prompt,
+            system_instruction='أرجع JSON فقط بصيغة {"patches": [...]} بدون أي نص إضافي.',
+            json_mode=True,
+            max_retries=1,
+            temperature=0.1,
+            timeout_seconds=35,
+            http_retry_attempts=1,
+        )
+    except Exception as exc:
+        logger.warning("Grounding audit failed (%s); falling back to cleaned draft.", exc)
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_on_error",
+            "changed": False,
+            "model": target_model,
+            "patches_applied": 0,
+        }
+
+    cleaned_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_aud or "").strip(), flags=re.IGNORECASE).strip()
+    try:
+        parsed = json.loads(cleaned_json)
+        if not isinstance(parsed, dict) or not isinstance(parsed.get("patches"), list):
+            raise ValueError("Invalid surgical patches JSON structure")
+    except Exception as exc:
+        logger.warning("Grounding audit returned invalid JSON (%s); keeping cleaned draft.", exc)
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_on_error",
+            "changed": False,
+            "model": used_model,
+            "patches_applied": 0,
+        }
+
+    candidate = original
+    patches_applied = 0
+    for patch in parsed["patches"][:15]:
+        if not isinstance(patch, dict):
+            continue
+        find_txt = str(patch.get("find") or "")
+        repl_txt = str(patch.get("replace") or "")
+        if not find_txt or find_txt == repl_txt:
+            continue
+        if find_txt in candidate:
+            candidate = candidate.replace(find_txt, repl_txt, 1)
+            patches_applied += 1
+
+    candidate = sanitize_and_complete_lecture(
+        candidate,
+        api_key=None,
+        complete_if_truncated=False,
+    )
+    ratio = len(candidate) / max(1, len(original))
+    if not candidate or ratio < 0.85 or ratio > 1.15:
+        logger.warning(
+            "Grounding audit rejected candidate (length ratio=%.2f, model=%s); keeping cleaned draft.",
+            ratio,
+            used_model,
+        )
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_truncated",
+            "changed": False,
+            "model": used_model,
+            "patches_applied": 0,
+        }
+
+    return candidate, {
+        "ran": True,
+        "status": "ok",
+        "changed": candidate.strip() != original,
+        "model": used_model,
+        "patches_applied": patches_applied,
+    }
+
+
+def compute_dynamic_segment_bounds(
+    num_pages: int,
+    total_words: int,
+    depth: str,
+    visual_pages_count: int = 0,
+) -> tuple[int, int]:
+    """Compute realistic (min_segments, max_segments) from PDF size, effective content, and depth."""
+    n_pages = max(1, int(num_pages or 1))
+    raw_words = max(0, int(total_words or 0))
+    vis_cnt = max(0, int(visual_pages_count or 0))
+    depth_key = depth if depth in DEPTH_PRESETS else "standard"
+    preset = DEPTH_PRESETS[depth_key]
+
+    eff_words = max(raw_words, vis_cnt * 250) if (vis_cnt > 0 and raw_words < vis_cnt * 120) else raw_words
+
+    if n_pages == 1 or eff_words < 550:
+        return (1, 1)
+
+    if n_pages <= 2 or eff_words < 650:
+        return (1, 1) if depth_key == "quick" else (1, 2)
+
+    if n_pages <= 6:
+        if depth_key == "quick":
+            return (1, 3)
+        if depth_key == "deep":
+            return (3, 5)
+        return (2, 4)
+
+    lo = int(preset["min_segments"])
+    hi = int(preset["max_segments"])
+    word_cap = max(2, math.ceil(eff_words / max(250.0, preset["words_per_seg"] * 0.6)))
+    scaled_hi = min(hi, max(lo, min(n_pages, word_cap)))
+    scaled_lo = min(lo, scaled_hi)
+    return max(1, scaled_lo), max(scaled_lo, scaled_hi)
 
 
 def plan_lecture(
@@ -481,13 +748,19 @@ def plan_lecture(
     preset = DEPTH_PRESETS[depth_key]
     ped = load_pedagogy_knowledge()
     pdf_excerpt = _build_planner_input(pdf_data, max_chars=120000)
+    min_segs, max_segs = compute_dynamic_segment_bounds(
+        pdf_data.get("total_pages", 1),
+        pdf_data.get("total_words", 0),
+        depth_key,
+        len(pdf_data.get("visual_pages", [])),
+    )
 
     prompt = (
         "أنت أستاذ طب جامعي خبير تتبع المنهجية الاستنباطية لأ.د. عبد المتعال فودة في شرح أي مادة طبية "
         "(باطنة، جراحة، فسيولوجي، باثولوجي، تشريح، ميكروبيولوجي، فارماكولوجي، أو تفكير إكلينيكي).\n"
         f"عنوان الملف: {pdf_data['title']} (إجمالي الصفحات: {pdf_data['total_pages']}، الكلمات: {pdf_data['total_words']}).\n"
         f"مستوى العمق المطلوب: {preset['label']} "
-        f"(قسّم المحاضرة إلى عدد مقاطع بين {preset['min_segments']} و {preset['max_segments']} مقطعاً، "
+        f"(قسّم المحاضرة إلى عدد مقاطع بين {min_segs} و {max_segs} مقطعاً، "
         f"بمتوسط حوالي {preset['words_per_seg']} كلمة منطوقة لكل مقطع، مع تغطية كل صفحات الملف من 1 حتى {pdf_data['total_pages']} دون إسقاط).\n\n"
         "قواعد التخطيط الصارمة:\n"
         "1. التزم تماماً بموضوع الملف وتخصصه العلمي ولا تقحم أدوية أو فارماكولوجي إذا لم تكن في المحتوى.\n"
@@ -504,7 +777,17 @@ def plan_lecture(
         "5. طبّق ميزانية التوسع غير المتكافئ (`Asymmetric Cognitive Budget`) بتحديد `cognitive_role` و`target_words` لكل مقطع:\n"
         f"   - `bottleneck_foundation`: لمفتتح الباب أو عنق الزجاجة التأسيسي (`target_words` من {int(preset['words_per_seg'] * 1.3)} إلى {int(preset['words_per_seg'] * 1.5)} كلمة).\n"
         f"   - `core_deduction`: للشرح الاستنتاجي وتفكيك الآليات والمقارنات (`target_words` قريب من {preset['words_per_seg']} كلمة).\n"
-        f"   - `compressed_trivia`: للفروع الثانوية أو القوائم الروتينية المضغوطة (`target_words` من {int(preset['words_per_seg'] * 0.55)} إلى {int(preset['words_per_seg'] * 0.7)} كلمة).\n\n"
+        f"   - `compressed_trivia`: للفروع الثانوية أو القوائم الروتينية المضغوطة (`target_words` من {int(preset['words_per_seg'] * 0.55)} إلى {int(preset['words_per_seg'] * 0.7)} كلمة).\n"
+        "6. حدّد لكل مقطع الحقل `epistemic_mode` من الأوضاع المعرفية الأربعة التالية:\n"
+        "   - `mechanistic_deductive`: للفيسيولوجي والفارما والباثوفسيولوجي (يُفعّل المحركات السبعة والتسلسل السداسي الكامل).\n"
+        "   - `spatial_morphological`: للأناتومي والهستوباثولوجي والأشعة (خريطة علاقات مكانية وطبقات ومعالم تشريحية وربط إكلينيكي بدون اختلاق قوانين فيزيائية).\n"
+        "   - `clinical_algorithmic`: للباطنة والجراحة والأطفال (التفكير الاحتمالي، `Red Flags`، الفحص الأولي مقابل المؤكِّد، وتسلسل التدبير).\n"
+        "   - `taxonomic_contrastive`: للميكروبيولوجي والتصنيفات والجداول الكثيفة (الفروق الحاسمة `Contrastive Anchoring` بدون حشو إنشائي).\n"
+        "   تنبيه: حقول `misconception_to_destroy` و`generative_law` و`paradox_or_safety_gate` اختيارية — اتركها فارغة `\"\"` متى لم تكن نابعة فعلياً من محتوى الشرائح.\n"
+        "7. أمانة العناوين والتوزيع الحصري (`Source Heading Fidelity & Anti-Loop Partitioning`):\n"
+        "   - ضع في حقل `assigned_headings` قائمة العناوين والعناوين الفرعية الدقيقة كما وردت في الماتيريال بالترتيب نفسه.\n"
+        "   - في المحاضرات متعددة المقاطع، وزّع العناوين توزيعاً حصرياً غير متداخل (`mutually exclusive`) دون تكرار عنوان واحد بين مقطعين.\n"
+        "8. الالتزام الصارم بالمصطلحات الإنجليزية (`Strict English Medical & Anatomical Terminology`): أبقِ المصطلحات الطبية والتشريحية والمرضية والاتجاهات التشريحية باللغة الإنجليزية داخل `lecture_title` و`title` لكل مقطع (مثل Comitant Squint / Esotropia وليس «الحول الإنسي»).\n\n"
         "أعد JSON فقط بهذا الهيكل الدقيق:\n"
         '{\n'
         '  "lecture_title": "عنوان المحاضرة بالعربية والإنجليزية",\n'
@@ -515,11 +798,13 @@ def plan_lecture(
         '      "segment_id": "seg_01",\n'
         '      "title": "عنوان المقطع",\n'
         '      "archetypes": ["pathway_cascade"],\n'
+        '      "epistemic_mode": "mechanistic_deductive",\n'
         '      "cognitive_role": "bottleneck_foundation",\n'
+        '      "assigned_headings": ["العنوان الأول كما ورد في الملف"],\n'
         '      "prerequisite_note": "ما الفرشة أو الرابط المنطقي المطلوب تمهيده هنا؟",\n'
-        '      "misconception_to_destroy": "ما الفهم السطحي أو المصطلح الملتبس الذي نهدمه قبل التعريف؟",\n'
-        '      "generative_law": "ما القانون المولّد أو الميكانيكا الفيزيائية/المكانية التي يُبنى عليها المقطع؟",\n'
-        '      "paradox_or_safety_gate": "ما المفارقة الظاهرية أو بوابة السلامة السريرية الحاكمة هنا؟",\n'
+        '      "misconception_to_destroy": "",\n'
+        '      "generative_law": "",\n'
+        '      "paradox_or_safety_gate": "",\n'
         '      "page_start": 1,\n'
         '      "page_end": 3,\n'
         '      "focus_points": "النقاط العلمية المحورية التي يغطيها هذا المقطع",\n'
@@ -540,6 +825,7 @@ def plan_lecture(
     plan = json.loads(raw)
     for idx, seg in enumerate(plan.get("segments", []), 1):
         seg["segment_id"] = f"seg_{idx:02d}"
+        seg["epistemic_mode"] = normalize_epistemic_mode(seg.get("epistemic_mode"))
         default_role = "bottleneck_foundation" if idx == 1 else "core_deduction"
         raw_role = str(seg.get("cognitive_role") or default_role).strip()
         if raw_role not in _COGNITIVE_ROLE_DEFAULTS:
@@ -553,6 +839,9 @@ def plan_lecture(
         seg["misconception_to_destroy"] = str(seg.get("misconception_to_destroy") or "").strip()
         seg["generative_law"] = str(seg.get("generative_law") or "").strip()
         seg["paradox_or_safety_gate"] = str(seg.get("paradox_or_safety_gate") or "").strip()
+        seg["assigned_headings"] = [
+            str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()
+        ]
         seg.setdefault("archetypes", ["pathway_cascade"])
         ps = int(seg.get("page_start") or 1)
         pe = int(seg.get("page_end") or ps)
@@ -580,11 +869,14 @@ def generate_segment(
     api_key: str,
     model_name: str = FULL_FLASH_MODELS[0],
     ledger: dict[str, list[str]] | None = None,
+    enable_grounding_audit: bool = True,
 ) -> dict[str, Any]:
-    """Generate a cohesive, domain-agnostic lecture segment with rolling memory and completion guard."""
+    """Generate a cohesive, domain-agnostic lecture segment with epistemic routing and grounding gate."""
     ped = load_pedagogy_knowledge()
     seg = plan["segments"][seg_index]
     is_first = seg_index == 0
+    epistemic_mode = normalize_epistemic_mode(seg.get("epistemic_mode"))
+    mode_cfg = EPISTEMIC_MODES[epistemic_mode]
 
     ledger_state = ledger or init_concept_ledger()
     covered_txt = "، ".join(ledger_state.get("covered_concepts", [])) or "لا يوجد بعد"
@@ -606,33 +898,51 @@ def generate_segment(
         f"{seg.get('generative_law', '')} {seg.get('misconception_to_destroy', '')} "
         f"{seg.get('source_excerpt', '')[:1600]}"
     )
-    cognitive_brief = _build_segment_cognitive_brief(seg)
-    archetype_block = select_archetype_exemplars(seg.get("archetypes"), max_k=2, context_text=ctx_text)
+    seg_for_brief = {**seg, "epistemic_mode": epistemic_mode}
+    cognitive_brief = _build_segment_cognitive_brief(seg_for_brief)
+    archetype_block = select_archetype_exemplars(
+        seg.get("archetypes"),
+        max_k=int(mode_cfg["exemplar_max_k"]),
+        context_text=ctx_text,
+        max_chars=4800,
+    )
     system_prompt = (
         ped["constitution"]
         + "\n\n=== أمثلة توجيهية للأنماط المعرفية المطلوبة لهذا المقطع ===\n"
         + archetype_block
     )
 
+    assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
+    headings_block = ""
+    if assigned_headings:
+        headings_joined = " ← ".join(assigned_headings)
+        headings_block = (
+            "## العناوين الحصرية المطلوب شرحها بالترتيب الحرفي للملف (`assigned_headings`):\n"
+            f"- {headings_joined}\n"
+            "- التزم بشرح هذه العناوين فقط بالترتيب نفسه، واذكر كل عنوان بوضوح عند الانتقال إليه، "
+            "ولا تتعدّها إلى عناوين المقطع التالي ولا تعِد شرح عناوين المقطع السابق.\n"
+        )
+
+    thinking_instruction = _build_thinking_instruction(epistemic_mode)
     user_prompt = (
         f"## المحاضرة: {plan.get('lecture_title', '')} | التخصص: {plan.get('medical_subject', 'طب بشري')}\n"
         f"## المقطع ({seg_index + 1} من {len(plan['segments'])}): {seg['title']}\n"
         f"## التأسيس والتمهيد المطلوب: {seg.get('prerequisite_note', '')}\n"
+        f"{headings_block}"
         f"{cognitive_brief}"
         f"## الاستمرارية والذاكرة التراكمية:\n{continuity_note}\n"
         f"## الطول المطلوب للشرح المنطوق الصافي: حوالي {seg.get('target_words', 900)} كلمة متدفقة وعميقة "
-        "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق. "
-        "اكتب المصطلحات الطبية والعلمية الإنجليزية بحروفها الإنجليزية القياسية داخل الجملة مثل Critical Thinking أو Type 1 أو heuristics ولا تعرّب حروفها الصوتية. "
-        "اشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه وتشير إليه على السبورة دون قول 'في السلايد').\n\n"
+        "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق.\n"
+        "قواعد الأداء اللغوي والمنهجي الإلزامية في هذا المقطع:\n"
+        "- منطق التقسيم والانتقال الطبيعي (`Structural Rationale, Not Slide-Reading`): احترم ترتيب عناوين الماتيريال ولا تحذف أي عنوان، **لكن يُمنع تماماً** الحديث بلغة قارئ السلايدات مثل «أول عنوان معانا في الماتيريال هو» أو «العنوان التالي هو» أو «الجدول اللي قدامنا في الماتيريال». قبل أي تصنيف أو عنوان كبير (`Types`, `Other Classification`, `Treatment`) اشرح أولاً في جملة أو جملتين *منطق* هذا التقسيم ثم انطلق بحرية في الشرح السببي والتشبيهات الحية.\n"
+        "- صفر مصطلحات يتيمة (`Zero Orphan Terms`): أي قائمة أنواع أو مصطلحات موجزة (مثل Hypertropia, Hypotropia, Mixed, Unilateral, Alternating) لا تسردها أبداً كقائمة جافة؛ أعطِ لكل مصطلح لمحة حدسية في 5–10 كلمات توضح معناه عملياً.\n"
+        "- تفكيك الاختزال الإكلينيكي: أي قاعدة رقمية أو وسيلة علاج سطرية (مثل one week / year أو use of powerful convex lens أو orthoptic treatment) فكّكها في 2–4 جمل مركّزة تشرح لماذا وكيف تعمل عملياً.\n"
+        "- نقاء العامية المصرية مع الإنجليزية القياسية (`Natural Code-Switching` & `Strict English Medical & Anatomical Terminology`): تحدّث بعامية مصرية دافئة، حية، ومتدفقة من أول جملة لآخر جملة — **حظر تام** لصيغ الفصحى الجافة («أهلاً بكم في بداية دراستنا»، «تكون فيه»، «وجميعها قد تكون»، «تذكروا دائماً»، «لضمان استدامة النتائج»). أبقِ المصطلحات الطبية والتشريحية بالإنجليزية (`Squint`, `Esotropia`, `Exotropia`, `Prognosis`, `Medial rectus`, `Retina`, `Amblyopia`, `Binocular vision`)، مع استخدام الوصف المصري الطبيعي في الاتجاهات التوضيحية («العين داخلة لجوه ناحية المناخير»، «طالعة لبره»، «باصة لقدام») بدون تراكيب مصطنعة مثل «باصين Anteriorly» أو «ناحية الـ Medial side».\n"
+        "- اكتب جميع المصطلحات الإنجليزية بحروفها اللاتينية دون تعريب صوتي، واشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه على السبورة دون قول 'في السلايد'.\n"
+        "- المحاضرة كيان متصل (`No Cliffhangers` & لا تكرار): يُمنع تماماً ذكر عبارات مثل «في المقطع الجاي» أو «في المقطع اللي فات» أو «يا دكاترة» أو حشو «في العيادة» دون سياق عيادي، كما يُمنع كتابة أي جملة ختامية تستبق ما سيأتي لاحقاً أو تعيد عنواناً أو فكرة سبق شرحها).\n\n"
         f"## المحتوى العلمي الخام والمرئي لهذا المقطع:\n{seg.get('source_excerpt', '')}\n\n"
         "أخرج بهذا الترتيب الدقيق:\n"
-        "1. `<pedagogical_thinking>...</pedagogical_thinking>`: نفّذ خطة التفكير المعرفية السداسية بوضوح: "
-        "(1) الفرز القاسي للحشو وتحديد ما يُضغط وما يُوسّع، "
-        "(2) هدم المغالطة وتجريد المصطلح، "
-        "(3) المحرك المولّد والسبورة المكانية أو البرهان الرقمي البسيط، "
-        "(4) مسار الاستنتاج الصفر-حفظ وتأجيل المصطلح الثقيل، "
-        "(5) المفارقة وبوابة السلامة السريرية ونفي المقلدات، "
-        "(6) جملة الإغلاق المرحلي قبل الانتقال (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
+        f"{thinking_instruction}"
         "2. `<fouda_lecture>...</fouda_lecture>`: الشرح المنطوق المتصل الصافي فقط بجملة ختامية تامة.\n"
         '3. `<segment_ledger>{"covered_concepts": ["مفهوم 1", "مفهوم 2"], "used_analogies": ["التشبيه إن وجد"]}</segment_ledger>`'
     )
@@ -651,12 +961,24 @@ def generate_segment(
         model_name=used_model,
         complete_if_truncated=True,
     )
+    if enable_grounding_audit:
+        lecture, grounding_audit = audit_grounding_and_abbreviations(
+            lecture,
+            seg.get("source_excerpt", ""),
+            api_key,
+            preferred_model=used_model,
+        )
+    else:
+        grounding_audit = {"ran": False, "status": "skipped", "changed": False, "model": ""}
     ledger_delta = _extract_segment_ledger(raw, seg["title"])
 
     return {
         "segment_id": seg["segment_id"],
         "title": seg["title"],
         "archetypes": seg.get("archetypes", []),
+        "assigned_headings": assigned_headings,
+        "epistemic_mode": epistemic_mode,
+        "grounding_audit": grounding_audit,
         "thinking": thinking,
         "lecture": lecture,
         "word_count": len(lecture.split()),

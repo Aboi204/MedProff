@@ -62,7 +62,7 @@ def _render_density_chart(pdf_data: dict) -> None:
         .mark_bar(cornerRadiusTopLeft=3, cornerRadiusTopRight=3)
         .encode(
             x=alt.X("page:O", title=t("chart_page"), axis=alt.Axis(labelAngle=0)),
-            y=alt.Y("words:Q", title=t("chart_words")),
+            y=alt.Y("words:Q", title=t("chart_words"), axis=alt.Axis(format="d", tickMinStep=1)),
             color=alt.Color(
                 "kind:N",
                 scale=alt.Scale(domain=["text", "visual"], range=["#0B57D0", "#7CACF8"]),
@@ -178,28 +178,33 @@ def render() -> None:
 
             _render_density_chart(pdf_data)
 
-            est = estimate_range(depth_key, len(visual_pages), with_audio)
-            seg_range = f"{est['seg_lo']}–{est['seg_hi']}"
-            audio_range = (
-                t("est_minutes_range", lo=est["audio_min_lo"], hi=est["audio_min_hi"])
-                if with_audio
-                else "—"
+            est = estimate_range(
+                depth_key,
+                len(visual_pages),
+                with_audio,
+                num_pages=pdf_data["total_pages"],
+                total_words=pdf_data["total_words"],
             )
-            gen_range = t("est_minutes_range", lo=est["gen_min_lo"], hi=est["gen_min_hi"])
+            if with_audio:
+                audio_num = f"{est['audio_min_lo']}–{est['audio_min_hi']}"
+                unit_lbl = "دقيقة" if st.session_state.get("lang", "ar") == "ar" else "min"
+                audio_html = f"≈ <span dir='ltr' style='unicode-bidi: isolate;'>{html.escape(audio_num)}</span> {unit_lbl}"
+            else:
+                audio_html = "—"
+
+            gen_num = f"{est['gen_min_lo']}–{est['gen_min_hi']}"
+            unit_lbl = "دقيقة" if st.session_state.get("lang", "ar") == "ar" else "min"
+            gen_html = f"≈ <span dir='ltr' style='unicode-bidi: isolate;'>{html.escape(gen_num)}</span> {unit_lbl}"
 
             st.markdown(
                 f"""
-                <div class="mp-stats">
+                <div class="mp-stats mp-stats--2">
                     <div class="mp-stat">
-                        <div class="mp-stat-val">{html.escape(seg_range)}</div>
-                        <div class="mp-stat-lbl">{html.escape(t('est_segments'))}</div>
-                    </div>
-                    <div class="mp-stat">
-                        <div class="mp-stat-val">{html.escape(audio_range)}</div>
+                        <div class="mp-stat-val">{audio_html}</div>
                         <div class="mp-stat-lbl">{html.escape(t('est_audio_len'))}</div>
                     </div>
                     <div class="mp-stat">
-                        <div class="mp-stat-val">{html.escape(gen_range)}</div>
+                        <div class="mp-stat-val">{gen_html}</div>
                         <div class="mp-stat-lbl">{html.escape(t('est_gen_time'))}</div>
                     </div>
                 </div>
@@ -208,25 +213,55 @@ def render() -> None:
             )
             st.caption(t("est_note"))
 
-            start_disabled = global_running is not None or not api_key.strip()
-            if st.button(
-                t("start_generate_btn"),
-                type="primary",
-                icon=":material/play_arrow:",
-                disabled=start_disabled,
-            ):
-                if require_api_key():
-                    job = start_generate(
-                        pdf_data,
-                        st.session_state.get("parsed_pdf_bytes"),
-                        depth_key,
-                        api_key=st.session_state["api_key"],
-                        model=st.session_state["model"],
-                        voice=st.session_state["voice"],
-                        with_audio=with_audio,
-                    )
-                    st.session_state["gen_job_id"] = job.id
-                    st.rerun()
+            done_for_current = (
+                session_job is not None
+                and session_job.status == "done"
+                and bool(session_job.lecture_id)
+            )
+            if done_for_current:
+                col_d1, col_d2 = st.columns([2, 1], gap="small")
+                with col_d1:
+                    if st.button(
+                        t("open_lecture_btn"),
+                        key="open_done_top_btn",
+                        type="primary",
+                        icon=":material/open_in_new:",
+                        use_container_width=True,
+                    ):
+                        st.session_state["open_lecture"] = session_job.lecture_id
+                        st.session_state.pop("gen_job_id", None)
+                        st.switch_page(st.session_state["_pages"]["library"])
+                with col_d2:
+                    if st.button(
+                        t("new_file_btn"),
+                        key="reset_new_file_btn",
+                        type="secondary",
+                        icon=":material/add_circle:",
+                        use_container_width=True,
+                    ):
+                        for k in ("parsed_pdf", "parsed_pdf_bytes", "parsed_pdf_name", "gen_job_id"):
+                            st.session_state.pop(k, None)
+                        st.rerun()
+            else:
+                start_disabled = global_running is not None or not api_key.strip()
+                if st.button(
+                    t("start_generate_btn"),
+                    type="primary",
+                    icon=":material/play_arrow:",
+                    disabled=start_disabled,
+                ):
+                    if require_api_key():
+                        job = start_generate(
+                            pdf_data,
+                            st.session_state.get("parsed_pdf_bytes"),
+                            depth_key,
+                            api_key=st.session_state["api_key"],
+                            model=st.session_state["model"],
+                            voice=st.session_state["voice"],
+                            with_audio=with_audio,
+                        )
+                        st.session_state["gen_job_id"] = job.id
+                        st.rerun()
 
     # --------------------------------------------------------------------------
     # STEP 3: PROGRESS BAR ONLY (NO TEXT, NO THINKING)
@@ -247,6 +282,35 @@ def render() -> None:
                     st.session_state["open_lecture"] = session_job.lecture_id
                     st.session_state.pop("gen_job_id", None)
                     st.switch_page(st.session_state["_pages"]["library"])
+            elif session_job.status == "cancelled":
+                st.warning(t("gen_cancelled_msg"))
+                col_c1, col_c2 = st.columns(2, gap="small")
+                if session_job.lecture_id:
+                    with col_c1:
+                        if st.button(
+                            t("resume_btn"),
+                            type="primary",
+                            icon=":material/play_arrow:",
+                            disabled=global_running is not None,
+                        ):
+                            if require_api_key():
+                                new_job = start_resume(
+                                    session_job.lecture_id,
+                                    api_key=st.session_state["api_key"],
+                                    model=st.session_state["model"],
+                                    voice=st.session_state["voice"],
+                                    with_audio=bool(st.session_state.get("auto_audio", True)),
+                                )
+                                st.session_state["gen_job_id"] = new_job.id
+                                st.rerun()
+                    with col_c2:
+                        if st.button(
+                            t("open_lecture_btn"),
+                            icon=":material/open_in_new:",
+                        ):
+                            st.session_state["open_lecture"] = session_job.lecture_id
+                            st.session_state.pop("gen_job_id", None)
+                            st.switch_page(st.session_state["_pages"]["library"])
             else:
                 st.error(t("gen_error_generic", exc=session_job.error))
                 if session_job.lecture_id:

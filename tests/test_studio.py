@@ -6,24 +6,32 @@ from pathlib import Path
 import pymupdf
 
 from src.studio.lecture_engine import (
+    DEFAULT_EPISTEMIC_MODE,
+    EPISTEMIC_MODES,
     _build_segment_cognitive_brief,
+    _build_thinking_instruction,
     _clamp_asymmetric_target_words,
+    audit_grounding_and_abbreviations,
+    compute_dynamic_segment_bounds,
     import_demo_alpha_blockers_lecture,
     init_concept_ledger,
     load_lecture_bundle,
     load_pedagogy_knowledge,
+    normalize_epistemic_mode,
     sanitize_and_complete_lecture,
     select_archetype_exemplars,
     update_concept_ledger,
 )
 from src.studio.pdf_parser import extract_pdf_pages
 from src.studio.tts_engine import (
+    TTS_MODELS,
     _encode_wav_to_mp3,
     chunk_text_for_tts,
     extract_spoken_lecture,
     merge_audio_segments,
     parse_api_keys,
     prepare_for_tts,
+    synthesize_gemini_tts,
 )
 
 
@@ -252,3 +260,613 @@ def test_v3_cognitive_engines_and_asymmetric_helpers():
     assert "pH=7 is not universal neutrality" in brief
     assert "Henderson-Hasselbalch" in brief
     assert "Two-compartment ion trapping" in brief
+
+
+def test_v31_epistemic_mode_normalization_and_adaptive_brief():
+    assert set(EPISTEMIC_MODES.keys()) == {
+        "mechanistic_deductive",
+        "spatial_morphological",
+        "clinical_algorithmic",
+        "taxonomic_contrastive",
+    }
+    for mode in EPISTEMIC_MODES:
+        assert normalize_epistemic_mode(mode) == mode
+    assert normalize_epistemic_mode(None) == DEFAULT_EPISTEMIC_MODE
+    assert normalize_epistemic_mode("") == DEFAULT_EPISTEMIC_MODE
+    assert normalize_epistemic_mode("unknown_mode") == DEFAULT_EPISTEMIC_MODE
+
+    spatial_brief = _build_segment_cognitive_brief(
+        {
+            "epistemic_mode": "spatial_morphological",
+            "cognitive_role": "core_deduction",
+            "misconception_to_destroy": "",
+            "generative_law": "",
+            "paradox_or_safety_gate": "",
+        }
+    )
+    assert "spatial_morphological" in spatial_brief
+    assert "قوانين فيزيائية وهمية" in spatial_brief
+    assert "التصور المغلوط" not in spatial_brief
+    assert "القانون المولّد" not in spatial_brief
+    assert "المفارقة" not in spatial_brief
+
+    spatial_think = _build_thinking_instruction("spatial_morphological")
+    clinical_think = _build_thinking_instruction("clinical_algorithmic")
+    taxo_think = _build_thinking_instruction("taxonomic_contrastive")
+    mech_think = _build_thinking_instruction("mechanistic_deductive")
+    assert "Macro-to-Micro" in spatial_think and "قوانين فيزيائية وهمية" in spatial_think
+    assert "Red Flags" in clinical_think and "Gold Standard" in clinical_think
+    assert "Contrastive Anchoring" in taxo_think
+    assert "السداسية" in mech_think
+
+    capped = select_archetype_exemplars(["pathway_cascade"], max_k=2, max_chars=4800)
+    assert 100 < len(capped) <= 4800
+
+
+def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+
+    original = (
+        "خلينا نفهم الحالة السريرية دي بهدوء من أول خطوة عشان نربط الأعراض بالتدبير الصح، "
+        "لأن العيان عنده MS مع أعراض PE خطيرة والـ الإنذار مهم جداً، ولازم نبدأ بجرعة IV 50 mg كل q8h "
+        "مع متابعة قراءة ECG بانتظام وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية."
+    )
+    source = "Patient has Mitral Stenosis with Pulmonary Embolism; give 40 mg intravenous q8h and monitor ECG. Prognosis is good."
+
+    # (a) Surgical JSON patches keep surrounding Egyptian prose 100% verbatim
+    def fake_call_ok(**kwargs):
+        assert kwargs.get("temperature") == 0.1
+        assert kwargs.get("json_mode") is True
+        return (
+            json.dumps(
+                {
+                    "patches": [
+                        {"find": "MS", "replace": "Mitral Stenosis", "reason": "abbrev"},
+                        {"find": "PE", "replace": "Pulmonary Embolism", "reason": "abbrev"},
+                        {"find": "الـ الإنذار", "replace": "Prognosis", "reason": "calque"},
+                        {"find": "50 mg", "replace": "40 mg", "reason": "factual"},
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_ok)
+    audited, meta = audit_grounding_and_abbreviations(original, source, ["k1"])
+    assert meta["ran"] is True
+    assert meta["status"] == "ok"
+    assert meta["changed"] is True
+    assert meta["patches_applied"] == 4
+    assert "خلينا نفهم الحالة السريرية دي بهدوء" in audited
+    assert "Mitral Stenosis" in audited and "Prognosis" in audited and "40 mg" in audited and "ECG" in audited
+
+    # (b) Empty patches array preserves text 100% verbatim
+    monkeypatch.setattr(
+        le,
+        "_call_gemini_with_model_info",
+        lambda **kwargs: ('{"patches": []}', "gemini-3-flash-preview"),
+    )
+    audited_noop, meta_noop = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_noop["status"] == "ok"
+    assert meta_noop["changed"] is False
+    assert meta_noop["patches_applied"] == 0
+    assert audited_noop == original
+
+    # (c) Fail-safe fallback on API exception
+    def fake_call_err(**kwargs):
+        raise RuntimeError("503 service unavailable")
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_err)
+    audited_err, meta_err = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_err["ran"] is True
+    assert meta_err["status"] == "fallback_on_error"
+    assert meta_err["changed"] is False
+    assert meta_err["patches_applied"] == 0
+    assert audited_err == original
+
+    # (d) Reject destructive patch that drops length < 85%
+    def fake_call_trunc(**kwargs):
+        return (
+            json.dumps(
+                {
+                    "patches": [
+                        {
+                            "find": "لأن العيان عنده MS مع أعراض PE خطيرة والـ الإنذار مهم جداً، ولازم نبدأ بجرعة IV 50 mg كل q8h مع متابعة قراءة ECG بانتظام وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية.",
+                            "replace": "ملخص.",
+                            "reason": "factual",
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_trunc)
+    audited_trunc, meta_trunc = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_trunc["ran"] is True
+    assert meta_trunc["status"] == "fallback_truncated"
+    assert meta_trunc["changed"] is False
+    assert meta_trunc["patches_applied"] == 0
+    assert audited_trunc == original
+
+
+def test_v31_tts_checkpoint_and_resume(tmp_path: Path, monkeypatch):
+    import pytest
+    import src.studio.tts_engine as te
+
+    chunk_1_txt = "الفقرة الأولى تشرح القاعدة الفسيولوجية للمستقبلات بوضوح شديد. " * 29
+    chunk_2_txt = "الفقرة الثانية تستكمل الاستنتاج السريري وتفصيل الدواء بدقة تامة. " * 8
+    text = f"{chunk_1_txt.strip()}\n{chunk_2_txt.strip()}"
+    chunks_dbg = chunk_text_for_tts(prepare_for_tts(text), max_chars=1800)
+    assert len(chunks_dbg) == 2 and "الفقرة الثانية" not in chunks_dbg[0]
+
+    out_mp3 = tmp_path / "seg_01.mp3"
+    api_calls: list[tuple[str, str]] = []
+    fail_second = {"active": True}
+
+    def fake_encode(wav_path: Path, mp3_path: Path) -> None:
+        mp3_path.write_bytes(b"ID3" + b"\xff" * 2048)
+
+    def fake_merge(mp3_paths: list[Path], target_mp3: Path, pause_ms: int = 350) -> Path:
+        target_mp3.write_bytes(b"".join(p.read_bytes() for p in mp3_paths))
+        return target_mp3
+
+    def fake_request(api_key: str, tts_model: str, text_chunk: str, voice_name: str):
+        api_calls.append((tts_model, text_chunk[:20]))
+        if fail_second["active"] and "الفقرة الثانية" in text_chunk:
+            raise RuntimeError("429 quota exceeded")
+        return b"\x01\x00" * 1600
+
+    monkeypatch.setattr(te, "_encode_wav_to_mp3", fake_encode)
+    monkeypatch.setattr(te, "merge_audio_segments", fake_merge)
+    monkeypatch.setattr(te, "_request_tts_chunk_raw", fake_request)
+
+    with pytest.raises(RuntimeError):
+        synthesize_gemini_tts(text, out_mp3, api_key="k1")
+
+    ckpt_dirs = list(tmp_path.glob(".tts_ckpt_seg_01_*"))
+    assert len(ckpt_dirs) == 1
+    assert (ckpt_dirs[0] / "chunk_000.mp3").exists()
+    assert (ckpt_dirs[0] / "chunk_000.mp3").stat().st_size > 0
+    assert not out_mp3.exists()
+
+    # Second run resumes from chunk_000.mp3 without re-calling API for chunk 1
+    api_calls.clear()
+    fail_second["active"] = False
+    meta: dict = {}
+    res_path, status_msg = synthesize_gemini_tts(text, out_mp3, api_key="k1", meta_out=meta)
+    assert res_path == out_mp3
+    assert out_mp3.exists() and out_mp3.stat().st_size > 0
+    assert meta["resumed_chunks"] == 1
+    assert meta["total_chunks"] == 2
+    assert len(api_calls) == 1 and "الفقرة الثانية" in api_calls[0][1]
+    assert "resumed 1" in status_msg
+    assert list(tmp_path.glob(".tts_ckpt_seg_01_*")) == []
+
+
+def test_v31_tts_sticky_model_lock(tmp_path: Path, monkeypatch):
+    import src.studio.tts_engine as te
+
+    c1 = "الجزء الأول من المحاضرة يبني الفكرة من الأساس العلمي بهدوء. " * 25
+    c2 = "الجزء الثاني يكمل الشرح التطبيقي والاستنتاج السريري بوضوح. " * 25
+    text = f"{c1.strip()}\n{c2.strip()}"
+    assert len(chunk_text_for_tts(prepare_for_tts(text), max_chars=1800)) >= 2
+
+    calls_by_chunk: list[list[str]] = []
+    cur_calls: list[str] = []
+
+    def fake_encode(wav_path: Path, mp3_path: Path) -> None:
+        mp3_path.write_bytes(b"ID3" + b"\xaa" * 2048)
+
+    def fake_merge(mp3_paths: list[Path], target_mp3: Path, pause_ms: int = 350) -> Path:
+        target_mp3.write_bytes(b"".join(p.read_bytes() for p in mp3_paths))
+        return target_mp3
+
+    seen_chunks: set[str] = set()
+
+    def fake_request(api_key: str, tts_model: str, text_chunk: str, voice_name: str):
+        nonlocal cur_calls
+        key_id = text_chunk[:25]
+        if key_id not in seen_chunks:
+            if cur_calls:
+                calls_by_chunk.append(cur_calls)
+            cur_calls = []
+            seen_chunks.add(key_id)
+        cur_calls.append(tts_model)
+        if tts_model == TTS_MODELS[0]:
+            raise RuntimeError("429 resource_exhausted")
+        return b"\x02\x00" * 1600
+
+    monkeypatch.setattr(te, "_encode_wav_to_mp3", fake_encode)
+    monkeypatch.setattr(te, "merge_audio_segments", fake_merge)
+    monkeypatch.setattr(te, "_request_tts_chunk_raw", fake_request)
+
+    out_mp3 = tmp_path / "sticky.mp3"
+    meta: dict = {}
+    synthesize_gemini_tts(text, out_mp3, api_key="k1", meta_out=meta)
+    if cur_calls:
+        calls_by_chunk.append(cur_calls)
+
+    assert len(calls_by_chunk) >= 2
+    assert calls_by_chunk[0] == [TTS_MODELS[0], TTS_MODELS[1]]
+    assert calls_by_chunk[1][0] == TTS_MODELS[1]
+    assert TTS_MODELS[0] not in calls_by_chunk[1]
+    assert meta["active_model"] == TTS_MODELS[1]
+
+
+def test_v31_tts_dosing_and_clinical_units_normalization():
+    txt = (
+        "Give 10 mg/kg/day or 5 mg/kg IV q8h (also q4h, q6h, q12h, q24h), BID, TID, QID, PRN. "
+        "Rate 50 mL/hr, flow 4 L/min, ESR 20 mm/hr, ALT 45 U/L, hCG 100 IU/L, HR 80 bpm or 72 beats/min. "
+        "Keep rapid bid valid and keep ambiguous MS, PE, OD, IM, MI untouched here."
+    )
+    clean = prepare_for_tts(txt)
+    assert "milligram per kilogram per day" in clean
+    assert "milligram per kilogram" in clean
+    assert "every 8 hours" in clean
+    assert "every 4 hours" in clean and "every 6 hours" in clean
+    assert "every 12 hours" in clean and "every 24 hours" in clean
+    assert "twice daily" in clean and "three times daily" in clean
+    assert "four times daily" in clean and "as needed" in clean
+    assert "milliliter per hour" in clean and "liter per minute" in clean
+    assert "millimeter per hour" in clean
+    assert "international units per liter" in clean and "units per liter" in clean
+    assert clean.count("beats per minute") == 2
+    assert "rapid bid valid" in clean
+    for ambig in ("MS", "PE", "OD", "IM", "MI"):
+        assert ambig in clean
+
+
+def test_v31_telemetry_inspector_and_tts_meta_persistence(tmp_path: Path):
+    import json
+    from scripts.inspect_v31_run import find_ambiguous_abbreviations, inspect_lecture_dir
+
+    ldir = tmp_path / "sample_lecture"
+    sdir = ldir / "segments"
+    sdir.mkdir(parents=True)
+
+    plan = {
+        "lecture_title": "Cardiology Emergency Flow",
+        "segments": [
+            {"segment_id": "seg_01", "target_words": 800},
+            {"segment_id": "seg_02", "cognitive_role": "core_deduction", "target_words": 900},
+        ],
+    }
+    (ldir / "plan.json").write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+
+    # Legacy segment without epistemic_mode / grounding_audit / tts_meta
+    (sdir / "seg_01.json").write_text(
+        json.dumps(
+            {
+                "segment_id": "seg_01",
+                "title": "Legacy Intro",
+                "lecture": "مقدمة طبيعية خالية من الاختصارات المربكة.",
+                "word_count": 7,
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    # Full v3.1 segment with tts_meta and grounding_audit + remaining abbreviations
+    (sdir / "seg_02.json").write_text(
+        json.dumps(
+            {
+                "segment_id": "seg_02",
+                "title": "Mitral Workup",
+                "epistemic_mode": "clinical_algorithmic",
+                "grounding_audit": {"ran": True, "status": "ok", "changed": True, "model": "gemini-3-flash-preview"},
+                "tts_meta": {"models_used": ["gemini-3.8-flash-tts"], "model_switched": False},
+                "lecture": "لو المريض عنده MS وبياخد جرعة q8h أو IV نتابع الحالة.",
+                "word_count": 11,
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    report = inspect_lecture_dir(ldir)
+    assert "Cardiology Emergency Flow" in report
+    assert "clinical_algorithmic" in report
+    assert "ok (changed)" in report
+    assert "gemini-3.8-flash-tts (switched=False)" in report
+    assert "`MS`" in report and "`q8h`" in report and "`IV`" in report
+    assert find_ambiguous_abbreviations("No abbrevs here, only ECG.") == []
+
+
+def test_v311_dynamic_segment_bounds():
+    # 1-page PDF or <550 effective words -> ALWAYS (1, 1) across all depths
+    assert compute_dynamic_segment_bounds(1, 327, "quick", visual_pages_count=1) == (1, 1)
+    assert compute_dynamic_segment_bounds(1, 327, "standard", visual_pages_count=1) == (1, 1)
+    assert compute_dynamic_segment_bounds(1, 327, "deep", visual_pages_count=1) == (1, 1)
+    assert compute_dynamic_segment_bounds(2, 0, "standard", visual_pages_count=2) == (1, 1)
+    assert compute_dynamic_segment_bounds(2, 600, "standard", visual_pages_count=2) == (1, 2)
+
+    # Medium 3-6 page PDF
+    assert compute_dynamic_segment_bounds(4, 1500, "quick") == (1, 3)
+    assert compute_dynamic_segment_bounds(4, 1500, "standard") == (2, 4)
+    assert compute_dynamic_segment_bounds(5, 2500, "deep") == (3, 5)
+
+    # Large PDF
+    lo, hi = compute_dynamic_segment_bounds(24, 9000, "standard")
+    assert 5 <= lo <= hi <= 8
+
+
+def test_v311_scanned_pdf_detection(tmp_path: Path):
+    doc = pymupdf.open()
+    scan_pix = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 400, 500), False)
+    scan_pix.set_rect(scan_pix.irect, (240, 240, 240))
+    scan_bytes = scan_pix.tobytes("png")
+
+    for _ in range(2):
+        page = doc.new_page()
+        page.insert_image(pymupdf.Rect(20, 20, 560, 760), stream=scan_bytes)
+
+    pdf_file = tmp_path / "scanned_2pages.pdf"
+    doc.save(str(pdf_file))
+    doc.close()
+
+    res = extract_pdf_pages(pdf_file)
+    assert res["total_pages"] == 2
+    assert res["total_words"] == 0
+    assert res["visual_pages"] == [1, 2]
+    assert all(p["is_scanned_page"] is True for p in res["pages"])
+
+
+def test_v311_job_cancel_and_latest_mtime_sort(tmp_path: Path, monkeypatch):
+    import json
+    import os
+    import scripts.inspect_v31_run as insp
+    import app.ui.jobs as jobs
+
+    # 1. Test mtime sort & skipping demo_* when real lectures exist
+    demo_dir = tmp_path / "demo_alpha_blockers"
+    old_dir = tmp_path / "20261201_old"
+    new_dir = tmp_path / "20261211_new"
+    for d in (demo_dir, old_dir, new_dir):
+        d.mkdir(parents=True)
+        (d / "plan.json").write_text(json.dumps({"lecture_title": d.name, "segments": []}), encoding="utf-8")
+
+    os.utime(old_dir, (1000, 1000))
+    os.utime(new_dir, (2000, 2000))
+    os.utime(demo_dir, (9999, 9999))  # even if demo has highest name/mtime, non-demo takes priority
+
+    monkeypatch.setattr(insp, "LECTURES_DIR", tmp_path)
+    targets = insp._resolve_target_dirs(None, 2)
+    assert [t.name for t in targets] == ["20261211_new", "20261201_old"]
+
+    # 2. Test request_cancel stops _run cleanly with status == "cancelled"
+    job = jobs.Job(id="test_cancel_1", kind="resume", lecture_id="20261211_new", with_audio=False)
+    reg = jobs._registry()
+    with reg["lock"]:
+        reg["jobs"][job.id] = job
+    try:
+        assert jobs.request_cancel(job.id) is True
+        assert job.cancel_event.is_set() is True
+        import src.studio.lecture_engine as le
+        monkeypatch.setattr(jobs, "LECTURES_DIR", tmp_path)
+        monkeypatch.setattr(le, "LECTURES_DIR", tmp_path)
+        (new_dir / "plan.json").write_text(
+            json.dumps({"lecture_title": "Test", "segments": [{"segment_id": "seg_01"}]}),
+            encoding="utf-8",
+        )
+        jobs._run(job, api_key="k1", model="gemini-3-flash-preview", voice="Charon", with_audio=False)
+        assert job.status == "cancelled"
+    finally:
+        with reg["lock"]:
+            reg["jobs"].pop(job.id, None)
+
+
+def test_v32_heading_fidelity_shorthand_and_continuity(monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+
+    # 1. Single-page / short files always return (1, 1)
+    assert le.compute_dynamic_segment_bounds(1, 327, "standard") == (1, 1)
+    assert le.compute_dynamic_segment_bounds(1, 327, "deep") == (1, 1)
+
+    # 2. Scrubbing forbidden persona & meta-segment phrases
+    dirty = (
+        "أهلاً يا دكاترة في الشرح، وزي ما قلنا في المقطع اللي فات، "
+        "هنستكمل تفاصيل العلاج في المقطع الجاي وفي الجزء القادم، "
+        "ولا ننسى ما سبق في المقطع السابق أو في الجزء اللي فات."
+    )
+    cleaned = le.sanitize_and_complete_lecture(dirty, api_key=None, complete_if_truncated=False)
+    for bad in ("يا دكاترة", "في المقطع الجاي", "في المقطع اللي فات", "في المقطع السابق", "في الجزء القادم", "في الجزء اللي فات"):
+        assert bad not in cleaned
+
+    # 3. assigned_headings persisted by plan_lecture and injected into generate_segment prompt
+    captured_prompts: list[str] = []
+
+    def fake_call(**kwargs):
+        captured_prompts.append(kwargs["prompt"])
+        if kwargs.get("json_mode"):
+            return (
+                json.dumps(
+                    {
+                        "lecture_title": "Comitant Squint",
+                        "medical_subject": "Ophthalmology",
+                        "overview": "Sequential overview",
+                        "segments": [
+                            {
+                                "segment_id": "seg_01",
+                                "title": "Classification and Treatment",
+                                "archetypes": ["clinical_reasoning_case"],
+                                "epistemic_mode": "clinical_algorithmic",
+                                "cognitive_role": "bottleneck_foundation",
+                                "assigned_headings": ["Other Classification", "Orthoptic Treatment"],
+                                "prerequisite_note": "Start from alignment basics",
+                                "page_start": 1,
+                                "page_end": 1,
+                                "focus_points": "Comitant squint management",
+                                "target_words": 900,
+                            }
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
+        return (
+            "<pedagogical_thinking>خطوة 1</pedagogical_thinking>\n"
+            "<fouda_lecture>نبدأ مع Other Classification ثم Orthoptic Treatment بشرح واضح.</fouda_lecture>\n"
+            '<segment_ledger>{"covered_concepts": ["Other Classification"], "used_analogies": []}</segment_ledger>',
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call)
+    pdf_data = {
+        "title": "Squint_Page1",
+        "total_pages": 1,
+        "total_words": 327,
+        "pages": [{"page_num": 1, "text": "Other Classification ... Orthoptic Treatment: one week / year", "words": 10}],
+        "visual_pages": [],
+        "full_text": "Other Classification ... Orthoptic Treatment: one week / year",
+    }
+    plan = le.plan_lecture(pdf_data, "standard", api_key="k1")
+    assert plan["segments"][0]["assigned_headings"] == ["Other Classification", "Orthoptic Treatment"]
+
+    seg_res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=False)
+    assert seg_res["assigned_headings"] == ["Other Classification", "Orthoptic Treatment"]
+    assert "Other Classification ← Orthoptic Treatment" in captured_prompts[-1]
+
+
+def test_v32_english_medical_terminology_enforcement(monkeypatch):
+    import src.studio.lecture_engine as le
+
+    ped = load_pedagogy_knowledge()
+    const = ped["constitution"]
+    assert "Strict English Medical & Anatomical Terminology" in const
+    assert "Anterior / Posterior / Superior / Inferior" in const
+    assert "Zero Orphan Terms" in const
+    assert "Structural Rationale, Not Slide-Reading" in const
+
+    captured: list[str] = []
+
+    def fake_call(**kwargs):
+        captured.append(kwargs["prompt"])
+        if kwargs.get("temperature") == 0.1:
+            return ('{"patches": []}', "gemini-3-flash-preview")
+        return (
+            "<pedagogical_thinking>1. خطة سببية</pedagogical_thinking>\n"
+            "<fouda_lecture>\n"
+            + (
+                "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial rectus مقابل Lateral rectus "
+                "مع وضوح الـ Prognosis وخطة Orthoptic Treatment بشكل عملي متصل ومباشر." * 3
+            )
+            + "\n</fouda_lecture>\n"
+            '<segment_ledger>{"covered_concepts": ["Esotropia"], "used_analogies": []}</segment_ledger>',
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call)
+    plan = {
+        "lecture_title": "Comitant Squint",
+        "medical_subject": "Ophthalmology",
+        "segments": [
+            {
+                "segment_id": "seg_01",
+                "title": "Comitant Squint & Classification",
+                "archetypes": ["clinical_reasoning_case"],
+                "epistemic_mode": "clinical_algorithmic",
+                "assigned_headings": ["Classification", "Orthoptic Treatment"],
+                "prerequisite_note": "Start from ocular alignment",
+                "source_excerpt": "Comitant Squint: Esotropia vs Exotropia, Medial vs Lateral rectus, Prognosis.",
+                "target_words": 700,
+            }
+        ],
+    }
+    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    assert len(captured) == 2
+    assert "Strict English Medical & Anatomical Terminology" in captured[0]
+    assert "Zero Orphan Terms" in captured[0]
+    assert "Structural Rationale, Not Slide-Reading" in captured[0]
+    assert "أهلاً بكم في بداية دراستنا" in captured[0]
+    assert "No Cliffhangers" in captured[0]
+    assert '"patches"' in captured[1]
+    assert res["grounding_audit"]["status"] == "ok"
+    assert res["grounding_audit"]["patches_applied"] == 0
+
+    scrubbed = le.sanitize_and_complete_lecture(
+        "أول عنوان معانا في الماتيريال هو الأسباب، والجدول اللي قدامنا في الماتيريال يوضح الفروق.",
+        api_key=None,
+        complete_if_truncated=False,
+    )
+    assert "أول عنوان معانا في الماتيريال هو" not in scrubbed
+    assert "الجدول اللي قدامنا في الماتيريال" not in scrubbed
+    assert "الحول إنسي" in prepare_for_tts("الحول إنسي")
+
+
+def test_v32_tts_keys_rotate_within_model_before_fallback(tmp_path: Path, monkeypatch):
+    import src.studio.tts_engine as te
+
+    call_log: list[tuple[str, str]] = []
+
+    def fake_encode(wav_path: Path, mp3_path: Path) -> None:
+        mp3_path.write_bytes(b"ID3" + b"\xaa" * 2048)
+
+    def fake_merge(mp3_paths: list[Path], target_mp3: Path, pause_ms: int = 350) -> Path:
+        target_mp3.write_bytes(mp3_paths[0].read_bytes())
+        return target_mp3
+
+    def fake_request(api_key: str, tts_model: str, text_chunk: str, voice_name: str):
+        call_log.append((tts_model, api_key))
+        if tts_model == TTS_MODELS[0] and api_key == "k1":
+            raise RuntimeError("429 quota exceeded")
+        return b"\x03\x00" * 1600
+
+    monkeypatch.setattr(te, "_encode_wav_to_mp3", fake_encode)
+    monkeypatch.setattr(te, "merge_audio_segments", fake_merge)
+    monkeypatch.setattr(te, "_request_tts_chunk_raw", fake_request)
+
+    meta: dict = {}
+    out_mp3 = tmp_path / "key_rotate.mp3"
+    synthesize_gemini_tts("شرح Esotropia بشكل واضح ومباشر.", out_mp3, api_key="k1,k2", meta_out=meta)
+    assert call_log == [(TTS_MODELS[0], "k1"), (TTS_MODELS[0], "k2")]
+    assert meta["models_used"] == [TTS_MODELS[0]]
+    assert meta["model_switched"] is False
+
+
+def test_v32_unified_merge_loudnorm_and_single_file(tmp_path: Path, monkeypatch):
+    import src.studio.tts_engine as te
+
+    wav = tmp_path / "tone.wav"
+    mp3_1 = tmp_path / "p1.mp3"
+    mp3_2 = tmp_path / "p2.mp3"
+    subprocess.run(
+        ["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=440:sample_rate=24000:duration=0.6", "-ac", "1", str(wav)],
+        check=True,
+        capture_output=True,
+    )
+    _encode_wav_to_mp3(wav, mp3_1)
+    _encode_wav_to_mp3(wav, mp3_2)
+    assert mp3_1.exists() and mp3_1.stat().st_size > 1000
+    assert mp3_2.exists() and mp3_2.stat().st_size > 1000
+
+    # Real ffmpeg unified mastering for both 1-file and 2-file merges
+    out_single = tmp_path / "single_master.mp3"
+    out_dual = tmp_path / "dual_master.mp3"
+    merge_audio_segments([mp3_1], out_single, pause_ms=350)
+    merge_audio_segments([mp3_1, mp3_2], out_dual, pause_ms=350)
+    assert out_single.exists() and out_single.stat().st_size > 1000
+    assert out_dual.exists() and out_dual.stat().st_size > out_single.stat().st_size
+
+    # Verify command args include loudnorm and never use raw -c copy
+    recorded_cmds: list[list[str]] = []
+    real_run = subprocess.run
+
+    def spy_run(cmd, *args, **kwargs):
+        recorded_cmds.append([str(x) for x in cmd])
+        return real_run(cmd, *args, **kwargs)
+
+    monkeypatch.setattr(te.subprocess, "run", spy_run)
+    merge_audio_segments([mp3_1], tmp_path / "spy1.mp3", pause_ms=350)
+    merge_audio_segments([mp3_1, mp3_2], tmp_path / "spy2.mp3", pause_ms=350)
+    assert len(recorded_cmds) == 2
+    assert any("loudnorm=I=-16:TP=-1.5:LRA=11" in tok for tok in recorded_cmds[0])
+    assert any("loudnorm=I=-16:TP=-1.5:LRA=11" in tok for tok in recorded_cmds[1])
+    assert any("concat=n=3:v=0:a=1" in tok for tok in recorded_cmds[1])
+    assert "copy" not in recorded_cmds[0] and "copy" not in recorded_cmds[1]

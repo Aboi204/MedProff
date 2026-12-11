@@ -268,6 +268,9 @@ def inject_css() -> None:
         .mp-stats--4 {{
             grid-template-columns: repeat(4, minmax(0, 1fr));
         }}
+        .mp-stats--2 {{
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }}
         .mp-stat {{
             background-color: var(--mp-surface-container);
             border-radius: 12px;
@@ -282,6 +285,23 @@ def inject_css() -> None:
             font-size: 0.8rem;
             color: var(--mp-on-surface-variant);
             margin-top: 2px;
+        }}
+
+        /* Symmetric RTL/LTR pill buttons inside segmented control */
+        [data-testid="stButtonGroup"] {{
+            width: 100%;
+        }}
+        [data-testid="stButtonGroup"] > div {{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            width: 100%;
+        }}
+        [data-testid="stButtonGroup"] button {{
+            border-radius: 9999px !important;
+            border: 1px solid var(--mp-border) !important;
+            padding: 6px 16px !important;
+            font-weight: 500 !important;
         }}
 
         @media (max-width: 768px) {{

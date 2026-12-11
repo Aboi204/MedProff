@@ -15,6 +15,7 @@ from app.ui.i18n import t
 from src.studio.lecture_engine import (
     DEPTH_PRESETS,
     LECTURES_DIR,
+    compute_dynamic_segment_bounds,
     generate_segment,
     init_concept_ledger,
     load_lecture_bundle,
@@ -26,7 +27,7 @@ from src.studio.lecture_engine import (
 )
 from src.studio.tts_engine import merge_audio_segments, synthesize_gemini_tts
 
-TEXT_SEC_PER_SEG = 20.0
+TEXT_SEC_PER_SEG = 35.0
 AUDIO_SEC_PER_WORD = 0.15
 MERGE_SEC_PER_SEG = 3.0
 SPOKEN_WPM = 140
@@ -36,9 +37,16 @@ def plan_seconds(visual_pages: int) -> float:
     return 40.0 + 25.0 * math.ceil(min(max(0, visual_pages), 8) / 4)
 
 
-def estimate_range(depth_key: str, visual_pages: int, with_audio: bool) -> dict[str, int]:
+def estimate_range(
+    depth_key: str,
+    visual_pages: int,
+    with_audio: bool,
+    num_pages: int = 10,
+    total_words: int = 2500,
+) -> dict[str, int]:
     preset = DEPTH_PRESETS[depth_key]
     words = preset["words_per_seg"]
+    lo, hi = compute_dynamic_segment_bounds(num_pages, total_words, depth_key, visual_pages)
 
     def _total(n_segs: int) -> float:
         secs = plan_seconds(visual_pages) + n_segs * TEXT_SEC_PER_SEG
@@ -46,7 +54,6 @@ def estimate_range(depth_key: str, visual_pages: int, with_audio: bool) -> dict[
             secs += n_segs * (words * AUDIO_SEC_PER_WORD + MERGE_SEC_PER_SEG)
         return secs
 
-    lo, hi = preset["min_segments"], preset["max_segments"]
     return {
         "seg_lo": lo,
         "seg_hi": hi,
@@ -70,7 +77,7 @@ def _format_duration(seconds: float) -> str:
 class Job:
     id: str
     kind: str  # "generate" | "resume" | "audio"
-    status: str = "running"  # running | done | error
+    status: str = "running"  # running | done | error | cancelled
     stage: str = "planning"  # planning | writing | audio | merging | done
     seg_idx: int = 0
     seg_total: int = 0
@@ -80,6 +87,7 @@ class Job:
     total_cost: float = 1.0
     done_cost: float = 0.0
     error: str = ""
+    cancel_event: threading.Event = field(default_factory=threading.Event)
 
     @property
     def progress(self) -> float:
@@ -120,6 +128,15 @@ def running_job() -> Job | None:
     return None
 
 
+def request_cancel(job_id: str | None) -> bool:
+    """Signal a running background job to stop cleanly at the next safe checkpoint."""
+    job = get_job(job_id)
+    if job is None or job.status != "running":
+        return False
+    job.cancel_event.set()
+    return True
+
+
 def _run(
     job: Job,
     *,
@@ -138,8 +155,17 @@ def _run(
         plan_cost = plan_seconds(vis_pages) if job.kind == "generate" else 0.0
 
         if job.kind == "generate":
+            if job.cancel_event.is_set():
+                job.status = "cancelled"
+                return
             preset = DEPTH_PRESETS[depth_key]
-            mid_segs = (preset["min_segments"] + preset["max_segments"]) / 2.0
+            dyn_lo, dyn_hi = compute_dynamic_segment_bounds(
+                int((pdf_data or {}).get("total_pages", 1)),
+                int((pdf_data or {}).get("total_words", 0)),
+                depth_key,
+                vis_pages,
+            )
+            mid_segs = (dyn_lo + dyn_hi) / 2.0
             est = plan_cost + mid_segs * TEXT_SEC_PER_SEG
             if with_audio:
                 est += mid_segs * (preset["words_per_seg"] * AUDIO_SEC_PER_WORD + MERGE_SEC_PER_SEG)
@@ -156,6 +182,9 @@ def _run(
             save_lecture_plan(lecture_id, plan)
             job.lecture_id = lecture_id
             job.done_cost += plan_cost
+            if job.cancel_event.is_set():
+                job.status = "cancelled"
+                return
         else:
             if not job.lecture_id:
                 raise ValueError("Missing lecture_id for background job.")
@@ -189,6 +218,9 @@ def _run(
             ledger = init_concept_ledger()
             prev_tail = ""
             for idx, seg_meta in enumerate(planned_segs):
+                if job.cancel_event.is_set():
+                    job.status = "cancelled"
+                    return
                 sid = seg_meta["segment_id"]
                 if sid in existing_segs:
                     s_done = existing_segs[sid]
@@ -212,25 +244,51 @@ def _run(
                 words = (seg_res.get("lecture") or "").split()
                 prev_tail = " ".join(words[-60:]) if words else ""
                 job.done_cost += TEXT_SEC_PER_SEG
+                if job.cancel_event.is_set():
+                    job.status = "cancelled"
+                    return
 
         if with_audio:
             refreshed = load_lecture_bundle(job.lecture_id)
             segs_list = refreshed["segments"]
             job.seg_total = len(segs_list)
+            locked_tts_model: str | None = None
             for idx, seg in enumerate(segs_list):
+                if job.cancel_event.is_set():
+                    job.status = "cancelled"
+                    return
                 if not regenerate_audio and seg.get("audio_path"):
+                    if locked_tts_model is None:
+                        prev_models = (seg.get("tts_meta") or {}).get("models_used") or []
+                        if prev_models:
+                            locked_tts_model = prev_models[-1]
                     continue
                 job.stage = "audio"
                 job.seg_idx = idx + 1
                 out_mp3 = LECTURES_DIR / job.lecture_id / "audio" / f"{seg['segment_id']}.mp3"
+                tts_meta: dict[str, Any] = {}
                 synthesize_gemini_tts(
                     seg["lecture"],
                     out_mp3,
                     api_key=clean_key,
                     voice_name=voice,
+                    preferred_model=locked_tts_model,
+                    meta_out=tts_meta,
                 )
+                used_models = tts_meta.get("models_used") or []
+                if used_models:
+                    locked_tts_model = used_models[-1]
+                seg_payload = {k: v for k, v in seg.items() if k != "audio_path"}
+                seg_payload["tts_meta"] = tts_meta
+                save_segment_result(job.lecture_id, seg_payload)
                 job.done_cost += max(1, seg.get("word_count", 900)) * AUDIO_SEC_PER_WORD
+                if job.cancel_event.is_set():
+                    job.status = "cancelled"
+                    return
 
+            if job.cancel_event.is_set():
+                job.status = "cancelled"
+                return
             refreshed_after = load_lecture_bundle(job.lecture_id)
             all_mp3s = [
                 Path(s["audio_path"])
@@ -363,25 +421,45 @@ def render_job_progress(job_id: str) -> None:
     if job.stage == "planning":
         stage_text = t("stage_planning")
     elif job.stage == "writing":
-        stage_text = t("stage_writing", idx=max(1, job.seg_idx), total=max(1, job.seg_total))
+        stage_text = t("stage_writing")
     elif job.stage == "audio":
-        stage_text = t("stage_audio", idx=max(1, job.seg_idx), total=max(1, job.seg_total))
-    elif job.stage == "merging":
-        stage_text = t("stage_merging")
+        stage_text = t("stage_audio")
     else:
         stage_text = t("stage_merging")
 
-    st.progress(job.progress, text=stage_text)
-    st.caption(
-        t(
-            "elapsed_remaining",
-            elapsed=_format_duration(job.elapsed),
-            remaining=_format_duration(job.eta_seconds),
+    col_prog, col_stop = st.columns([4, 1.3], gap="medium")
+    with col_prog:
+        st.progress(job.progress, text=stage_text)
+        st.caption(
+            t(
+                "elapsed_remaining",
+                elapsed=_format_duration(job.elapsed),
+                remaining=_format_duration(job.eta_seconds),
+            )
         )
-    )
+    with col_stop:
+        if job.status == "running":
+            if job.cancel_event.is_set():
+                st.button(
+                    t("stopping_msg"),
+                    key=f"stop_btn_{job.id}",
+                    icon=":material/hourglass_top:",
+                    disabled=True,
+                    use_container_width=True,
+                )
+            elif st.button(
+                t("stop_generate_btn"),
+                key=f"stop_btn_{job.id}",
+                icon=":material/stop_circle:",
+                type="secondary",
+                use_container_width=True,
+            ):
+                request_cancel(job.id)
+                st.rerun()
+
     st.caption(t("job_background_hint"))
 
-    if job.status in ("done", "error"):
+    if job.status in ("done", "error", "cancelled"):
         seen_key = f"_job_seen_{job.id}_{job.status}"
         if not st.session_state.get(seen_key):
             st.session_state[seen_key] = True

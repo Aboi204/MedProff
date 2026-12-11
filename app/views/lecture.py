@@ -15,7 +15,8 @@ from app.ui.jobs import (
     start_resume,
 )
 from app.ui.state import render_audio_for_segment, require_api_key
-from src.studio.lecture_engine import load_lecture_bundle
+from src.studio.lecture_engine import LECTURES_DIR, load_lecture_bundle
+from src.studio.tts_engine import merge_audio_segments
 
 
 def render_lecture(lecture_id: str) -> None:
@@ -48,10 +49,14 @@ def render_lecture(lecture_id: str) -> None:
     if any_running is not None and any_running.lecture_id == lecture_id:
         lec_job = any_running
 
+    missing_text = max(0, total_planned - len(segs))
+    missing_audio = [s for s in segs if not s.get("audio_path")]
+    needs_completion = missing_text > 0 or bool(missing_audio) or (segs and not bundle["full_audio_path"])
+
     col_main, col_studio = st.columns([2.2, 1], gap="large")
 
     # --------------------------------------------------------------------------
-    # STUDIO PANEL (Audio Overview + Downloads + Chapters)
+    # STUDIO PANEL (Unified Full-Lecture Audio Player + Downloads + Chapters)
     # --------------------------------------------------------------------------
     with col_studio:
         with st.container(border=True, key="studio_panel"):
@@ -65,11 +70,13 @@ def render_lecture(lecture_id: str) -> None:
             else:
                 if lec_job is not None and lec_job.status == "error":
                     st.error(t("gen_error_generic", exc=lec_job.error))
+                elif lec_job is not None and lec_job.status == "cancelled":
+                    st.warning(t("gen_cancelled_msg"))
 
-                missing_text = max(0, total_planned - len(segs))
                 if missing_text > 0:
                     if st.button(
-                        t("resume_lecture_btn", n=missing_text),
+                        t("complete_lecture_btn"),
+                        key=f"studio_complete_text_{lecture_id}",
                         type="primary",
                         icon=":material/play_arrow:",
                         use_container_width=True,
@@ -86,24 +93,22 @@ def render_lecture(lecture_id: str) -> None:
                             st.session_state[f"lec_job_{lecture_id}"] = job.id
                             st.rerun()
                 elif segs:
-                    missing_audio = [s for s in segs if not s.get("audio_path")]
-                    if not missing_audio and bundle["full_audio_path"]:
-                        btn_label = t("audio_regenerate_btn")
-                        btn_type = "secondary"
-                        regenerate = True
-                    elif missing_audio and len(missing_audio) < len(segs):
-                        btn_label = t("audio_complete_btn", n=len(missing_audio))
+                    if needs_completion:
+                        btn_label = t("audio_complete_btn", n=len(missing_audio)) if missing_audio else t("audio_generate_btn")
                         btn_type = "primary"
+                        btn_icon = ":material/play_arrow:"
                         regenerate = False
                     else:
-                        btn_label = t("audio_generate_btn")
-                        btn_type = "primary"
-                        regenerate = False
+                        btn_label = t("audio_regenerate_btn")
+                        btn_type = "secondary"
+                        btn_icon = ":material/graphic_eq:"
+                        regenerate = True
 
                     if st.button(
                         btn_label,
+                        key=f"studio_audio_action_{lecture_id}",
                         type=btn_type,
-                        icon=":material/graphic_eq:",
+                        icon=btn_icon,
                         use_container_width=True,
                         disabled=any_running is not None,
                     ):
@@ -168,24 +173,61 @@ def render_lecture(lecture_id: str) -> None:
                 )
 
     # --------------------------------------------------------------------------
-    # MAIN READING COLUMN (Audio First, Collapsed Transcript, No Thinking)
+    # MAIN READING COLUMN (Unified Continuous Lecture + Collapsed Advanced Tools)
     # --------------------------------------------------------------------------
     with col_main:
+        if needs_completion and (lec_job is None or lec_job.status != "running"):
+            with st.container(border=True, key="panel_incomplete_lecture"):
+                col_msg, col_btn = st.columns([3, 1.3], gap="medium")
+                with col_msg:
+                    st.info(t("incomplete_lecture_banner"))
+                with col_btn:
+                    if st.button(
+                        t("complete_lecture_btn"),
+                        key=f"main_complete_btn_{lecture_id}",
+                        type="primary",
+                        icon=":material/play_arrow:",
+                        use_container_width=True,
+                        disabled=any_running is not None,
+                    ):
+                        if require_api_key():
+                            if missing_text > 0:
+                                job = start_resume(
+                                    lecture_id,
+                                    api_key=st.session_state["api_key"],
+                                    model=st.session_state["model"],
+                                    voice=st.session_state["voice"],
+                                    with_audio=bool(st.session_state.get("auto_audio", True)),
+                                )
+                            else:
+                                job = start_audio(
+                                    lecture_id,
+                                    api_key=st.session_state["api_key"],
+                                    voice=st.session_state["voice"],
+                                    regenerate=False,
+                                )
+                            st.session_state[f"lec_job_{lecture_id}"] = job.id
+                            st.rerun()
+
         if not segs:
             st.info(t("no_segments_yet"))
             return
 
-        for idx, seg in enumerate(segs, 1):
-            with st.container(border=True, key=f"seg_{idx}"):
+        with st.container(border=True, key="panel_full_lecture"):
+            st.subheader(t("lecture_script_heading"))
+            continuous_body = "\n\n".join(str(s.get("lecture") or "").strip() for s in segs if s.get("lecture"))
+            with st.container(key="lectext_full"):
+                st.markdown(continuous_body)
+
+        with st.expander(t("advanced_tools_expander"), expanded=False):
+            for idx, seg in enumerate(segs, 1):
                 c_head, c_act = st.columns([3, 1.5])
                 with c_head:
-                    st.subheader(f"{idx}. {seg['title']}")
+                    st.markdown(f"**{idx}. {seg['title']}**")
                     st.caption(t("word_count_label", words=seg.get("word_count", 0)))
                 with c_act:
                     has_audio = bool(seg.get("audio_path"))
-                    seg_btn_label = (
-                        t("regen_segment_audio") if has_audio else t("gen_segment_audio")
-                    )
+                    seg_btn_label = t("regen_segment_audio") if has_audio else t("gen_segment_audio")
                     if st.button(
                         seg_btn_label,
                         key=f"tts_one_{lecture_id}_{seg['segment_id']}",
@@ -203,13 +245,19 @@ def render_lecture(lecture_id: str) -> None:
                                         st.session_state["voice"],
                                         st.session_state["api_key"],
                                     )
+                                    refreshed = load_lecture_bundle(lecture_id)
+                                    part_mp3s = [
+                                        Path(s["audio_path"])
+                                        for s in refreshed["segments"]
+                                        if s.get("audio_path")
+                                    ]
+                                    if len(part_mp3s) == len(refreshed["segments"]) and part_mp3s:
+                                        full_mp3 = LECTURES_DIR / lecture_id / "full_lecture.mp3"
+                                        merge_audio_segments(part_mp3s, full_mp3)
                                     st.rerun()
                                 except Exception as exc:
                                     st.error(t("regen_segment_error", exc=exc))
-
                 if seg.get("audio_path"):
                     st.audio(seg["audio_path"], format="audio/mp3")
-
-                with st.expander(t("segment_text"), expanded=False):
-                    with st.container(key=f"lectext_{idx}"):
-                        st.markdown(seg["lecture"])
+                if idx < len(segs):
+                    st.divider()
