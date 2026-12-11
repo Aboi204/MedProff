@@ -1,11 +1,15 @@
 from __future__ import annotations
 
+import hashlib
+import os
 import re
+import shutil
 import subprocess
 import tempfile
 import time
 import wave
 from pathlib import Path
+from typing import Any
 
 _THINKING_RE = re.compile(r"<pedagogical_thinking\b[^>]*>(.*?)</pedagogical_thinking>", re.DOTALL | re.IGNORECASE)
 _LEDGER_RE = re.compile(r"<segment_ledger\b[^>]*>(.*?)</segment_ledger>", re.DOTALL | re.IGNORECASE)
@@ -82,6 +86,22 @@ def prepare_for_tts(spoken_text: str) -> str:
     t = re.sub(r"\bvs\.?\b", " مقابل ", t, flags=re.IGNORECASE)
     t = re.sub(r"\be\.g\.,?", " مثلاً ", t, flags=re.IGNORECASE)
     t = re.sub(r"\bi\.e\.,?", " يعني ", t, flags=re.IGNORECASE)
+
+    # Unambiguous clinical dosing schedules & rates (strict word boundaries; skip ambiguous MS/PE/OD/IM/MI)
+    t = re.sub(r"\bq(4|6|8|12|24)h\b", r" every \1 hours ", t, flags=re.IGNORECASE)
+    t = re.sub(r"\bBID\b", " twice daily ", t)
+    t = re.sub(r"\bTID\b", " three times daily ", t)
+    t = re.sub(r"\bQID\b", " four times daily ", t)
+    t = re.sub(r"\bPRN\b", " as needed ", t)
+    t = re.sub(r"\bmg/kg/day\b", " milligram per kilogram per day ", t, flags=re.IGNORECASE)
+    t = re.sub(r"\bmg/kg\b", " milligram per kilogram ", t, flags=re.IGNORECASE)
+    t = re.sub(r"\bmL/hr\b", " milliliter per hour ", t)
+    t = re.sub(r"\bL/min\b", " liter per minute ", t)
+    t = re.sub(r"\bmm/hr\b", " millimeter per hour ", t)
+    t = re.sub(r"\bIU/L\b", " international units per liter ", t)
+    t = re.sub(r"\bU/L\b", " units per liter ", t)
+    t = re.sub(r"\bbeats/min\b", " beats per minute ", t, flags=re.IGNORECASE)
+    t = re.sub(r"\bbpm\b", " beats per minute ", t, flags=re.IGNORECASE)
 
     replacements = [
         ("α1A", "alpha 1 A"),
@@ -216,13 +236,75 @@ def _encode_wav_to_mp3(wav_path: Path, mp3_path: Path) -> None:
         subprocess.run(fallback_cmd, check=True, capture_output=True)
 
 
+def _atomic_encode_wav_to_mp3(wav_path: Path, target_mp3: Path) -> None:
+    """Encode WAV to a staging MP3 and atomically replace target_mp3 only when non-empty."""
+    tmp_mp3 = target_mp3.with_name(f"{target_mp3.stem}.tmp.mp3")
+    try:
+        _encode_wav_to_mp3(wav_path, tmp_mp3)
+        if not tmp_mp3.exists() or tmp_mp3.stat().st_size <= 0:
+            raise RuntimeError(f"Empty encoded MP3 produced for {target_mp3.name}")
+        os.replace(tmp_mp3, target_mp3)
+    finally:
+        if tmp_mp3.exists():
+            tmp_mp3.unlink(missing_ok=True)
+        if wav_path.exists():
+            wav_path.unlink(missing_ok=True)
+
+
+def _build_tts_model_order(preferred_model: str | None, active_model: str | None) -> list[str]:
+    """Order TTS models so a sticky working model stays pinned ahead of fallback models."""
+    order: list[str] = []
+    for candidate in (active_model, preferred_model, *TTS_MODELS):
+        m = str(candidate or "").strip()
+        if m and m not in order:
+            order.append(m)
+    return order
+
+
+def _request_tts_chunk_raw(api_key: str, tts_model: str, text_chunk: str, voice_name: str) -> bytes | None:
+    """Call Gemini Native TTS once for a single text chunk and extract PCM bytes."""
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=60000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        ),
+    )
+    resp = client.models.generate_content(
+        model=tts_model,
+        contents=text_chunk,
+        config=types.GenerateContentConfig(
+            response_modalities=["AUDIO"],
+            speech_config=types.SpeechConfig(
+                voice_config=types.VoiceConfig(
+                    prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)
+                )
+            ),
+        ),
+    )
+    for cand in getattr(resp, "candidates", []) or []:
+        content = getattr(cand, "content", None)
+        if not content:
+            continue
+        for part in getattr(content, "parts", []) or []:
+            inline = getattr(part, "inline_data", None)
+            if inline and getattr(inline, "data", None):
+                return inline.data
+    return None
+
+
 def synthesize_gemini_tts(
     spoken_text: str,
     out_mp3: Path,
     api_key: str,
     voice_name: str = "Charon",
+    preferred_model: str | None = None,
+    meta_out: dict[str, Any] | None = None,
 ) -> tuple[Path, str]:
-    """Synthesize steady modern Egyptian Arabic + English medical speech via Gemini Native TTS."""
+    """Synthesize Egyptian Arabic + English medical speech with disk checkpointing and sticky model lock."""
     keys = parse_api_keys(api_key)
     if not keys:
         raise ValueError("أدخل مفتاح GEMINI_API_KEY المجاني أولاً لتشغيل محرك الصوت العصبي الحديث (Gemini Native TTS).")
@@ -232,54 +314,36 @@ def synthesize_gemini_tts(
     if not chunks:
         raise ValueError("النص فارغ بعد التنظيف ولا يمكن تحويله لصوت.")
 
-    from google import genai
-    from google.genai import types
-
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
-    used_model_final = TTS_MODELS[0]
+    text_hash = hashlib.sha256(f"{voice_name}|max1800|{clean}".encode("utf-8")).hexdigest()[:10]
+    ckpt_dir = out_mp3.parent / f".tts_ckpt_{out_mp3.stem}_{text_hash}"
+    ckpt_dir.mkdir(parents=True, exist_ok=True)
+
+    active_model: str | None = str(preferred_model).strip() if preferred_model and str(preferred_model).strip() else None
+    used_model_final = active_model or TTS_MODELS[0]
+    models_used: list[str] = []
+    resumed_chunks = 0
     exhausted_pairs: set[tuple[str, str]] = set()
-    chunk_counter = 0
 
     def _request_audio_bytes(text_chunk: str) -> tuple[bytes | None, str | None, Exception | None]:
+        nonlocal active_model
         last_exc: Exception | None = None
-        for tts_model in TTS_MODELS:
+        for tts_model in _build_tts_model_order(preferred_model, active_model):
             for key_idx, key in enumerate(keys):
                 if (tts_model, key) in exhausted_pairs:
                     continue
-                client = genai.Client(
-                    api_key=key,
-                    http_options=types.HttpOptions(
-                        timeout=60000,
-                        retry_options=types.HttpRetryOptions(attempts=1),
-                    ),
-                )
                 for attempt in range(2):
                     try:
-                        resp = client.models.generate_content(
-                            model=tts_model,
-                            contents=text_chunk,
-                            config=types.GenerateContentConfig(
-                                response_modalities=["AUDIO"],
-                                speech_config=types.SpeechConfig(
-                                    voice_config=types.VoiceConfig(
-                                        prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)
-                                    )
-                                ),
-                            ),
+                        found_bytes = _request_tts_chunk_raw(
+                            api_key=key,
+                            tts_model=tts_model,
+                            text_chunk=text_chunk,
+                            voice_name=voice_name,
                         )
-                        found_bytes: bytes | None = None
-                        for cand in getattr(resp, "candidates", []) or []:
-                            content = getattr(cand, "content", None)
-                            if not content:
-                                continue
-                            for part in getattr(content, "parts", []) or []:
-                                inline = getattr(part, "inline_data", None)
-                                if inline and getattr(inline, "data", None):
-                                    found_bytes = inline.data
-                                    break
-                            if found_bytes:
-                                break
                         if found_bytes:
+                            active_model = tts_model
+                            if tts_model not in models_used:
+                                models_used.append(tts_model)
                             return found_bytes, f"{tts_model} (key #{key_idx + 1})", None
                         last_exc = RuntimeError("Empty audio candidate from Gemini Native TTS.")
                         break
@@ -295,44 +359,89 @@ def synthesize_gemini_tts(
                         raise
         return None, None, last_exc
 
-    with tempfile.TemporaryDirectory() as tmpdir:
-        tmp = Path(tmpdir)
-        chunk_mp3s: list[Path] = []
+    def _write_wav_and_encode(audio_bytes: bytes, wav_path: Path, target_mp3: Path) -> None:
+        with wave.open(str(wav_path), "wb") as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(24000)
+            wf.writeframes(audio_bytes)
+        _atomic_encode_wav_to_mp3(wav_path, target_mp3)
 
-        def _synth_and_append(piece: str) -> None:
-            nonlocal chunk_counter, used_model_final
-            audio_bytes, used_label, last_exc = _request_audio_bytes(piece)
-            if not audio_bytes and len(piece) > 950:
-                sub_pieces = chunk_text_for_tts(piece, max_chars=950)
-                if len(sub_pieces) > 1:
-                    for sp in sub_pieces:
-                        _synth_and_append(sp)
-                    return
-            if not audio_bytes:
-                raise RuntimeError(f"فشل توليد الصوت للجزء {chunk_counter + 1}: {last_exc}")
+    def _synthesize_piece_to_path(piece: str, target_mp3: Path, stem_prefix: str, depth: int = 0) -> None:
+        nonlocal used_model_final, resumed_chunks
+        if target_mp3.exists() and target_mp3.stat().st_size > 0:
+            resumed_chunks += 1
+            return
+
+        audio_bytes, used_label, last_exc = _request_audio_bytes(piece)
+        if audio_bytes:
             if used_label:
                 used_model_final = used_label
-            idx_cur = chunk_counter
-            chunk_counter += 1
-            wav_path = tmp / f"chunk_{idx_cur:03d}.wav"
-            mp3_path = tmp / f"chunk_{idx_cur:03d}.mp3"
-            with wave.open(str(wav_path), "wb") as wf:
-                wf.setnchannels(1)
-                wf.setsampwidth(2)
-                wf.setframerate(24000)
-                wf.writeframes(audio_bytes)
-            _encode_wav_to_mp3(wav_path, mp3_path)
-            chunk_mp3s.append(mp3_path)
+            _write_wav_and_encode(audio_bytes, ckpt_dir / f"{stem_prefix}.wav", target_mp3)
+            return
 
-        for chunk in chunks:
-            _synth_and_append(chunk)
+        if depth == 0 and len(piece) > 950:
+            sub_pieces = chunk_text_for_tts(piece, max_chars=950)
+            if len(sub_pieces) > 1:
+                sub_mp3s: list[Path] = []
+                for sub_idx, sp in enumerate(sub_pieces):
+                    sub_mp3 = ckpt_dir / f"{stem_prefix}_part_{sub_idx:02d}.mp3"
+                    _synthesize_piece_to_path(sp, sub_mp3, f"{stem_prefix}_part_{sub_idx:02d}", depth=1)
+                    sub_mp3s.append(sub_mp3)
+                tmp_merged = target_mp3.with_name(f"{target_mp3.stem}.tmp.mp3")
+                try:
+                    merge_audio_segments(sub_mp3s, tmp_merged, pause_ms=200)
+                    if not tmp_merged.exists() or tmp_merged.stat().st_size <= 0:
+                        raise RuntimeError(f"Empty merged sub-chunks for {target_mp3.name}")
+                    os.replace(tmp_merged, target_mp3)
+                finally:
+                    if tmp_merged.exists():
+                        tmp_merged.unlink(missing_ok=True)
+                return
 
+        raise RuntimeError(f"فشل توليد الصوت للجزء {stem_prefix}: {last_exc}")
+
+    chunk_mp3s: list[Path] = []
+    for idx, chunk in enumerate(chunks):
+        chunk_mp3 = ckpt_dir / f"chunk_{idx:03d}.mp3"
+        _synthesize_piece_to_path(chunk, chunk_mp3, f"chunk_{idx:03d}", depth=0)
+        chunk_mp3s.append(chunk_mp3)
+
+    tmp_final = out_mp3.with_name(f"{out_mp3.stem}.tmp.mp3")
+    try:
         if len(chunk_mp3s) == 1:
-            out_mp3.write_bytes(chunk_mp3s[0].read_bytes())
+            shutil.copyfile(chunk_mp3s[0], tmp_final)
         else:
-            merge_audio_segments(chunk_mp3s, out_mp3, pause_ms=350)
+            merge_audio_segments(chunk_mp3s, tmp_final, pause_ms=350)
+        if not tmp_final.exists() or tmp_final.stat().st_size <= 0:
+            raise RuntimeError(f"Empty final MP3 output for {out_mp3.name}")
+        os.replace(tmp_final, out_mp3)
+    finally:
+        if tmp_final.exists():
+            tmp_final.unlink(missing_ok=True)
 
-    return out_mp3, f"{used_model_final} / {voice_name} — {len(chunk_mp3s)} chunk(s)"
+    shutil.rmtree(ckpt_dir, ignore_errors=True)
+
+    model_switched = len(models_used) > 1
+    if meta_out is not None:
+        meta_out.update(
+            {
+                "models_used": list(models_used),
+                "active_model": active_model or "",
+                "resumed_chunks": resumed_chunks,
+                "total_chunks": len(chunk_mp3s),
+                "model_switched": model_switched,
+                "checkpoint_dir": str(ckpt_dir),
+            }
+        )
+
+    extras: list[str] = []
+    if resumed_chunks:
+        extras.append(f"resumed {resumed_chunks}")
+    if model_switched:
+        extras.append("model switched")
+    extra_txt = f" ({', '.join(extras)})" if extras else ""
+    return out_mp3, f"{used_model_final} / {voice_name} — {len(chunk_mp3s)} chunk(s){extra_txt}"
 
 
 def merge_audio_segments(mp3_paths: list[Path], out_mp3: Path, pause_ms: int = 600) -> Path:

@@ -23,12 +23,14 @@ from src.studio.lecture_engine import (
 )
 from src.studio.pdf_parser import extract_pdf_pages
 from src.studio.tts_engine import (
+    TTS_MODELS,
     _encode_wav_to_mp3,
     chunk_text_for_tts,
     extract_spoken_lecture,
     merge_audio_segments,
     parse_api_keys,
     prepare_for_tts,
+    synthesize_gemini_tts,
 )
 
 
@@ -360,3 +362,130 @@ def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
     audited_bloat, meta_bloat = audit_grounding_and_abbreviations(original, source, "k1")
     assert meta_bloat["status"] == "fallback_truncated"
     assert audited_bloat == original
+
+
+def test_v31_tts_checkpoint_and_resume(tmp_path: Path, monkeypatch):
+    import pytest
+    import src.studio.tts_engine as te
+
+    chunk_1_txt = "الفقرة الأولى تشرح القاعدة الفسيولوجية للمستقبلات بوضوح شديد. " * 29
+    chunk_2_txt = "الفقرة الثانية تستكمل الاستنتاج السريري وتفصيل الدواء بدقة تامة. " * 8
+    text = f"{chunk_1_txt.strip()}\n{chunk_2_txt.strip()}"
+    chunks_dbg = chunk_text_for_tts(prepare_for_tts(text), max_chars=1800)
+    assert len(chunks_dbg) == 2 and "الفقرة الثانية" not in chunks_dbg[0]
+
+    out_mp3 = tmp_path / "seg_01.mp3"
+    api_calls: list[tuple[str, str]] = []
+    fail_second = {"active": True}
+
+    def fake_encode(wav_path: Path, mp3_path: Path) -> None:
+        mp3_path.write_bytes(b"ID3" + b"\xff" * 2048)
+
+    def fake_merge(mp3_paths: list[Path], target_mp3: Path, pause_ms: int = 350) -> Path:
+        target_mp3.write_bytes(b"".join(p.read_bytes() for p in mp3_paths))
+        return target_mp3
+
+    def fake_request(api_key: str, tts_model: str, text_chunk: str, voice_name: str):
+        api_calls.append((tts_model, text_chunk[:20]))
+        if fail_second["active"] and "الفقرة الثانية" in text_chunk:
+            raise RuntimeError("429 quota exceeded")
+        return b"\x01\x00" * 1600
+
+    monkeypatch.setattr(te, "_encode_wav_to_mp3", fake_encode)
+    monkeypatch.setattr(te, "merge_audio_segments", fake_merge)
+    monkeypatch.setattr(te, "_request_tts_chunk_raw", fake_request)
+
+    with pytest.raises(RuntimeError):
+        synthesize_gemini_tts(text, out_mp3, api_key="k1")
+
+    ckpt_dirs = list(tmp_path.glob(".tts_ckpt_seg_01_*"))
+    assert len(ckpt_dirs) == 1
+    assert (ckpt_dirs[0] / "chunk_000.mp3").exists()
+    assert (ckpt_dirs[0] / "chunk_000.mp3").stat().st_size > 0
+    assert not out_mp3.exists()
+
+    # Second run resumes from chunk_000.mp3 without re-calling API for chunk 1
+    api_calls.clear()
+    fail_second["active"] = False
+    meta: dict = {}
+    res_path, status_msg = synthesize_gemini_tts(text, out_mp3, api_key="k1", meta_out=meta)
+    assert res_path == out_mp3
+    assert out_mp3.exists() and out_mp3.stat().st_size > 0
+    assert meta["resumed_chunks"] == 1
+    assert meta["total_chunks"] == 2
+    assert len(api_calls) == 1 and "الفقرة الثانية" in api_calls[0][1]
+    assert "resumed 1" in status_msg
+    assert list(tmp_path.glob(".tts_ckpt_seg_01_*")) == []
+
+
+def test_v31_tts_sticky_model_lock(tmp_path: Path, monkeypatch):
+    import src.studio.tts_engine as te
+
+    c1 = "الجزء الأول من المحاضرة يبني الفكرة من الأساس العلمي بهدوء. " * 25
+    c2 = "الجزء الثاني يكمل الشرح التطبيقي والاستنتاج السريري بوضوح. " * 25
+    text = f"{c1.strip()}\n{c2.strip()}"
+    assert len(chunk_text_for_tts(prepare_for_tts(text), max_chars=1800)) >= 2
+
+    calls_by_chunk: list[list[str]] = []
+    cur_calls: list[str] = []
+
+    def fake_encode(wav_path: Path, mp3_path: Path) -> None:
+        mp3_path.write_bytes(b"ID3" + b"\xaa" * 2048)
+
+    def fake_merge(mp3_paths: list[Path], target_mp3: Path, pause_ms: int = 350) -> Path:
+        target_mp3.write_bytes(b"".join(p.read_bytes() for p in mp3_paths))
+        return target_mp3
+
+    seen_chunks: set[str] = set()
+
+    def fake_request(api_key: str, tts_model: str, text_chunk: str, voice_name: str):
+        nonlocal cur_calls
+        key_id = text_chunk[:25]
+        if key_id not in seen_chunks:
+            if cur_calls:
+                calls_by_chunk.append(cur_calls)
+            cur_calls = []
+            seen_chunks.add(key_id)
+        cur_calls.append(tts_model)
+        if tts_model == TTS_MODELS[0]:
+            raise RuntimeError("429 resource_exhausted")
+        return b"\x02\x00" * 1600
+
+    monkeypatch.setattr(te, "_encode_wav_to_mp3", fake_encode)
+    monkeypatch.setattr(te, "merge_audio_segments", fake_merge)
+    monkeypatch.setattr(te, "_request_tts_chunk_raw", fake_request)
+
+    out_mp3 = tmp_path / "sticky.mp3"
+    meta: dict = {}
+    synthesize_gemini_tts(text, out_mp3, api_key="k1", meta_out=meta)
+    if cur_calls:
+        calls_by_chunk.append(cur_calls)
+
+    assert len(calls_by_chunk) >= 2
+    assert calls_by_chunk[0] == [TTS_MODELS[0], TTS_MODELS[1]]
+    assert calls_by_chunk[1][0] == TTS_MODELS[1]
+    assert TTS_MODELS[0] not in calls_by_chunk[1]
+    assert meta["active_model"] == TTS_MODELS[1]
+
+
+def test_v31_tts_dosing_and_clinical_units_normalization():
+    txt = (
+        "Give 10 mg/kg/day or 5 mg/kg IV q8h (also q4h, q6h, q12h, q24h), BID, TID, QID, PRN. "
+        "Rate 50 mL/hr, flow 4 L/min, ESR 20 mm/hr, ALT 45 U/L, hCG 100 IU/L, HR 80 bpm or 72 beats/min. "
+        "Keep rapid bid valid and keep ambiguous MS, PE, OD, IM, MI untouched here."
+    )
+    clean = prepare_for_tts(txt)
+    assert "milligram per kilogram per day" in clean
+    assert "milligram per kilogram" in clean
+    assert "every 8 hours" in clean
+    assert "every 4 hours" in clean and "every 6 hours" in clean
+    assert "every 12 hours" in clean and "every 24 hours" in clean
+    assert "twice daily" in clean and "three times daily" in clean
+    assert "four times daily" in clean and "as needed" in clean
+    assert "milliliter per hour" in clean and "liter per minute" in clean
+    assert "millimeter per hour" in clean
+    assert "international units per liter" in clean and "units per liter" in clean
+    assert clean.count("beats per minute") == 2
+    assert "rapid bid valid" in clean
+    for ambig in ("MS", "PE", "OD", "IM", "MI"):
+        assert ambig in clean
