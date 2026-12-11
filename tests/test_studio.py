@@ -489,3 +489,60 @@ def test_v31_tts_dosing_and_clinical_units_normalization():
     assert "rapid bid valid" in clean
     for ambig in ("MS", "PE", "OD", "IM", "MI"):
         assert ambig in clean
+
+
+def test_v31_telemetry_inspector_and_tts_meta_persistence(tmp_path: Path):
+    import json
+    from scripts.inspect_v31_run import find_ambiguous_abbreviations, inspect_lecture_dir
+
+    ldir = tmp_path / "sample_lecture"
+    sdir = ldir / "segments"
+    sdir.mkdir(parents=True)
+
+    plan = {
+        "lecture_title": "Cardiology Emergency Flow",
+        "segments": [
+            {"segment_id": "seg_01", "target_words": 800},
+            {"segment_id": "seg_02", "cognitive_role": "core_deduction", "target_words": 900},
+        ],
+    }
+    (ldir / "plan.json").write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+
+    # Legacy segment without epistemic_mode / grounding_audit / tts_meta
+    (sdir / "seg_01.json").write_text(
+        json.dumps(
+            {
+                "segment_id": "seg_01",
+                "title": "Legacy Intro",
+                "lecture": "مقدمة طبيعية خالية من الاختصارات المربكة.",
+                "word_count": 7,
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    # Full v3.1 segment with tts_meta and grounding_audit + remaining abbreviations
+    (sdir / "seg_02.json").write_text(
+        json.dumps(
+            {
+                "segment_id": "seg_02",
+                "title": "Mitral Workup",
+                "epistemic_mode": "clinical_algorithmic",
+                "grounding_audit": {"ran": True, "status": "ok", "changed": True, "model": "gemini-3-flash-preview"},
+                "tts_meta": {"models_used": ["gemini-3.8-flash-tts"], "model_switched": False},
+                "lecture": "لو المريض عنده MS وبياخد جرعة q8h أو IV نتابع الحالة.",
+                "word_count": 11,
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    report = inspect_lecture_dir(ldir)
+    assert "Cardiology Emergency Flow" in report
+    assert "clinical_algorithmic" in report
+    assert "ok (changed)" in report
+    assert "gemini-3.8-flash-tts (switched=False)" in report
+    assert "`MS`" in report and "`q8h`" in report and "`IV`" in report
+    assert find_ambiguous_abbreviations("No abbrevs here, only ECG.") == []

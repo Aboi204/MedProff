@@ -217,18 +217,32 @@ def _run(
             refreshed = load_lecture_bundle(job.lecture_id)
             segs_list = refreshed["segments"]
             job.seg_total = len(segs_list)
+            locked_tts_model: str | None = None
             for idx, seg in enumerate(segs_list):
                 if not regenerate_audio and seg.get("audio_path"):
+                    if locked_tts_model is None:
+                        prev_models = (seg.get("tts_meta") or {}).get("models_used") or []
+                        if prev_models:
+                            locked_tts_model = prev_models[-1]
                     continue
                 job.stage = "audio"
                 job.seg_idx = idx + 1
                 out_mp3 = LECTURES_DIR / job.lecture_id / "audio" / f"{seg['segment_id']}.mp3"
+                tts_meta: dict[str, Any] = {}
                 synthesize_gemini_tts(
                     seg["lecture"],
                     out_mp3,
                     api_key=clean_key,
                     voice_name=voice,
+                    preferred_model=locked_tts_model,
+                    meta_out=tts_meta,
                 )
+                used_models = tts_meta.get("models_used") or []
+                if used_models:
+                    locked_tts_model = used_models[-1]
+                seg_payload = {k: v for k, v in seg.items() if k != "audio_path"}
+                seg_payload["tts_meta"] = tts_meta
+                save_segment_result(job.lecture_id, seg_payload)
                 job.done_cost += max(1, seg.get("word_count", 900)) * AUDIO_SEC_PER_WORD
 
             refreshed_after = load_lecture_bundle(job.lecture_id)
