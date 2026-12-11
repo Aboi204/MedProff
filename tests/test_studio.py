@@ -6,6 +6,8 @@ from pathlib import Path
 import pymupdf
 
 from src.studio.lecture_engine import (
+    _build_segment_cognitive_brief,
+    _clamp_asymmetric_target_words,
     import_demo_alpha_blockers_lecture,
     init_concept_ledger,
     load_lecture_bundle,
@@ -211,3 +213,42 @@ def test_phase2_v2_archetype_bank_and_subpattern_routing():
     assert len(rw) >= 35
     assert all(item["verbatim_ratio"] >= 0.90 for item in rw)
     assert all("H8rE8wl2Ybw" not in item["video_id"] for item in rw)
+
+
+def test_v3_cognitive_engines_and_asymmetric_helpers():
+    ped = load_pedagogy_knowledge()
+    const = ped["constitution"]
+    assert "v3.0" in const
+    for marker in (
+        "Asymmetric Expansion",
+        "Misconception-First",
+        "Delayed Jargon Reveal",
+        "Clinical Safety Gates",
+    ):
+        assert marker in const
+
+    forbidden = ("يا بطل", "بيلطش", "تلطش", "في منتهى الندالة", "مادة ملعونة", "الممتحن اللئيم", "في الشفوي", "لو شفوي")
+    for bad in forbidden:
+        assert bad not in const
+
+    base = 900
+    b_found = _clamp_asymmetric_target_words(None, base, "bottleneck_foundation")
+    b_deduct = _clamp_asymmetric_target_words(None, base, "core_deduction")
+    b_triv = _clamp_asymmetric_target_words(None, base, "compressed_trivia")
+    assert b_found > b_deduct > b_triv
+    assert _clamp_asymmetric_target_words(99999, base, "bottleneck_foundation") == int(round(base * 1.65))
+    assert _clamp_asymmetric_target_words(10, base, "compressed_trivia") == max(300, int(round(base * 0.5)))
+
+    assert _build_segment_cognitive_brief({"title": "Legacy seg"}) == ""
+    brief = _build_segment_cognitive_brief(
+        {
+            "cognitive_role": "bottleneck_foundation",
+            "misconception_to_destroy": "pH=7 is not universal neutrality",
+            "generative_law": "pKa 1:1 Henderson-Hasselbalch shift",
+            "paradox_or_safety_gate": "Two-compartment ion trapping",
+        }
+    )
+    assert "المخطط المعرفي" in brief
+    assert "pH=7 is not universal neutrality" in brief
+    assert "Henderson-Hasselbalch" in brief
+    assert "Two-compartment ion trapping" in brief

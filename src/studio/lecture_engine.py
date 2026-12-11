@@ -411,6 +411,57 @@ def sanitize_and_complete_lecture(
     return cleaned
 
 
+_COGNITIVE_ROLE_DEFAULTS: dict[str, float] = {
+    "bottleneck_foundation": 1.35,
+    "core_deduction": 1.0,
+    "compressed_trivia": 0.65,
+}
+
+
+def _clamp_asymmetric_target_words(raw_target: Any, base_words: int, cognitive_role: str) -> int:
+    """Compute and clamp asymmetric segment word budget according to its cognitive role."""
+    role = str(cognitive_role or "core_deduction").strip()
+    factor = _COGNITIVE_ROLE_DEFAULTS.get(role, 1.0)
+    try:
+        val = int(raw_target) if raw_target is not None else int(round(base_words * factor))
+        if val <= 0:
+            val = int(round(base_words * factor))
+    except (TypeError, ValueError):
+        val = int(round(base_words * factor))
+
+    min_budget = max(300, int(round(base_words * 0.5)))
+    max_budget = max(min_budget, int(round(base_words * 1.65)))
+    return max(min_budget, min(max_budget, val))
+
+
+def _build_segment_cognitive_brief(seg: dict[str, Any]) -> str:
+    """Format optional cognitive blueprint fields into a concise Arabic prompt block."""
+    role = str(seg.get("cognitive_role") or "").strip()
+    misconception = str(seg.get("misconception_to_destroy") or "").strip()
+    law = str(seg.get("generative_law") or "").strip()
+    gate = str(seg.get("paradox_or_safety_gate") or "").strip()
+
+    role_labels = {
+        "bottleneck_foundation": "عنق زجاجة وتأسيس محوري (توسع عميق وبناء المحرك المولّد)",
+        "core_deduction": "استنتاج سببي متسلسل (اشتقاق من المحرك وبناء الجداول رأسياً)",
+        "compressed_trivia": "فرع ثانوي مضغوط (فرز قاسٍ وضغط الحشو غير الفارق)",
+    }
+
+    lines: list[str] = []
+    if role:
+        lines.append(f"- الدور المعرفي للمقطع: {role_labels.get(role, role)}")
+    if misconception:
+        lines.append(f"- التصور المغلوط المطلوب هدمه أولاً: {misconception}")
+    if law:
+        lines.append(f"- القانون المولّد / المحرك المركزي: {law}")
+    if gate:
+        lines.append(f"- المفارقة أو بوابة السلامة السريرية: {gate}")
+
+    if not lines:
+        return ""
+    return "## المخطط المعرفي لهذا المقطع:\n" + "\n".join(lines) + "\n"
+
+
 def plan_lecture(
     pdf_data: dict[str, Any],
     depth_key: str,
@@ -449,7 +500,11 @@ def plan_lecture(
         "   - `disease_to_management` (من السبب للأعراض والتشخيص والعلاج)\n"
         "   - `quantitative_cutoff` (أرقام ومعايير ومنحنيات)\n"
         "   - `spatial_anatomical` (مخططات وبنية مكانية وتشريحية)\n"
-        "   - `clinical_reasoning_case` (استدلال سريري وحالات تطبيقية)\n\n"
+        "   - `clinical_reasoning_case` (استدلال سريري وحالات تطبيقية)\n"
+        "5. طبّق ميزانية التوسع غير المتكافئ (`Asymmetric Cognitive Budget`) بتحديد `cognitive_role` و`target_words` لكل مقطع:\n"
+        f"   - `bottleneck_foundation`: لمفتتح الباب أو عنق الزجاجة التأسيسي (`target_words` من {int(preset['words_per_seg'] * 1.3)} إلى {int(preset['words_per_seg'] * 1.5)} كلمة).\n"
+        f"   - `core_deduction`: للشرح الاستنتاجي وتفكيك الآليات والمقارنات (`target_words` قريب من {preset['words_per_seg']} كلمة).\n"
+        f"   - `compressed_trivia`: للفروع الثانوية أو القوائم الروتينية المضغوطة (`target_words` من {int(preset['words_per_seg'] * 0.55)} إلى {int(preset['words_per_seg'] * 0.7)} كلمة).\n\n"
         "أعد JSON فقط بهذا الهيكل الدقيق:\n"
         '{\n'
         '  "lecture_title": "عنوان المحاضرة بالعربية والإنجليزية",\n'
@@ -460,7 +515,11 @@ def plan_lecture(
         '      "segment_id": "seg_01",\n'
         '      "title": "عنوان المقطع",\n'
         '      "archetypes": ["pathway_cascade"],\n'
+        '      "cognitive_role": "bottleneck_foundation",\n'
         '      "prerequisite_note": "ما الفرشة أو الرابط المنطقي المطلوب تمهيده هنا؟",\n'
+        '      "misconception_to_destroy": "ما الفهم السطحي أو المصطلح الملتبس الذي نهدمه قبل التعريف؟",\n'
+        '      "generative_law": "ما القانون المولّد أو الميكانيكا الفيزيائية/المكانية التي يُبنى عليها المقطع؟",\n'
+        '      "paradox_or_safety_gate": "ما المفارقة الظاهرية أو بوابة السلامة السريرية الحاكمة هنا؟",\n'
         '      "page_start": 1,\n'
         '      "page_end": 3,\n'
         '      "focus_points": "النقاط العلمية المحورية التي يغطيها هذا المقطع",\n'
@@ -475,13 +534,25 @@ def plan_lecture(
         api_key=api_key,
         model_name=model_name,
         prompt=prompt,
-        system_instruction=ped["constitution"][:7500],
+        system_instruction=ped["constitution"][:12000],
         json_mode=True,
     )
     plan = json.loads(raw)
     for idx, seg in enumerate(plan.get("segments", []), 1):
         seg["segment_id"] = f"seg_{idx:02d}"
-        seg.setdefault("target_words", preset["words_per_seg"])
+        default_role = "bottleneck_foundation" if idx == 1 else "core_deduction"
+        raw_role = str(seg.get("cognitive_role") or default_role).strip()
+        if raw_role not in _COGNITIVE_ROLE_DEFAULTS:
+            raw_role = default_role
+        seg["cognitive_role"] = raw_role
+        seg["target_words"] = _clamp_asymmetric_target_words(
+            seg.get("target_words"),
+            preset["words_per_seg"],
+            raw_role,
+        )
+        seg["misconception_to_destroy"] = str(seg.get("misconception_to_destroy") or "").strip()
+        seg["generative_law"] = str(seg.get("generative_law") or "").strip()
+        seg["paradox_or_safety_gate"] = str(seg.get("paradox_or_safety_gate") or "").strip()
         seg.setdefault("archetypes", ["pathway_cascade"])
         ps = int(seg.get("page_start") or 1)
         pe = int(seg.get("page_end") or ps)
@@ -530,7 +601,12 @@ def generate_segment(
             f"- سياق ختام المقطع السابق (للمتابعة فقط دون تكراره):\n{previous_tail}"
         )
 
-    ctx_text = f"{seg.get('title', '')} {seg.get('prerequisite_note', '')} {seg.get('source_excerpt', '')[:1600]}"
+    ctx_text = (
+        f"{seg.get('title', '')} {seg.get('prerequisite_note', '')} "
+        f"{seg.get('generative_law', '')} {seg.get('misconception_to_destroy', '')} "
+        f"{seg.get('source_excerpt', '')[:1600]}"
+    )
+    cognitive_brief = _build_segment_cognitive_brief(seg)
     archetype_block = select_archetype_exemplars(seg.get("archetypes"), max_k=2, context_text=ctx_text)
     system_prompt = (
         ped["constitution"]
@@ -542,6 +618,7 @@ def generate_segment(
         f"## المحاضرة: {plan.get('lecture_title', '')} | التخصص: {plan.get('medical_subject', 'طب بشري')}\n"
         f"## المقطع ({seg_index + 1} من {len(plan['segments'])}): {seg['title']}\n"
         f"## التأسيس والتمهيد المطلوب: {seg.get('prerequisite_note', '')}\n"
+        f"{cognitive_brief}"
         f"## الاستمرارية والذاكرة التراكمية:\n{continuity_note}\n"
         f"## الطول المطلوب للشرح المنطوق الصافي: حوالي {seg.get('target_words', 900)} كلمة متدفقة وعميقة "
         "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق. "
@@ -549,7 +626,13 @@ def generate_segment(
         "اشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه وتشير إليه على السبورة دون قول 'في السلايد').\n\n"
         f"## المحتوى العلمي الخام والمرئي لهذا المقطع:\n{seg.get('source_excerpt', '')}\n\n"
         "أخرج بهذا الترتيب الدقيق:\n"
-        "1. `<pedagogical_thinking>...</pedagogical_thinking>`: خطة تفكيرك المنهجي السببي (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
+        "1. `<pedagogical_thinking>...</pedagogical_thinking>`: نفّذ خطة التفكير المعرفية السداسية بوضوح: "
+        "(1) الفرز القاسي للحشو وتحديد ما يُضغط وما يُوسّع، "
+        "(2) هدم المغالطة وتجريد المصطلح، "
+        "(3) المحرك المولّد والسبورة المكانية أو البرهان الرقمي البسيط، "
+        "(4) مسار الاستنتاج الصفر-حفظ وتأجيل المصطلح الثقيل، "
+        "(5) المفارقة وبوابة السلامة السريرية ونفي المقلدات، "
+        "(6) جملة الإغلاق المرحلي قبل الانتقال (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
         "2. `<fouda_lecture>...</fouda_lecture>`: الشرح المنطوق المتصل الصافي فقط بجملة ختامية تامة.\n"
         '3. `<segment_ledger>{"covered_concepts": ["مفهوم 1", "مفهوم 2"], "used_analogies": ["التشبيه إن وجد"]}</segment_ledger>`'
     )

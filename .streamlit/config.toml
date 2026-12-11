@@ -1,10 +1,20 @@
 [theme]
-base = "dark"
-primaryColor = "#38bdf8"
-backgroundColor = "#0f172a"
-secondaryBackgroundColor = "#1e293b"
-textColor = "#f1f5f9"
-font = "sans serif"
+base = "light"
+primaryColor = "#0B57D0"
+backgroundColor = "#F0F4F9"
+secondaryBackgroundColor = "#E9EEF6"
+textColor = "#1F1F1F"
+linkColor = "#0B57D0"
+borderColor = "#DDE3EA"
+showWidgetBorder = false
+baseRadius = "12px"
+buttonRadius = "full"
+baseFontSize = 15
+font = "Noto Sans Arabic:https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+headingFont = "Noto Sans Arabic:https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
