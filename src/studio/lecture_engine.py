@@ -100,6 +100,10 @@ _FORBIDDEN_SCRUB_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"(?:في|من)\s+آخر\s+السلايد"), "في ختام هذه الجزئية"),
     (re.compile(r"(?:في|من|على)\s+السلايد(?:\s+ده|\s+دي)?"), "في هذه الجزئية"),
     (re.compile(r"السلايد\s+الجاي"), "الجزئية التالية"),
+    (re.compile(r"أول\s+عنوان\s+معانا\s+في\s+الماتيريال\s+هو"), "نبدأ أولاً مع"),
+    (re.compile(r"العنوان\s+التالي\s+(?:في\s+الماتيريال\s+)?هو"), "وننتقل دلوقتي إلى"),
+    (re.compile(r"الجدول\s+اللي\s+قدامنا\s+في\s+الماتيريال"), "المقارنة المهمة دي"),
+    (re.compile(r"الماتيريال\s+بتوضح"), "القاعدة هنا بتوضح"),
     (re.compile(r"في\s+المقطع\s+(?:الجاي|القادم)"), "لاحقاً"),
     (re.compile(r"في\s+المقطع\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
     (re.compile(r"في\s+الجزء\s+(?:الجاي|القادم)"), "لاحقاً"),
@@ -578,7 +582,7 @@ def audit_grounding_and_abbreviations(
     api_keys: str | list[str] | None,
     preferred_model: str | None = None,
 ) -> tuple[str, dict[str, Any]]:
-    """Verify factual grounding against source_excerpt and expand ambiguous abbreviations for speech with fail-safe."""
+    """Apply surgical JSON patches for factual errors, ambiguous abbreviations, and literal calques while preserving Egyptian flow."""
     original = (lecture_text or "").strip()
     source = (source_excerpt or "").strip()
 
@@ -588,18 +592,24 @@ def audit_grounding_and_abbreviations(
         api_key_str = str(api_keys or "").strip()
 
     if not original or not source or not parse_api_keys(api_key_str):
-        return lecture_text, {"ran": False, "status": "skipped", "changed": False, "model": ""}
+        return lecture_text, {
+            "ran": False,
+            "status": "skipped",
+            "changed": False,
+            "model": "",
+            "patches_applied": 0,
+        }
 
     target_model = (preferred_model or FULL_FLASH_MODELS[0]).strip() or FULL_FLASH_MODELS[0]
     audit_prompt = (
-        "أنت مدقق علمي وصوتي صارم. راجع نص المحاضرة المولّد أدناه مقارنةً بالنص المصدري، "
-        "ونفّذ مهمتين فقط بدقة دون تلخيص أو حذف أو تغيير أسلوب الأستاذ ونبرته المصرية الهادئة:\n"
-        "1. المطابقة العلمية (`Factual Grounding`): صحّح فقط أي تناقض صريح في الأرقام أو الجرعات أو العتبات التشخيصية أو أسماء الأدوية أو التصنيفات مقارنةً بالمصدر، ولا تحذف أي شرح توضيحي سليم لا يناقض المصدر.\n"
-        "2. فك الاختصارات الملتبسة للنطق الصوتي: حوّل الاختصارات الإكلينيكية الملتبسة حسب السياق إلى اسمها الإنجليزي الكامل القابل للنطق السلس "
-        "(مثل: MS إلى Mitral Stenosis أو Multiple Sclerosis، وPE إلى Pulmonary Embolism، وIV إلى intravenous، وPO إلى oral، وq8h إلى every 8 hours، وCN VII إلى Cranial Nerve seven)، "
-        "مع الإبقاء على الاختصارات المتعارف على نطقها كما هي مثل ECG وMRI وDNA وATP وpH.\n"
-        "3. استبدال الترجمات الحرفية المتسربة بالإنجليزية القياسية (`Strict English Medical Terminology`): إذا تسربت أي ترجمة عربية حرفية لمصطلح طبي أو تشريحي أو مرضي أو اتجاه تشريحي (مثل: «الحول» ← Squint أو Strabismus، «إنسي/وحشي» ← Medial/Lateral أو Esotropia/Exotropia، «متزامن/شللي» ← Comitant/Paralytic، «الإنذار» ← Prognosis، «أمامي/خلفي/علوي/سفلي» ← Anterior/Posterior/Superior/Inferior)، استبدلها فوراً بالمصطلح الإنجليزي القياسي المطابق لـ source_excerpt دون تغيير نبرة الشرح المصرية.\n\n"
-        "أخرج النص المراجع كاملاً داخل `<fouda_lecture>...</fouda_lecture>` فقط دون أي مقدمات أو شروحات جانبية.\n\n"
+        "أنت مدقق علمي ولغوي جراحي. راجع نص المحاضرة أدناه مقارنةً بالنص المصدري، "
+        "وأرجع **JSON فقط** بالهيكل التالي دون إعادة كتابة النص أو تغيير أسلوب الأستاذ المصري أو عاميته الدافئة:\n"
+        '{"patches": [{"find": "النص الحرفي الدقيق الموجود داخل المحاضرة", "replace": "التصحيح الدقيق فقط", "reason": "factual|abbrev|calque"}]}\n'
+        'وإذا لم توجد أخطاء تستحق التدخل أرجع فقط: {"patches": []}\n\n'
+        "يُسمح لك بإصدار باتش فقط في الحالات الثلاث التالية (وممنوع تماماً المساس بصياغة الجمل السليمة):\n"
+        "1. `factual`: تصحيح خطأ علمي أو رقمي صريح يناقض `source_excerpt`.\n"
+        "2. `abbrev`: فك اختصار إكلينيكي ملتبس للنطق حسب السياق (`MS` -> `Mitral Stenosis` أو `Multiple Sclerosis`, `PE` -> `Pulmonary Embolism`, `IV` -> `intravenous`, `PO` -> `oral`, `q8h` -> `every 8 hours`, `CN VII` -> `Cranial Nerve seven`) مع إبقاء `ECG`, `MRI`, `DNA`, `ATP`, `pH` كما هي.\n"
+        "3. `calque`: استبدال ترجمة عربية حرفية متكلفة لمصطلح طبي قياسي بالإنجليزية المقابلة (مثل: «الإنذار» -> `Prognosis`, «الحول الإنسي» -> `Esotropia`, «الحول الوحشي» -> `Exotropia`, «الحول المتزامن» -> `Comitant Squint`).\n\n"
         f"=== النص المصدري للمقطع ===\n{source[:12000]}\n\n"
         f"=== نص المحاضرة للمراجعة ===\n{original}"
     )
@@ -609,8 +619,8 @@ def audit_grounding_and_abbreviations(
             api_key=api_key_str,
             model_name=target_model,
             prompt=audit_prompt,
-            system_instruction="حافظ على كامل الشرح ونبرة الأستاذ؛ أخرج النص المراجع فقط داخل <fouda_lecture>...</fouda_lecture>.",
-            json_mode=False,
+            system_instruction='أرجع JSON فقط بصيغة {"patches": [...]} بدون أي نص إضافي.',
+            json_mode=True,
             max_retries=1,
             temperature=0.1,
             timeout_seconds=35,
@@ -623,16 +633,44 @@ def audit_grounding_and_abbreviations(
             "status": "fallback_on_error",
             "changed": False,
             "model": target_model,
+            "patches_applied": 0,
         }
 
-    _, candidate = extract_spoken_lecture(raw_aud)
+    cleaned_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_aud or "").strip(), flags=re.IGNORECASE).strip()
+    try:
+        parsed = json.loads(cleaned_json)
+        if not isinstance(parsed, dict) or not isinstance(parsed.get("patches"), list):
+            raise ValueError("Invalid surgical patches JSON structure")
+    except Exception as exc:
+        logger.warning("Grounding audit returned invalid JSON (%s); keeping cleaned draft.", exc)
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_on_error",
+            "changed": False,
+            "model": used_model,
+            "patches_applied": 0,
+        }
+
+    candidate = original
+    patches_applied = 0
+    for patch in parsed["patches"][:15]:
+        if not isinstance(patch, dict):
+            continue
+        find_txt = str(patch.get("find") or "")
+        repl_txt = str(patch.get("replace") or "")
+        if not find_txt or find_txt == repl_txt:
+            continue
+        if find_txt in candidate:
+            candidate = candidate.replace(find_txt, repl_txt, 1)
+            patches_applied += 1
+
     candidate = sanitize_and_complete_lecture(
         candidate,
         api_key=None,
         complete_if_truncated=False,
     )
     ratio = len(candidate) / max(1, len(original))
-    if not candidate or ratio < 0.75 or ratio > 1.25:
+    if not candidate or ratio < 0.85 or ratio > 1.15:
         logger.warning(
             "Grounding audit rejected candidate (length ratio=%.2f, model=%s); keeping cleaned draft.",
             ratio,
@@ -643,6 +681,7 @@ def audit_grounding_and_abbreviations(
             "status": "fallback_truncated",
             "changed": False,
             "model": used_model,
+            "patches_applied": 0,
         }
 
     return candidate, {
@@ -650,6 +689,7 @@ def audit_grounding_and_abbreviations(
         "status": "ok",
         "changed": candidate.strip() != original,
         "model": used_model,
+        "patches_applied": patches_applied,
     }
 
 
@@ -894,10 +934,11 @@ def generate_segment(
         f"## الطول المطلوب للشرح المنطوق الصافي: حوالي {seg.get('target_words', 900)} كلمة متدفقة وعميقة "
         "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق.\n"
         "قواعد الأداء اللغوي والمنهجي الإلزامية في هذا المقطع:\n"
-        "- التزم بترتيب وعناوين الماتيريال حرفياً (`Source Heading Fidelity`) ولا تحذف أي عنوان فرعي.\n"
-        "- أي قاعدة إكلينيكية مختصرة أو نسبة زمنية أو وسيلة علاج سطرية (مثل one week / year أو use of powerful convex lens أو orthoptic treatment) لا تقرأها سريعاً؛ فكّكها في 2–4 جمل مركّزة تشرح لماذا وكيف تعمل عملياً.\n"
-        "- أبقِ جميع المصطلحات الطبية والتشريحية والمرضية والاتجاهات التشريحية باللغة الإنجليزية القياسية كما يدرسها طالب الطب (`Strict English Medical & Anatomical Terminology`) واستخدم العربي المصري المهذب للربط والشرح فقط: لا تعرّب «الحول» (استخدم Squint / Strabismus)، ولا «إنسي/وحشي» (Medial/Lateral أو Esotropia/Exotropia)، ولا «متزامن/شللي/غير شللي» (Comitant/Paralytic/Non-paralytic)، ولا «الإنذار» (Prognosis)، ولا «أمامي/خلفي/علوي/سفلي» (Anterior/Posterior/Superior/Inferior)، وكذلك Diagnosis وEtiology وManagement وOrthoptic Treatment وAmblyopia وCompliance.\n"
-        "- اكتب جميع المصطلحات بحروفها الإنجليزية القياسية دون تعريب صوتي، واشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه على السبورة دون قول 'في السلايد'.\n"
+        "- منطق التقسيم والانتقال الطبيعي (`Structural Rationale, Not Slide-Reading`): احترم ترتيب عناوين الماتيريال ولا تحذف أي عنوان، **لكن يُمنع تماماً** الحديث بلغة قارئ السلايدات مثل «أول عنوان معانا في الماتيريال هو» أو «العنوان التالي هو» أو «الجدول اللي قدامنا في الماتيريال». قبل أي تصنيف أو عنوان كبير (`Types`, `Other Classification`, `Treatment`) اشرح أولاً في جملة أو جملتين *منطق* هذا التقسيم ثم انطلق بحرية في الشرح السببي والتشبيهات الحية.\n"
+        "- صفر مصطلحات يتيمة (`Zero Orphan Terms`): أي قائمة أنواع أو مصطلحات موجزة (مثل Hypertropia, Hypotropia, Mixed, Unilateral, Alternating) لا تسردها أبداً كقائمة جافة؛ أعطِ لكل مصطلح لمحة حدسية في 5–10 كلمات توضح معناه عملياً.\n"
+        "- تفكيك الاختزال الإكلينيكي: أي قاعدة رقمية أو وسيلة علاج سطرية (مثل one week / year أو use of powerful convex lens أو orthoptic treatment) فكّكها في 2–4 جمل مركّزة تشرح لماذا وكيف تعمل عملياً.\n"
+        "- نقاء العامية المصرية مع الإنجليزية القياسية (`Natural Code-Switching` & `Strict English Medical & Anatomical Terminology`): تحدّث بعامية مصرية دافئة، حية، ومتدفقة من أول جملة لآخر جملة — **حظر تام** لصيغ الفصحى الجافة («أهلاً بكم في بداية دراستنا»، «تكون فيه»، «وجميعها قد تكون»، «تذكروا دائماً»، «لضمان استدامة النتائج»). أبقِ المصطلحات الطبية والتشريحية بالإنجليزية (`Squint`, `Esotropia`, `Exotropia`, `Prognosis`, `Medial rectus`, `Retina`, `Amblyopia`, `Binocular vision`)، مع استخدام الوصف المصري الطبيعي في الاتجاهات التوضيحية («العين داخلة لجوه ناحية المناخير»، «طالعة لبره»، «باصة لقدام») بدون تراكيب مصطنعة مثل «باصين Anteriorly» أو «ناحية الـ Medial side».\n"
+        "- اكتب جميع المصطلحات الإنجليزية بحروفها اللاتينية دون تعريب صوتي، واشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه على السبورة دون قول 'في السلايد'.\n"
         "- المحاضرة كيان متصل (`No Cliffhangers` & لا تكرار): يُمنع تماماً ذكر عبارات مثل «في المقطع الجاي» أو «في المقطع اللي فات» أو «يا دكاترة» أو حشو «في العيادة» دون سياق عيادي، كما يُمنع كتابة أي جملة ختامية تستبق ما سيأتي لاحقاً أو تعيد عنواناً أو فكرة سبق شرحها).\n\n"
         f"## المحتوى العلمي الخام والمرئي لهذا المقطع:\n{seg.get('source_excerpt', '')}\n\n"
         "أخرج بهذا الترتيب الدقيق:\n"

@@ -304,26 +304,32 @@ def test_v31_epistemic_mode_normalization_and_adaptive_brief():
 
 
 def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
+    import json
     import src.studio.lecture_engine as le
 
     original = (
-        "خلينا نفهم الحالة السريرية دي بهدوء من أول خطوة عشان نربط الأعراض بالتدبير الصح. "
-        "العيان عنده MS مع أعراض PE خطيرة وظهرت عليه علامات احتقان حادة في الرئة وضيق نفس واضح، "
-        "وعشان كده في البروتوكول الإكلينيكي لازم نبدأ بجرعة IV 50 mg كل q8h مع متابعة قراءة ECG بانتظام "
-        "وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية."
+        "خلينا نفهم الحالة السريرية دي بهدوء من أول خطوة عشان نربط الأعراض بالتدبير الصح، "
+        "لأن العيان عنده MS مع أعراض PE خطيرة والـ الإنذار مهم جداً، ولازم نبدأ بجرعة IV 50 mg كل q8h "
+        "مع متابعة قراءة ECG بانتظام وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية."
     )
-    source = "Patient has Mitral Stenosis with Pulmonary Embolism; give 40 mg intravenous q8h and monitor ECG."
+    source = "Patient has Mitral Stenosis with Pulmonary Embolism; give 40 mg intravenous q8h and monitor ECG. Prognosis is good."
 
-    # (a) Successful grounding correction + spoken abbreviation expansion
+    # (a) Surgical JSON patches keep surrounding Egyptian prose 100% verbatim
     def fake_call_ok(**kwargs):
         assert kwargs.get("temperature") == 0.1
+        assert kwargs.get("json_mode") is True
         return (
-            "<fouda_lecture>\n"
-            "خلينا نفهم الحالة السريرية دي بهدوء من أول خطوة عشان نربط الأعراض بالتدبير الصح. "
-            "العيان عنده Mitral Stenosis مع أعراض Pulmonary Embolism خطيرة وظهرت عليه علامات احتقان حادة في الرئة وضيق نفس واضح، "
-            "وعشان كده في البروتوكول الإكلينيكي لازم نبدأ بجرعة intravenous 40 mg كل every 8 hours مع متابعة قراءة ECG بانتظام "
-            "وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية.\n"
-            "</fouda_lecture>",
+            json.dumps(
+                {
+                    "patches": [
+                        {"find": "MS", "replace": "Mitral Stenosis", "reason": "abbrev"},
+                        {"find": "PE", "replace": "Pulmonary Embolism", "reason": "abbrev"},
+                        {"find": "الـ الإنذار", "replace": "Prognosis", "reason": "calque"},
+                        {"find": "50 mg", "replace": "40 mg", "reason": "factual"},
+                    ]
+                },
+                ensure_ascii=False,
+            ),
             "gemini-3-flash-preview",
         )
 
@@ -332,9 +338,23 @@ def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
     assert meta["ran"] is True
     assert meta["status"] == "ok"
     assert meta["changed"] is True
-    assert "Mitral Stenosis" in audited and "40 mg" in audited and "ECG" in audited
+    assert meta["patches_applied"] == 4
+    assert "خلينا نفهم الحالة السريرية دي بهدوء" in audited
+    assert "Mitral Stenosis" in audited and "Prognosis" in audited and "40 mg" in audited and "ECG" in audited
 
-    # (b) Fail-safe fallback on API exception
+    # (b) Empty patches array preserves text 100% verbatim
+    monkeypatch.setattr(
+        le,
+        "_call_gemini_with_model_info",
+        lambda **kwargs: ('{"patches": []}', "gemini-3-flash-preview"),
+    )
+    audited_noop, meta_noop = audit_grounding_and_abbreviations(original, source, "k1")
+    assert meta_noop["status"] == "ok"
+    assert meta_noop["changed"] is False
+    assert meta_noop["patches_applied"] == 0
+    assert audited_noop == original
+
+    # (c) Fail-safe fallback on API exception
     def fake_call_err(**kwargs):
         raise RuntimeError("503 service unavailable")
 
@@ -343,26 +363,34 @@ def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
     assert meta_err["ran"] is True
     assert meta_err["status"] == "fallback_on_error"
     assert meta_err["changed"] is False
+    assert meta_err["patches_applied"] == 0
     assert audited_err == original
 
-    # (c) Reject abnormally truncated (< 75%) or bloated (> 125%) outputs
+    # (d) Reject destructive patch that drops length < 85%
     def fake_call_trunc(**kwargs):
-        return "<fouda_lecture>نص مقصوص قصير جداً.</fouda_lecture>", "gemini-3-flash-preview"
+        return (
+            json.dumps(
+                {
+                    "patches": [
+                        {
+                            "find": "لأن العيان عنده MS مع أعراض PE خطيرة والـ الإنذار مهم جداً، ولازم نبدأ بجرعة IV 50 mg كل q8h مع متابعة قراءة ECG بانتظام وتقييم استجابة الضغط والتنفس قبل أي خطوة تالية.",
+                            "replace": "ملخص.",
+                            "reason": "factual",
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        )
 
     monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_trunc)
     audited_trunc, meta_trunc = audit_grounding_and_abbreviations(original, source, "k1")
     assert meta_trunc["ran"] is True
     assert meta_trunc["status"] == "fallback_truncated"
     assert meta_trunc["changed"] is False
+    assert meta_trunc["patches_applied"] == 0
     assert audited_trunc == original
-
-    def fake_call_bloated(**kwargs):
-        return f"<fouda_lecture>{original * 2}</fouda_lecture>", "gemini-3-flash-preview"
-
-    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call_bloated)
-    audited_bloat, meta_bloat = audit_grounding_and_abbreviations(original, source, "k1")
-    assert meta_bloat["status"] == "fallback_truncated"
-    assert audited_bloat == original
 
 
 def test_v31_tts_checkpoint_and_resume(tmp_path: Path, monkeypatch):
@@ -713,26 +741,20 @@ def test_v32_english_medical_terminology_enforcement(monkeypatch):
     const = ped["constitution"]
     assert "Strict English Medical & Anatomical Terminology" in const
     assert "Anterior / Posterior / Superior / Inferior" in const
+    assert "Zero Orphan Terms" in const
+    assert "Structural Rationale, Not Slide-Reading" in const
 
     captured: list[str] = []
 
     def fake_call(**kwargs):
         captured.append(kwargs["prompt"])
         if kwargs.get("temperature") == 0.1:
-            return (
-                "<fouda_lecture>\n"
-                + (
-                    "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial Rectus مقابل Lateral Rectus "
-                    "مع وضوح الـ Prognosis وخطة Orthoptic Treatment بشكل عملي متصل ومباشر." * 3
-                )
-                + "\n</fouda_lecture>",
-                "gemini-3-flash-preview",
-            )
+            return ('{"patches": []}', "gemini-3-flash-preview")
         return (
             "<pedagogical_thinking>1. خطة سببية</pedagogical_thinking>\n"
             "<fouda_lecture>\n"
             + (
-                "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial Rectus مقابل Lateral Rectus "
+                "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial rectus مقابل Lateral rectus "
                 "مع وضوح الـ Prognosis وخطة Orthoptic Treatment بشكل عملي متصل ومباشر." * 3
             )
             + "\n</fouda_lecture>\n"
@@ -760,13 +782,21 @@ def test_v32_english_medical_terminology_enforcement(monkeypatch):
     res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
     assert len(captured) == 2
     assert "Strict English Medical & Anatomical Terminology" in captured[0]
+    assert "Zero Orphan Terms" in captured[0]
+    assert "Structural Rationale, Not Slide-Reading" in captured[0]
+    assert "أهلاً بكم في بداية دراستنا" in captured[0]
     assert "No Cliffhangers" in captured[0]
-    assert "Anterior/Posterior/Superior/Inferior" in captured[0]
-    assert "Strict English Medical Terminology" in captured[1]
-    assert "Anterior/Posterior/Superior/Inferior" in captured[1]
+    assert '"patches"' in captured[1]
     assert res["grounding_audit"]["status"] == "ok"
+    assert res["grounding_audit"]["patches_applied"] == 0
 
-    # Confirm no Arabic diacritics regex touches words in prepare_for_tts
+    scrubbed = le.sanitize_and_complete_lecture(
+        "أول عنوان معانا في الماتيريال هو الأسباب، والجدول اللي قدامنا في الماتيريال يوضح الفروق.",
+        api_key=None,
+        complete_if_truncated=False,
+    )
+    assert "أول عنوان معانا في الماتيريال هو" not in scrubbed
+    assert "الجدول اللي قدامنا في الماتيريال" not in scrubbed
     assert "الحول إنسي" in prepare_for_tts("الحول إنسي")
 
 
