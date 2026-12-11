@@ -550,10 +550,12 @@ def test_v31_telemetry_inspector_and_tts_meta_persistence(tmp_path: Path):
 
 
 def test_v311_dynamic_segment_bounds():
-    # Small 1-2 page PDF -> 1-2 segments max, NEVER 3 or 5
-    assert compute_dynamic_segment_bounds(2, 120, "quick", visual_pages_count=2) == (1, 1)
-    assert compute_dynamic_segment_bounds(2, 0, "standard", visual_pages_count=2) == (1, 2)
-    assert compute_dynamic_segment_bounds(1, 300, "deep", visual_pages_count=0) == (1, 2)
+    # 1-page PDF or <550 effective words -> ALWAYS (1, 1) across all depths
+    assert compute_dynamic_segment_bounds(1, 327, "quick", visual_pages_count=1) == (1, 1)
+    assert compute_dynamic_segment_bounds(1, 327, "standard", visual_pages_count=1) == (1, 1)
+    assert compute_dynamic_segment_bounds(1, 327, "deep", visual_pages_count=1) == (1, 1)
+    assert compute_dynamic_segment_bounds(2, 0, "standard", visual_pages_count=2) == (1, 1)
+    assert compute_dynamic_segment_bounds(2, 600, "standard", visual_pages_count=2) == (1, 2)
 
     # Medium 3-6 page PDF
     assert compute_dynamic_segment_bounds(4, 1500, "quick") == (1, 3)
@@ -628,3 +630,77 @@ def test_v311_job_cancel_and_latest_mtime_sort(tmp_path: Path, monkeypatch):
     finally:
         with reg["lock"]:
             reg["jobs"].pop(job.id, None)
+
+
+def test_v32_heading_fidelity_shorthand_and_continuity(monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+
+    # 1. Single-page / short files always return (1, 1)
+    assert le.compute_dynamic_segment_bounds(1, 327, "standard") == (1, 1)
+    assert le.compute_dynamic_segment_bounds(1, 327, "deep") == (1, 1)
+
+    # 2. Scrubbing forbidden persona & meta-segment phrases
+    dirty = (
+        "أهلاً يا دكاترة في الشرح، وزي ما قلنا في المقطع اللي فات، "
+        "هنستكمل تفاصيل العلاج في المقطع الجاي وفي الجزء القادم، "
+        "ولا ننسى ما سبق في المقطع السابق أو في الجزء اللي فات."
+    )
+    cleaned = le.sanitize_and_complete_lecture(dirty, api_key=None, complete_if_truncated=False)
+    for bad in ("يا دكاترة", "في المقطع الجاي", "في المقطع اللي فات", "في المقطع السابق", "في الجزء القادم", "في الجزء اللي فات"):
+        assert bad not in cleaned
+
+    # 3. assigned_headings persisted by plan_lecture and injected into generate_segment prompt
+    captured_prompts: list[str] = []
+
+    def fake_call(**kwargs):
+        captured_prompts.append(kwargs["prompt"])
+        if kwargs.get("json_mode"):
+            return (
+                json.dumps(
+                    {
+                        "lecture_title": "Comitant Squint",
+                        "medical_subject": "Ophthalmology",
+                        "overview": "Sequential overview",
+                        "segments": [
+                            {
+                                "segment_id": "seg_01",
+                                "title": "Classification and Treatment",
+                                "archetypes": ["clinical_reasoning_case"],
+                                "epistemic_mode": "clinical_algorithmic",
+                                "cognitive_role": "bottleneck_foundation",
+                                "assigned_headings": ["Other Classification", "Orthoptic Treatment"],
+                                "prerequisite_note": "Start from alignment basics",
+                                "page_start": 1,
+                                "page_end": 1,
+                                "focus_points": "Comitant squint management",
+                                "target_words": 900,
+                            }
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
+        return (
+            "<pedagogical_thinking>خطوة 1</pedagogical_thinking>\n"
+            "<fouda_lecture>نبدأ مع Other Classification ثم Orthoptic Treatment بشرح واضح.</fouda_lecture>\n"
+            '<segment_ledger>{"covered_concepts": ["Other Classification"], "used_analogies": []}</segment_ledger>',
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call)
+    pdf_data = {
+        "title": "Squint_Page1",
+        "total_pages": 1,
+        "total_words": 327,
+        "pages": [{"page_num": 1, "text": "Other Classification ... Orthoptic Treatment: one week / year", "words": 10}],
+        "visual_pages": [],
+        "full_text": "Other Classification ... Orthoptic Treatment: one week / year",
+    }
+    plan = le.plan_lecture(pdf_data, "standard", api_key="k1")
+    assert plan["segments"][0]["assigned_headings"] == ["Other Classification", "Orthoptic Treatment"]
+
+    seg_res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=False)
+    assert seg_res["assigned_headings"] == ["Other Classification", "Orthoptic Treatment"]
+    assert "Other Classification ← Orthoptic Treatment" in captured_prompts[-1]

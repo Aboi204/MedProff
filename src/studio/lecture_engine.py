@@ -96,9 +96,14 @@ _FORBIDDEN_SCRUB_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"الممتحن\s+اللئيم"), "التقييم السريري الدقيق"),
     (re.compile(r"(?:في|من)\s+الامتحان\s+(?:ال)?شفوي"), "في التقييم الإكلينيكي"),
     (re.compile(r"(?:في|لو)\s+(?:ال)?شفوي"), "في التطبيق الإكلينيكي"),
+    (re.compile(r"(?:،\s*)?\bيا\s+دكاترة\b(?:\s*،)?"), " "),
     (re.compile(r"(?:في|من)\s+آخر\s+السلايد"), "في ختام هذه الجزئية"),
     (re.compile(r"(?:في|من|على)\s+السلايد(?:\s+ده|\s+دي)?"), "في هذه الجزئية"),
     (re.compile(r"السلايد\s+الجاي"), "الجزئية التالية"),
+    (re.compile(r"في\s+المقطع\s+(?:الجاي|القادم)"), "لاحقاً"),
+    (re.compile(r"في\s+المقطع\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
+    (re.compile(r"في\s+الجزء\s+(?:الجاي|القادم)"), "لاحقاً"),
+    (re.compile(r"في\s+الجزء\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
 ]
 
 
@@ -662,6 +667,9 @@ def compute_dynamic_segment_bounds(
 
     eff_words = max(raw_words, vis_cnt * 250) if (vis_cnt > 0 and raw_words < vis_cnt * 120) else raw_words
 
+    if n_pages == 1 or eff_words < 550:
+        return (1, 1)
+
     if n_pages <= 2 or eff_words < 650:
         return (1, 1) if depth_key == "quick" else (1, 2)
 
@@ -734,7 +742,10 @@ def plan_lecture(
         "   - `spatial_morphological`: للأناتومي والهستوباثولوجي والأشعة (خريطة علاقات مكانية وطبقات ومعالم تشريحية وربط إكلينيكي بدون اختلاق قوانين فيزيائية).\n"
         "   - `clinical_algorithmic`: للباطنة والجراحة والأطفال (التفكير الاحتمالي، `Red Flags`، الفحص الأولي مقابل المؤكِّد، وتسلسل التدبير).\n"
         "   - `taxonomic_contrastive`: للميكروبيولوجي والتصنيفات والجداول الكثيفة (الفروق الحاسمة `Contrastive Anchoring` بدون حشو إنشائي).\n"
-        "   تنبيه: حقول `misconception_to_destroy` و`generative_law` و`paradox_or_safety_gate` اختيارية — اتركها فارغة `\"\"` متى لم تكن نابعة فعلياً من محتوى الشرائح.\n\n"
+        "   تنبيه: حقول `misconception_to_destroy` و`generative_law` و`paradox_or_safety_gate` اختيارية — اتركها فارغة `\"\"` متى لم تكن نابعة فعلياً من محتوى الشرائح.\n"
+        "7. أمانة العناوين والتوزيع الحصري (`Source Heading Fidelity & Anti-Loop Partitioning`):\n"
+        "   - ضع في حقل `assigned_headings` قائمة العناوين والعناوين الفرعية الدقيقة كما وردت في الماتيريال بالترتيب نفسه.\n"
+        "   - في المحاضرات متعددة المقاطع، وزّع العناوين توزيعاً حصرياً غير متداخل (`mutually exclusive`) دون تكرار عنوان واحد بين مقطعين.\n\n"
         "أعد JSON فقط بهذا الهيكل الدقيق:\n"
         '{\n'
         '  "lecture_title": "عنوان المحاضرة بالعربية والإنجليزية",\n'
@@ -747,6 +758,7 @@ def plan_lecture(
         '      "archetypes": ["pathway_cascade"],\n'
         '      "epistemic_mode": "mechanistic_deductive",\n'
         '      "cognitive_role": "bottleneck_foundation",\n'
+        '      "assigned_headings": ["العنوان الأول كما ورد في الملف"],\n'
         '      "prerequisite_note": "ما الفرشة أو الرابط المنطقي المطلوب تمهيده هنا؟",\n'
         '      "misconception_to_destroy": "",\n'
         '      "generative_law": "",\n'
@@ -785,6 +797,9 @@ def plan_lecture(
         seg["misconception_to_destroy"] = str(seg.get("misconception_to_destroy") or "").strip()
         seg["generative_law"] = str(seg.get("generative_law") or "").strip()
         seg["paradox_or_safety_gate"] = str(seg.get("paradox_or_safety_gate") or "").strip()
+        seg["assigned_headings"] = [
+            str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()
+        ]
         seg.setdefault("archetypes", ["pathway_cascade"])
         ps = int(seg.get("page_start") or 1)
         pe = int(seg.get("page_end") or ps)
@@ -855,17 +870,33 @@ def generate_segment(
         + archetype_block
     )
 
+    assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
+    headings_block = ""
+    if assigned_headings:
+        headings_joined = " ← ".join(assigned_headings)
+        headings_block = (
+            "## العناوين الحصرية المطلوب شرحها بالترتيب الحرفي للملف (`assigned_headings`):\n"
+            f"- {headings_joined}\n"
+            "- التزم بشرح هذه العناوين فقط بالترتيب نفسه، واذكر كل عنوان بوضوح عند الانتقال إليه، "
+            "ولا تتعدّها إلى عناوين المقطع التالي ولا تعِد شرح عناوين المقطع السابق.\n"
+        )
+
     thinking_instruction = _build_thinking_instruction(epistemic_mode)
     user_prompt = (
         f"## المحاضرة: {plan.get('lecture_title', '')} | التخصص: {plan.get('medical_subject', 'طب بشري')}\n"
         f"## المقطع ({seg_index + 1} من {len(plan['segments'])}): {seg['title']}\n"
         f"## التأسيس والتمهيد المطلوب: {seg.get('prerequisite_note', '')}\n"
+        f"{headings_block}"
         f"{cognitive_brief}"
         f"## الاستمرارية والذاكرة التراكمية:\n{continuity_note}\n"
         f"## الطول المطلوب للشرح المنطوق الصافي: حوالي {seg.get('target_words', 900)} كلمة متدفقة وعميقة "
-        "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق. "
-        "اكتب المصطلحات الطبية والعلمية الإنجليزية بحروفها الإنجليزية القياسية داخل الجملة مثل Critical Thinking أو Type 1 أو heuristics ولا تعرّب حروفها الصوتية. "
-        "اشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه وتشير إليه على السبورة دون قول 'في السلايد').\n\n"
+        "(التزم بعدد كلمات قريب من المستهدف، بدون نقاط مرقمة 1، 2، 3 وبدون رموز Markdown داخل الشرح المنطوق.\n"
+        "قواعد الأداء اللغوي والمنهجي الإلزامية في هذا المقطع:\n"
+        "- التزم بترتيب وعناوين الماتيريال حرفياً (`Source Heading Fidelity`) ولا تحذف أي عنوان فرعي.\n"
+        "- أي قاعدة إكلينيكية مختصرة أو نسبة زمنية أو وسيلة علاج سطرية (مثل one week / year أو use of powerful convex lens أو orthoptic treatment) لا تقرأها سريعاً؛ فكّكها في 2–4 جمل مركّزة تشرح لماذا وكيف تعمل عملياً.\n"
+        "- أبقِ المصطلحات الطبية القياسية بالإنجليزية كما يدرسها طالب الطب (Prognosis، Diagnosis، Etiology، Management، Compliance، Orthoptic Treatment، Amblyopia) دون ترجمات عربية مصطنعة مثل «الإنذار».\n"
+        "- اكتب المصطلحات بحروفها الإنجليزية القياسية دون تعريب صوتي، واشرح أي `[محتوى بصري/مخطط]` كأنك ترسمه على السبورة دون قول 'في السلايد'.\n"
+        "- المحاضرة كيان متصل: يُمنع تماماً ذكر كلمات مثل «في المقطع الجاي» أو «في المقطع اللي فات» أو «يا دكاترة» أو حشو «في العيادة» دون سياق عيادي حقيقي، أو تأليف وعود مستقبلية غير موجودة في النص).\n\n"
         f"## المحتوى العلمي الخام والمرئي لهذا المقطع:\n{seg.get('source_excerpt', '')}\n\n"
         "أخرج بهذا الترتيب الدقيق:\n"
         f"{thinking_instruction}"
@@ -902,6 +933,7 @@ def generate_segment(
         "segment_id": seg["segment_id"],
         "title": seg["title"],
         "archetypes": seg.get("archetypes", []),
+        "assigned_headings": assigned_headings,
         "epistemic_mode": epistemic_mode,
         "grounding_audit": grounding_audit,
         "thinking": thinking,
