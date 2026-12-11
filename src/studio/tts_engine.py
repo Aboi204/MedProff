@@ -103,6 +103,29 @@ def prepare_for_tts(spoken_text: str) -> str:
     t = re.sub(r"\bbeats/min\b", " beats per minute ", t, flags=re.IGNORECASE)
     t = re.sub(r"\bbpm\b", " beats per minute ", t, flags=re.IGNORECASE)
 
+    # Disambiguating Arabic medical diacritics (preserve prepositions like 'حول الموضوع' / 'حول العين')
+    t = re.sub(
+        r"(?<!\w)([وبكف]?)الحول(?!\w)",
+        lambda m: f"{m.group(1)}الحَوَل",
+        t,
+    )
+    t = re.sub(
+        r"(?<!\w)حول(?=\s+(?:إنسي|انسي|وحشي|متزامن|شللي|كاذب|ظاهر|كامن|رأسي|عمودي|الأطفال|الاطفال)(?!\w))",
+        "حَوَل",
+        t,
+    )
+    for word_plain, word_diac in (
+        ("الشلل", "الشَّلَل"),
+        ("الصرع", "الصَّرَع"),
+        ("الورم", "الوَرَم"),
+        ("العصب", "العَصَب"),
+    ):
+        t = re.sub(
+            rf"(?<!\w)([وبكف]?){word_plain}(?!\w)",
+            lambda m, wd=word_diac: f"{m.group(1)}{wd}",
+            t,
+        )
+
     replacements = [
         ("α1A", "alpha 1 A"),
         ("α1D", "alpha 1 D"),
@@ -198,42 +221,22 @@ def chunk_text_for_tts(text: str, max_chars: int = 1800) -> list[str]:
 
 
 def _encode_wav_to_mp3(wav_path: Path, mp3_path: Path) -> None:
-    """Encode 24kHz mono WAV to normalized MP3 using EBU R128 loudnorm for uniform voice volume."""
-    norm_cmd = [
-        "ffmpeg",
-        "-y",
-        "-i",
-        str(wav_path),
-        "-af",
-        "highpass=f=65,loudnorm=I=-16:TP=-1.5:LRA=11",
-        "-ar",
-        "24000",
-        "-ac",
-        "1",
-        "-c:a",
-        "libmp3lame",
-        "-b:a",
-        "128k",
-        str(mp3_path),
-    ]
-    res = subprocess.run(norm_cmd, capture_output=True)
-    if res.returncode != 0:
-        fallback_cmd = [
-            "ffmpeg",
-            "-y",
-            "-i",
-            str(wav_path),
-            "-ar",
-            "24000",
-            "-ac",
-            "1",
-            "-c:a",
-            "libmp3lame",
-            "-b:a",
-            "128k",
-            str(mp3_path),
-        ]
-        subprocess.run(fallback_cmd, check=True, capture_output=True)
+    """Encode 24kHz mono WAV with edge-hiss trimming and micro-fades (no per-chunk loudnorm)."""
+    edge_filter = (
+        "highpass=f=75,lowpass=f=11000,"
+        "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.04,"
+        "areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.06,"
+        "afade=t=in:st=0:d=0.03,areverse,afade=t=in:st=0:d=0.025"
+    )
+    base_args = ["-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", str(mp3_path)]
+    res = subprocess.run(["ffmpeg", "-y", "-i", str(wav_path), "-af", edge_filter, *base_args], capture_output=True)
+    if res.returncode != 0 or not mp3_path.exists() or mp3_path.stat().st_size == 0:
+        res_fb = subprocess.run(
+            ["ffmpeg", "-y", "-i", str(wav_path), "-af", "highpass=f=75,afade=t=in:st=0:d=0.025", *base_args],
+            capture_output=True,
+        )
+        if res_fb.returncode != 0 or not mp3_path.exists() or mp3_path.stat().st_size == 0:
+            subprocess.run(["ffmpeg", "-y", "-i", str(wav_path), *base_args], check=True, capture_output=True)
 
 
 def _atomic_encode_wav_to_mp3(wav_path: Path, target_mp3: Path) -> None:
@@ -409,10 +412,7 @@ def synthesize_gemini_tts(
 
     tmp_final = out_mp3.with_name(f"{out_mp3.stem}.tmp.mp3")
     try:
-        if len(chunk_mp3s) == 1:
-            shutil.copyfile(chunk_mp3s[0], tmp_final)
-        else:
-            merge_audio_segments(chunk_mp3s, tmp_final, pause_ms=350)
+        merge_audio_segments(chunk_mp3s, tmp_final, pause_ms=350)
         if not tmp_final.exists() or tmp_final.stat().st_size <= 0:
             raise RuntimeError(f"Empty final MP3 output for {out_mp3.name}")
         os.replace(tmp_final, out_mp3)
@@ -444,50 +444,50 @@ def synthesize_gemini_tts(
     return out_mp3, f"{used_model_final} / {voice_name} — {len(chunk_mp3s)} chunk(s){extra_txt}"
 
 
-def merge_audio_segments(mp3_paths: list[Path], out_mp3: Path, pause_ms: int = 600) -> Path:
-    """Concatenate segment MP3s with a clean breathing pause between segments via ffmpeg."""
+def merge_audio_segments(mp3_paths: list[Path], out_mp3: Path, pause_ms: int = 350) -> Path:
+    """Concatenate segment MP3s seamlessly via filter_complex and apply unified EBU R128 loudnorm once."""
     valid = [p for p in mp3_paths if p.exists() and p.stat().st_size > 1000]
     if not valid:
         raise ValueError("No valid MP3 segment files to merge.")
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
 
-    with tempfile.TemporaryDirectory() as tmpdir:
-        tmp = Path(tmpdir)
-        silence_mp3 = tmp / "pause.mp3"
+    tail_args = ["-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", str(out_mp3)]
+    loudnorm_filter = "loudnorm=I=-16:TP=-1.5:LRA=11"
+
+    if len(valid) == 1:
+        cmd = ["ffmpeg", "-y", "-i", str(valid[0]), "-af", loudnorm_filter, *tail_args]
+        res = subprocess.run(cmd, capture_output=True)
+        if res.returncode != 0:
+            subprocess.run(["ffmpeg", "-y", "-i", str(valid[0]), *tail_args], check=True, capture_output=True)
+        return out_mp3
+
+    pause_sec = max(0.05, float(pause_ms) / 1000.0)
+    cmd_inputs: list[str] = ["ffmpeg", "-y"]
+    for vp in valid:
+        cmd_inputs.extend(["-i", str(vp)])
+
+    filter_parts: list[str] = []
+    concat_labels: list[str] = []
+    for idx in range(len(valid)):
+        concat_labels.append(f"[{idx}:a]")
+        if idx < len(valid) - 1:
+            sil_lbl = f"s{idx}"
+            filter_parts.append(f"anullsrc=r=24000:cl=mono,atrim=0:{pause_sec:.3f}[{sil_lbl}]")
+            concat_labels.append(f"[{sil_lbl}]")
+
+    n_streams = len(concat_labels)
+    fc_norm = (
+        ";".join(filter_parts)
+        + f";{''.join(concat_labels)}concat=n={n_streams}:v=0:a=1[cat];[cat]{loudnorm_filter}[out]"
+    )
+    res = subprocess.run(
+        [*cmd_inputs, "-filter_complex", fc_norm, "-map", "[out]", *tail_args],
+        capture_output=True,
+    )
+    if res.returncode != 0:
+        fc_plain = ";".join(filter_parts) + f";{''.join(concat_labels)}concat=n={n_streams}:v=0:a=1[out]"
         subprocess.run(
-            [
-                "ffmpeg", "-y", "-f", "lavfi",
-                "-i", "anullsrc=r=24000:cl=mono",
-                "-t", f"{pause_ms / 1000.0:.3f}",
-                "-c:a", "libmp3lame", "-b:a", "128k",
-                str(silence_mp3),
-            ],
-            check=True,
-            capture_output=True,
-        )
-
-        norm_files: list[Path] = []
-        for idx, src in enumerate(valid):
-            dst = tmp / f"seg_{idx:03d}.mp3"
-            subprocess.run(
-                ["ffmpeg", "-y", "-i", str(src), "-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", str(dst)],
-                check=True,
-                capture_output=True,
-            )
-            norm_files.append(dst)
-
-        concat_txt = tmp / "concat.txt"
-        lines: list[str] = []
-        for idx, nf in enumerate(norm_files):
-            escaped = str(nf).replace("\\", "/").replace("'", "'\\''")
-            lines.append(f"file '{escaped}'")
-            if idx < len(norm_files) - 1:
-                esc_sil = str(silence_mp3).replace("\\", "/").replace("'", "'\\''")
-                lines.append(f"file '{esc_sil}'")
-        concat_txt.write_text("\n".join(lines), encoding="utf-8")
-
-        subprocess.run(
-            ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_txt), "-c", "copy", str(out_mp3)],
+            [*cmd_inputs, "-filter_complex", fc_plain, "-map", "[out]", *tail_args],
             check=True,
             capture_output=True,
         )

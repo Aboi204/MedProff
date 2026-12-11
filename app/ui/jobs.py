@@ -421,11 +421,9 @@ def render_job_progress(job_id: str) -> None:
     if job.stage == "planning":
         stage_text = t("stage_planning")
     elif job.stage == "writing":
-        stage_text = t("stage_writing", idx=max(1, job.seg_idx), total=max(1, job.seg_total))
+        stage_text = t("stage_writing")
     elif job.stage == "audio":
-        stage_text = t("stage_audio", idx=max(1, job.seg_idx), total=max(1, job.seg_total))
-    elif job.stage == "merging":
-        stage_text = t("stage_merging")
+        stage_text = t("stage_audio")
     else:
         stage_text = t("stage_merging")
 

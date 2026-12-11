@@ -704,3 +704,63 @@ def test_v32_heading_fidelity_shorthand_and_continuity(monkeypatch):
     seg_res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=False)
     assert seg_res["assigned_headings"] == ["Other Classification", "Orthoptic Treatment"]
     assert "Other Classification ← Orthoptic Treatment" in captured_prompts[-1]
+
+
+def test_v32_arabic_medical_diacritics():
+    src = (
+        "سنتحدث اليوم حول الموضوع التالي، وحول العين توجد عضلات قد تسبب الحول أو حول إنسي "
+        "أو حول وحشي أو حول متزامن، وكذلك قد يرتبط الأمر مع الشلل أو الصرع أو الورم أو العصب."
+    )
+    out = prepare_for_tts(src)
+    assert "حول الموضوع" in out
+    assert "حول العين" in out
+    assert "الحَوَل" in out
+    assert "حَوَل إنسي" in out
+    assert "حَوَل وحشي" in out
+    assert "حَوَل متزامن" in out
+    assert "الشَّلَل" in out
+    assert "الصَّرَع" in out
+    assert "الوَرَم" in out
+    assert "العَصَب" in out
+
+
+def test_v32_unified_merge_loudnorm_and_single_file(tmp_path: Path, monkeypatch):
+    import src.studio.tts_engine as te
+
+    wav = tmp_path / "tone.wav"
+    mp3_1 = tmp_path / "p1.mp3"
+    mp3_2 = tmp_path / "p2.mp3"
+    subprocess.run(
+        ["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=440:sample_rate=24000:duration=0.6", "-ac", "1", str(wav)],
+        check=True,
+        capture_output=True,
+    )
+    _encode_wav_to_mp3(wav, mp3_1)
+    _encode_wav_to_mp3(wav, mp3_2)
+    assert mp3_1.exists() and mp3_1.stat().st_size > 1000
+    assert mp3_2.exists() and mp3_2.stat().st_size > 1000
+
+    # Real ffmpeg unified mastering for both 1-file and 2-file merges
+    out_single = tmp_path / "single_master.mp3"
+    out_dual = tmp_path / "dual_master.mp3"
+    merge_audio_segments([mp3_1], out_single, pause_ms=350)
+    merge_audio_segments([mp3_1, mp3_2], out_dual, pause_ms=350)
+    assert out_single.exists() and out_single.stat().st_size > 1000
+    assert out_dual.exists() and out_dual.stat().st_size > out_single.stat().st_size
+
+    # Verify command args include loudnorm and never use raw -c copy
+    recorded_cmds: list[list[str]] = []
+    real_run = subprocess.run
+
+    def spy_run(cmd, *args, **kwargs):
+        recorded_cmds.append([str(x) for x in cmd])
+        return real_run(cmd, *args, **kwargs)
+
+    monkeypatch.setattr(te.subprocess, "run", spy_run)
+    merge_audio_segments([mp3_1], tmp_path / "spy1.mp3", pause_ms=350)
+    merge_audio_segments([mp3_1, mp3_2], tmp_path / "spy2.mp3", pause_ms=350)
+    assert len(recorded_cmds) == 2
+    assert any("loudnorm=I=-16:TP=-1.5:LRA=11" in tok for tok in recorded_cmds[0])
+    assert any("loudnorm=I=-16:TP=-1.5:LRA=11" in tok for tok in recorded_cmds[1])
+    assert any("concat=n=3:v=0:a=1" in tok for tok in recorded_cmds[1])
+    assert "copy" not in recorded_cmds[0] and "copy" not in recorded_cmds[1]

@@ -268,6 +268,9 @@ def inject_css() -> None:
         .mp-stats--4 {{
             grid-template-columns: repeat(4, minmax(0, 1fr));
         }}
+        .mp-stats--2 {{
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }}
         .mp-stat {{
             background-color: var(--mp-surface-container);
             border-radius: 12px;
