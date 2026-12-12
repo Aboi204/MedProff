@@ -15,7 +15,7 @@ from app.ui.jobs import (
     start_resume,
 )
 from app.ui.state import require_api_key
-from src.studio.lecture_engine import DEPTH_PRESETS
+from src.studio.lecture_engine import DEPTH_PRESETS, estimate_concept_density
 from src.studio.pdf_parser import extract_pdf_pages
 
 
@@ -128,6 +128,7 @@ def render() -> None:
                 )
                 or "standard"
             )
+            st.caption(t(f"depth_desc_{depth_key}"))
 
         if uploaded_pdf is not None:
             raw_bytes = uploaded_pdf.getvalue()
@@ -184,6 +185,7 @@ def render() -> None:
                 with_audio,
                 num_pages=pdf_data["total_pages"],
                 total_words=pdf_data["total_words"],
+                concept_density=estimate_concept_density(pdf_data.get("full_text", ""))["concept_units"],
             )
             if with_audio:
                 audio_num = f"{est['audio_min_lo']}–{est['audio_min_hi']}"

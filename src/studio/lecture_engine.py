@@ -23,11 +23,13 @@ logger = logging.getLogger(__name__)
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PEDAGOGY_DIR = REPO_ROOT / "data" / "pedagogy"
 V4_PEDAGOGY_DIR = PEDAGOGY_DIR / "v4"
+V5_PEDAGOGY_DIR = PEDAGOGY_DIR / "v5"
 GEM_PACK_DIR = REPO_ROOT / "data" / "pilot_ch02" / "gemini_gem_pack"
 LECTURES_DIR = REPO_ROOT / "data" / "lectures"
 DEMO_GEM_DIR = REPO_ROOT / "data" / "pilot_ch02" / "candidates" / "gem"
 HOLDOUT_INPUTS_PATH = REPO_ROOT / "data" / "pilot_ch02" / "dataset" / "holdout_inputs.json"
 
+PRO_MODELS = ("gemini-2.5-pro",)
 FULL_FLASH_MODELS = ("gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash")
 LITE_MODEL = "gemini-flash-lite-latest"
 
@@ -37,6 +39,24 @@ STAGE_MODEL_CONFIG: dict[str, dict[str, Any]] = {
         "timeout_seconds": 75,
         "http_retry_attempts": 2,
         "thinking_level": "LOW",
+    },
+    "educator_quick": {
+        "temperature": 0.45,
+        "timeout_seconds": 90,
+        "http_retry_attempts": 2,
+        "thinking_level": "LOW",
+    },
+    "educator_standard": {
+        "temperature": 0.5,
+        "timeout_seconds": 110,
+        "http_retry_attempts": 2,
+        "thinking_level": "MEDIUM",
+    },
+    "educator_deep": {
+        "temperature": 0.55,
+        "timeout_seconds": 135,
+        "http_retry_attempts": 2,
+        "thinking_level": "HIGH",
     },
     "architect": {
         "temperature": 0.2,
@@ -93,22 +113,31 @@ def normalize_epistemic_mode(raw_mode: Any) -> str:
 
 DEPTH_PRESETS: dict[str, dict[str, Any]] = {
     "quick": {
-        "label": "مراجعة مركزة (~20-30 دقيقة)",
+        "label": "مراجعة مركزة (المفاتيح الجوهرية بإيجاز)",
+        "grounding_mode": "strict_source",
+        "thinking_level": "LOW",
+        "prefer_pro": False,
         "min_segments": 3,
         "max_segments": 4,
         "words_per_seg": 650,
     },
     "standard": {
-        "label": "محاضرة قياسية متعمقة (~60 دقيقة)",
+        "label": "قياسي عالقد (فهم مباشر لحدود الملزمة بدون استطراد)",
+        "grounding_mode": "exam_anchored",
+        "thinking_level": "MEDIUM",
+        "prefer_pro": False,
         "min_segments": 5,
         "max_segments": 8,
-        "words_per_seg": 900,
+        "words_per_seg": 950,
     },
     "deep": {
-        "label": "شرح تفصيلي كامل بالساعات (2+ ساعة)",
+        "label": "عميق ومفصّل (تأسيس مرجعي كامل من الفسيولوجيا والباثوفسيولوجي)",
+        "grounding_mode": "two_layer_reference",
+        "thinking_level": "HIGH",
+        "prefer_pro": True,
         "min_segments": 10,
         "max_segments": 16,
-        "words_per_seg": 1100,
+        "words_per_seg": 1300,
     },
 }
 
@@ -249,6 +278,51 @@ def _build_orator_system_instruction(epistemic_mode: str, cognitive_role: str = 
         parts.append("\n## عينات صوتية حقيقية للإيقاع والدفء المصري الأكاديمي (حاكِ الرصانة والانسياب فقط دون نسخ المحتوى):")
         for idx, sn in enumerate(snippets, 1):
             parts.append(f"### عينة {idx}:\n{sn.get('snippet_text', '').strip()}")
+    return "\n\n".join(p for p in parts if p).strip()
+
+
+def load_v5_pedagogy_assets() -> dict[str, Any]:
+    """Load the clean v5.0 positive core prompt, active epistemic lenses, and domain-diverse transformations."""
+    core_path = V5_PEDAGOGY_DIR / "educator_core_prompt.md"
+    trans_path = V5_PEDAGOGY_DIR / "positive_transformations.json"
+    lenses_path = V4_PEDAGOGY_DIR / "architect_lenses.json"
+
+    core_prompt = core_path.read_text(encoding="utf-8").strip() if core_path.exists() else ""
+    transformations = json.loads(trans_path.read_text(encoding="utf-8")) if trans_path.exists() else []
+    lenses_data = json.loads(lenses_path.read_text(encoding="utf-8")) if lenses_path.exists() else {}
+    return {
+        "core_prompt": core_prompt,
+        "positive_transformations": transformations,
+        "lenses": lenses_data.get("lenses") or {},
+    }
+
+
+def _build_v5_educator_system_instruction(depth_key: str, epistemic_mode: str) -> str:
+    """Build the clean v5.0 Unified Clinical Educator system prompt (positive principles + lens + 1-2 examples)."""
+    assets = load_v5_pedagogy_assets()
+    mode = normalize_epistemic_mode(epistemic_mode)
+    dkey = depth_key if depth_key in DEPTH_PRESETS else "standard"
+    parts = [assets.get("core_prompt", "").strip()]
+
+    active_lens = str((assets.get("lenses") or {}).get(mode) or "").strip()
+    if active_lens:
+        parts.append(f"## العدسة التحليلية النشطة لهذا الجزء (`{mode}`)\n{active_lens}")
+
+    examples = assets.get("positive_transformations") or []
+    ex_count = 2 if dkey == "deep" else 1
+    if examples:
+        ex_blocks = [
+            "## أمثلة إيجابية مرجعية لطريقة التحويل التربوي العميق (حاكِ العمق الاستنباطي والرصانة فقط دون نسخ الموضوع):"
+        ]
+        for idx, ex in enumerate(examples[:ex_count], 1):
+            ex_blocks.append(
+                f"### مثال {idx} ({ex.get('specialty', 'Medicine')}):\n"
+                f"- نص مصدري مختزل:\n{ex.get('source_skeleton', '').strip()}\n"
+                f"- <pedagogical_thinking>\n{ex.get('pedagogical_thinking', '').strip()}\n</pedagogical_thinking>\n"
+                f"- <fouda_lecture>\n{ex.get('spoken_lecture', '').strip()}\n</fouda_lecture>"
+            )
+        parts.append("\n\n".join(ex_blocks))
+
     return "\n\n".join(p for p in parts if p).strip()
 
 
@@ -737,8 +811,9 @@ def audit_grounding_and_abbreviations(
     source_excerpt: str,
     api_keys: str | list[str] | None,
     preferred_model: str | None = None,
+    grounding_mode: str = "exam_anchored",
 ) -> tuple[str, dict[str, Any]]:
-    """Apply surgical JSON patches for factual errors, ambiguous abbreviations, and literal calques while preserving Egyptian flow."""
+    """Apply surgical JSON patches for factual contradictions, ambiguous abbreviations, and literal calques."""
     original = (lecture_text or "").strip()
     source = (source_excerpt or "").strip()
 
@@ -757,18 +832,23 @@ def audit_grounding_and_abbreviations(
         }
 
     target_model = (preferred_model or FULL_FLASH_MODELS[0]).strip() or FULL_FLASH_MODELS[0]
+    deep_note = (
+        "ملاحظة حاسمة لوضع الشرح العميق (`two_layer_reference`): يُسمح ويُشجَّع بوجود شرح فسيولوجي وتشريحي وباثوفسيولوجي مرجعي سليم يوضح «لماذا وكيف» حتى لو لم يُكتب حرفياً في الملزمة المختزلة؛ "
+        "لا تعتبر التفسير العلمي السليم خطأً ولا تحذفه، وتدخّل فقط عند وجود **تناقض صريح** مع أرقام أو جرعات أو تصنيفات `source_excerpt`.\n"
+        if grounding_mode == "two_layer_reference"
+        else ""
+    )
     audit_prompt = (
         "أنت مدقق علمي ولغوي جراحي. راجع نص المحاضرة أدناه مقارنةً بالنص المصدري، "
         "وأرجع **JSON فقط** بالهيكل التالي دون إعادة كتابة النص أو تغيير أسلوب الأستاذ المصري أو عاميته الدافئة:\n"
         '{"patches": [{"find": "النص الحرفي الدقيق الموجود داخل المحاضرة", "replace": "التصحيح الدقيق فقط", "reason": "factual|abbrev|calque"}]}\n'
         'وإذا لم توجد أخطاء تستحق التدخل أرجع فقط: {"patches": []}\n\n'
+        f"{deep_note}"
         "يُسمح لك بإصدار باتش فقط في الحالات الثلاث التالية (وممنوع تماماً المساس بصياغة الجمل السليمة):\n"
         "1. `factual`: تصحيح خطأ علمي أو رقمي صريح يناقض `source_excerpt`.\n"
         "2. `abbrev`: فك اختصار إكلينيكي ملتبس للنطق حسب السياق (`MS` -> `Mitral Stenosis` أو `Multiple Sclerosis`, `PE` -> `Pulmonary Embolism`, `IV` -> `intravenous`, `PO` -> `oral`, `q8h` -> `every 8 hours`, `CN VII` -> `Cranial Nerve seven`) مع إبقاء `ECG`, `MRI`, `DNA`, `ATP`, `pH` كما هي.\n"
-        "3. `calque`: استبدال أي تعريب أو ترجمة عربية حرفية متسرّبة لمصطلح طبي أو تشريحي أو مرضي بالمصطلح الإنجليزي القياسي المقابل له فوراً "
-        "(مثل: «الحول الإنسي» أو «حول إنسي» -> `Esotropia`, «الحول الوحشي» أو «حول وحشي» -> `Exotropia`, "
-        "«الحول المتزامن» أو «حول متزامن» -> `Comitant Squint`, «الحول الشللي» أو «حول شللي» -> `Paralytic Squint`, "
-        "«الحول» -> `Squint`, «الإنذار» -> `Prognosis`, «التدبير السريري» -> `Management`).\n\n"
+        "3. `calque`: استبدال أي تعريب أو ترجمة عربية حرفية متسرّبة لمصطلح طبي أو تشريحي أو مرضي بالمصطلح الإنجليزي القياسي المقابل له في `source_excerpt` "
+        "(مثل: «الإنذار» -> `Prognosis`, «التدبير السريري» -> `Management`, أو تعريب أسماء الأمراض والأنواع الواردة بالإنجليزية في المصدر).\n\n"
         f"=== النص المصدري للمقطع ===\n{source[:12000]}\n\n"
         f"=== نص المحاضرة للمراجعة ===\n{original}"
     )
@@ -854,20 +934,61 @@ def audit_grounding_and_abbreviations(
     }
 
 
+def estimate_concept_density(text: str) -> dict[str, int]:
+    """Estimate conceptual density of compressed medical notes/tables independent of raw page count."""
+    raw = (text or "").strip()
+    if not raw:
+        return {"headings": 0, "table_rows": 0, "numbered_items": 0, "concept_units": 0}
+
+    headings = 0
+    table_rows = 0
+    numbered_items = 0
+
+    for line in raw.splitlines():
+        ln = line.strip()
+        if not ln:
+            continue
+        if re.match(r"^#{1,5}\s+\S", ln) and not ln.startswith("### ["):
+            headings += 1
+        elif re.match(r"^[A-Z][A-Z0-9\s/()&-]{3,55}$", ln) and any(ch.isalpha() for ch in ln):
+            headings += 1
+        elif ln.startswith("|") and ln.endswith("|"):
+            if not re.match(r"^\|[\s:\-|]+\|$", ln):
+                table_rows += 1
+        elif re.match(r"^(?:\d+[.)]|[①②③④⑤⑥⑦⑧⑨⑩])\s+\S", ln):
+            numbered_items += 1
+
+    concept_units = headings + (table_rows // 3) + (numbered_items // 3)
+    return {
+        "headings": headings,
+        "table_rows": table_rows,
+        "numbered_items": numbered_items,
+        "concept_units": concept_units,
+    }
+
+
 def compute_dynamic_segment_bounds(
     num_pages: int,
     total_words: int,
     depth: str,
     visual_pages_count: int = 0,
+    concept_density: int = 0,
 ) -> tuple[int, int]:
-    """Compute realistic (min_segments, max_segments) from PDF size, effective content, and depth."""
+    """Compute realistic (min_segments, max_segments) from PDF size, visual density, concept load, and depth."""
     n_pages = max(1, int(num_pages or 1))
     raw_words = max(0, int(total_words or 0))
     vis_cnt = max(0, int(visual_pages_count or 0))
+    concepts = max(0, int(concept_density or 0))
     depth_key = depth if depth in DEPTH_PRESETS else "standard"
     preset = DEPTH_PRESETS[depth_key]
 
     eff_words = max(raw_words, vis_cnt * 250) if (vis_cnt > 0 and raw_words < vis_cnt * 120) else raw_words
+
+    # In deep mode, dense 1-2 page exam sheets packed with many headings/tables need real breathing room
+    if depth_key == "deep" and (n_pages <= 2 or eff_words < 650) and concepts >= 5:
+        if concepts >= 9:
+            return (2, 3)
+        return (2, 2)
 
     if n_pages == 1 or eff_words < 550:
         return (1, 1)
@@ -897,7 +1018,7 @@ def plan_lecture(
     model_name: str = FULL_FLASH_MODELS[0],
     pdf_source: bytes | str | Path | None = None,
 ) -> dict[str, Any]:
-    """Create a domain-agnostic Fouda-style Macro Plan with Vision enrichment and full page coverage."""
+    """Create a domain-agnostic Macro Plan with Vision enrichment, concept-density budgeting, and depth contracts."""
     if pdf_source is not None and not pdf_data.get("visuals_enriched") and pdf_data.get("visual_pages"):
         pdf_data = enrich_pdf_visuals_with_vision(
             pdf_data,
@@ -906,27 +1027,47 @@ def plan_lecture(
             model_name=model_name,
         )
 
-    preset = DEPTH_PRESETS[depth_key]
+    dkey = depth_key if depth_key in DEPTH_PRESETS else "standard"
+    preset = DEPTH_PRESETS[dkey]
     ped = load_pedagogy_knowledge()
     pdf_excerpt = _build_planner_input(pdf_data, max_chars=120000)
+    density_info = estimate_concept_density(pdf_data.get("full_text", ""))
     min_segs, max_segs = compute_dynamic_segment_bounds(
         pdf_data.get("total_pages", 1),
         pdf_data.get("total_words", 0),
-        depth_key,
+        dkey,
         len(pdf_data.get("visual_pages", [])),
+        concept_density=density_info["concept_units"],
     )
 
+    if dkey == "deep":
+        depth_planning_directive = (
+            "توجيه العمق التفصيلي (`deep — Two-Layer Reference Mastery`): "
+            "الملف قد يكون ملزمة مكثّفة تحتوي عدة مواضيع وجداول في صفحات قليلة. "
+            "وزّع العناوين في مجموعات مفهومية متماسكة بحيث يأخذ كل مقطع مساحته الكافية للتأسيس الفسيولوجي والباثوفسيولوجي المرجعي العميق، "
+            "وحدّد في `prerequisite_note` لكل مقطع الأساس الفسيولوجي/التشريحي المرجعي الذي يجب بناؤه من الصفر قبل شرح نقاط الملزمة."
+        )
+    elif dkey == "quick":
+        depth_planning_directive = (
+            "توجيه المراجعة المركزة (`quick`): حافظ على عدد مقاطع موجز وركّز فقط على المفاتيح السببية والفروق الجوهرية داخل حدود الملف."
+        )
+    else:
+        depth_planning_directive = (
+            "توجيه الوضع القياسي عالقد (`standard — Exam-Anchored`): غطِّ كل عناوين وجداول الملف بوضوح ومنطق مباشر بدون استطراد مطوّل من خارج المنهج."
+        )
+
     prompt = (
-        "أنت أستاذ طب جامعي خبير تتبع المنهجية الاستنباطية لأ.د. عبد المتعال فودة في شرح أي مادة طبية "
-        "(باطنة، جراحة، فسيولوجي، باثولوجي، تشريح، ميكروبيولوجي، فارماكولوجي، أو تفكير إكلينيكي).\n"
-        f"عنوان الملف: {pdf_data['title']} (إجمالي الصفحات: {pdf_data['total_pages']}، الكلمات: {pdf_data['total_words']}).\n"
+        "أنت أستاذ طب جامعي خبير تتبع المنهجية الاستنباطية في شرح أي مادة طبية "
+        "(باطنة، جراحة، فسيولوجي، باثولوجي، تشريح، رمد، أطفال، ميكروبيولوجي، فارماكولوجي، أو تفكير إكلينيكي).\n"
+        f"عنوان الملف: {pdf_data['title']} (إجمالي الصفحات: {pdf_data['total_pages']}، الكلمات: {pdf_data['total_words']}، وحدات الكثافة المفهومية: {density_info['concept_units']}).\n"
         f"مستوى العمق المطلوب: {preset['label']} "
         f"(قسّم المحاضرة إلى عدد مقاطع بين {min_segs} و {max_segs} مقطعاً، "
-        f"بمتوسط حوالي {preset['words_per_seg']} كلمة منطوقة لكل مقطع، مع تغطية كل صفحات الملف من 1 حتى {pdf_data['total_pages']} دون إسقاط).\n\n"
+        f"بمتوسط حوالي {preset['words_per_seg']} كلمة منطوقة لكل مقطع، مع تغطية كل صفحات الملف من 1 حتى {pdf_data['total_pages']} دون إسقاط).\n"
+        f"{depth_planning_directive}\n\n"
         "قواعد التخطيط الصارمة:\n"
         "1. التزم تماماً بموضوع الملف وتخصصه العلمي ولا تقحم أدوية أو فارماكولوجي إذا لم تكن في المحتوى.\n"
         "2. ابدأ بمقطع تأسيسي (الخريطة الكلية + الفرشة الوظيفية/البنيوية/المعرفية) قبل التفاصيل والتصنيفات.\n"
-        "3. أعد ترتيب النقاط المبعثرة في قصة سببية متصلة من البداية للنهاية.\n"
+        "3. أعد ترتيب النقاط المبعثرة في تسلسل سببي متصل من البداية للنهاية.\n"
         "4. صنّف كل مقطع باختيار نمط أو نمطين فقط من الأنماط المعرفية السبعة التالية في حقل `archetypes`:\n"
         "   - `pathway_cascade` (مسارات وتفاعلات متسلسلة)\n"
         "   - `homeostatic_axis` (محاور توازن وتغذية راجعة)\n"
@@ -936,24 +1077,24 @@ def plan_lecture(
         "   - `spatial_anatomical` (مخططات وبنية مكانية وتشريحية)\n"
         "   - `clinical_reasoning_case` (استدلال سريري وحالات تطبيقية)\n"
         "5. طبّق ميزانية التوسع غير المتكافئ (`Asymmetric Cognitive Budget`) بتحديد `cognitive_role` و`target_words` لكل مقطع:\n"
-        f"   - `bottleneck_foundation`: لمفتتح الباب أو عنق الزجاجة التأسيسي (`target_words` من {int(preset['words_per_seg'] * 1.3)} إلى {int(preset['words_per_seg'] * 1.5)} كلمة).\n"
+        f"   - `bottleneck_foundation`: لمفتتح الباب أو عنق الزجاجة التأسيسي (`target_words` من {int(preset['words_per_seg'] * 1.15)} إلى {int(preset['words_per_seg'] * 1.4)} كلمة).\n"
         f"   - `core_deduction`: للشرح الاستنتاجي وتفكيك الآليات والمقارنات (`target_words` قريب من {preset['words_per_seg']} كلمة).\n"
-        f"   - `compressed_trivia`: للفروع الثانوية أو القوائم الروتينية المضغوطة (`target_words` من {int(preset['words_per_seg'] * 0.55)} إلى {int(preset['words_per_seg'] * 0.7)} كلمة).\n"
+        f"   - `compressed_trivia`: للفروع الثانوية أو القوائم الروتينية المضغوطة (`target_words` من {int(preset['words_per_seg'] * 0.6)} إلى {int(preset['words_per_seg'] * 0.75)} كلمة).\n"
         "6. حدّد لكل مقطع الحقل `epistemic_mode` من الأوضاع المعرفية الأربعة التالية:\n"
-        "   - `mechanistic_deductive`: للفيسيولوجي والفارما والباثوفسيولوجي (يُفعّل المحركات السبعة والتسلسل السداسي الكامل).\n"
-        "   - `spatial_morphological`: للأناتومي والهستوباثولوجي والأشعة (خريطة علاقات مكانية وطبقات ومعالم تشريحية وربط إكلينيكي بدون اختلاق قوانين فيزيائية).\n"
-        "   - `clinical_algorithmic`: للباطنة والجراحة والأطفال (التفكير الاحتمالي، `Red Flags`، الفحص الأولي مقابل المؤكِّد، وتسلسل التدبير).\n"
-        "   - `taxonomic_contrastive`: للميكروبيولوجي والتصنيفات والجداول الكثيفة (الفروق الحاسمة `Contrastive Anchoring` بدون حشو إنشائي).\n"
-        "   تنبيه: حقول `misconception_to_destroy` و`generative_law` و`paradox_or_safety_gate` اختيارية — اتركها فارغة `\"\"` متى لم تكن نابعة فعلياً من محتوى الشرائح.\n"
+        "   - `mechanistic_deductive`: للفيسيولوجي والفارما والباثوفسيولوجي.\n"
+        "   - `spatial_morphological`: للأناتومي والهستوباثولوجي والأشعة.\n"
+        "   - `clinical_algorithmic`: للباطنة والجراحة والأطفال والرمد السريري.\n"
+        "   - `taxonomic_contrastive`: للميكروبيولوجي والتصنيفات والجداول الكثيفة.\n"
+        "   تنبيه: حقول `misconception_to_destroy` و`generative_law` و`paradox_or_safety_gate` اختيارية — اتركها فارغة `\"\"` متى لم تكن نابعة فعلياً من محتوى الملف.\n"
         "7. أمانة العناوين والتوزيع الحصري (`Source Heading Fidelity & Anti-Loop Partitioning`):\n"
         "   - ضع في حقل `assigned_headings` قائمة العناوين والعناوين الفرعية الدقيقة كما وردت في الماتيريال بالترتيب نفسه.\n"
         "   - في المحاضرات متعددة المقاطع، وزّع العناوين توزيعاً حصرياً غير متداخل (`mutually exclusive`) دون تكرار عنوان واحد بين مقطعين.\n"
         "8. الالتزام الصارم بالمصطلح الطبي الإنجليزي في العناوين (`Strict English Medical Titles — Zero Arabic Calques`):\n"
         "   - يجب أن يكون عنوان المحاضرة الرئيسي `lecture_title` وعناوين المقاطع `title` مبنية مباشرةً على المصطلح الطبي الإنجليزي القياسي "
-        "(مثلاً: `Comitant Squint (Non-Paralytic Strabismus)` وليس `الحول المتزامن: الميكانيكا والتدبير السريري`، وممنوع تماماً تعريب أسماء الأمراض أو الاتجاهات التشريحية في العناوين).\n\n"
+        "(مثلاً: `Heart Failure: Hemodynamics & Management` أو `Cushing Syndrome vs Cushing Disease`، وممنوع تماماً تعريب أسماء الأمراض أو المصطلحات الطبية في العناوين).\n\n"
         "أعد JSON فقط بهذا الهيكل الدقيق:\n"
         '{\n'
-        '  "lecture_title": "العنوان الرئيسي بالمصطلح الطبي الإنجليزي القياسي مباشرةً (مثل Comitant Squint)",\n'
+        '  "lecture_title": "العنوان الرئيسي بالمصطلح الطبي الإنجليزي القياسي مباشرةً",\n'
         '  "medical_subject": "التخصص الطبي للملف",\n'
         '  "overview": "ملخص قصير لخطة التسلسل المنطقي للمحاضرة",\n'
         '  "segments": [\n'
@@ -964,7 +1105,7 @@ def plan_lecture(
         '      "epistemic_mode": "mechanistic_deductive",\n'
         '      "cognitive_role": "bottleneck_foundation",\n'
         '      "assigned_headings": ["العنوان الأول كما ورد في الملف"],\n'
-        '      "prerequisite_note": "ما الفرشة أو الرابط المنطقي المطلوب تمهيده هنا؟",\n'
+        '      "prerequisite_note": "ما الأساس الفسيولوجي أو التشريحي المطلوب تمهيده هنا؟",\n'
         '      "misconception_to_destroy": "",\n'
         '      "generative_law": "",\n'
         '      "paradox_or_safety_gate": "",\n'
@@ -1021,8 +1162,10 @@ def plan_lecture(
         else:
             seg["source_excerpt"] = llm_excerpt or focus
 
-    plan["depth_key"] = depth_key
+    plan["depth_key"] = dkey
     plan["depth_label"] = preset["label"]
+    plan["grounding_mode"] = preset["grounding_mode"]
+    plan["concept_density"] = density_info
     plan["source_pdf_title"] = pdf_data["title"]
     plan["planner_model_used"] = used_model
     plan["visual_pages_enriched"] = pdf_data.get("enriched_page_nums", [])
@@ -1273,7 +1416,7 @@ def render_egyptian_lecture(
     return raw_output, orator_model, orator_system_chars
 
 
-def generate_segment(
+def _generate_segment_v5_unified(
     plan: dict[str, Any],
     seg_index: int,
     previous_tail: str,
@@ -1282,7 +1425,182 @@ def generate_segment(
     ledger: dict[str, list[str]] | None = None,
     enable_grounding_audit: bool = True,
 ) -> dict[str, Any]:
-    """Generate a lecture segment via the v4.0 decoupled pipeline: Medical Architect -> Egyptian Orator -> Surgical Patcher."""
+    """Generate a segment via the v5.0 Unified Clinical Educator (Depth-Aware Two-Layer Grounding + High Thinking)."""
+    seg = plan["segments"][seg_index]
+    epistemic_mode = normalize_epistemic_mode(seg.get("epistemic_mode"))
+    assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
+    ledger_state = ledger or init_concept_ledger()
+
+    depth_key = str(plan.get("depth_key") or "standard").strip()
+    if depth_key not in DEPTH_PRESETS:
+        depth_key = "standard"
+    preset = DEPTH_PRESETS[depth_key]
+    grounding_mode = str(plan.get("grounding_mode") or preset["grounding_mode"])
+    stage_cfg = STAGE_MODEL_CONFIG.get(f"educator_{depth_key}", STAGE_MODEL_CONFIG["educator_standard"])
+    thinking_level = str(stage_cfg.get("thinking_level") or preset.get("thinking_level") or "MEDIUM")
+
+    # In deep mode, try Gemini Pro first when user is on default Flash chain, seamlessly falling back to Flash HIGH
+    educator_target_model = model_name
+    if depth_key == "deep" and preset.get("prefer_pro") and model_name in FULL_FLASH_MODELS:
+        educator_target_model = PRO_MODELS[0]
+
+    system_instruction = _build_v5_educator_system_instruction(depth_key, epistemic_mode)
+    educator_system_chars = len(system_instruction)
+
+    is_first = seg_index == 0 and not (previous_tail or "").strip()
+    if is_first:
+        continuity_block = (
+            "هذه بداية المحاضرة: افتتح مباشرةً بسؤال سريري أو معضلة فسيولوجية تشد انتباه طالب الطب وتضع الإطار العلمي للموضوع."
+        )
+    else:
+        continuity_block = (
+            "استكمل المحاضرة ككيان واحد متصل (لا تُعِد السلام أو الترحيب ولا تكرر ما سبق شرحه؛ التقط الفكرة وانطلق في الجديد فقط):\n"
+            f"آخر سياق سابق (للاستمرارية فقط): {(previous_tail or '').strip()}"
+        )
+
+    covered = list(ledger_state.get("covered_concepts", []))
+    covered_block = (
+        f"مفاهيم شُرحت بالفعل في الأجزاء السابقة (لا تُعِد تأسيسها من الصفر): {', '.join(covered)}\n"
+        if covered
+        else ""
+    )
+    headings_line = f"العناوين الحصرية المطلوب تغطيتها بهذا الجزء بالترتيب الدقيق (لا تكرر عناوين أجزاء أخرى): {' ← '.join(assigned_headings)}\n" if assigned_headings else ""
+
+    if grounding_mode == "two_layer_reference":
+        depth_contract = (
+            "## العقد العلمي لهذا الجزء: الوضع العميق والمفصّل (`deep — Two-Layer Reference Mastery`)\n"
+            "1. **الطبقة الأولى (مرسى ملف الطالب — ملزِم 100%):** غطِّ كل عنوان وصفّ جدول ورقم وجرعة وتصنيف وقاعدة مختزلة في النص المصدري أدناه دون إسقاط ودون أي تناقض معها.\n"
+            "2. **الطبقة الثانية (التأسيس المرجعي العميق — مطلوب صراحةً):** لا تكتفِ بقراءة أو إعادة صياغة الملزمة المختزلة! "
+            "استدعِ الفسيولوجيا والتشريح والباثوفسيولوجيا المرجعية الحقيقية لهذا التخصص (بمستوى المراجع الطبية المعتمدة) لتأسيس الفكرة من جذورها: "
+            "اشرح الآلية الدقيقة وراء كل مرض وعرض ومضاعفة، وفسّر *لماذا* توجد الفروق في كل صف من الجدول، و*كيف* يعمل كل علاج على مستوى الأنسجة أو المستقبلات أو الميكانيكا — ثم اربط كل ذلك مباشرةً بنقاط وعناوين الملزمة."
+        )
+    elif grounding_mode == "strict_source":
+        depth_contract = (
+            "## العقد العلمي لهذا الجزء: مراجعة مركزة (`quick`)\n"
+            "التزم بحدود الملف مباشرةً؛ قدّم المفاتيح السببية الأساسية والفروق الحاسمة بإيجاز ذكي وواضح دون استطراد."
+        )
+    else:
+        depth_contract = (
+            "## العقد العلمي لهذا الجزء: الوضع القياسي عالقد (`standard — Exam-Anchored Clarity`)\n"
+            "التزم بحدود ملف الطالب مباشرةً دون استطراد مطوّل من خارج المنهج؛ اشرح كل عنوان وجدول وقاعدة مختزلة بوضوح ومنطق سببي محكم "
+            "بحيث يفهم الطالب المعلومة ويربط أجزاءها بسهولة."
+        )
+
+    prereq = str(seg.get("prerequisite_note") or "").strip()
+    prereq_line = f"الأساس الفسيولوجي/التشريحي التمهيدي المقترح: {prereq}\n" if prereq else ""
+    target_words = int(seg.get("target_words", preset["words_per_seg"]))
+
+    user_prompt = (
+        f"## المحاضرة: {plan.get('lecture_title', '')} | التخصص: {plan.get('medical_subject', 'Medicine')}\n"
+        f"## الجزء الحالي: {seg.get('title', '')} (`{epistemic_mode}`)\n"
+        f"{headings_line}"
+        f"{prereq_line}"
+        f"{covered_block}"
+        f"## الاستمرارية:\n{continuity_block}\n\n"
+        f"{depth_contract}\n\n"
+        f"## الطول المستهدف للشرح المنطوق: حوالي {target_words} كلمة متدفقة (بلا حشو وبلا اختصار مخل).\n"
+        "## التنسيق المطلوب:\n"
+        "- اكتب تفكيراً تربوياً موجزاً بصوت الأستاذ داخل `<pedagogical_thinking>...</pedagogical_thinking>`.\n"
+        "- ثم اكتب الشرح المنطوق المتصل الصافي داخل `<fouda_lecture>...</fouda_lecture>` (نثر متصل جاهز للصوت بدون Markdown أو قوائم أو لغة قارئ سلايدات، مع إبقاء المصطلحات الطبية بالإنجليزية القياسية).\n"
+        '- ثم أضف في النهاية `<segment_ledger>{"covered_concepts": ["..."], "used_analogies": []}</segment_ledger>`.\n\n'
+        f"=== النص المصدري للجزء (من ملف الطالب) ===\n{seg.get('source_excerpt', '')}"
+    )
+
+    raw, used_model = _call_gemini_with_model_info(
+        api_key=api_key,
+        model_name=educator_target_model,
+        prompt=user_prompt,
+        system_instruction=system_instruction,
+        json_mode=False,
+        max_retries=2,
+        temperature=float(stage_cfg["temperature"]),
+        timeout_seconds=int(stage_cfg["timeout_seconds"]),
+        http_retry_attempts=int(stage_cfg["http_retry_attempts"]),
+        thinking_level=thinking_level,
+    )
+
+    thinking, lecture = extract_spoken_lecture(raw)
+    lecture = sanitize_and_complete_lecture(
+        lecture,
+        api_key=api_key,
+        model_name=used_model,
+        complete_if_truncated=True,
+    )
+
+    if enable_grounding_audit:
+        audit_pref = used_model if used_model in FULL_FLASH_MODELS else FULL_FLASH_MODELS[0]
+        lecture, grounding_audit = audit_grounding_and_abbreviations(
+            lecture,
+            seg.get("source_excerpt", ""),
+            api_key,
+            preferred_model=audit_pref,
+            grounding_mode=grounding_mode,
+        )
+    else:
+        grounding_audit = {
+            "ran": False,
+            "status": "skipped",
+            "changed": False,
+            "model": "",
+            "patches_applied": 0,
+        }
+
+    orator_val = validate_orator_stage(lecture, {}, target_words)
+    if orator_val["status"] in ("warn", "fail"):
+        logger.warning(
+            "Educator stage validation %s (%s): %s",
+            orator_val["status"].upper(),
+            seg.get("segment_id", ""),
+            "; ".join(orator_val["issues"]),
+        )
+
+    ledger_delta = _extract_segment_ledger(raw, seg["title"])
+    return {
+        "segment_id": seg["segment_id"],
+        "title": seg["title"],
+        "archetypes": seg.get("archetypes", []),
+        "assigned_headings": assigned_headings,
+        "epistemic_mode": epistemic_mode,
+        "depth_key": depth_key,
+        "grounding_mode": grounding_mode,
+        "thinking_level": thinking_level,
+        "grounding_audit": grounding_audit,
+        "thinking": thinking,
+        "lecture": lecture,
+        "word_count": len(lecture.split()),
+        "model_used": used_model,
+        "ledger_delta": ledger_delta,
+        "raw_output": raw,
+        "pipeline_version": "v5.0",
+        "educator_system_chars": educator_system_chars,
+        "stage_validations": {
+            "orator": orator_val,
+        },
+    }
+
+
+def generate_segment(
+    plan: dict[str, Any],
+    seg_index: int,
+    previous_tail: str,
+    api_key: str,
+    model_name: str = FULL_FLASH_MODELS[0],
+    ledger: dict[str, list[str]] | None = None,
+    enable_grounding_audit: bool = True,
+    pipeline_mode: str = "v5_unified",
+) -> dict[str, Any]:
+    """Generate a lecture segment (default: v5.0 Unified Clinical Educator; optional: v4_decoupled for A/B testing)."""
+    if pipeline_mode != "v4_decoupled":
+        return _generate_segment_v5_unified(
+            plan=plan,
+            seg_index=seg_index,
+            previous_tail=previous_tail,
+            api_key=api_key,
+            model_name=model_name,
+            ledger=ledger,
+            enable_grounding_audit=enable_grounding_audit,
+        )
+
     seg = plan["segments"][seg_index]
     epistemic_mode = normalize_epistemic_mode(seg.get("epistemic_mode"))
     assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]

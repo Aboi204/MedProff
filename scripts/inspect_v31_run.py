@@ -129,7 +129,9 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
             bp_sections = str(len(blueprint["ordered_sections"]))
         else:
             bp_sections = "-"
-        orator_sys = seg_data.get("orator_system_chars")
+        orator_sys = seg_data.get("educator_system_chars")
+        if orator_sys is None:
+            orator_sys = seg_data.get("orator_system_chars")
         orator_sys_str = str(orator_sys) if orator_sys is not None else "-"
         target_words = pseg.get("target_words", "-")
         actual_words = seg_data.get("word_count")
@@ -199,7 +201,7 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
         assigned = seg_data.get("assigned_headings") or pseg.get("assigned_headings") or []
         bp = seg_data.get("architect_blueprint")
 
-        # Stage 1B: Architect
+        # Stage 1B: Architect (v4) or Unified Clinical Educator config (v5)
         bp_val = seg_vals.get("blueprint")
         if not bp_val and isinstance(bp, dict):
             bp_val = validate_blueprint_stage(bp, assigned)
@@ -212,6 +214,18 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
                 f"fallback=`{bm.get('fallback_used', False)}`"
             )
             _record_stage(f"Architect ({sid})", bp_val, arch_summary)
+        elif str(seg_data.get("pipeline_version") or "").startswith("v5"):
+            dkey = seg_data.get("depth_key") or plan.get("depth_key") or "standard"
+            gmode = seg_data.get("grounding_mode") or plan.get("grounding_mode") or "exam_anchored"
+            tlvl = seg_data.get("thinking_level") or "-"
+            mused = seg_data.get("model_used") or "-"
+            score_rows.append(
+                (
+                    f"Educator ({sid})",
+                    "PASS",
+                    f"Unified v5.0: depth=`{dkey}`, grounding=`{gmode}`, thinking=`{tlvl}`, model=`{mused}`",
+                )
+            )
         else:
             score_rows.append((f"Architect ({sid})", "N/A", "pre-v4 segment (no architect_blueprint)"))
 

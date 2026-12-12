@@ -14,6 +14,7 @@ ENV_PATH = REPO_ROOT / ".env"
 
 MODEL_OPTIONS = [
     "gemini-3-flash-preview",
+    "gemini-2.5-pro",
     "gemini-flash-latest",
     "gemini-3.5-flash",
     "gemini-flash-lite-latest",

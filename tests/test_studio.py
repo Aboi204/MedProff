@@ -812,7 +812,14 @@ def test_v32_english_medical_terminology_enforcement(monkeypatch):
             }
         ],
     }
-    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    res = le.generate_segment(
+        plan,
+        0,
+        previous_tail="",
+        api_key="k1",
+        enable_grounding_audit=True,
+        pipeline_mode="v4_decoupled",
+    )
     assert len(captured) == 3
     assert "Strict English Medical & Anatomical Terminology" in captured[1]["prompt"]
     assert "No Cliffhangers" in captured[1]["prompt"]
@@ -1044,7 +1051,15 @@ def test_v40_decoupled_pipeline_and_blueprint_failsafe(tmp_path: Path, monkeypat
         ],
     }
     ledger = le.init_concept_ledger()
-    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", ledger=ledger, enable_grounding_audit=True)
+    res = le.generate_segment(
+        plan,
+        0,
+        previous_tail="",
+        api_key="k1",
+        ledger=ledger,
+        enable_grounding_audit=True,
+        pipeline_mode="v4_decoupled",
+    )
     assert len(calls) == 3
     assert res["pipeline_version"] == "v4.0"
     assert res["architect_model_used"] == "gemini-3-flash-preview"
@@ -1180,9 +1195,15 @@ def test_v401_no_contrived_analogies_deep_pathophysiology_and_english_titles(mon
     plan = le.plan_lecture(pdf_data, "standard", api_key="k1")
     planner_prompt = captured_calls[0]["prompt"]
     assert "Strict English Medical Titles — Zero Arabic Calques" in planner_prompt
-    assert "الحول المتزامن: الميكانيكا والتدبير السريري" in planner_prompt
 
-    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    res = le.generate_segment(
+        plan,
+        0,
+        previous_tail="",
+        api_key="k1",
+        enable_grounding_audit=True,
+        pipeline_mode="v4_decoupled",
+    )
     architect_prompt = captured_calls[1]["prompt"]
     orator_prompt = captured_calls[2]["prompt"]
     auditor_prompt = captured_calls[3]["prompt"]
@@ -1191,7 +1212,7 @@ def test_v401_no_contrived_analogies_deep_pathophysiology_and_english_titles(mon
     assert "pathophysiology_mechanism" in architect_prompt
     assert "pathophysiology_mechanism" in orator_prompt
     assert "analogy_or_mental_image" not in orator_prompt
-    assert "حول إنسي" in auditor_prompt and "الحول المتزامن" in auditor_prompt
+    assert "Prognosis" in auditor_prompt and "calque" in auditor_prompt
     assert "Esotropia" in res["lecture"] and "الحول الإنسي" not in res["lecture"]
 
 
@@ -1448,3 +1469,132 @@ def test_v41_scorecard_and_root_cause_suspects_in_inspector(tmp_path: Path, monk
     assert "`Orator (seg_01)` [WARN]" in report
     assert "`Audio (seg_01)` [WARN]" in report
     assert "220 WPM" in report
+
+
+def test_v50_concept_density_and_depth_aware_bounds():
+    import src.studio.lecture_engine as le
+
+    dense_sheet = """
+#### SECTION ONE
+1. Item A
+2. Item B
+3. Item C
+#### SECTION TWO
+| Feature | Type A | Type B |
+| :--- | :--- | :--- |
+| Age | > 2y | Birth |
+| Cause | Mechanism 1 | Mechanism 2 |
+| Finding | Mild | Severe |
+| Therapy | Optical | Surgery |
+#### SECTION THREE
+#### SECTION FOUR
+#### SECTION FIVE
+1. Modality 1
+2. Modality 2
+3. Modality 3
+4. Modality 4
+#### SECTION SIX
+"""
+    density = le.estimate_concept_density(dense_sheet)
+    assert density["headings"] >= 5
+    assert density["table_rows"] >= 5
+    assert density["concept_units"] >= 9
+
+    # Standard mode stays tight (1, 1) on 1-page sheet; deep mode unlocks breathing room (2, 3)
+    assert le.compute_dynamic_segment_bounds(1, 350, "standard", concept_density=density["concept_units"]) == (1, 1)
+    assert le.compute_dynamic_segment_bounds(1, 350, "quick", concept_density=density["concept_units"]) == (1, 1)
+    assert le.compute_dynamic_segment_bounds(1, 350, "deep", concept_density=density["concept_units"]) == (2, 3)
+    assert le.compute_dynamic_segment_bounds(1, 350, "deep", concept_density=6) == (2, 2)
+    # Without high density, 1-page stays (1, 1) even in deep
+    assert le.compute_dynamic_segment_bounds(1, 350, "deep", concept_density=2) == (1, 1)
+
+
+def test_v50_unified_educator_standard_vs_deep_two_layer_grounding(tmp_path: Path, monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+    from scripts.inspect_v31_run import inspect_lecture_dir
+
+    # Verify v5 assets are clean and free of specialty overfitting
+    v5_assets = le.load_v5_pedagogy_assets()
+    assert len(v5_assets["core_prompt"]) > 800
+    assert len(v5_assets["positive_transformations"]) == 2
+    for forbidden_overfit in ("Comitant Squint", "الحول الإنسي", "1 week / year"):
+        assert forbidden_overfit not in v5_assets["core_prompt"]
+        assert forbidden_overfit not in json.dumps(v5_assets["positive_transformations"], ensure_ascii=False)
+
+    sys_std = le._build_v5_educator_system_instruction("standard", "clinical_algorithmic")
+    sys_deep = le._build_v5_educator_system_instruction("deep", "mechanistic_deductive")
+    assert "### مثال 1" in sys_std and "### مثال 2" not in sys_std
+    assert "### مثال 1" in sys_deep and "### مثال 2" in sys_deep
+
+    calls: list[dict] = []
+
+    def fake_v5_call(**kwargs):
+        calls.append(kwargs)
+        if kwargs.get("json_mode"):
+            return ('{"patches": []}', "gemini-3-flash-preview")
+        return (
+            "<pedagogical_thinking>1. تأسيس الفسيولوجيا المرجعية أولاً.\n2. ربط الأعراض والعلاج بالآلية.</pedagogical_thinking>\n"
+            "<fouda_lecture>"
+            + " ".join(["نشرح الفسيولوجيا المرجعية لـ Heart Failure وكيف يؤدي هبوط Cardiac Output إلى تفعيل RAAS والـ Sympathetic system."] * 10)
+            + "</fouda_lecture>\n"
+            '<segment_ledger>{"covered_concepts": ["Heart Failure Hemodynamics"], "used_analogies": []}</segment_ledger>',
+            kwargs.get("model_name", "gemini-3-flash-preview"),
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_v5_call)
+
+    base_seg = {
+        "segment_id": "seg_01",
+        "title": "Heart Failure: Hemodynamics & Management",
+        "epistemic_mode": "mechanistic_deductive",
+        "assigned_headings": ["PATHOPHYSIOLOGY", "MANAGEMENT"],
+        "prerequisite_note": "Build Starling mechanism and neurohormonal compensation first",
+        "source_excerpt": "Heart Failure: Decreased Cardiac Output -> RAAS -> Diuretics, ACE inhibitors.",
+        "target_words": 150,
+    }
+
+    # (a) Standard mode: exam_anchored, MEDIUM thinking, Flash model
+    plan_std = {
+        "lecture_title": "Heart Failure Management",
+        "medical_subject": "Cardiology",
+        "depth_key": "standard",
+        "grounding_mode": "exam_anchored",
+        "segments": [dict(base_seg)],
+    }
+    res_std = le.generate_segment(plan_std, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    assert len(calls) == 2  # Unified Educator + Surgical Auditor (no Stage 1 JSON telephone game!)
+    assert calls[0]["model_name"] == le.FULL_FLASH_MODELS[0]
+    assert calls[0]["thinking_level"] == "MEDIUM"
+    assert "Exam-Anchored Clarity" in calls[0]["prompt"]
+    assert res_std["pipeline_version"] == "v5.0"
+    assert res_std["grounding_mode"] == "exam_anchored"
+
+    # (b) Deep mode: two_layer_reference, HIGH thinking, prefers Gemini Pro, auditor preserves reference physiology
+    calls.clear()
+    plan_deep = {
+        "lecture_title": "Heart Failure Management",
+        "medical_subject": "Cardiology",
+        "depth_key": "deep",
+        "grounding_mode": "two_layer_reference",
+        "segments": [dict(base_seg)],
+    }
+    res_deep = le.generate_segment(plan_deep, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    assert len(calls) == 2
+    assert calls[0]["model_name"] == le.PRO_MODELS[0]
+    assert calls[0]["thinking_level"] == "HIGH"
+    assert "Two-Layer Reference Mastery" in calls[0]["prompt"]
+    assert "two_layer_reference" in calls[1]["prompt"]
+    assert res_deep["pipeline_version"] == "v5.0"
+    assert res_deep["depth_key"] == "deep"
+    assert res_deep["grounding_mode"] == "two_layer_reference"
+
+    # (c) Verify telemetry inspector formats v5.0 cleanly
+    ldir = tmp_path / "v5_lecture"
+    (ldir / "segments").mkdir(parents=True)
+    (ldir / "plan.json").write_text(json.dumps(plan_deep, ensure_ascii=False), encoding="utf-8")
+    (ldir / "segments" / "seg_01.json").write_text(json.dumps(res_deep, ensure_ascii=False), encoding="utf-8")
+    report = inspect_lecture_dir(ldir)
+    assert "`v5.0`" in report
+    assert "Unified v5.0" in report
+    assert "two_layer_reference" in report

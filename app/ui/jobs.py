@@ -16,6 +16,7 @@ from src.studio.lecture_engine import (
     DEPTH_PRESETS,
     LECTURES_DIR,
     compute_dynamic_segment_bounds,
+    estimate_concept_density,
     generate_segment,
     init_concept_ledger,
     load_lecture_bundle,
@@ -44,10 +45,17 @@ def estimate_range(
     with_audio: bool,
     num_pages: int = 10,
     total_words: int = 2500,
+    concept_density: int = 0,
 ) -> dict[str, int]:
     preset = DEPTH_PRESETS[depth_key]
     words = preset["words_per_seg"]
-    lo, hi = compute_dynamic_segment_bounds(num_pages, total_words, depth_key, visual_pages)
+    lo, hi = compute_dynamic_segment_bounds(
+        num_pages,
+        total_words,
+        depth_key,
+        visual_pages,
+        concept_density=concept_density,
+    )
 
     def _total(n_segs: int) -> float:
         secs = plan_seconds(visual_pages) + n_segs * TEXT_SEC_PER_SEG
@@ -160,11 +168,13 @@ def _run(
                 job.status = "cancelled"
                 return
             preset = DEPTH_PRESETS[depth_key]
+            c_units = estimate_concept_density((pdf_data or {}).get("full_text", ""))["concept_units"]
             dyn_lo, dyn_hi = compute_dynamic_segment_bounds(
                 int((pdf_data or {}).get("total_pages", 1)),
                 int((pdf_data or {}).get("total_words", 0)),
                 depth_key,
                 vis_pages,
+                concept_density=c_units,
             )
             mid_segs = (dyn_lo + dyn_hi) / 2.0
             est = plan_cost + mid_segs * TEXT_SEC_PER_SEG
