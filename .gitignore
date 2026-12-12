@@ -9,6 +9,7 @@ data/**/audio/
 *.mp3
 *.wav
 data/**/book/*.pdf
+data/cache_books/
 data/lectures/
 
 # Temporary smoke test artifacts

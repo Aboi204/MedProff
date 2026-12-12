@@ -902,10 +902,12 @@ def audit_grounding_and_abbreviations(
         'وإذا لم توجد أخطاء تستحق التدخل أرجع فقط: {"patches": []}\n\n'
         f"{deep_note}"
         "يُسمح لك بإصدار باتش فقط في الحالات الثلاث التالية (وممنوع تماماً المساس بصياغة الجمل السليمة):\n"
-        "1. `factual`: تصحيح خطأ علمي أو رقمي صريح يناقض `source_excerpt`.\n"
-        "2. `abbrev`: فك اختصار إكلينيكي ملتبس للنطق حسب السياق (`MS` -> `Mitral Stenosis` أو `Multiple Sclerosis`, `PE` -> `Pulmonary Embolism`, `IV` -> `intravenous`, `PO` -> `oral`, `q8h` -> `every 8 hours`, `CN VII` -> `Cranial Nerve seven`) مع إبقاء `ECG`, `MRI`, `DNA`, `ATP`, `pH` كما هي.\n"
-        "3. `calque`: استبدال أي تعريب أو ترجمة عربية حرفية متسرّبة لمصطلح طبي أو تشريحي أو مرضي بالمصطلح الإنجليزي القياسي المقابل له في `source_excerpt` "
-        "(مثل: «الإنذار» -> `Prognosis`, «التدبير السريري» -> `Management`, أو تعريب أسماء الأمراض والأنواع الواردة بالإنجليزية في المصدر).\n\n"
+        "1. `factual`: تصحيح خطأ علمي أو رقمي صريح يناقض `source_excerpt`، أو خطأ أمان سريري واضح (مثل نسب إنقاذ الحياة الفوري في `Anaphylactic shock` للكورتيزون بدون ذكر `Epinephrine`).\n"
+        "2. `abbrev`: فك اختصارات الطرق والجرعات والأمراض الإكلينيكية الملتبسة للنطق فقط (`IV` -> `Intravenous`, `IM` -> `Intramuscular`, `PO` -> `Oral`, `SC` -> `Subcutaneous`, `MS` -> `Mitral Stenosis` أو `Multiple Sclerosis`, `PE` -> `Pulmonary Embolism`, `q8h` -> `every 8 hours`, `CN VII` -> `Cranial Nerve seven`).\n"
+        "   - **حظر صارم:** ممنوع تماماً فك الاختصارات البيوكيميائية والجينية القياسية إلى أسماء كيميائية طويلة ثقيلة النطق — أبقِ `PEPCK`, `GLUT4`, `HSP90`, `CBG`, `HPA`, `ACTH`, `CRH`, `SRE`, `DNA`, `mRNA`, `ATP`, `ECG`, `MRI`, `pH`, `11β-HSD2` كما هي.\n"
+        "3. `calque`: استبدال أي تعريب أو ترجمة عربية حرفية متسرّبة لمصطلح طبي أو تشريحي بالمصطلح الإنجليزي القياسي المقابل له في `source_excerpt` "
+        "(مثل: «الإنذار» -> `Prognosis`, «التدبير السريري» -> `Management`).\n"
+        "   - **حظر صارم:** ممنوع تماماً استبدال مصطلح طبي إنجليزي قياسي بمرادف عامي إنجليزي (مثلاً ممنوع استبدال `Striae` بـ `Stretch marks` أو `Edema` بـ `Swelling`).\n\n"
         f"=== النص المصدري للمقطع ===\n{source[:12000]}\n\n"
         f"=== نص المحاضرة للمراجعة ===\n{original}"
     )
@@ -949,6 +951,12 @@ def audit_grounding_and_abbreviations(
             "patches_applied": 0,
         }
 
+    _KEEP_ACRONYMS = {
+        "PEPCK", "GLUT4", "HSP90", "CBG", "HPA", "ACTH", "CRH", "SRE", "SRES",
+        "DNA", "RNA", "MRNA", "ATP", "ECG", "EKG", "MRI", "CT", "PH", "11Β-HSD2", "11B-HSD2",
+    }
+    _CLINICAL_ABBREV_ALLOW = {"IV", "IM", "PO", "SC", "SQ", "MS", "PE", "MI", "BID", "TID", "QID", "PRN", "OD", "OS", "OU"}
+
     candidate = original
     patches_applied = 0
     for patch in parsed["patches"][:15]:
@@ -956,11 +964,28 @@ def audit_grounding_and_abbreviations(
             continue
         find_txt = str(patch.get("find") or "")
         repl_txt = str(patch.get("replace") or "")
+        reason = str(patch.get("reason") or "").strip().lower()
         if not find_txt or find_txt == repl_txt:
             continue
+        find_stripped = find_txt.strip()
+        # Guard 1: Never downgrade an already-English medical term under 'calque' (e.g. Striae -> Stretch marks)
+        if reason == "calque" and find_stripped.isascii():
+            continue
+        # Guard 2: Never expand protected biochemical/molecular acronyms into 30-letter tongue-twisters
+        if reason == "abbrev":
+            upper_find = find_stripped.upper()
+            if upper_find in _KEEP_ACRONYMS:
+                continue
+            if (
+                upper_find not in _CLINICAL_ABBREV_ALLOW
+                and not re.match(r"^(?:q\d+h|CN\s+[IVX]+)$", find_stripped, flags=re.IGNORECASE)
+                and len(repl_txt) > len(find_txt) + 18
+                and find_stripped.isascii()
+            ):
+                continue
         pos = candidate.find(find_txt)
         if pos != -1:
-            # Guard against creating duplicate adjacent terms like "Amblyopia أو Amblyopia" or "Cataract (Cataract)"
+            # Guard 3: Guard against creating duplicate adjacent terms like "Amblyopia أو Amblyopia" or "Cataract (Cataract)"
             before_ctx = candidate[max(0, pos - 35) : pos].lower()
             after_ctx = candidate[pos + len(find_txt) : min(len(candidate), pos + len(find_txt) + 35)].lower()
             repl_low = repl_txt.strip().lower()
@@ -1010,16 +1035,25 @@ def estimate_concept_density(text: str) -> dict[str, int]:
 
     for line in raw.splitlines():
         ln = line.strip()
-        if not ln:
+        if not ln or ln.startswith("--- Page "):
             continue
         if re.match(r"^#{1,5}\s+\S", ln) and not ln.startswith("### ["):
             headings += 1
         elif re.match(r"^[A-Z][A-Z0-9\s/()&-]{3,55}$", ln) and any(ch.isalpha() for ch in ln):
             headings += 1
-        elif ln.startswith("|") and ln.endswith("|"):
+        elif re.match(r"^[A-Z][A-Za-z0-9\s/()&-]{2,52}:\s*$", ln):
+            headings += 1
+        elif (
+            len(ln) <= 45
+            and not ln.endswith(".")
+            and "|" not in ln
+            and re.match(r"^[A-Z][a-z]+(?:\s+(?:of|and|on|in|for|to|the|or|[A-Za-z0-9-]+)){0,4}$", ln)
+        ):
+            headings += 1
+        elif (ln.startswith("|") and ln.endswith("|")) or ln.count("|") >= 2:
             if not re.match(r"^\|[\s:\-|]+\|$", ln):
                 table_rows += 1
-        elif re.match(r"^(?:\d+[.)]|[①②③④⑤⑥⑦⑧⑨⑩])\s+\S", ln):
+        elif re.match(r"^(?:\d+[.)]|[①②③④⑤⑥⑦⑧⑨⑩]|[•▪●◦-])\s*\S", ln):
             numbered_items += 1
 
     concept_units = headings + (table_rows // 3) + (numbered_items // 3)
@@ -1169,7 +1203,7 @@ def plan_lecture(
         '      "epistemic_mode": "mechanistic_deductive",\n'
         '      "cognitive_role": "bottleneck_foundation",\n'
         '      "assigned_headings": ["العنوان الأول كما ورد في الملف"],\n'
-        '      "prerequisite_note": "ما الأساس الفسيولوجي أو التشريحي المطلوب تمهيده هنا؟",\n'
+        '      "prerequisite_note": "ما الأساس التشريحي/النسيجي أو الفسيولوجي عالي العائد أو الفرق الامتحاني الحاسم المطلوب تمهيده هنا (مثل طبقات الغدة وخطاف ذاكرة أو Syndrome vs Disease، دون استطراد كيميائي غير مفيد)؟",\n'
         '      "misconception_to_destroy": "",\n'
         '      "generative_law": "",\n'
         '      "paradox_or_safety_gate": "",\n'

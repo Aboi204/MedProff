@@ -86,6 +86,18 @@ def _looks_garbled_overlap(plain_text: str) -> bool:
     return len(matches) >= 2
 
 
+def _looks_fragmented_layout(plain_text: str) -> bool:
+    """Detect column/box-shattered PDF pages where PyMuPDF splits text into tiny stub lines."""
+    if not plain_text:
+        return False
+    lines = [ln.strip() for ln in plain_text.splitlines() if ln.strip()]
+    if len(lines) < 12:
+        return False
+    short_lines = sum(1 for ln in lines if len(ln) <= 12)
+    avg_len = sum(len(ln) for ln in lines) / len(lines)
+    return (short_lines / len(lines) >= 0.45 and avg_len < 18.0) or avg_len < 12.0
+
+
 def detect_visual_pages(doc: pymupdf.Document, pages: list[dict[str, Any]]) -> list[int]:
     """Identify pages containing scanned content, meaningful diagrams, flowcharts, or embedded figures."""
     xref_pages: Counter[int] = Counter()
@@ -177,7 +189,7 @@ def extract_pdf_pages(source: bytes | str | Path, filename: str = "lecture.pdf")
     for idx in range(len(doc)):
         page = doc[idx]
         plain = _clean_page_text(page.get_text("text") or "")
-        if _looks_garbled_overlap(plain) or not plain:
+        if _looks_garbled_overlap(plain) or _looks_fragmented_layout(plain) or not plain:
             deduped = _extract_page_rawdict_dedup(page)
             cleaned = deduped if len(deduped) >= len(plain) * 0.5 else plain
         else:

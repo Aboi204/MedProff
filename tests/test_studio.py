@@ -1660,3 +1660,79 @@ def test_v501_shared_page_heading_slicing_and_patcher_dedup_guard(monkeypatch):
     assert "Cataract (Cataract)" not in audited
     assert "Prognosis" in audited
     assert meta["patches_applied"] == 1
+
+
+def test_v502_eval_lab_fixes(monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+    import src.studio.pdf_parser as pp
+
+    # 1. PDF fragmented boxed-column detector
+    shattered = "\n".join(
+        [
+            "Pharm", " On m", "- C", "p", "- P", "m", "- F", "f",
+            "On w", "rete", "", "Anti-", "infl", "m", "e", "x",
+        ]
+    )
+    normal_prose = "\n".join(
+        [
+            "Pharmacological effects of glucocorticoids on metabolism and electrolyte balance.",
+            "Carbohydrate metabolism shows hyperglycemia due to decreased peripheral glucose utilization.",
+            "Protein metabolism displays a catabolic effect reducing skeletal muscle mass and causing thin limbs.",
+        ]
+        * 5
+    )
+    assert pp._looks_fragmented_layout(shattered) is True
+    assert pp._looks_fragmented_layout(normal_prose) is False
+
+    # 2. Plain-text textbook concept density detection (non-Markdown headings, bullets, pipe rows)
+    textbook_slice = (
+        "--- Page 1 ---\n"
+        "Part 4: Adrenocortical Steroids\n"
+        "Classification:\n"
+        " Glucocorticoids: anti-inflammatory action.\n"
+        " Mineralocorticoids: Na & water retention.\n"
+        "Short-acting glucocorticoids:\n"
+        "Hydrocortisone (cortisol) | 1 | 1 | 8-12 h\n"
+        "Prednisone and Prednisolone | 4 | 0.5\n"
+        "Methylprednisolone | 5 | 0.1\n"
+        "Pharmacokinetics\n"
+        " All glucocorticoids are rapidly absorbed.\n"
+        "Mechanism of action\n"
+        "Pharmacological effects:\n"
+    )
+    dens = le.estimate_concept_density(textbook_slice)
+    assert dens["headings"] >= 5
+    assert dens["table_rows"] >= 2
+    assert dens["numbered_items"] >= 3
+    assert dens["concept_units"] >= 6
+
+    # 3. Surgical patcher blocks lay-English downgrades & biochemical acronym expansions
+    orig = (
+        "الكورتيزون بيعمل Induction لإنزيم PEPCK وبيسبب Striae في الجلد "
+        "وممكن يتاخد IV في الطوارئ مع متابعة الـ الإنذار العام للحالة."
+    )
+    monkeypatch.setattr(
+        le,
+        "_call_gemini_with_model_info",
+        lambda **kwargs: (
+            json.dumps(
+                {
+                    "patches": [
+                        {"find": "PEPCK", "replace": "Phosphoenolpyruvate Carboxykinase", "reason": "abbrev"},
+                        {"find": "Striae", "replace": "Stretch marks", "reason": "calque"},
+                        {"find": "IV", "replace": "Intravenous", "reason": "abbrev"},
+                        {"find": "الـ الإنذار", "replace": "Prognosis", "reason": "calque"},
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        ),
+    )
+    audited, meta = le.audit_grounding_and_abbreviations(orig, "PEPCK, Striae, IV, Prognosis", "k1")
+    assert "PEPCK" in audited and "Phosphoenolpyruvate Carboxykinase" not in audited
+    assert "Striae" in audited and "Stretch marks" not in audited
+    assert "Intravenous" in audited and "Prognosis" in audited
+    assert meta["patches_applied"] == 2
+
