@@ -186,15 +186,15 @@ def select_v4_voice_snippets(
     role = str(cognitive_role or "").strip()
 
     if role == "bottleneck_foundation":
-        preferred_tags = ("opening_hook", "vivid_analogy", "causal_buildup", "clinical_contrast")
+        preferred_tags = ("opening_hook", "causal_buildup", "clinical_contrast", "vivid_analogy")
     elif mode == "taxonomic_contrastive":
         preferred_tags = ("clinical_contrast", "opening_hook", "causal_buildup", "vivid_analogy")
     elif mode == "clinical_algorithmic":
         preferred_tags = ("causal_buildup", "clinical_contrast", "opening_hook", "vivid_analogy")
     elif mode == "spatial_morphological":
-        preferred_tags = ("vivid_analogy", "opening_hook", "causal_buildup", "clinical_contrast")
+        preferred_tags = ("opening_hook", "causal_buildup", "clinical_contrast", "vivid_analogy")
     else:
-        preferred_tags = ("vivid_analogy", "causal_buildup", "opening_hook", "clinical_contrast")
+        preferred_tags = ("causal_buildup", "opening_hook", "clinical_contrast", "vivid_analogy")
 
     selected: list[dict[str, Any]] = []
     used_ids: set[str] = set()
@@ -240,9 +240,9 @@ def _build_orator_system_instruction(epistemic_mode: str, cognitive_role: str = 
 
     parts = [style_card]
     if snippets:
-        parts.append("\n## عينات صوتية حقيقية للإيقاع والدفء المصري (حاكِ النبرة والانسياب فقط دون نسخ المحتوى):")
+        parts.append("\n## عينات صوتية حقيقية للإيقاع والدفء المصري الأكاديمي (حاكِ الرصانة والانسياب فقط دون نسخ المحتوى):")
         for idx, sn in enumerate(snippets, 1):
-            parts.append(f"### عينة {idx} (`{sn.get('style_tag', '')}`):\n{sn.get('snippet_text', '').strip()}")
+            parts.append(f"### عينة {idx}:\n{sn.get('snippet_text', '').strip()}")
     return "\n\n".join(p for p in parts if p).strip()
 
 
@@ -759,7 +759,10 @@ def audit_grounding_and_abbreviations(
         "يُسمح لك بإصدار باتش فقط في الحالات الثلاث التالية (وممنوع تماماً المساس بصياغة الجمل السليمة):\n"
         "1. `factual`: تصحيح خطأ علمي أو رقمي صريح يناقض `source_excerpt`.\n"
         "2. `abbrev`: فك اختصار إكلينيكي ملتبس للنطق حسب السياق (`MS` -> `Mitral Stenosis` أو `Multiple Sclerosis`, `PE` -> `Pulmonary Embolism`, `IV` -> `intravenous`, `PO` -> `oral`, `q8h` -> `every 8 hours`, `CN VII` -> `Cranial Nerve seven`) مع إبقاء `ECG`, `MRI`, `DNA`, `ATP`, `pH` كما هي.\n"
-        "3. `calque`: استبدال ترجمة عربية حرفية متكلفة لمصطلح طبي قياسي بالإنجليزية المقابلة (مثل: «الإنذار» -> `Prognosis`, «الحول الإنسي» -> `Esotropia`, «الحول الوحشي» -> `Exotropia`, «الحول المتزامن» -> `Comitant Squint`).\n\n"
+        "3. `calque`: استبدال أي تعريب أو ترجمة عربية حرفية متسرّبة لمصطلح طبي أو تشريحي أو مرضي بالمصطلح الإنجليزي القياسي المقابل له فوراً "
+        "(مثل: «الحول الإنسي» أو «حول إنسي» -> `Esotropia`, «الحول الوحشي» أو «حول وحشي» -> `Exotropia`, "
+        "«الحول المتزامن» أو «حول متزامن» -> `Comitant Squint`, «الحول الشللي» أو «حول شللي» -> `Paralytic Squint`, "
+        "«الحول» -> `Squint`, «الإنذار» -> `Prognosis`, «التدبير السريري» -> `Management`).\n\n"
         f"=== النص المصدري للمقطع ===\n{source[:12000]}\n\n"
         f"=== نص المحاضرة للمراجعة ===\n{original}"
     )
@@ -939,16 +942,18 @@ def plan_lecture(
         "7. أمانة العناوين والتوزيع الحصري (`Source Heading Fidelity & Anti-Loop Partitioning`):\n"
         "   - ضع في حقل `assigned_headings` قائمة العناوين والعناوين الفرعية الدقيقة كما وردت في الماتيريال بالترتيب نفسه.\n"
         "   - في المحاضرات متعددة المقاطع، وزّع العناوين توزيعاً حصرياً غير متداخل (`mutually exclusive`) دون تكرار عنوان واحد بين مقطعين.\n"
-        "8. الالتزام الصارم بالمصطلحات الإنجليزية (`Strict English Medical & Anatomical Terminology`): أبقِ المصطلحات الطبية والتشريحية والمرضية والاتجاهات التشريحية باللغة الإنجليزية داخل `lecture_title` و`title` لكل مقطع (مثل Comitant Squint / Esotropia وليس «الحول الإنسي»).\n\n"
+        "8. الالتزام الصارم بالمصطلح الطبي الإنجليزي في العناوين (`Strict English Medical Titles — Zero Arabic Calques`):\n"
+        "   - يجب أن يكون عنوان المحاضرة الرئيسي `lecture_title` وعناوين المقاطع `title` مبنية مباشرةً على المصطلح الطبي الإنجليزي القياسي "
+        "(مثلاً: `Comitant Squint (Non-Paralytic Strabismus)` وليس `الحول المتزامن: الميكانيكا والتدبير السريري`، وممنوع تماماً تعريب أسماء الأمراض أو الاتجاهات التشريحية في العناوين).\n\n"
         "أعد JSON فقط بهذا الهيكل الدقيق:\n"
         '{\n'
-        '  "lecture_title": "عنوان المحاضرة بالعربية والإنجليزية",\n'
+        '  "lecture_title": "العنوان الرئيسي بالمصطلح الطبي الإنجليزي القياسي مباشرةً (مثل Comitant Squint)",\n'
         '  "medical_subject": "التخصص الطبي للملف",\n'
         '  "overview": "ملخص قصير لخطة التسلسل المنطقي للمحاضرة",\n'
         '  "segments": [\n'
         '    {\n'
         '      "segment_id": "seg_01",\n'
-        '      "title": "عنوان المقطع",\n'
+        '      "title": "عنوان المقطع بالمصطلح الطبي الإنجليزي القياسي",\n'
         '      "archetypes": ["pathway_cascade"],\n'
         '      "epistemic_mode": "mechanistic_deductive",\n'
         '      "cognitive_role": "bottleneck_foundation",\n'
@@ -1032,10 +1037,10 @@ def _build_fallback_blueprint(seg: dict[str, Any]) -> dict[str, Any]:
         sections.append(
             {
                 "heading": h,
+                "pathophysiology_mechanism": f"Explain the underlying causal mechanism, clinical manifestation, and physiological rationale of {h}.",
                 "core_explanation_points": pts,
                 "unpacked_shorthand": [],
                 "orphan_term_hints": [],
-                "analogy_or_mental_image": "",
                 "clinical_safety_gate": str(seg.get("paradox_or_safety_gate") or "").strip(),
             }
         )
@@ -1062,7 +1067,14 @@ def _parse_and_validate_blueprint(raw_json: str) -> dict[str, Any] | None:
     sections = parsed.get("ordered_sections")
     if not isinstance(sections, list) or not sections:
         return None
-    valid_sections = [s for s in sections if isinstance(s, dict) and str(s.get("heading") or "").strip()]
+    valid_sections: list[dict[str, Any]] = []
+    for s in sections:
+        if not isinstance(s, dict) or not str(s.get("heading") or "").strip():
+            continue
+        cleaned_sec = {k: v for k, v in s.items() if k != "analogy_or_mental_image"}
+        cleaned_sec["heading"] = str(s.get("heading") or "").strip()
+        cleaned_sec["pathophysiology_mechanism"] = str(s.get("pathophysiology_mechanism") or "").strip()
+        valid_sections.append(cleaned_sec)
     if not valid_sections:
         return None
     return {
@@ -1115,28 +1127,28 @@ def build_medical_blueprint(
         f"Prerequisite Note: {seg.get('prerequisite_note', '')}\n"
         f"Assigned Headings (STRICT EXACT ORDER — cover ONLY these): {headings_txt}\n"
         f"Previously Covered Concepts (do NOT re-explain from scratch): {covered_txt}\n\n"
-        "Return ONLY valid JSON with this exact schema:\n"
+        "Return ONLY valid JSON with this exact schema (prioritize deep causal `pathophysiology_mechanism`, keep `unpacked_shorthand` and `orphan_term_hints` focused without micro-list bloat, and NEVER invent everyday analogies):\n"
         '{\n'
-        '  "opening_hook_idea": "صورة كلية أو فكرة مدخل طبيعي للموضوع",\n'
-        '  "misconception_to_clear": "مغالطة حقيقية نابعة من المحتوى أو نص فارغ",\n'
+        '  "opening_hook_idea": "تمهيد علمي وفسيولوجي رصين يضع الإطار الطبي للموضوع مباشرة بدون تشبيهات مصطنعة",\n'
+        '  "misconception_to_clear": "مغالطة علمية حقيقية نابعة من المحتوى أو نص فارغ",\n'
         '  "classification_rationales": [\n'
-        '    {"heading": "...", "why_classified_this_way": "منطق هذا التقسيم في جملة واضحة"}\n'
+        '    {"heading": "...", "why_classified_this_way": "منطق هذا التقسيم العلمي أو الإكلينيكي في جملة واضحة"}\n'
         '  ],\n'
         '  "ordered_sections": [\n'
         '    {\n'
         '      "heading": "العنوان الحرفي من الماتيريال بالترتيب الدقيق",\n'
+        '      "pathophysiology_mechanism": "السلسلة السببية والباثوفسيولوجية الكاملة وراء المرض أو التصنيف أو وسيلة العلاج (لماذا يحدث الخلل؟ كيف يظهر إكلينيكياً؟ ولماذا يعمل هذا العلاج تحديداً؟)",\n'
         '      "core_explanation_points": ["نقاط علمية دقيقة ومتسلسلة"],\n'
         '      "unpacked_shorthand": [\n'
-        '        {"raw_item": "...", "plain_explanation": "تفكيك واضح لماذا وكيف في 2-4 جمل"}\n'
+        '        {"raw_item": "...", "plain_explanation": "تفكيك علمي موجز لماذا وكيف للعناصر المختزلة غير البديهية فقط"}\n'
         '      ],\n'
         '      "orphan_term_hints": [\n'
-        '        {"term": "...", "quick_hint": "لمحة سريعة 5-10 كلمات لأي مصطلح ذُكر اسمه فقط"}\n'
+        '        {"term": "...", "quick_hint": "لمحة وظيفية سريعة 5-10 كلمات للمصطلح المذكور اسمه فقط دون شرح"}\n'
         '      ],\n'
-        '      "analogy_or_mental_image": "تشبيه حي أو صورة ذهنية مقترحة (إن أضافت فهماً حقيقياً)",\n'
         '      "clinical_safety_gate": "بوابة سلامة أو Red Flag إن وُجدت فعلياً"\n'
         '    }\n'
         '  ],\n'
-        '  "english_terms_to_keep": ["قائمة المصطلحات الطبية والتشريحية التي تبقى بالإنجليزية"],\n'
+        '  "english_terms_to_keep": ["قائمة المصطلحات الطبية والتشريحية والأمراض التي تبقى بالإنجليزية القياسية"],\n'
         '  "key_concepts_covered": ["قائمة المفاهيم المغطاة لتحديث الـ ledger"]\n'
         '}\n\n'
         f"=== Source Material Excerpt ===\n{seg.get('source_excerpt', '')}"
@@ -1194,7 +1206,10 @@ def render_egyptian_lecture(
     seg_index = int(seg_meta.get("seg_index", 0) or 0)
     is_first = seg_index == 0 and not (previous_tail or "").strip()
     if is_first:
-        continuity_block = "هذه بداية المحاضرة: افتتح بدفء ووضوح بمدخل طبيعي يجذب انتباه الطالب بدون مقدمات فصحى جامدة."
+        continuity_block = (
+            "هذه بداية المحاضرة: افتتح بتمهيد علمي وسريري رصين يضع الإطار الفسيولوجي للموضوع مباشرةً بهدوء ووضوح "
+            "(ممنوع البدء بتشبيهات يومية مصطنعة أو مقدمات فصحى جامدة)."
+        )
     else:
         continuity_block = (
             "استكمل المحاضرة ككيان واحد متصل (يُمنع تماماً إعادة السلام أو الترحيب أو نسخ آخر جملة سابقة؛ "
@@ -1213,9 +1228,9 @@ def render_egyptian_lecture(
         f"## الاستمرارية:\n{continuity_block}\n"
         f"## الطول المستهدف للشرح المنطوق: حوالي {int(target_words or 900)} كلمة متدفقة.\n"
         "## تعليمات الإلقاء الصارمة:\n"
-        "- اشرح جميع أقسام `ordered_sections` بالترتيب الحرفي الموجود في الخريطة أدناه دون إسقاط أي عنوان أو معلومة.\n"
-        "- اذِب `classification_rationales` و`unpacked_shorthand` و`orphan_term_hints` و`analogy_or_mental_image` بسلاسة داخل سرد مصري دافئ وحي.\n"
-        "- التزم بإبقاء مصطلحات `english_terms_to_keep` والمصطلحات الطبية والتشريحية بالإنجليزية القياسية (`Strict English Medical & Anatomical Terminology`) مع استخدام الوصف المكاني المصري الطبيعي.\n"
+        "- ابدأ بتمهيد علمي منطقي مباشر يضع إطار الموضوع الفسيولوجي والسريري بهدوء (ممنوع تماماً التشبيهات اليومية الساذجة مثل السيارة/المحرك/المصنع، وممنوع كلمات «حكاية / قصة / رحلة»).\n"
+        "- أعطِ الأولوية القصوى والمساحة الأكبر لتفكيك وشرح `pathophysiology_mechanism` والروابط السببية بعمق وهدوء، مع تغطية جميع أقسام `ordered_sections` بالترتيب الحرفي الموجود في الخريطة دون إسقاط، ودمج `classification_rationales` و`unpacked_shorthand` و`orphan_term_hints` بسلاسة دون عجلة أو تكديس قوائم.\n"
+        "- التزم التزاماً تاماً بالمصطلحات الطبية والتشريحية وأسماء الأمراض بالإنجليزية القياسية (`Strict English Medical & Anatomical Terminology`) مثل `Squint`, `Comitant Squint`, `Esotropia`, `Exotropia`, `Prognosis`, `Management` — وممنوع تماماً كتابة أو نطق أي تعريب مثل «حول / الحول / حول إنسي / حول وحشي / الحول المتزامن / الإنذار».\n"
         "- أخرج نثراً منطوقاً متصلاً فقط جاهزاً للقراءة الصوتية مباشرةً (بدون Markdown، بدون قوائم، بدون لغة قارئ السلايدات، بدون «يا دكاترة»، وبدون جمل ختامية تستبق ما سيأتي `No Cliffhangers`).\n\n"
         f"## الخريطة العلمية المحلولة (Medical Blueprint JSON):\n{blueprint_json}\n\n"
         "أخرج الشرح المنطوق الصافي فقط داخل الوسم:\n"
@@ -1315,10 +1330,6 @@ def generate_segment(
         if cs and cs not in covered_concepts:
             covered_concepts.append(cs)
     used_analogies: list[str] = list(raw_delta.get("used_analogies", []))
-    for sec in blueprint.get("ordered_sections") or []:
-        ana = str((sec or {}).get("analogy_or_mental_image") or "").strip()
-        if ana and ana not in used_analogies:
-            used_analogies.append(ana[:120])
     ledger_delta = {
         "covered_concepts": covered_concepts[:8],
         "used_analogies": used_analogies[:5],

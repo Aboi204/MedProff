@@ -4,9 +4,9 @@
     "style_tag": "opening_hook",
     "chapter_key": "ch08_git",
     "target_archetype": "disease_to_management",
-    "word_count": 140,
+    "word_count": 123,
     "verbatim_ratio": 0.9429,
-    "snippet_text": "هيترتب على ده في الحقيقة مشكلتين كبار جداً، هم دول بقى المشكلتين اللي هنتكلم عنهم ونشوف علاجهم إيه؟ أول مشكلة هتبقى mechanical تتعلق بإنه هذه الـ plexus اللي هي الـ lower esophageal plexus ما هيش أصلاً designed to tolerate هذه الكمية من الـ blood. الـ portal vein ده شايل الدم اللي ماشي هنا تقريباً يعني 1300 ml/min، دي اللي هي الـ portal flow. الـ plexus دي ما تستحملش 1300 ml/min، يعني ده رقم يعني ربع الـ cardiac output مثلاً، ما تستحملش الحكاية دي. النتيجة إن يحصل dilatation، يبتدي الـ plexus بقى dilated، وبعدين تيجي تبص تلاقي كلاكيع كده. لو عملت endoscope وبصيت هتلاقي زي ما أنت شايف كده في الصورة الكلاكيع اللي أنت شايفها دي، الـ submucosal distensions دي عبارة عن blood vessels كان من المفروض إنها بتشيل كمية قليلة جداً من الـ blood، إنما هي دلوقتي شايلة كمية كبيرة."
+    "snippet_text": "هيترتب على ده في الحقيقة مشكلتين كبار جداً، هم دول بقى المشكلتين اللي هنتكلم عنهم ونشوف علاجهم إيه؟ أول مشكلة هتبقى mechanical تتعلق بإنه هذه الـ plexus اللي هي الـ lower esophageal plexus ما هيش أصلاً designed to tolerate هذه الكمية من الـ blood. الـ portal vein ده شايل الدم اللي ماشي هنا تقريباً يعني 1300 ml/min، دي اللي هي الـ portal flow. الـ plexus دي ما تستحملش 1300 ml/min، يعني ده رقم ربع الـ cardiac output مثلاً. النتيجة إن يحصل dilatation، يبتدي الـ plexus بقى dilated، وبعدين تيجي تبص تلاقي كلاكيع كده. لو عملت endoscope وبصيت هتلاقي الـ submucosal distensions دي عبارة عن blood vessels كان من المفروض إنها بتشيل كمية قليلة جداً من الـ blood، إنما هي دلوقتي شايلة كمية كبيرة."
   },
   {
     "id": "fouda_voice_02",
@@ -19,21 +19,21 @@
   },
   {
     "id": "fouda_voice_03",
-    "style_tag": "vivid_analogy",
-    "chapter_key": "ch06_blood",
-    "target_archetype": "pathway_cascade",
-    "word_count": 144,
-    "verbatim_ratio": 0.9967,
-    "snippet_text": "ده السكرتير بتاع factor عشرة، اللي هو الـ prothrombin ده. factor اتنين اللي هو الـ prothrombin بيبقى thrombin بيتأكتف، يعني يقوم باعت لـ factor one. factor one اللي هو الـ fibrinogen، يقول له يا factor one بسرعة نفذ الأمر. يقوم factor one يبقى activated ويتحول لـ fibrin meshwork. هو ده الـ fibrin، هي دي الـ clots. طبعاً الـ fibrin meshwork اللي هي الخيوط زي خيوط العنكبوت كده هتتكون، تيجي الـ red blood cells تتكعبل فيها وتدخل فيها وبعدين يحصل الـ thrombosis بقى ويحصل الـ complete clotting. طيب ده لو الحكاية بدأت بـ tissue injury و factor سبعة هو اللي أخد باله وبدأ هو السلسلة. والله لو كانت الحكاية tissue injury زي ما قلت لك كده و factor سبعة هو اللي تأكتف وبعدين هو بدأ يشاور لـ factor تمانية وبعدين يبعتوا لـ factor عشرة، ده بيسموه extrinsic pathway، إنما ممكن الحكاية تحصل بطريقة تانية بقى."
+    "style_tag": "causal_buildup",
+    "chapter_key": "ch08_git",
+    "target_archetype": "disease_to_management",
+    "word_count": 146,
+    "verbatim_ratio": 0.9748,
+    "snippet_text": "هندي العيان ده أي دواء يعمل vasoconstriction للـ splanchnic area. مش أنا قلتلك في أول الكلام إن معظم الـ blood اللي جاي من الـ intestine كله هيتلم في الـ portal vein، وهو ده دلوقتي اللي عمل النزف. طيب إحنا هندي العيان ده حاجة اسمها vasopressin injection، وهو الهرمون اللي اسمه ADH اللي أنت عارفه حتى من اسمه كده اسمه vasopressin. الـ ADH كان له ميكانزمين: مرة يروح للـ kidney يعمل antidiuretic effect على receptor في الـ kidney اسمه V2 receptor، والـ receptor التاني اسمه V1 receptor، والـ receptor ده بيعمل vasoconstriction؛ لو الـ vasopressin راح يقوم يعمل له vasoconstriction، فاتضح إن الـ receptor ده موجود هنا فتقل كمية الـ blood flow اللي جاية شوية. بس للأسف بقى الـ vasopressin ده ما هوش selective؛ يعني هو بيشتغل آه ويعمل vasoconstriction للـ vessels ويقلل الـ portal pressure and portal blood flow، لكن في المقابل بيروح يعمل vasoconstriction widespread."
   },
   {
     "id": "fouda_voice_04",
     "style_tag": "clinical_contrast",
     "chapter_key": "ch11_antimicrobial",
     "target_archetype": "comparative_classification",
-    "word_count": 123,
-    "verbatim_ratio": 0.9864,
-    "snippet_text": "إنزيم اسمه transpeptidase enzyme، وهذا الإنزيم موجود في البكتيريا بس. هفكرك لو أنت ناسي: بعض أنواع البكتيريا بتجيب blocks كده و units من حاجة اسمها peptidoglycan وتربط ما بينهم، تجيب كده شوية طوب وتربطهم زي سور الجنينة عشان تحمي نفسها قوي، فالإنزيم اللي بيربط ما بينهم ده اسمه transpeptidase enzyme، وعملية الربط دي اسمها transpeptidation reaction، والإنزيم ده ساعات بنسميه penicillin binding protein وفيه منه أنواع كتير. يبقى الـ Cephalosporins هتعمل زي الـ Penicillin، هتروح تربط في الـ transpeptidase enzyme ده وتعمل له inhibition. فسواء قلت إن الـ Cephalosporins بتمسك في الـ transpeptidase enzyme أو قلت بتمسك في الـ penicillin binding protein، الاتنين نفس المعنى. المهم إن أنت لما تعمل كده هتعمل inhibition للـ cell wall synthesis، فالبكتيريا ما تعرفش تصنع cell wall."
+    "word_count": 110,
+    "verbatim_ratio": 0.9975,
+    "snippet_text": "فبدأ يجيب mainly يعكس بقى، بدأ يجيب أساساً الـ Gram-negative وشوية من الـ Gram-positive. يعني بعد ما كنت تقول الجيل الأول mainly على الـ Gram-positive وشوية صغيرين على الـ Gram-negative، هتعكس هنا: جيل تالت تقول mainly على الـ Gram-negative ويجيب شوية Gram-positive، وبالمرة هيجيب البكتيريا الرخمة اللي اسمها Pseudomonas اللي بتبقى صعب علاجها قوي لما بتعمل infection. جيل رابع بقى هيجيب الـ Gram-negative وهيجيب الـ Gram-positive وهيجيب الـ Pseudomonas وهيجيب الـ anaerobes، يعني هيجيب كله مش هيسيب أي حاجة. تعال نتكلم على الـ blood-brain barrier: جيل أول لا ما يعديش، وجيل تاني برضو لا ما يعديش الـ blood-brain barrier إلا الـ cefuroxime، فالـ cefuroxime ده هو الاستثناء في الجيل التاني."
   },
   {
     "id": "fouda_voice_05",
@@ -65,11 +65,11 @@
   {
     "id": "fouda_voice_08",
     "style_tag": "clinical_contrast",
-    "chapter_key": "ch06_blood",
-    "target_archetype": "pathway_cascade",
-    "word_count": 136,
-    "verbatim_ratio": 0.9831,
-    "snippet_text": "الدراما اللي أنا حكيتها لك دي، أنا ما كانش عندي مشكلة قوي فيها لأن الـ lipoprotein lipase بيخلصني منها وبيدخلها وبيحرقها، إنما أنا مشكلتي مع الـ cholesterol. فخلاص ما تجيبليش سيرة الـ pancreatic lipase ده. إنما في حل تاني منطقي بقى إنك تقول لي أدي دواء يمنع الامتصاص وبكده يبقى الدهون والـ cholesterol ما يحصلهمش absorption. أقولك برافو عليك، كده أنت بتتكلم بالمنطق صح. يبقى ده نمرة واحد: إن أنا أديلك أدوية تشتغل على إنها تمنع امتصاص الـ lipids من الـ intestine، آدي أول class من الأدوية اللي هنتكلم عنه، الأدوية اللي بتمنع الـ intestinal absorption of cholesterol. نمرة اتنين، الـ lipoprotein lipase ده مش كان إنزيم مهم وبيخلصك من مين؟ بيدوّب مين؟ بيدوّب الـ triglycerides. طب هل أقدر أنا أدعمه؟ هل أقدر أبعت له معونات؟ أبعت له كده حاجات يعني فلوس وشغل عشان يشتغل أكتر؟"
+    "chapter_key": "ch09_endocrine",
+    "target_archetype": "comparative_classification",
+    "word_count": 142,
+    "verbatim_ratio": 0.9959,
+    "snippet_text": "آدي الـ pituitary وآدي الـ adrenal، وأنت عارف إن الـ pituitary بتطلع حاجة اسمها ACTH، والـ ACTH بينزل على الـ gland يخليها تطلع cortisol. ركّز معايا ببساطة شديدة جداً: جميع الأسباب اللي تخلي الـ suprarenal gland تطلع cortisol كتير والـ cortisol يعمل Cushing، ده اسمه Cushing syndrome وليس disease. طب اديني مثال بالأسباب: عيان عنده نوع من أنواع الـ lung cancer بيسموه small cell lung cancer، هذا الـ tumor اللي في الـ lung بيطلع ACTH يروح للـ gland ينبهها يخليها تطلع cortisol، ده اسمه Cushing syndrome. طب إذا اديت cortisone من بره وعمل Cushing، أو إذا فيه tumor في الـ adrenal gland نفسها بيطلع cortisol كتير، برضو يبقى اسمه Cushing syndrome. إمتى بقى تقول Cushing disease؟ في حالة واحدة بس: إذا كانت المشكلة في الـ pituitary نفسها، يعني فيه pituitary adenoma بتطلع ACTH كتير وهي اللي مخليّة الـ gland تطلع cortisol كتير."
   },
   {
     "id": "fouda_voice_09",

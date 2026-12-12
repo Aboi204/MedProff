@@ -762,18 +762,18 @@ def test_v32_english_medical_terminology_enforcement(monkeypatch):
                         "ordered_sections": [
                             {
                                 "heading": "Classification",
+                                "pathophysiology_mechanism": "Imbalance of extraocular muscle alignment vectors while preserving comitant deviation angle.",
                                 "core_explanation_points": ["Esotropia vs Exotropia"],
                                 "unpacked_shorthand": [],
                                 "orphan_term_hints": [],
-                                "analogy_or_mental_image": "توازن شد حبلين",
                                 "clinical_safety_gate": "",
                             },
                             {
                                 "heading": "Orthoptic Treatment",
+                                "pathophysiology_mechanism": "Cortical stimulation of the suppressed eye to prevent sensory amblyopia and restore binocular fusion.",
                                 "core_explanation_points": ["Visual training and binocular alignment"],
                                 "unpacked_shorthand": [],
                                 "orphan_term_hints": [],
-                                "analogy_or_mental_image": "",
                                 "clinical_safety_gate": "",
                             },
                         ],
@@ -915,7 +915,21 @@ def test_v40_golden_voice_snippets_clean_and_valid():
     assert isinstance(data, list) and len(data) == 12
 
     asr_artifacts = ("فيها فيها", "يعني يعني", "مخد دواطية", "بني يبقى", "بستشفيات", "يقول لو", "تتتكعبل")
-    forbidden_persona = ("يا دكاترة", "يا بطل", "يا حبيبي", "شفوي", "بيلطش", "ممتحن")
+    forbidden_persona = (
+        "يا دكاترة",
+        "يا بطل",
+        "يا حبيبي",
+        "شفوي",
+        "بيلطش",
+        "ممتحن",
+        "حكاية",
+        "قصة",
+        "سيارة",
+        "دواسة",
+        "محرك",
+        "موتور",
+        "مصنع",
+    )
     for item in data:
         txt = item["snippet_text"]
         assert item["word_count"] == len(txt.split())
@@ -953,24 +967,25 @@ def test_v40_decoupled_pipeline_and_blueprint_failsafe(tmp_path: Path, monkeypat
             return (
                 json.dumps(
                     {
-                        "opening_hook_idea": "تخيل حركة العينين زي فريق تجديف لازم يتحرك بنفس الإيقاع",
-                        "misconception_to_clear": "الحول مش مجرد مشكلة شكلية ده تهديد مباشر للـ Binocular Vision",
+                        "opening_hook_idea": "آلية التآزر العصبي العضلي لحركة العينين للحفاظ على Binocular Single Vision",
+                        "misconception_to_clear": "Comitant Squint ليس مجرد انحراف شكلي بل تهديد وظيفي مباشر للـ Binocular Vision",
                         "classification_rationales": [
-                            {"heading": "Other Classification", "why_classified_this_way": "تقسيم حسب العين المصابة"}
+                            {"heading": "Other Classification", "why_classified_this_way": "تقسيم حسب ثبات الانحراف في عين واحدة أو تبادله بين العينين"}
                         ],
                         "ordered_sections": [
                             {
                                 "heading": "Other Classification",
+                                "pathophysiology_mechanism": "في Unilateral squint يحدث كبت قشري مستمر لعين واحدة فيؤدي إلى Amblyopia، بينما في Alternating squint تتناوب العينان التثبيت فتبقى حدة الإبصار محفوظة.",
                                 "core_explanation_points": ["Unilateral vs Alternating squint"],
                                 "unpacked_shorthand": [],
                                 "orphan_term_hints": [
                                     {"term": "Unilateral", "quick_hint": "نفس العين دايماً هي اللي بتنحرف"}
                                 ],
-                                "analogy_or_mental_image": "فريق تجديف",
                                 "clinical_safety_gate": "",
                             },
                             {
                                 "heading": "Orthoptic Treatment",
+                                "pathophysiology_mechanism": "تغطية العين السليمة تجبر القشرة البصرية على استقبال الإشارة من العين المكبوتة لاستعادة المسارات العصبية ومنع Amblyopia.",
                                 "core_explanation_points": ["Occlusion therapy one week per year of age"],
                                 "unpacked_shorthand": [
                                     {
@@ -979,7 +994,6 @@ def test_v40_decoupled_pipeline_and_blueprint_failsafe(tmp_path: Path, monkeypat
                                     }
                                 ],
                                 "orphan_term_hints": [],
-                                "analogy_or_mental_image": "",
                                 "clinical_safety_gate": "تجنب التغطية الطويلة المستمرة لعدم حدوث Occlusion Amblyopia",
                             },
                         ],
@@ -1064,3 +1078,118 @@ def test_v40_decoupled_pipeline_and_blueprint_failsafe(tmp_path: Path, monkeypat
     )
     assert fb_model == "gemini-3-flash-preview"
     assert [s["heading"] for s in fb_bp["ordered_sections"]] == ["Other Classification", "Orthoptic Treatment"]
+    assert all("pathophysiology_mechanism" in s and "analogy_or_mental_image" not in s for s in fb_bp["ordered_sections"])
+
+
+def test_v401_no_contrived_analogies_deep_pathophysiology_and_english_titles(monkeypatch):
+    import json
+    import re
+    import src.studio.lecture_engine as le
+
+    assets = le.load_v4_pedagogy_assets()
+    card = assets["orator_style_card"]
+    assert len(card) <= 2600
+    assert "يحكي قصة" not in card
+    assert "تفتكر ليه الحكاية" not in card
+    assert "Pathophysiology" in card
+    assert "Comitant Squint" in card and "Esotropia" in card and "Exotropia" in card
+
+    banned_re = re.compile(r"حكاية|قصة|سيارة|دواسة|محرك|موتور|مصنع")
+    for sn in assets["golden_voice_snippets"]:
+        assert not banned_re.search(sn["snippet_text"]), f"Banned cliché found in {sn['id']}"
+
+    for mode in le.EPISTEMIC_MODES:
+        sys_inst = le._build_orator_system_instruction(mode, "bottleneck_foundation")
+        assert len(sys_inst) < 5500
+        assert "vivid_analogy" not in sys_inst
+
+    captured_calls: list[dict] = []
+
+    def spy_call(**kwargs):
+        captured_calls.append(kwargs)
+        if "lecture_title" in kwargs.get("prompt", ""):
+            return (
+                json.dumps(
+                    {
+                        "lecture_title": "Comitant Squint (Non-Paralytic Strabismus)",
+                        "medical_subject": "Ophthalmology",
+                        "overview": "Pathophysiology and management of Comitant Squint",
+                        "segments": [
+                            {
+                                "segment_id": "seg_01",
+                                "title": "Comitant Squint — Types and Management",
+                                "epistemic_mode": "mechanistic_deductive",
+                                "cognitive_role": "bottleneck_foundation",
+                                "assigned_headings": ["COMITANT SQUINT", "TREATMENT"],
+                                "page_start": 1,
+                                "page_end": 1,
+                                "target_words": 900,
+                            }
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
+        if kwargs.get("temperature") == le.STAGE_MODEL_CONFIG["architect"]["temperature"]:
+            return (
+                json.dumps(
+                    {
+                        "opening_hook_idea": "Physiological alignment of visual axes for binocular fusion",
+                        "misconception_to_clear": "",
+                        "classification_rationales": [],
+                        "ordered_sections": [
+                            {
+                                "heading": "COMITANT SQUINT",
+                                "pathophysiology_mechanism": "Extraocular muscle imbalance with preserved constant angle across gaze directions.",
+                                "core_explanation_points": ["Esotropia and Exotropia mechanics"],
+                                "unpacked_shorthand": [],
+                                "orphan_term_hints": [],
+                                "clinical_safety_gate": "",
+                            }
+                        ],
+                        "english_terms_to_keep": ["Comitant Squint", "Esotropia", "Exotropia"],
+                        "key_concepts_covered": ["Comitant Squint"],
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
+        if kwargs.get("temperature") == le.STAGE_MODEL_CONFIG["orator"]["temperature"]:
+            return (
+                "<fouda_lecture>خلينا نبدأ بتوضيح آلية Comitant Squint وعلاقة الحول الإنسي بخلل التوازن البصري.</fouda_lecture>",
+                "gemini-3-flash-preview",
+            )
+        return (
+            json.dumps(
+                {"patches": [{"find": "الحول الإنسي", "replace": "Esotropia", "reason": "calque"}]},
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", spy_call)
+    pdf_data = {
+        "title": "Comitant_Squint_1p",
+        "total_pages": 1,
+        "total_words": 280,
+        "pages": [{"page_num": 1, "text": "COMITANT SQUINT: Esotropia, Exotropia, TREATMENT", "words": 10}],
+        "visual_pages": [],
+        "full_text": "COMITANT SQUINT: Esotropia, Exotropia, TREATMENT",
+    }
+    plan = le.plan_lecture(pdf_data, "standard", api_key="k1")
+    planner_prompt = captured_calls[0]["prompt"]
+    assert "Strict English Medical Titles — Zero Arabic Calques" in planner_prompt
+    assert "الحول المتزامن: الميكانيكا والتدبير السريري" in planner_prompt
+
+    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
+    architect_prompt = captured_calls[1]["prompt"]
+    orator_prompt = captured_calls[2]["prompt"]
+    auditor_prompt = captured_calls[3]["prompt"]
+
+    assert "analogy_or_mental_image" not in architect_prompt
+    assert "pathophysiology_mechanism" in architect_prompt
+    assert "pathophysiology_mechanism" in orator_prompt
+    assert "analogy_or_mental_image" not in orator_prompt
+    assert "حول إنسي" in auditor_prompt and "الحول المتزامن" in auditor_prompt
+    assert "Esotropia" in res["lecture"] and "الحول الإنسي" not in res["lecture"]
