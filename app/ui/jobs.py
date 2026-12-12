@@ -25,6 +25,7 @@ from src.studio.lecture_engine import (
     save_segment_result,
     update_concept_ledger,
 )
+from src.studio.stage_validators import validate_audio_stage
 from src.studio.tts_engine import merge_audio_segments, synthesize_gemini_tts
 
 TEXT_SEC_PER_SEG = 35.0
@@ -280,6 +281,13 @@ def _run(
                     locked_tts_model = used_models[-1]
                 seg_payload = {k: v for k, v in seg.items() if k != "audio_path"}
                 seg_payload["tts_meta"] = tts_meta
+                stage_vals = dict(seg_payload.get("stage_validations") or {})
+                stage_vals["audio"] = validate_audio_stage(
+                    out_mp3,
+                    seg.get("lecture") or seg.get("text") or "",
+                    tts_meta,
+                )
+                seg_payload["stage_validations"] = stage_vals
                 save_segment_result(job.lecture_id, seg_payload)
                 job.done_cost += max(1, seg.get("word_count", 900)) * AUDIO_SEC_PER_WORD
                 if job.cancel_event.is_set():

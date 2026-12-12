@@ -13,6 +13,13 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from src.studio.lecture_engine import LECTURES_DIR
+from src.studio.stage_validators import (
+    validate_audio_stage,
+    validate_blueprint_stage,
+    validate_ingestion_stage,
+    validate_orator_stage,
+    validate_plan_stage,
+)
 from src.studio.tts_engine import extract_spoken_lecture
 
 _REMAINING_ABBREV_RE = re.compile(r"\b(?:MS|PE|IV|PO|IM|SC|BID|TID|QID|PRN|q\d+h)\b")
@@ -52,8 +59,39 @@ def _format_tts_meta(tts_meta: dict[str, Any] | None) -> str:
     return f"{models_str} (switched={bool(switched)})"
 
 
+def _infer_legacy_pdf_data(plan: dict[str, Any]) -> dict[str, Any]:
+    """Reconstruct minimal pdf_data for legacy lectures saved prior to v4.1 stage_validations."""
+    segs = plan.get("segments") or []
+    max_page = max([int(s.get("page_end") or s.get("page_start") or 1) for s in segs], default=1)
+    max_page = max(1, max_page)
+    enriched = [int(x) for x in (plan.get("visual_pages_enriched") or []) if str(x).isdigit()]
+    excerpt_words = sum(len(str(s.get("source_excerpt") or "").split()) for s in segs)
+    words_per_page = max(50, excerpt_words // max_page) if excerpt_words > 0 else 100
+    pages = [
+        {
+            "page_num": pnum,
+            "words": words_per_page,
+            "digital_words": words_per_page,
+        }
+        for pnum in range(1, max_page + 1)
+    ]
+    return {
+        "total_pages": max_page,
+        "total_words": words_per_page * max_page,
+        "pages": pages,
+        "enriched_page_nums": enriched,
+    }
+
+
+def _status_badge(status: str) -> str:
+    up = (status or "").upper()
+    if up in ("PASS", "WARN", "FAIL"):
+        return up
+    return up or "N/A"
+
+
 def inspect_lecture_dir(lecture_dir: Path) -> str:
-    """Build a concise read-only Markdown telemetry report for a single lecture directory."""
+    """Build a concise read-only Markdown telemetry report and v4.1 Multi-Metric Stage Scorecard."""
     plan_path = lecture_dir / "plan.json"
     if not plan_path.exists():
         raise FileNotFoundError(f"plan.json not found in {lecture_dir}")
@@ -76,6 +114,8 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
     ]
 
     flagged: list[str] = []
+    parsed_segments: list[tuple[str, dict[str, Any], dict[str, Any], str]] = []
+
     for sp in seg_files:
         seg_data = json.loads(sp.read_text(encoding="utf-8"))
         sid = str(seg_data.get("segment_id") or sp.stem)
@@ -114,6 +154,114 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
             f"| `{sid}` | `{pipeline_ver}` | `{epistemic_mode}` | `{cognitive_role}` | `{bp_sections}` | `{orator_sys_str}` | `{target_words}` / `{actual_words}` | "
             f"{audit_str} | {tts_str} | {abbrev_str} |"
         )
+        parsed_segments.append((sid, seg_data, pseg, spoken_src))
+
+    # --- Multi-Metric Stage Scorecard (v4.1) ---
+    plan_stage_vals = plan.get("stage_validations") or {}
+    legacy_pdf = _infer_legacy_pdf_data(plan)
+
+    ing_val = plan_stage_vals.get("ingestion") or validate_ingestion_stage(legacy_pdf)
+    plan_val = plan_stage_vals.get("plan") or validate_plan_stage(plan, legacy_pdf)
+
+    score_rows: list[tuple[str, str, str]] = []
+    suspects: list[str] = []
+
+    def _record_stage(label: str, val: dict[str, Any], summary_metrics: str) -> None:
+        st = _status_badge(str(val.get("status") or ""))
+        score_rows.append((label, st, summary_metrics))
+        if st in ("WARN", "FAIL"):
+            issue_txt = "; ".join(str(x) for x in (val.get("issues") or [])) or "Threshold violation"
+            suspects.append(f"`{label}` [{st}]: {issue_txt}")
+
+    im = ing_val.get("metrics") or {}
+    ocr_tel = plan.get("ocr_telemetry") or {}
+    high_dpi_retries = sum(1 for v in ocr_tel.values() if isinstance(v, dict) and v.get("retried_high_dpi"))
+    ing_summary = (
+        f"pages=`{im.get('num_pages', '-')}`, words=`{im.get('total_words', '-')}`, "
+        f"empty_pages=`{im.get('empty_pages', 0)}`, enriched_visuals=`{im.get('visual_pages_enriched_count', 0)}`"
+        + (f", high_dpi_retries=`{high_dpi_retries}`" if ocr_tel else "")
+    )
+    _record_stage("Ingestion", ing_val, ing_summary)
+
+    pm = plan_val.get("metrics") or {}
+    t_calques = pm.get("title_arabic_calque_hits") or []
+    plan_summary = (
+        f"segments=`{pm.get('segments_count', '-')}`, page_coverage=`{pm.get('page_coverage_ratio', 0):.0%}`, "
+        f"dup_headings=`{pm.get('duplicate_headings_count', 0)}`, title_calques=`{len(t_calques)}`"
+    )
+    _record_stage("Plan", plan_val, plan_summary)
+
+    audio_dir = lecture_dir / "audio"
+    full_mp3 = lecture_dir / "full_lecture.mp3"
+
+    for sid, seg_data, pseg, spoken_src in parsed_segments:
+        seg_vals = seg_data.get("stage_validations") or {}
+        assigned = seg_data.get("assigned_headings") or pseg.get("assigned_headings") or []
+        bp = seg_data.get("architect_blueprint")
+
+        # Stage 1B: Architect
+        bp_val = seg_vals.get("blueprint")
+        if not bp_val and isinstance(bp, dict):
+            bp_val = validate_blueprint_stage(bp, assigned)
+        if bp_val:
+            bm = bp_val.get("metrics") or {}
+            arch_summary = (
+                f"sections=`{bm.get('sections_count', 0)}`, "
+                f"Heading Coverage=`{bm.get('heading_coverage_ratio', 0):.0%}`, "
+                f"Pathophys Ratio=`{bm.get('pathophysiology_populated_ratio', 0):.0%}`, "
+                f"fallback=`{bm.get('fallback_used', False)}`"
+            )
+            _record_stage(f"Architect ({sid})", bp_val, arch_summary)
+        else:
+            score_rows.append((f"Architect ({sid})", "N/A", "pre-v4 segment (no architect_blueprint)"))
+
+        # Stage 2/3: Orator
+        raw_tw = pseg.get("target_words", seg_data.get("target_words"))
+        tw_int = int(raw_tw) if str(raw_tw or "").isdigit() and int(raw_tw) > 0 else max(len(spoken_src.split()), 1)
+        orator_val = seg_vals.get("orator") or validate_orator_stage(spoken_src, bp or {}, tw_int)
+        om = orator_val.get("metrics") or {}
+        cliche_n = len(om.get("banned_cliche_hits") or [])
+        calque_n = len(om.get("arabic_calque_hits") or [])
+        orator_summary = (
+            f"Length Ratio=`{om.get('length_ratio', 0):.2f}` (`{om.get('actual_words', 0)}`/`{tw_int}`), "
+            f"Cliché/Calque Hits=`{cliche_n}/{calque_n}`, "
+            f"md_leaks=`{om.get('markdown_leak_count', 0)}`, "
+            f"abbrevs=`{len(om.get('remaining_ambiguous_abbrevs') or [])}`"
+        )
+        _record_stage(f"Orator ({sid})", orator_val, orator_summary)
+
+        # Stage 4: Audio
+        aud_val = seg_vals.get("audio")
+        seg_mp3 = audio_dir / f"{sid}.mp3"
+        if not aud_val:
+            candidate_mp3 = seg_mp3 if seg_mp3.exists() else (full_mp3 if len(parsed_segments) == 1 and full_mp3.exists() else seg_mp3)
+            if candidate_mp3.exists() or seg_data.get("tts_meta") or audio_dir.exists() or full_mp3.exists():
+                aud_val = validate_audio_stage(candidate_mp3, spoken_src, seg_data.get("tts_meta"))
+        if aud_val:
+            am = aud_val.get("metrics") or {}
+            aud_summary = (
+                f"Audio Duration & WPM=`{am.get('duration_seconds', 0):.1f}s` @ `{am.get('effective_wpm', 0):.1f} WPM`, "
+                f"chunks=`{am.get('total_chunks', 0)}`, switched=`{am.get('model_switched', False)}`"
+            )
+            _record_stage(f"Audio ({sid})", aud_val, aud_summary)
+        else:
+            score_rows.append((f"Audio ({sid})", "N/A", "text-only run (no audio generated)"))
+
+    lines.extend(
+        [
+            "",
+            "### Multi-Metric Stage Scorecard",
+            "",
+            "| Stage | Status | Key Diagnostic Metrics |",
+            "| :--- | :---: | :--- |",
+        ]
+    )
+    for stg_label, stg_status, stg_metrics in score_rows:
+        lines.append(f"| **{stg_label}** | `{stg_status}` | {stg_metrics} |")
+
+    if suspects:
+        lines.append("")
+        lines.append(f"**Root-Cause Suspects:** {' | '.join(suspects)}")
 
     lines.append("")
     if flagged:

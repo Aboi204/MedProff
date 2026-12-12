@@ -1193,3 +1193,258 @@ def test_v401_no_contrived_analogies_deep_pathophysiology_and_english_titles(mon
     assert "analogy_or_mental_image" not in orator_prompt
     assert "حول إنسي" in auditor_prompt and "الحول المتزامن" in auditor_prompt
     assert "Esotropia" in res["lecture"] and "الحول الإنسي" not in res["lecture"]
+
+
+def test_v41_five_stage_validators_pass_warn_fail(tmp_path: Path, monkeypatch):
+    import src.studio.stage_validators as sv
+
+    # 1. Ingestion validator: pass / warn / fail
+    ing_ok = sv.validate_ingestion_stage(
+        {
+            "total_pages": 2,
+            "total_words": 420,
+            "pages": [
+                {"page_num": 1, "words": 210, "digital_words": 210},
+                {"page_num": 2, "words": 210, "digital_words": 5, "visual_notes": "Full OCR extracted text"},
+            ],
+            "enriched_page_nums": [2],
+        }
+    )
+    assert ing_ok["status"] == "pass" and ing_ok["issues"] == []
+
+    ing_warn = sv.validate_ingestion_stage(
+        {
+            "total_pages": 2,
+            "total_words": 215,
+            "pages": [
+                {"page_num": 1, "words": 205, "digital_words": 205},
+                {"page_num": 2, "words": 10, "digital_words": 10},
+            ],
+            "enriched_page_nums": [],
+        }
+    )
+    assert ing_warn["status"] == "warn"
+    assert ing_warn["metrics"]["empty_pages"] == 1
+    assert ing_warn["metrics"]["unenriched_scanned_pages"] == 1
+
+    ing_fail = sv.validate_ingestion_stage({"total_pages": 1, "total_words": 0, "pages": [{"page_num": 1, "words": 0}]})
+    assert ing_fail["status"] == "fail"
+
+    # 2. Plan validator: pass / warn (dup headings, <100% coverage, title calques) / fail
+    plan_ok = sv.validate_plan_stage(
+        {
+            "lecture_title": "Comitant Squint (Non-Paralytic Strabismus)",
+            "segments": [
+                {"segment_id": "seg_01", "title": "Types & Etiology", "assigned_headings": ["TYPES"], "page_start": 1, "page_end": 1},
+                {"segment_id": "seg_02", "title": "Management", "assigned_headings": ["TREATMENT"], "page_start": 2, "page_end": 2},
+            ],
+        },
+        {"total_pages": 2},
+    )
+    assert plan_ok["status"] == "pass"
+
+    plan_warn = sv.validate_plan_stage(
+        {
+            "lecture_title": "الحول المتزامن: التدبير السريري",
+            "segments": [
+                {"segment_id": "seg_01", "title": "Types", "assigned_headings": ["TYPES"], "page_start": 1, "page_end": 1},
+                {"segment_id": "seg_02", "title": "Types Repeat", "assigned_headings": ["types"], "page_start": 1, "page_end": 1},
+            ],
+        },
+        {"total_pages": 3},
+    )
+    assert plan_warn["status"] == "warn"
+    assert plan_warn["metrics"]["duplicate_headings_count"] == 1
+    assert plan_warn["metrics"]["page_coverage_ratio"] < 1.0
+    assert len(plan_warn["metrics"]["title_arabic_calque_hits"]) >= 1
+
+    assert sv.validate_plan_stage({"segments": []}, {"total_pages": 2})["status"] == "fail"
+
+    # 3. Blueprint validator: pass / warn / fail
+    bp_ok = sv.validate_blueprint_stage(
+        {
+            "ordered_sections": [
+                {
+                    "heading": "COMITANT SQUINT",
+                    "pathophysiology_mechanism": "Extraocular muscle vector imbalance with constant angle across all gaze positions.",
+                },
+                {
+                    "heading": "TREATMENT",
+                    "pathophysiology_mechanism": "Optical correction of accommodative convergence followed by occlusion therapy to prevent amblyopia.",
+                },
+            ],
+            "english_terms_to_keep": ["Comitant Squint", "Esotropia"],
+        },
+        ["Comitant Squint", "Treatment"],
+    )
+    assert bp_ok["status"] == "pass"
+    assert bp_ok["metrics"]["heading_coverage_ratio"] == 1.0
+    assert bp_ok["metrics"]["pathophysiology_populated_ratio"] == 1.0
+
+    bp_warn = sv.validate_blueprint_stage(
+        {"ordered_sections": [{"heading": "COMITANT SQUINT", "pathophysiology_mechanism": "short"}]},
+        ["Comitant Squint", "Orthoptic Treatment"],
+    )
+    assert bp_warn["status"] == "warn"
+    assert bp_warn["metrics"]["heading_coverage_ratio"] == 0.5
+    assert bp_warn["metrics"]["pathophysiology_populated_ratio"] == 0.0
+
+    assert sv.validate_blueprint_stage({"ordered_sections": []}, ["Treatment"])["status"] == "fail"
+
+    # 4. Orator validator: pass / warn (cliché, calque, markdown, abbrev, length) / fail
+    clean_spoken = " ".join(["نشرح آلية Comitant Squint وتأثير Esotropia على Binocular Vision بهدوء وترابط علمي واضح."] * 10)
+    or_ok = sv.validate_orator_stage(clean_spoken, {}, target_words=len(clean_spoken.split()))
+    assert or_ok["status"] == "pass"
+
+    dirty_spoken = (
+        "# عنوان\n"
+        + " ".join(
+            [
+                "خلينا نشوف الحكاية دي كأن العين موتور، وفي حالات حول إنسي والـ الإنذار مع جرعة IV كل q8h **مهم**."
+            ]
+            * 6
+        )
+    )
+    or_warn = sv.validate_orator_stage(dirty_spoken, {}, target_words=200)
+    assert or_warn["status"] == "warn"
+    assert len(or_warn["metrics"]["banned_cliche_hits"]) >= 2
+    assert len(or_warn["metrics"]["arabic_calque_hits"]) >= 2
+    assert or_warn["metrics"]["markdown_leak_count"] >= 2
+    assert "IV" in or_warn["metrics"]["remaining_ambiguous_abbrevs"]
+
+    assert sv.validate_orator_stage("كلام قصير جداً لا يكفي.", {}, target_words=500)["status"] == "fail"
+
+    # 5. Audio validator: pass / warn (WPM > 220 truncation, WPM < 75 silence, switched) / fail
+    mp3_file = tmp_path / "seg_01.mp3"
+    mp3_file.write_bytes(b"ID3" + b"\xff" * 4096)
+    monkeypatch.setattr(sv, "_probe_audio_duration_seconds", lambda _p: 60.0)
+
+    aud_ok = sv.validate_audio_stage(mp3_file, " ".join(["كلمة"] * 140), {"total_chunks": 3, "model_switched": False})
+    assert aud_ok["status"] == "pass"
+    assert aud_ok["metrics"]["effective_wpm"] == 140.0
+
+    aud_trunc = sv.validate_audio_stage(mp3_file, " ".join(["كلمة"] * 280), {"total_chunks": 3, "model_switched": False})
+    assert aud_trunc["status"] == "warn"
+    assert aud_trunc["metrics"]["effective_wpm"] == 280.0
+    assert any("220" in iss for iss in aud_trunc["issues"])
+
+    aud_slow = sv.validate_audio_stage(mp3_file, " ".join(["كلمة"] * 45), {"total_chunks": 2, "model_switched": False})
+    assert aud_slow["status"] == "warn"
+    assert aud_slow["metrics"]["effective_wpm"] == 45.0
+
+    assert sv.validate_audio_stage(tmp_path / "missing.mp3", "نص", {})["status"] == "fail"
+
+
+def test_v41_adaptive_ocr_dpi_retry_on_sparse_scan(tmp_path: Path, monkeypatch):
+    import json
+    import src.studio.pdf_parser as pp
+
+    doc = pymupdf.open()
+    pix = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 420, 520), False)
+    pix.set_rect(pix.irect, (235, 235, 235))
+    img_bytes = pix.tobytes("png")
+    for _ in range(2):
+        page = doc.new_page()
+        page.insert_image(pymupdf.Rect(20, 20, 560, 760), stream=img_bytes)
+    pdf_path = tmp_path / "adaptive_scan.pdf"
+    doc.save(str(pdf_path))
+    doc.close()
+
+    pdf_data = pp.extract_pdf_pages(pdf_path)
+    assert pdf_data["visual_pages"] == [1, 2]
+
+    rendered_dpi_calls: list[dict[int, int]] = []
+    real_render = pp._render_pages_at_dpi
+
+    def spy_render(source, title, page_dpi_map):
+        rendered_dpi_calls.append(dict(page_dpi_map))
+        return real_render(source, title, page_dpi_map)
+
+    call_idx = {"n": 0}
+
+    def fake_vision_json(keys, models_order, parts):
+        call_idx["n"] += 1
+        if call_idx["n"] == 1:
+            # 180 DPI pass: page 1 returns suspiciously sparse text (<80 words), page 2 returns rich text (>=80 words)
+            return json.dumps(
+                {
+                    "page_notes": {
+                        "1": "Blurry header only with very few words",
+                        "2": " ".join(["Dense medical OCR paragraph term"] * 22),
+                    }
+                }
+            )
+        # 280 DPI retry pass for page 1 only: returns rich 120-word full medical OCR
+        return json.dumps({"page_notes": {"1": " ".join(["High_DPI_recovered_clinical_text"] * 120)}})
+
+    monkeypatch.setattr(pp, "_render_pages_at_dpi", spy_render)
+    monkeypatch.setattr(pp, "_request_vision_json", fake_vision_json)
+
+    enriched = pp.enrich_pdf_visuals_with_vision(pdf_data, pdf_path, api_key="k1")
+    assert rendered_dpi_calls == [{1: 180, 2: 180}, {1: 280}]
+    tel = enriched["ocr_telemetry"]
+    assert tel["1"]["retried_high_dpi"] is True
+    assert tel["1"]["dpi_used"] == 280
+    assert tel["1"]["extracted_words"] == 120
+    assert tel["2"]["retried_high_dpi"] is False
+    assert tel["2"]["dpi_used"] == 180
+    assert "High_DPI_recovered_clinical_text" in enriched["pages"][0]["text"]
+
+
+def test_v41_scorecard_and_root_cause_suspects_in_inspector(tmp_path: Path, monkeypatch):
+    import json
+    import src.studio.stage_validators as sv
+    from scripts.inspect_v31_run import inspect_lecture_dir
+
+    ldir = tmp_path / "lecture_scorecard_test"
+    (ldir / "segments").mkdir(parents=True)
+    (ldir / "audio").mkdir(parents=True)
+
+    plan = {
+        "lecture_title": "الحول المتزامن: الميكانيكا",
+        "segments": [
+            {
+                "segment_id": "seg_01",
+                "title": "Comitant Squint",
+                "epistemic_mode": "mechanistic_deductive",
+                "cognitive_role": "bottleneck_foundation",
+                "assigned_headings": ["COMITANT SQUINT", "TREATMENT"],
+                "page_start": 1,
+                "page_end": 1,
+                "target_words": 400,
+            }
+        ],
+    }
+    (ldir / "plan.json").write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+
+    spoken = " ".join(["نشرح آلية Comitant Squint وتفاصيل الحكاية مع جرعة IV."] * 32)
+    seg_json = {
+        "segment_id": "seg_01",
+        "pipeline_version": "v4.0",
+        "epistemic_mode": "mechanistic_deductive",
+        "assigned_headings": ["COMITANT SQUINT", "TREATMENT"],
+        "architect_blueprint": {
+            "ordered_sections": [
+                {"heading": "COMITANT SQUINT", "pathophysiology_mechanism": "short"}
+            ]
+        },
+        "orator_system_chars": 3853,
+        "grounding_audit": {"ran": True, "status": "ok", "changed": False, "patches_applied": 0},
+        "tts_meta": {"models_used": ["gemini-3.8-flash-tts"], "total_chunks": 4, "model_switched": False},
+        "lecture": spoken,
+        "word_count": len(spoken.split()),
+    }
+    (ldir / "segments" / "seg_01.json").write_text(json.dumps(seg_json, ensure_ascii=False), encoding="utf-8")
+    (ldir / "audio" / "seg_01.mp3").write_bytes(b"ID3" + b"\xff" * 2048)
+
+    # Simulate 30s audio for ~320 words => ~640 WPM (>220 WPM audio truncation suspect!)
+    monkeypatch.setattr(sv, "_probe_audio_duration_seconds", lambda _p: 30.0)
+
+    report = inspect_lecture_dir(ldir)
+    assert "### Multi-Metric Stage Scorecard" in report
+    assert "Root-Cause Suspects:" in report
+    assert "`Plan` [WARN]" in report
+    assert "`Architect (seg_01)` [WARN]" in report
+    assert "`Orator (seg_01)` [WARN]" in report
+    assert "`Audio (seg_01)` [WARN]" in report
+    assert "220 WPM" in report

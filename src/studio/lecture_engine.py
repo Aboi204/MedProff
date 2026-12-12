@@ -10,6 +10,12 @@ from pathlib import Path
 from typing import Any
 
 from src.studio.pdf_parser import enrich_pdf_visuals_with_vision
+from src.studio.stage_validators import (
+    validate_blueprint_stage,
+    validate_ingestion_stage,
+    validate_orator_stage,
+    validate_plan_stage,
+)
 from src.studio.tts_engine import extract_spoken_lecture, parse_api_keys
 
 logger = logging.getLogger(__name__)
@@ -1020,7 +1026,19 @@ def plan_lecture(
     plan["source_pdf_title"] = pdf_data["title"]
     plan["planner_model_used"] = used_model
     plan["visual_pages_enriched"] = pdf_data.get("enriched_page_nums", [])
+    plan["ocr_telemetry"] = pdf_data.get("ocr_telemetry", {})
     plan["created_at"] = dt.datetime.now().isoformat(timespec="seconds")
+
+    ing_val = validate_ingestion_stage(pdf_data)
+    plan_val = validate_plan_stage(plan, pdf_data)
+    plan["stage_validations"] = {
+        "ingestion": ing_val,
+        "plan": plan_val,
+    }
+    if ing_val["status"] in ("warn", "fail"):
+        logger.warning("Ingestion stage validation %s: %s", ing_val["status"].upper(), "; ".join(ing_val["issues"]))
+    if plan_val["status"] in ("warn", "fail"):
+        logger.warning("Plan stage validation %s: %s", plan_val["status"].upper(), "; ".join(plan_val["issues"]))
     return plan
 
 
@@ -1051,6 +1069,7 @@ def _build_fallback_blueprint(seg: dict[str, Any]) -> dict[str, Any]:
         "ordered_sections": sections,
         "english_terms_to_keep": [],
         "key_concepts_covered": headings[:6],
+        "_fallback_used": True,
     }
 
 
@@ -1220,7 +1239,8 @@ def render_egyptian_lecture(
     assigned_headings = [str(h).strip() for h in (seg_meta.get("assigned_headings") or []) if str(h).strip()]
     headings_line = f"العناوين الحصرية بالترتيب: {' ← '.join(assigned_headings)}\n" if assigned_headings else ""
 
-    blueprint_json = json.dumps(blueprint, ensure_ascii=False, indent=2)
+    clean_bp = {k: v for k, v in blueprint.items() if not str(k).startswith("_")}
+    blueprint_json = json.dumps(clean_bp, ensure_ascii=False, indent=2)
     user_prompt = (
         f"## عنوان المحاضرة: {seg_meta.get('lecture_title', '')} | التخصص: {seg_meta.get('medical_subject', 'طب بشري')}\n"
         f"## الجزء الحالي: {seg_meta.get('title', '')}\n"
@@ -1277,6 +1297,14 @@ def generate_segment(
         api_key=api_key,
         model_name=model_name,
     )
+    bp_val = validate_blueprint_stage(blueprint, assigned_headings)
+    if bp_val["status"] in ("warn", "fail"):
+        logger.warning(
+            "Blueprint stage validation %s (%s): %s",
+            bp_val["status"].upper(),
+            seg.get("segment_id", ""),
+            "; ".join(bp_val["issues"]),
+        )
 
     # Stage 2: Egyptian Orator (lean style card + 2 golden voice snippets)
     seg_meta = {
@@ -1322,6 +1350,19 @@ def generate_segment(
             "patches_applied": 0,
         }
 
+    orator_val = validate_orator_stage(
+        lecture,
+        blueprint,
+        int(seg.get("target_words", 900)),
+    )
+    if orator_val["status"] in ("warn", "fail"):
+        logger.warning(
+            "Orator stage validation %s (%s): %s",
+            orator_val["status"].upper(),
+            seg.get("segment_id", ""),
+            "; ".join(orator_val["issues"]),
+        )
+
     # Build rolling ledger delta from both blueprint & optional raw tag
     raw_delta = _extract_segment_ledger(raw, seg["title"])
     covered_concepts: list[str] = []
@@ -1353,6 +1394,10 @@ def generate_segment(
         "architect_model_used": architect_model,
         "orator_model_used": orator_model,
         "orator_system_chars": orator_system_chars,
+        "stage_validations": {
+            "blueprint": bp_val,
+            "orator": orator_val,
+        },
     }
 
 

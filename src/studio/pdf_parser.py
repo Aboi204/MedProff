@@ -1,12 +1,17 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from collections import Counter
 from pathlib import Path
 from typing import Any
 
 import pymupdf
+
+DEFAULT_OCR_DPI = 180
+HIGH_OCR_DPI = 280
+MIN_SCANNED_PAGE_OCR_WORDS = 80
 
 _OVERLAP_GARBLE_RE = re.compile(r"\b\w*([a-zA-Z])\1([a-zA-Z])\2\w*\b")
 
@@ -199,8 +204,67 @@ def extract_pdf_pages(source: bytes | str | Path, filename: str = "lecture.pdf")
         "visual_pages": visual_pages,
         "visuals_enriched": False,
         "enriched_page_nums": [],
+        "ocr_telemetry": {},
         "full_text": _rebuild_full_text(pages),
     }
+
+
+def _resolve_ocr_dpis() -> tuple[int, int]:
+    raw_base = os.environ.get("MEDPROFF_OCR_DPI", str(DEFAULT_OCR_DPI)).strip()
+    try:
+        base_dpi = max(72, min(600, int(raw_base)))
+    except ValueError:
+        base_dpi = DEFAULT_OCR_DPI
+    high_dpi = max(HIGH_OCR_DPI, base_dpi)
+    return base_dpi, high_dpi
+
+
+def _render_pages_at_dpi(
+    source: bytes | str | Path,
+    title: str,
+    page_dpi_map: dict[int, int],
+) -> dict[int, bytes]:
+    rendered: dict[int, bytes] = {}
+    if not page_dpi_map:
+        return rendered
+    doc, _ = _open_pdf_doc(source, filename=title)
+    try:
+        for pnum, dpi in sorted(page_dpi_map.items()):
+            pix = doc[pnum - 1].get_pixmap(dpi=dpi)
+            rendered[pnum] = pix.tobytes("png")
+    finally:
+        doc.close()
+    return rendered
+
+
+def _request_vision_json(
+    keys: list[str],
+    models_order: list[str],
+    parts: list[Any],
+) -> str:
+    from google import genai
+    from google.genai import types
+
+    for k in keys:
+        client = genai.Client(
+            api_key=k,
+            http_options=types.HttpOptions(timeout=75000, retry_options=types.HttpRetryOptions(attempts=1)),
+        )
+        for m_name in models_order:
+            try:
+                resp = client.models.generate_content(
+                    model=m_name,
+                    contents=parts,
+                    config=types.GenerateContentConfig(
+                        temperature=0.2,
+                        response_mime_type="application/json",
+                    ),
+                )
+                if getattr(resp, "text", None):
+                    return str(resp.text)
+            except Exception:
+                continue
+    return ""
 
 
 def enrich_pdf_visuals_with_vision(
@@ -210,13 +274,14 @@ def enrich_pdf_visuals_with_vision(
     model_name: str = "gemini-3-flash-preview",
     max_visual_pages: int = 8,
 ) -> dict[str, Any]:
-    """Use Gemini Vision on diagram-heavy pages to extract flowcharts, arrows, tables, and visual labels."""
+    """Use Gemini Vision on diagram-heavy/scanned pages with adaptive 180->280 DPI retry for sparse OCR."""
     if pdf_data.get("visuals_enriched") or not api_key or not api_key.strip():
         return pdf_data
 
     candidates = [p for p in pdf_data.get("pages", []) if p.get("has_visual_diagram")]
     if not candidates:
         pdf_data["visuals_enriched"] = True
+        pdf_data.setdefault("ocr_telemetry", {})
         return pdf_data
 
     scanned_candidates = [
@@ -238,7 +303,6 @@ def enrich_pdf_visuals_with_vision(
     diagram_nums = [p["page_num"] for p in diagram_selected]
     selected_nums = sorted(set(scanned_nums + diagram_nums))
 
-    from google import genai
     from google.genai import types
 
     keys = [k.strip() for k in re.split(r"[,;\s]+", api_key.strip()) if k.strip()]
@@ -250,49 +314,26 @@ def enrich_pdf_visuals_with_vision(
         if m and m not in models_order:
             models_order.append(m)
 
-    doc, _ = _open_pdf_doc(source, filename=pdf_data.get("title", "lecture.pdf"))
-    page_images: dict[int, bytes] = {}
+    base_ocr_dpi, high_ocr_dpi = _resolve_ocr_dpis()
     scanned_set = set(scanned_nums)
-    try:
-        for pnum in selected_nums:
-            dpi = 180 if pnum in scanned_set else 140
-            pix = doc[pnum - 1].get_pixmap(dpi=dpi)
-            page_images[pnum] = pix.tobytes("png")
-    finally:
-        doc.close()
+    initial_dpi_map = {pnum: (base_ocr_dpi if pnum in scanned_set else 140) for pnum in selected_nums}
+    page_images = _render_pages_at_dpi(
+        source,
+        title=pdf_data.get("title", "lecture.pdf"),
+        page_dpi_map=initial_dpi_map,
+    )
 
     enriched_notes: dict[int, str] = {}
+    ocr_telemetry: dict[str, dict[str, Any]] = {}
 
-    def _run_vision_batch(batch_nums: list[int], prompt_text: str) -> None:
+    def _run_vision_batch(batch_nums: list[int], prompt_text: str, images_map: dict[int, bytes]) -> dict[int, str]:
         parts: list[Any] = [prompt_text]
         for pnum in batch_nums:
             parts.append(f"Page {pnum}:")
-            parts.append(types.Part.from_bytes(data=page_images[pnum], mime_type="image/png"))
+            parts.append(types.Part.from_bytes(data=images_map[pnum], mime_type="image/png"))
 
-        raw_json = ""
-        for k in keys:
-            client = genai.Client(
-                api_key=k,
-                http_options=types.HttpOptions(timeout=75000, retry_options=types.HttpRetryOptions(attempts=1)),
-            )
-            for m_name in models_order:
-                try:
-                    resp = client.models.generate_content(
-                        model=m_name,
-                        contents=parts,
-                        config=types.GenerateContentConfig(
-                            temperature=0.2,
-                            response_mime_type="application/json",
-                        ),
-                    )
-                    if getattr(resp, "text", None):
-                        raw_json = resp.text
-                        break
-                except Exception:
-                    continue
-            if raw_json:
-                break
-
+        raw_json = _request_vision_json(keys, models_order, parts)
+        batch_out: dict[int, str] = {}
         if raw_json:
             try:
                 parsed = json.loads(raw_json)
@@ -304,13 +345,13 @@ def enrich_pdf_visuals_with_vision(
                         continue
                     note_clean = str(note_txt or "").strip()
                     if note_clean and p_idx in batch_nums:
-                        enriched_notes[p_idx] = note_clean
+                        batch_out[p_idx] = note_clean
             except Exception:
                 pass
+        return batch_out
 
-    for i in range(0, len(scanned_nums), 2):
-        batch_nums = scanned_nums[i : i + 2]
-        ocr_prompt = (
+    def _build_ocr_prompt(batch_nums: list[int]) -> str:
+        return (
             "هذه صفحات طبية مصوَّرة (Scanned PDF) من محاضرة أو كتاب أو ملزمة وتفتقر للنص الرقمي. "
             f"أرقام الصفحات بالترتيب: {batch_nums}.\n"
             "نفّذ **تفريغاً طبياً كاملاً (Full Medical OCR)** لكل صفحة بأمانة تامة دون اختصار أو تلخيص:\n"
@@ -319,7 +360,61 @@ def enrich_pdf_visuals_with_vision(
             "أعد JSON فقط بصيغة: "
             '{"page_notes": {"<page_num>": "التفريغ الكامل الدقيق لنص ومحتوى الصفحة"}}'
         )
-        _run_vision_batch(batch_nums, ocr_prompt)
+
+    initial_scanned_notes: dict[int, str] = {}
+    for i in range(0, len(scanned_nums), 2):
+        batch_nums = scanned_nums[i : i + 2]
+        initial_scanned_notes.update(_run_vision_batch(batch_nums, _build_ocr_prompt(batch_nums), page_images))
+
+    retry_scanned_nums: list[int] = []
+    for pnum in scanned_nums:
+        note_init = initial_scanned_notes.get(pnum, "")
+        wc_init = len(note_init.split())
+        if wc_init < MIN_SCANNED_PAGE_OCR_WORDS and high_ocr_dpi > base_ocr_dpi:
+            retry_scanned_nums.append(pnum)
+        else:
+            if note_init:
+                enriched_notes[pnum] = note_init
+            ocr_telemetry[str(pnum)] = {
+                "page_num": pnum,
+                "dpi_used": base_ocr_dpi,
+                "retried_high_dpi": False,
+                "extracted_words": wc_init,
+            }
+
+    if retry_scanned_nums:
+        high_dpi_images = _render_pages_at_dpi(
+            source,
+            title=pdf_data.get("title", "lecture.pdf"),
+            page_dpi_map={pnum: high_ocr_dpi for pnum in retry_scanned_nums},
+        )
+        retry_notes: dict[int, str] = {}
+        for i in range(0, len(retry_scanned_nums), 2):
+            batch_nums = retry_scanned_nums[i : i + 2]
+            retry_notes.update(_run_vision_batch(batch_nums, _build_ocr_prompt(batch_nums), high_dpi_images))
+
+        for pnum in retry_scanned_nums:
+            note_init = initial_scanned_notes.get(pnum, "")
+            wc_init = len(note_init.split())
+            note_high = retry_notes.get(pnum, "")
+            wc_high = len(note_high.split())
+            if wc_high >= wc_init and wc_high > 0:
+                enriched_notes[pnum] = note_high
+                chosen_dpi = high_ocr_dpi
+                chosen_words = wc_high
+            else:
+                if note_init:
+                    enriched_notes[pnum] = note_init
+                chosen_dpi = base_ocr_dpi if wc_init > 0 else high_ocr_dpi
+                chosen_words = max(wc_init, wc_high)
+            ocr_telemetry[str(pnum)] = {
+                "page_num": pnum,
+                "dpi_used": chosen_dpi,
+                "retried_high_dpi": True,
+                "initial_dpi": base_ocr_dpi,
+                "initial_words": wc_init,
+                "extracted_words": chosen_words,
+            }
 
     for i in range(0, len(diagram_nums), 4):
         batch_nums = diagram_nums[i : i + 4]
@@ -331,7 +426,7 @@ def enrich_pdf_visuals_with_vision(
             "أعد JSON فقط بصيغة: "
             '{"page_notes": {"<page_num>": "وصف بصري علمي مركز بالعربية مع المصطلحات الإنجليزية في سطرين أو 3"}}'
         )
-        _run_vision_batch(batch_nums, diag_prompt)
+        enriched_notes.update(_run_vision_batch(batch_nums, diag_prompt, page_images))
 
     if enriched_notes:
         pages_by_num = {p["page_num"]: p for p in pdf_data.get("pages", [])}
@@ -350,6 +445,7 @@ def enrich_pdf_visuals_with_vision(
         pdf_data["total_words"] = sum(p["words"] for p in pdf_data["pages"])
         pdf_data["non_empty_pages"] = sum(1 for p in pdf_data["pages"] if p.get("text"))
 
+    pdf_data["ocr_telemetry"] = ocr_telemetry
     pdf_data["visuals_enriched"] = True
     pdf_data["enriched_page_nums"] = sorted(enriched_notes.keys())
     return pdf_data
