@@ -1598,3 +1598,65 @@ def test_v50_unified_educator_standard_vs_deep_two_layer_grounding(tmp_path: Pat
     assert "`v5.0`" in report
     assert "Unified v5.0" in report
     assert "two_layer_reference" in report
+
+
+def test_v501_shared_page_heading_slicing_and_patcher_dedup_guard(monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+
+    shared_page = (
+        "[Page 1]\n"
+        "#### SECTION ALPHA\n"
+        "Alpha pathophysiology and table details.\n\n"
+        "#### SECTION BETA\n"
+        "Beta clinical details.\n\n"
+        "#### SECTION GAMMA\n"
+        "Gamma management protocol.\n"
+    )
+    seg1_slice = le._slice_excerpt_by_headings(
+        shared_page,
+        own_headings=["SECTION ALPHA"],
+        next_headings=["SECTION BETA (Subdetails)", "SECTION GAMMA"],
+        trim_before_own=False,
+        trim_before_next=True,
+    )
+    seg2_slice = le._slice_excerpt_by_headings(
+        shared_page,
+        own_headings=["SECTION BETA (Subdetails)", "SECTION GAMMA"],
+        next_headings=[],
+        trim_before_own=True,
+        trim_before_next=False,
+    )
+    assert "SECTION ALPHA" in seg1_slice
+    assert "SECTION BETA" not in seg1_slice
+    assert "SECTION GAMMA" not in seg1_slice
+    assert "SECTION BETA" in seg2_slice and "SECTION GAMMA" in seg2_slice
+    assert "SECTION ALPHA" not in seg2_slice
+
+    # Verify surgical patcher never produces duplicate adjacent terms like 'Cataract (Cataract)'
+    orig = (
+        "المريض عنده Amblyopia أو كسل العين مع Cataract (مياه بيضاء خلقية) "
+        "وكمان لازم نتابع الـ الإنذار بدقة شديدة طول فترة العلاج عشان نحمي الوظيفة البصرية."
+    )
+    monkeypatch.setattr(
+        le,
+        "_call_gemini_with_model_info",
+        lambda **kwargs: (
+            json.dumps(
+                {
+                    "patches": [
+                        {"find": "كسل العين", "replace": "Amblyopia", "reason": "calque"},
+                        {"find": "مياه بيضاء خلقية", "replace": "Cataract", "reason": "calque"},
+                        {"find": "الـ الإنذار", "replace": "Prognosis", "reason": "calque"},
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        ),
+    )
+    audited, meta = le.audit_grounding_and_abbreviations(orig, "Amblyopia, Cataract, Prognosis", "k1")
+    assert "Amblyopia أو Amblyopia" not in audited
+    assert "Cataract (Cataract)" not in audited
+    assert "Prognosis" in audited
+    assert meta["patches_applied"] == 1

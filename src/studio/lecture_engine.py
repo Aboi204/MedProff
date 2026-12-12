@@ -170,6 +170,7 @@ _FORBIDDEN_SCRUB_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"في\s+المقطع\s+(?:الجاي|القادم)"), "لاحقاً"),
     (re.compile(r"في\s+المقطع\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
     (re.compile(r"في\s+الجزء\s+(?:الجاي|القادم)"), "لاحقاً"),
+    (re.compile(r"في\s+الأجزاء\s+(?:الجاية|القادمة)"), "لاحقاً"),
     (re.compile(r"في\s+الجزء\s+(?:اللي\s+فات|السابق)"), "سابقاً"),
 ]
 
@@ -667,6 +668,62 @@ def _gather_pages_excerpt(pdf_data: dict[str, Any], page_start: int, page_end: i
     return joined
 
 
+def _find_heading_line_offset(text: str, heading: str) -> int | None:
+    """Locate the start character offset of a heading line inside an excerpt (for non-overlapping slicing)."""
+    raw_h = str(heading or "").strip()
+    if not raw_h or not text:
+        return None
+    candidates = [raw_h]
+    stem = re.split(r"[\(:—–]", raw_h, maxsplit=1)[0].strip()
+    if stem and stem != raw_h and len(stem) >= 4:
+        candidates.append(stem)
+
+    def _norm(s: str) -> str:
+        return re.sub(r"\s+", " ", re.sub(r"[^\w\u0600-\u06FF]+", " ", s.lower())).strip()
+
+    norm_cands = [_norm(c) for c in candidates if _norm(c)]
+    if not norm_cands:
+        return None
+
+    lines = text.splitlines(keepends=True)
+    pos = 0
+    best_non_heading: int | None = None
+    for ln in lines:
+        stripped = ln.strip()
+        n_ln = _norm(stripped)
+        is_heading_line = bool(
+            re.match(r"^(?:#{1,6}\s+|\*{2}[^*]+\*{2}\s*$|[A-Z][A-Z0-9\s/()&-]{3,}$)", stripped)
+        )
+        for nc in norm_cands:
+            if n_ln == nc or (is_heading_line and nc in n_ln):
+                return pos
+            if best_non_heading is None and nc in n_ln and len(n_ln) <= len(nc) + 45:
+                best_non_heading = pos
+        pos += len(ln)
+    return best_non_heading
+
+
+def _slice_excerpt_by_headings(
+    full_slice: str,
+    own_headings: list[str],
+    next_headings: list[str],
+    *,
+    trim_before_own: bool,
+    trim_before_next: bool,
+) -> str:
+    """Physically slice a shared-page excerpt at heading boundaries so segments never overlap or repeat."""
+    sliced = full_slice
+    if trim_before_own and own_headings:
+        start_pos = _find_heading_line_offset(sliced, own_headings[0])
+        if start_pos is not None and start_pos > 0:
+            sliced = sliced[start_pos:].lstrip()
+    if trim_before_next and next_headings:
+        end_pos = _find_heading_line_offset(sliced, next_headings[0])
+        if end_pos is not None and end_pos > 40:
+            sliced = sliced[:end_pos].rstrip()
+    return sliced
+
+
 def sanitize_and_complete_lecture(
     lecture: str,
     api_key: str | None = None,
@@ -901,8 +958,15 @@ def audit_grounding_and_abbreviations(
         repl_txt = str(patch.get("replace") or "")
         if not find_txt or find_txt == repl_txt:
             continue
-        if find_txt in candidate:
-            candidate = candidate.replace(find_txt, repl_txt, 1)
+        pos = candidate.find(find_txt)
+        if pos != -1:
+            # Guard against creating duplicate adjacent terms like "Amblyopia أو Amblyopia" or "Cataract (Cataract)"
+            before_ctx = candidate[max(0, pos - 35) : pos].lower()
+            after_ctx = candidate[pos + len(find_txt) : min(len(candidate), pos + len(find_txt) + 35)].lower()
+            repl_low = repl_txt.strip().lower()
+            if repl_low and len(repl_low) >= 4 and (repl_low in before_ctx or repl_low in after_ctx):
+                continue
+            candidate = candidate[:pos] + repl_txt + candidate[pos + len(find_txt) :]
             patches_applied += 1
 
     candidate = sanitize_and_complete_lecture(
@@ -1132,7 +1196,8 @@ def plan_lecture(
         thinking_level=plan_cfg.get("thinking_level"),
     )
     plan = json.loads(raw)
-    for idx, seg in enumerate(plan.get("segments", []), 1):
+    segs_list = plan.get("segments", [])
+    for idx, seg in enumerate(segs_list, 1):
         seg["segment_id"] = f"seg_{idx:02d}"
         seg["epistemic_mode"] = normalize_epistemic_mode(seg.get("epistemic_mode"))
         default_role = "bottleneck_foundation" if idx == 1 else "core_deduction"
@@ -1152,9 +1217,23 @@ def plan_lecture(
             str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()
         ]
         seg.setdefault("archetypes", ["pathway_cascade"])
+
+    # Pass 2: Build strictly non-overlapping source excerpts (heading-sliced whenever pages overlap)
+    for i, seg in enumerate(segs_list):
         ps = int(seg.get("page_start") or 1)
         pe = int(seg.get("page_end") or ps)
         full_slice = _gather_pages_excerpt(pdf_data, ps, pe, max_chars=14000)
+        if full_slice and len(segs_list) > 1:
+            prev_overlaps = i > 0 and int(segs_list[i - 1].get("page_end") or segs_list[i - 1].get("page_start") or 1) >= ps
+            next_overlaps = (i + 1 < len(segs_list)) and int(segs_list[i + 1].get("page_start") or 1) <= pe
+            next_headings = segs_list[i + 1].get("assigned_headings", []) if (i + 1 < len(segs_list)) else []
+            full_slice = _slice_excerpt_by_headings(
+                full_slice,
+                seg.get("assigned_headings", []),
+                next_headings,
+                trim_before_own=prev_overlaps,
+                trim_before_next=next_overlaps,
+            )
         focus = str(seg.get("focus_points") or "").strip()
         llm_excerpt = str(seg.get("source_excerpt") or "").strip()
         if full_slice:
@@ -1499,6 +1578,9 @@ def _generate_segment_v5_unified(
         f"## الاستمرارية:\n{continuity_block}\n\n"
         f"{depth_contract}\n\n"
         f"## الطول المستهدف للشرح المنطوق: حوالي {target_words} كلمة متدفقة (بلا حشو وبلا اختصار مخل).\n"
+        "## قواعد صارمة للحدود والترتيب:\n"
+        "- التزم بترتيب عناوين ونقاط النص المصدري أدناه حرفياً دون إسقاط أي عنصر فرعي.\n"
+        "- أي تأسيس فسيولوجي أو معلومات مرجعية إضافية تُدمَج *أثناء* شرح العنوان الخاص بها مباشرةً؛ ويُمنع تماماً فتح فقرات إضافية أو إعادة شرح أي موضوع بعد انتهاء آخر عنوان في النص المصدري، كما يُمنع استباق أي موضوع غير موجود أدناه أو إطلاق وعود بأجزاء قادمة.\n"
         "## التنسيق المطلوب:\n"
         "- اكتب تفكيراً تربوياً موجزاً بصوت الأستاذ داخل `<pedagogical_thinking>...</pedagogical_thinking>`.\n"
         "- ثم اكتب الشرح المنطوق المتصل الصافي داخل `<fouda_lecture>...</fouda_lecture>` (نثر متصل جاهز للصوت بدون Markdown أو قوائم أو لغة قارئ سلايدات، مع إبقاء المصطلحات الطبية بالإنجليزية القياسية).\n"
