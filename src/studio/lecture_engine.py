@@ -24,12 +24,8 @@ logger = logging.getLogger(__name__)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PEDAGOGY_DIR = REPO_ROOT / "data" / "pedagogy"
-V4_PEDAGOGY_DIR = PEDAGOGY_DIR / "v4"
 V5_PEDAGOGY_DIR = PEDAGOGY_DIR / "v5"
-GEM_PACK_DIR = REPO_ROOT / "data" / "pilot_ch02" / "gemini_gem_pack"
 LECTURES_DIR = REPO_ROOT / "data" / "lectures"
-DEMO_GEM_DIR = REPO_ROOT / "data" / "pilot_ch02" / "candidates" / "gem"
-HOLDOUT_INPUTS_PATH = REPO_ROOT / "data" / "pilot_ch02" / "dataset" / "holdout_inputs.json"
 
 PRO_MODELS = ("gemini-2.5-pro",)
 FULL_FLASH_MODELS = ("gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash")
@@ -202,118 +198,11 @@ _FORBIDDEN_SCRUB_RULES: list[tuple[re.Pattern[str], str]] = [
 ]
 
 
-def load_pedagogy_knowledge() -> dict[str, Any]:
-    """Load the domain-agnostic General Medical Constitution and 7-Archetype Exemplar Bank."""
-    const_path = PEDAGOGY_DIR / "general_medical_constitution.md"
-    arch_path = PEDAGOGY_DIR / "archetype_exemplars.json"
-
-    constitution = const_path.read_text(encoding="utf-8") if const_path.exists() else ""
-    archetypes: list[dict[str, str]] = []
-    if arch_path.exists():
-        data = json.loads(arch_path.read_text(encoding="utf-8"))
-        archetypes = data.get("archetypes", [])
-    return {
-        "constitution": constitution,
-        "archetypes": archetypes,
-    }
-
-
-def load_v4_pedagogy_assets() -> dict[str, Any]:
-    """Load the lean v4.0 decoupled assets (orator style card, architect lenses, golden voice snippets)."""
-    style_path = V4_PEDAGOGY_DIR / "orator_style_card.md"
-    lenses_path = V4_PEDAGOGY_DIR / "architect_lenses.json"
-    snippets_path = V4_PEDAGOGY_DIR / "golden_voice_snippets.json"
-
-    style_card = style_path.read_text(encoding="utf-8").strip() if style_path.exists() else ""
-    lenses_data = json.loads(lenses_path.read_text(encoding="utf-8")) if lenses_path.exists() else {}
-    snippets = json.loads(snippets_path.read_text(encoding="utf-8")) if snippets_path.exists() else []
-    return {
-        "orator_style_card": style_card,
-        "architect_lenses": lenses_data,
-        "golden_voice_snippets": snippets,
-    }
-
-
-def select_v4_voice_snippets(
-    epistemic_mode: str,
-    cognitive_role: str = "",
-    max_k: int = 2,
-) -> list[dict[str, Any]]:
-    """Select max_k diverse verbatim voice snippets suited to the segment's mode and role."""
-    assets = load_v4_pedagogy_assets()
-    snippets = assets.get("golden_voice_snippets") or []
-    if not snippets or max_k <= 0:
-        return []
-
-    mode = normalize_epistemic_mode(epistemic_mode)
-    role = str(cognitive_role or "").strip()
-
-    if role == "bottleneck_foundation":
-        preferred_tags = ("opening_hook", "causal_buildup", "clinical_contrast", "vivid_analogy")
-    elif mode == "taxonomic_contrastive":
-        preferred_tags = ("clinical_contrast", "opening_hook", "causal_buildup", "vivid_analogy")
-    elif mode == "clinical_algorithmic":
-        preferred_tags = ("causal_buildup", "clinical_contrast", "opening_hook", "vivid_analogy")
-    elif mode == "spatial_morphological":
-        preferred_tags = ("opening_hook", "causal_buildup", "clinical_contrast", "vivid_analogy")
-    else:
-        preferred_tags = ("causal_buildup", "opening_hook", "clinical_contrast", "vivid_analogy")
-
-    selected: list[dict[str, Any]] = []
-    used_ids: set[str] = set()
-    used_chapters: set[str] = set()
-
-    for tag in preferred_tags:
-        if len(selected) >= max_k:
-            break
-        matches = [
-            s for s in snippets if s.get("style_tag") == tag and s.get("id") not in used_ids
-        ]
-        if not matches:
-            continue
-        # Prefer unseen chapter for topical variety, then lean char length
-        matches.sort(
-            key=lambda s: (
-                1 if s.get("chapter_key") in used_chapters else 0,
-                len(str(s.get("snippet_text") or "")),
-                str(s.get("id") or ""),
-            )
-        )
-        pick = matches[0]
-        selected.append(pick)
-        used_ids.add(str(pick.get("id") or ""))
-        used_chapters.add(str(pick.get("chapter_key") or ""))
-
-    for s in snippets:
-        if len(selected) >= max_k:
-            break
-        sid = str(s.get("id") or "")
-        if sid not in used_ids:
-            selected.append(s)
-            used_ids.add(sid)
-
-    return selected[:max_k]
-
-
-def _build_orator_system_instruction(epistemic_mode: str, cognitive_role: str = "") -> str:
-    """Build the lean (< 5,500 chars) Orator system prompt from style card + 2 golden voice snippets ONLY."""
-    assets = load_v4_pedagogy_assets()
-    style_card = assets.get("orator_style_card", "").strip()
-    snippets = select_v4_voice_snippets(epistemic_mode, cognitive_role=cognitive_role, max_k=2)
-
-    parts = [style_card]
-    if snippets:
-        parts.append("\n## عينات صوتية حقيقية للإيقاع والدفء المصري الأكاديمي (حاكِ الرصانة والانسياب فقط دون نسخ المحتوى):")
-        for idx, sn in enumerate(snippets, 1):
-            parts.append(f"### عينة {idx}:\n{sn.get('snippet_text', '').strip()}")
-    return "\n\n".join(p for p in parts if p).strip()
-
-
 def load_v5_pedagogy_assets() -> dict[str, Any]:
-    """Load the clean v5.0 positive core prompt, active epistemic lenses, and domain-diverse transformations."""
+    """Load the clean v5/v6 core prompt, active epistemic lenses, and domain-diverse positive examples."""
     core_path = V5_PEDAGOGY_DIR / "educator_core_prompt.md"
     trans_path = V5_PEDAGOGY_DIR / "positive_transformations.json"
-    lenses_path = V4_PEDAGOGY_DIR / "architect_lenses.json"
+    lenses_path = V5_PEDAGOGY_DIR / "architect_lenses.json"
 
     core_prompt = core_path.read_text(encoding="utf-8").strip() if core_path.exists() else ""
     transformations = json.loads(trans_path.read_text(encoding="utf-8")) if trans_path.exists() else []
@@ -326,7 +215,7 @@ def load_v5_pedagogy_assets() -> dict[str, Any]:
 
 
 def _build_v5_educator_system_instruction(depth_key: str, epistemic_mode: str) -> str:
-    """Build the clean v5.0 Unified Clinical Educator system prompt (positive principles + lens + 1-2 examples)."""
+    """Build the clean Unified Clinical Educator system prompt (positive principles + lens + 1-2 examples)."""
     assets = load_v5_pedagogy_assets()
     mode = normalize_epistemic_mode(epistemic_mode)
     dkey = depth_key if depth_key in DEPTH_PRESETS else "standard"
@@ -352,131 +241,6 @@ def _build_v5_educator_system_instruction(depth_key: str, epistemic_mode: str) -
         parts.append("\n\n".join(ex_blocks))
 
     return "\n\n".join(p for p in parts if p).strip()
-
-
-def load_fouda_knowledge() -> dict[str, str]:
-    """Backward-compatible helper returning pedagogical knowledge strings."""
-    ped = load_pedagogy_knowledge()
-    return {
-        "constitution": ped["constitution"],
-        "instructions": ped["constitution"],
-        "playbook": ped["constitution"],
-        "golden": select_archetype_exemplars(["pathway_cascade", "clinical_reasoning_case"], max_k=2),
-    }
-
-
-def _score_subpattern(sp: dict[str, Any], arch_id: str, ctx_lower: str, arch_rank: int) -> tuple[float, int]:
-    """Score a sub-pattern against segment context text using tags, structural signals, and archetype rank."""
-    score = 1.0 if arch_rank == 0 else 0.4
-    if not ctx_lower:
-        return score, -arch_rank
-
-    tags = [str(t).lower() for t in sp.get("tags", [])]
-    tags_joined = " ".join(tags)
-    for tag in tags:
-        clean_tag = tag.replace("_", " ")
-        if clean_tag and clean_tag in ctx_lower:
-            score += 3.0
-        elif "_" in tag:
-            parts = [p for p in tag.split("_") if len(p) >= 4]
-            score += sum(1.2 for p in parts if p in ctx_lower)
-
-    # Heuristic structural signal boosts across all medical subjects
-    if any(sig in ctx_lower for sig in ("%", "=", "mmhg", "pka", "t1/2", "curve", "clearance", "half-life", "ratio", "threshold", "عتبة", "منحنى", "معادلة")):
-        if re.search(r"equation|curve|cutoff|ratio|quant|threshold|linear|saturation|gray_zone|hysteresis|numeric", tags_joined):
-            score += 4.0
-    if any(sig in ctx_lower for sig in (" vs", "vs.", "table", "type ", "generation", "classif", "subtype", "مقارنة", "جدول", "تصنيف")):
-        if re.search(r"table|comparison|classification|stages|prototype|generations|sibling|matrix", tags_joined):
-            score += 4.0
-    if any(sig in ctx_lower for sig in ("->", "→", "cascade", "pathway", "enzyme", "obstruction", "مسار", "تسلسل")):
-        if re.search(r"cascade|pathway|sequence|obstruction|backpressure|branching|recycling|compartment", tags_joined):
-            score += 4.0
-    if any(sig in ctx_lower for sig in ("patient", "case", "emergency", "history", "diagnosis", "مريض", "عيان", "طوارئ", "تشخيص")):
-        if re.search(r"case|clinical|diagnosis|emergency|diagnostic|mimic|safety|bedside", tags_joined):
-            score += 4.0
-
-    when_words = {w for w in re.findall(r"[a-z]{4,}", sp.get("when_to_use", "").lower())}
-    ctx_words = {w for w in re.findall(r"[a-z]{4,}", ctx_lower)}
-    score += 0.5 * len(when_words & ctx_words)
-    return score, -arch_rank
-
-
-def select_archetype_exemplars(
-    archetype_ids: list[str] | None,
-    max_k: int = 2,
-    context_text: str = "",
-    max_chars: int | None = None,
-) -> str:
-    """Select the Top-K matching domain-agnostic sub-patterns (or base archetypes) for prompt conditioning."""
-    ped = load_pedagogy_knowledge()
-    all_archs = ped.get("archetypes", [])
-    if not all_archs:
-        return ""
-
-    by_id = {a["id"]: a for a in all_archs}
-    chosen: list[dict[str, Any]] = []
-    for aid in archetype_ids or []:
-        if aid in by_id and by_id[aid] not in chosen:
-            chosen.append(by_id[aid])
-        if len(chosen) >= max(max_k, 2):
-            break
-
-    if not chosen:
-        for fallback_id in ("pathway_cascade", "clinical_reasoning_case"):
-            if fallback_id in by_id and by_id[fallback_id] not in chosen:
-                chosen.append(by_id[fallback_id])
-            if len(chosen) >= max(max_k, 2):
-                break
-
-    # Check if v2 subpatterns exist inside matched archetypes
-    candidates: list[tuple[tuple[float, int], dict[str, Any], dict[str, Any]]] = []
-    ctx_lower = context_text.lower().strip()
-    for arch_rank, arch in enumerate(chosen):
-        for sp in arch.get("subpatterns", []) or []:
-            sc = _score_subpattern(sp, arch["id"], ctx_lower, arch_rank)
-            candidates.append((sc, arch, sp))
-
-    blocks: list[str] = []
-    if candidates:
-        candidates.sort(key=lambda item: item[0], reverse=True)
-        picked_ids: set[str] = set()
-        picked: list[tuple[dict[str, Any], dict[str, Any]]] = []
-        for _, arch, sp in candidates:
-            sp_id = sp.get("subpattern_id", sp.get("title", ""))
-            if sp_id in picked_ids:
-                continue
-            picked_ids.add(sp_id)
-            picked.append((arch, sp))
-            if len(picked) >= max_k:
-                break
-
-        for arch, sp in picked:
-            blocks.append(
-                f"### نمط فرعي: {sp['title']} (`{arch['id']} / {sp.get('subpattern_id', '')}` — مصدر المنهجية: `{sp.get('source_chapter', '')}`)\n"
-                f"- دليل الإيقاع والتوسع: {sp.get('pacing_guide', '')}\n"
-                f"- الوصفة البنائية:\n{sp['structural_recipe']}\n"
-                f"- نموذج تفكير (<pedagogical_thinking>): {sp['thinking_exemplar']}\n"
-                f"- نموذج شرح متصل: {sp['lecture_exemplar']}"
-            )
-    else:
-        for arch in chosen[:max_k]:
-            blocks.append(
-                f"### نمط: {arch['name']} (`{arch['id']}`)\n"
-                f"- الوصفة البنائية: {arch['structural_recipe']}\n"
-                f"- نموذج تفكير (<pedagogical_thinking>): {arch['thinking_exemplar']}\n"
-                f"- نموذج شرح متصل: {arch['lecture_exemplar']}"
-            )
-
-    out = "\n\n".join(blocks)
-    if max_chars is not None and max_chars > 3 and len(out) > max_chars:
-        budget = max_chars - 3
-        cut = out.rfind("\n", 0, budget)
-        if cut < int(budget * 0.6):
-            cut = out.rfind(" ", 0, budget)
-        if cut < int(budget * 0.5):
-            cut = budget
-        out = out[:cut].rstrip() + "..."
-    return out
 
 
 def init_concept_ledger() -> dict[str, list[str]]:
@@ -894,80 +658,6 @@ def _clamp_asymmetric_target_words(raw_target: Any, base_words: int, cognitive_r
     return max(min_budget, min(max_budget, val))
 
 
-def _build_segment_cognitive_brief(seg: dict[str, Any]) -> str:
-    """Format optional epistemic/cognitive blueprint fields without inventing fake rules for empty fields."""
-    raw_mode = str(seg.get("epistemic_mode") or "").strip()
-    role = str(seg.get("cognitive_role") or "").strip()
-    misconception = str(seg.get("misconception_to_destroy") or "").strip()
-    law = str(seg.get("generative_law") or "").strip()
-    gate = str(seg.get("paradox_or_safety_gate") or "").strip()
-
-    role_labels = {
-        "bottleneck_foundation": "عنق زجاجة وتأسيس محوري (توسع عميق وبناء المحرك المولّد)",
-        "core_deduction": "استنتاج سببي متسلسل (اشتقاق من المحرك وبناء الجداول رأسياً)",
-        "compressed_trivia": "فرع ثانوي مضغوط (فرز قاسٍ وضغط الحشو غير الفارق)",
-    }
-
-    lines: list[str] = []
-    if raw_mode:
-        mode_key = normalize_epistemic_mode(raw_mode)
-        mode_cfg = EPISTEMIC_MODES[mode_key]
-        lines.append(f"- النمط المعرفي للمقطع: {mode_cfg['label']} (`{mode_key}`)")
-        lines.append(f"- قاعدة التوجيه المعرفي: {mode_cfg['directive']}")
-    if role:
-        lines.append(f"- الدور المعرفي للمقطع: {role_labels.get(role, role)}")
-    if misconception:
-        lines.append(f"- التصور المغلوط المطلوب هدمه أولاً: {misconception}")
-    if law:
-        lines.append(f"- القانون المولّد / المحرك المركزي: {law}")
-    if gate:
-        lines.append(f"- المفارقة أو بوابة السلامة السريرية: {gate}")
-
-    if not lines:
-        return ""
-    return "## المخطط المعرفي لهذا المقطع:\n" + "\n".join(lines) + "\n"
-
-
-def _build_thinking_instruction(epistemic_mode: str) -> str:
-    """Build mode-aware instructions for the hidden <pedagogical_thinking> block."""
-    mode = normalize_epistemic_mode(epistemic_mode)
-    if mode == "spatial_morphological":
-        return (
-            "1. `<pedagogical_thinking>...</pedagogical_thinking>`: نظّم الخريطة المكانية للمقطع بوضوح: "
-            "(1) الفرز القاسي وتحديد المعالم الأساسية مقابل التفاصيل الثانوية، "
-            "(2) تثبيت الحدود والطبقات والمسار المكاني (`Macro-to-Micro` / ثلاثي الأبعاد)، "
-            "(3) الربط بين البنية والوظيفة أو الدلالة الإكلينيكية أو الأشعة، "
-            "(4) تأجيل المصطلح الثقيل بعد رسم الصورة وجملة الإغلاق المرحلي "
-            "(ممنوع اختلاق قوانين فيزيائية وهمية، وممنوع كتابة أسماء وسوم XML داخل هذا القسم!).\n"
-        )
-    if mode == "clinical_algorithmic":
-        return (
-            "1. `<pedagogical_thinking>...</pedagogical_thinking>`: خطّط للاستدلال السريري المنضبط: "
-            "(1) ترتيب الفرز الاحتمالي والأنماط السريرية الحاكمة، "
-            "(2) علامات الخطورة (`Red Flags`) ونفي المقلدات القاتلة (`Mimics`)، "
-            "(3) مفاضلة الفحص الأولي مقابل المؤكِّد (`First-line vs Gold Standard`)، "
-            "(4) تسلسل أولوية التدبير السريري وجملة الإغلاق المرحلي "
-            "(تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
-        )
-    if mode == "taxonomic_contrastive":
-        return (
-            "1. `<pedagogical_thinking>...</pedagogical_thinking>`: اضغط التصنيف بذكاء دون حشو: "
-            "(1) عزل النواة الثابتة المشتركة مرة واحدة، "
-            "(2) اختيار الممثل القياسي (`Prototype`) أو الفروق الحاسمة (`Contrastive Anchoring`) بين كل عنصر وشقيقه، "
-            "(3) تطبيق قاعدة «النواة + الاستثناء المفرد» دون اختراع قوانين فيزيائية قسرية، "
-            "(4) الإغلاق المرحلي السريع (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
-        )
-    return (
-        "1. `<pedagogical_thinking>...</pedagogical_thinking>`: نفّذ خطة التفكير المعرفية السداسية بوضوح: "
-        "(1) الفرز القاسي للحشو وتحديد ما يُضغط وما يُوسّع، "
-        "(2) هدم المغالطة وتجريد المصطلح، "
-        "(3) المحرك المولّد والسبورة المكانية أو البرهان الرقمي البسيط، "
-        "(4) مسار الاستنتاج الصفر-حفظ وتأجيل المصطلح الثقيل، "
-        "(5) المفارقة وبوابة السلامة السريرية ونفي المقلدات، "
-        "(6) جملة الإغلاق المرحلي قبل الانتقال (تنبيه: لا تكتب أسماء وسوم XML داخل هذا القسم!).\n"
-    )
-
-
 def audit_grounding_and_abbreviations(
     lecture_text: str,
     source_excerpt: str,
@@ -1363,7 +1053,7 @@ def plan_lecture(
 
     dkey = depth_key if depth_key in DEPTH_PRESETS else "standard"
     preset = DEPTH_PRESETS[dkey]
-    ped = load_pedagogy_knowledge()
+    v5_assets = load_v5_pedagogy_assets()
     pdf_excerpt = _build_planner_input(pdf_data, max_chars=120000)
     density_info = estimate_concept_density(pdf_data.get("full_text", ""))
     min_segs, max_segs = compute_dynamic_segment_bounds(
@@ -1458,7 +1148,7 @@ def plan_lecture(
         api_key=api_key,
         model_name=model_name,
         prompt=prompt,
-        system_instruction=ped["constitution"][:12000],
+        system_instruction=v5_assets["core_prompt"][:8000],
         json_mode=True,
         temperature=float(plan_cfg["temperature"]),
         timeout_seconds=int(plan_cfg["timeout_seconds"]),
@@ -1532,237 +1222,6 @@ def plan_lecture(
     if plan_val["status"] in ("warn", "fail"):
         logger.warning("Plan stage validation %s: %s", plan_val["status"].upper(), "; ".join(plan_val["issues"]))
     return plan
-
-
-def _build_fallback_blueprint(seg: dict[str, Any]) -> dict[str, Any]:
-    """Deterministic fail-safe medical blueprint when Stage 1 JSON parsing fails."""
-    headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
-    if not headings:
-        headings = [str(seg.get("title") or "الموضوع الأساسي").strip()]
-    excerpt = str(seg.get("source_excerpt") or "").strip()
-    excerpt_lines = [ln.strip() for ln in excerpt.splitlines() if ln.strip()][:12]
-    sections = []
-    for idx, h in enumerate(headings):
-        pts = excerpt_lines if idx == 0 and excerpt_lines else [f"Cover key clinical content under {h}."]
-        sections.append(
-            {
-                "heading": h,
-                "pathophysiology_mechanism": f"Explain the underlying causal mechanism, clinical manifestation, and physiological rationale of {h}.",
-                "core_explanation_points": pts,
-                "unpacked_shorthand": [],
-                "orphan_term_hints": [],
-                "clinical_safety_gate": str(seg.get("paradox_or_safety_gate") or "").strip(),
-            }
-        )
-    return {
-        "opening_hook_idea": str(seg.get("prerequisite_note") or seg.get("title") or "").strip(),
-        "misconception_to_clear": str(seg.get("misconception_to_destroy") or "").strip(),
-        "classification_rationales": [],
-        "ordered_sections": sections,
-        "english_terms_to_keep": [],
-        "key_concepts_covered": headings[:6],
-        "_fallback_used": True,
-    }
-
-
-def _parse_and_validate_blueprint(raw_json: str) -> dict[str, Any] | None:
-    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_json or "").strip(), flags=re.IGNORECASE).strip()
-    if not cleaned:
-        return None
-    try:
-        parsed = json.loads(cleaned)
-    except Exception:
-        return None
-    if not isinstance(parsed, dict):
-        return None
-    sections = parsed.get("ordered_sections")
-    if not isinstance(sections, list) or not sections:
-        return None
-    valid_sections: list[dict[str, Any]] = []
-    for s in sections:
-        if not isinstance(s, dict) or not str(s.get("heading") or "").strip():
-            continue
-        cleaned_sec = {k: v for k, v in s.items() if k != "analogy_or_mental_image"}
-        cleaned_sec["heading"] = str(s.get("heading") or "").strip()
-        cleaned_sec["pathophysiology_mechanism"] = str(s.get("pathophysiology_mechanism") or "").strip()
-        valid_sections.append(cleaned_sec)
-    if not valid_sections:
-        return None
-    return {
-        "opening_hook_idea": str(parsed.get("opening_hook_idea") or "").strip(),
-        "misconception_to_clear": str(parsed.get("misconception_to_clear") or "").strip(),
-        "classification_rationales": parsed.get("classification_rationales")
-        if isinstance(parsed.get("classification_rationales"), list)
-        else [],
-        "ordered_sections": valid_sections,
-        "english_terms_to_keep": [
-            str(x).strip() for x in (parsed.get("english_terms_to_keep") or []) if str(x).strip()
-        ],
-        "key_concepts_covered": [
-            str(x).strip() for x in (parsed.get("key_concepts_covered") or []) if str(x).strip()
-        ],
-    }
-
-
-def build_medical_blueprint(
-    seg: dict[str, Any],
-    plan: dict[str, Any],
-    epistemic_mode: str,
-    ledger: dict[str, list[str]] | None,
-    api_key: str,
-    model_name: str = FULL_FLASH_MODELS[0],
-) -> tuple[dict[str, Any], str]:
-    """Stage 1 (Medical Architect): build a grounded structured JSON blueprint with zero dialect rules."""
-    mode = normalize_epistemic_mode(epistemic_mode)
-    assets = load_v4_pedagogy_assets()
-    lenses_doc = assets.get("architect_lenses") or {}
-    core_rules = "\n".join(f"- {r}" for r in (lenses_doc.get("core_architect_rules") or []))
-    active_lens = str((lenses_doc.get("lenses") or {}).get(mode) or "").strip()
-
-    system_instruction = (
-        "You are the Medical Architect (Stage 1). Your sole job is rigorous scientific structuring and grounding.\n"
-        "Output ONLY valid JSON matching the requested schema. Do NOT write spoken lecture prose or dialect.\n\n"
-        f"## Core Architect Rules\n{core_rules}\n\n"
-        f"## Active Epistemic Lens (`{mode}`)\n{active_lens}"
-    ).strip()
-
-    assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
-    covered = list((ledger or {}).get("covered_concepts", []))
-    covered_txt = ", ".join(covered) if covered else "None yet"
-    headings_txt = " -> ".join(assigned_headings) if assigned_headings else str(seg.get("title") or "")
-
-    user_prompt = (
-        f"Lecture: {plan.get('lecture_title', '')} | Subject: {plan.get('medical_subject', 'Medicine')}\n"
-        f"Segment Title: {seg.get('title', '')}\n"
-        f"Epistemic Mode: {mode} | Cognitive Role: {seg.get('cognitive_role', 'core_deduction')}\n"
-        f"Prerequisite Note: {seg.get('prerequisite_note', '')}\n"
-        f"Assigned Headings (STRICT EXACT ORDER — cover ONLY these): {headings_txt}\n"
-        f"Previously Covered Concepts (do NOT re-explain from scratch): {covered_txt}\n\n"
-        "Return ONLY valid JSON with this exact schema (prioritize deep causal `pathophysiology_mechanism`, keep `unpacked_shorthand` and `orphan_term_hints` focused without micro-list bloat, and NEVER invent everyday analogies):\n"
-        '{\n'
-        '  "opening_hook_idea": "تمهيد علمي وفسيولوجي رصين يضع الإطار الطبي للموضوع مباشرة بدون تشبيهات مصطنعة",\n'
-        '  "misconception_to_clear": "مغالطة علمية حقيقية نابعة من المحتوى أو نص فارغ",\n'
-        '  "classification_rationales": [\n'
-        '    {"heading": "...", "why_classified_this_way": "منطق هذا التقسيم العلمي أو الإكلينيكي في جملة واضحة"}\n'
-        '  ],\n'
-        '  "ordered_sections": [\n'
-        '    {\n'
-        '      "heading": "العنوان الحرفي من الماتيريال بالترتيب الدقيق",\n'
-        '      "pathophysiology_mechanism": "السلسلة السببية والباثوفسيولوجية الكاملة وراء المرض أو التصنيف أو وسيلة العلاج (لماذا يحدث الخلل؟ كيف يظهر إكلينيكياً؟ ولماذا يعمل هذا العلاج تحديداً؟)",\n'
-        '      "core_explanation_points": ["نقاط علمية دقيقة ومتسلسلة"],\n'
-        '      "unpacked_shorthand": [\n'
-        '        {"raw_item": "...", "plain_explanation": "تفكيك علمي موجز لماذا وكيف للعناصر المختزلة غير البديهية فقط"}\n'
-        '      ],\n'
-        '      "orphan_term_hints": [\n'
-        '        {"term": "...", "quick_hint": "لمحة وظيفية سريعة 5-10 كلمات للمصطلح المذكور اسمه فقط دون شرح"}\n'
-        '      ],\n'
-        '      "clinical_safety_gate": "بوابة سلامة أو Red Flag إن وُجدت فعلياً"\n'
-        '    }\n'
-        '  ],\n'
-        '  "english_terms_to_keep": ["قائمة المصطلحات الطبية والتشريحية والأمراض التي تبقى بالإنجليزية القياسية"],\n'
-        '  "key_concepts_covered": ["قائمة المفاهيم المغطاة لتحديث الـ ledger"]\n'
-        '}\n\n'
-        f"=== Source Material Excerpt ===\n{seg.get('source_excerpt', '')}"
-    )
-
-    arch_cfg = STAGE_MODEL_CONFIG["architect"]
-    used_model = model_name
-    for attempt in range(2):
-        try:
-            prompt_to_send = user_prompt if attempt == 0 else (
-                user_prompt
-                + "\n\nIMPORTANT: Previous output was not valid JSON with non-empty `ordered_sections`. "
-                "Return ONLY valid JSON matching the exact schema above."
-            )
-            raw, used_model = _call_gemini_with_model_info(
-                api_key=api_key,
-                model_name=model_name,
-                prompt=prompt_to_send,
-                system_instruction=system_instruction,
-                json_mode=True,
-                max_retries=2 if attempt == 0 else 1,
-                temperature=float(arch_cfg["temperature"]),
-                timeout_seconds=int(arch_cfg["timeout_seconds"]),
-                http_retry_attempts=int(arch_cfg["http_retry_attempts"]),
-                thinking_level=arch_cfg.get("thinking_level"),
-            )
-            parsed = _parse_and_validate_blueprint(raw)
-            if parsed is not None:
-                return parsed, used_model
-            logger.warning("Architect blueprint JSON invalid on attempt %d (model=%s).", attempt + 1, used_model)
-        except Exception as exc:
-            logger.warning("Architect blueprint call failed on attempt %d: %s", attempt + 1, exc)
-            if attempt == 1:
-                break
-
-    logger.warning("Falling back to deterministic medical blueprint for segment %s.", seg.get("segment_id", ""))
-    return _build_fallback_blueprint(seg), used_model
-
-
-def render_egyptian_lecture(
-    blueprint: dict[str, Any],
-    seg_meta: dict[str, Any],
-    target_words: int,
-    previous_tail: str,
-    epistemic_mode: str,
-    api_key: str,
-    model_name: str = FULL_FLASH_MODELS[0],
-) -> tuple[str, str, int]:
-    """Stage 2 (Egyptian Orator): render a solved medical blueprint into warm, natural Egyptian spoken prose."""
-    mode = normalize_epistemic_mode(epistemic_mode)
-    cognitive_role = str(seg_meta.get("cognitive_role") or "").strip()
-    system_instruction = _build_orator_system_instruction(mode, cognitive_role=cognitive_role)
-    orator_system_chars = len(system_instruction)
-
-    seg_index = int(seg_meta.get("seg_index", 0) or 0)
-    is_first = seg_index == 0 and not (previous_tail or "").strip()
-    if is_first:
-        continuity_block = (
-            "هذه بداية المحاضرة: افتتح بتمهيد علمي وسريري رصين يضع الإطار الفسيولوجي للموضوع مباشرةً بهدوء ووضوح "
-            "(ممنوع البدء بتشبيهات يومية مصطنعة أو مقدمات فصحى جامدة)."
-        )
-    else:
-        continuity_block = (
-            "استكمل المحاضرة ككيان واحد متصل (يُمنع تماماً إعادة السلام أو الترحيب أو نسخ آخر جملة سابقة؛ "
-            "التقط الفكرة وانطلق مباشرة في الجديد، وممنوع ذكر أي إشارة لمقاطع أو أجزاء):\n"
-            f"آخر سياق سابق (للاستمرارية فقط دون تكراره): {(previous_tail or '').strip()}"
-        )
-
-    assigned_headings = [str(h).strip() for h in (seg_meta.get("assigned_headings") or []) if str(h).strip()]
-    headings_line = f"العناوين الحصرية بالترتيب: {' ← '.join(assigned_headings)}\n" if assigned_headings else ""
-
-    clean_bp = {k: v for k, v in blueprint.items() if not str(k).startswith("_")}
-    blueprint_json = json.dumps(clean_bp, ensure_ascii=False, indent=2)
-    user_prompt = (
-        f"## عنوان المحاضرة: {seg_meta.get('lecture_title', '')} | التخصص: {seg_meta.get('medical_subject', 'طب بشري')}\n"
-        f"## الجزء الحالي: {seg_meta.get('title', '')}\n"
-        f"{headings_line}"
-        f"## الاستمرارية:\n{continuity_block}\n"
-        f"## الطول المستهدف للشرح المنطوق: حوالي {int(target_words or 900)} كلمة متدفقة.\n"
-        "## تعليمات الإلقاء الصارمة:\n"
-        "- ابدأ بتمهيد علمي منطقي مباشر يضع إطار الموضوع الفسيولوجي والسريري بهدوء (ممنوع تماماً التشبيهات اليومية الساذجة مثل السيارة/المحرك/المصنع، وممنوع كلمات «حكاية / قصة / رحلة»).\n"
-        "- أعطِ الأولوية القصوى والمساحة الأكبر لتفكيك وشرح `pathophysiology_mechanism` والروابط السببية بعمق وهدوء، مع تغطية جميع أقسام `ordered_sections` بالترتيب الحرفي الموجود في الخريطة دون إسقاط، ودمج `classification_rationales` و`unpacked_shorthand` و`orphan_term_hints` بسلاسة دون عجلة أو تكديس قوائم.\n"
-        "- التزم التزاماً تاماً بالمصطلحات الطبية والتشريحية وأسماء الأمراض بالإنجليزية القياسية (`Strict English Medical & Anatomical Terminology`) مثل `Squint`, `Comitant Squint`, `Esotropia`, `Exotropia`, `Prognosis`, `Management` — وممنوع تماماً كتابة أو نطق أي تعريب مثل «حول / الحول / حول إنسي / حول وحشي / الحول المتزامن / الإنذار».\n"
-        "- أخرج نثراً منطوقاً متصلاً فقط جاهزاً للقراءة الصوتية مباشرةً (بدون Markdown، بدون قوائم، بدون لغة قارئ السلايدات، بدون «يا دكاترة»، وبدون جمل ختامية تستبق ما سيأتي `No Cliffhangers`).\n\n"
-        f"## الخريطة العلمية المحلولة (Medical Blueprint JSON):\n{blueprint_json}\n\n"
-        "أخرج الشرح المنطوق الصافي فقط داخل الوسم:\n"
-        "<fouda_lecture>...</fouda_lecture>"
-    )
-
-    orator_cfg = STAGE_MODEL_CONFIG["orator"]
-    raw_output, orator_model = _call_gemini_with_model_info(
-        api_key=api_key,
-        model_name=model_name,
-        prompt=user_prompt,
-        system_instruction=system_instruction,
-        json_mode=False,
-        max_retries=2,
-        temperature=float(orator_cfg["temperature"]),
-        timeout_seconds=int(orator_cfg["timeout_seconds"]),
-        http_retry_attempts=int(orator_cfg["http_retry_attempts"]),
-        thinking_level=orator_cfg.get("thinking_level"),
-    )
-    return raw_output, orator_model, orator_system_chars
 
 
 def _generate_segment_v5_unified(
@@ -1973,140 +1432,21 @@ def generate_segment(
     model_name: str = FULL_FLASH_MODELS[0],
     ledger: dict[str, list[str]] | None = None,
     enable_grounding_audit: bool = True,
-    pipeline_mode: str = "v5_unified",
     quality_tier: str | None = None,
     enable_medical_fact_check: bool | None = None,
 ) -> dict[str, Any]:
-    """Generate a lecture segment (default: v5/v6 Unified Clinical Educator; optional: v4_decoupled)."""
-    if pipeline_mode != "v4_decoupled":
-        return _generate_segment_v5_unified(
-            plan=plan,
-            seg_index=seg_index,
-            previous_tail=previous_tail,
-            api_key=api_key,
-            model_name=model_name,
-            ledger=ledger,
-            enable_grounding_audit=enable_grounding_audit,
-            quality_tier=quality_tier,
-            enable_medical_fact_check=enable_medical_fact_check,
-        )
-
-    seg = plan["segments"][seg_index]
-    epistemic_mode = normalize_epistemic_mode(seg.get("epistemic_mode"))
-    assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
-    ledger_state = ledger or init_concept_ledger()
-
-    # Stage 1: Medical Architect (pure scientific structure & grounding)
-    blueprint, architect_model = build_medical_blueprint(
-        seg=seg,
+    """Generate a deep, medically grounded lecture segment via the clean Unified Clinical Educator core."""
+    return _generate_segment_v5_unified(
         plan=plan,
-        epistemic_mode=epistemic_mode,
-        ledger=ledger_state,
-        api_key=api_key,
-        model_name=model_name,
-    )
-    bp_val = validate_blueprint_stage(blueprint, assigned_headings)
-    if bp_val["status"] in ("warn", "fail"):
-        logger.warning(
-            "Blueprint stage validation %s (%s): %s",
-            bp_val["status"].upper(),
-            seg.get("segment_id", ""),
-            "; ".join(bp_val["issues"]),
-        )
-
-    # Stage 2: Egyptian Orator (lean style card + 2 golden voice snippets)
-    seg_meta = {
-        **seg,
-        "seg_index": seg_index,
-        "lecture_title": plan.get("lecture_title", ""),
-        "medical_subject": plan.get("medical_subject", "طب بشري"),
-        "assigned_headings": assigned_headings,
-    }
-    raw, orator_model, orator_system_chars = render_egyptian_lecture(
-        blueprint=blueprint,
-        seg_meta=seg_meta,
-        target_words=int(seg.get("target_words", 900)),
+        seg_index=seg_index,
         previous_tail=previous_tail,
-        epistemic_mode=epistemic_mode,
         api_key=api_key,
         model_name=model_name,
+        ledger=ledger,
+        enable_grounding_audit=enable_grounding_audit,
+        quality_tier=quality_tier,
+        enable_medical_fact_check=enable_medical_fact_check,
     )
-
-    thinking_raw, lecture = extract_spoken_lecture(raw)
-    thinking = thinking_raw or json.dumps(blueprint, ensure_ascii=False, indent=2)
-    lecture = sanitize_and_complete_lecture(
-        lecture,
-        api_key=api_key,
-        model_name=orator_model,
-        complete_if_truncated=True,
-    )
-
-    # Stage 3: Surgical JSON Patcher (factual grounding, abbreviations, calques)
-    if enable_grounding_audit:
-        lecture, grounding_audit = audit_grounding_and_abbreviations(
-            lecture,
-            seg.get("source_excerpt", ""),
-            api_key,
-            preferred_model=orator_model,
-        )
-    else:
-        grounding_audit = {
-            "ran": False,
-            "status": "skipped",
-            "changed": False,
-            "model": "",
-            "patches_applied": 0,
-        }
-
-    orator_val = validate_orator_stage(
-        lecture,
-        blueprint,
-        int(seg.get("target_words", 900)),
-    )
-    if orator_val["status"] in ("warn", "fail"):
-        logger.warning(
-            "Orator stage validation %s (%s): %s",
-            orator_val["status"].upper(),
-            seg.get("segment_id", ""),
-            "; ".join(orator_val["issues"]),
-        )
-
-    # Build rolling ledger delta from both blueprint & optional raw tag
-    raw_delta = _extract_segment_ledger(raw, seg["title"])
-    covered_concepts: list[str] = []
-    for c in [*(blueprint.get("key_concepts_covered") or []), *raw_delta.get("covered_concepts", [])]:
-        cs = str(c).strip()
-        if cs and cs not in covered_concepts:
-            covered_concepts.append(cs)
-    used_analogies: list[str] = list(raw_delta.get("used_analogies", []))
-    ledger_delta = {
-        "covered_concepts": covered_concepts[:8],
-        "used_analogies": used_analogies[:5],
-    }
-
-    return {
-        "segment_id": seg["segment_id"],
-        "title": seg["title"],
-        "archetypes": seg.get("archetypes", []),
-        "assigned_headings": assigned_headings,
-        "epistemic_mode": epistemic_mode,
-        "grounding_audit": grounding_audit,
-        "thinking": thinking,
-        "lecture": lecture,
-        "word_count": len(lecture.split()),
-        "model_used": orator_model,
-        "ledger_delta": ledger_delta,
-        "raw_output": raw,
-        "pipeline_version": "v4.0",
-        "architect_blueprint": blueprint,
-        "architect_model_used": architect_model,
-        "orator_model_used": orator_model,
-        "orator_system_chars": orator_system_chars,
-        "stage_validations": {
-            "blueprint": bp_val,
-            "orator": orator_val,
-        },
-    }
 
 
 def make_lecture_id(title: str) -> str:
@@ -2175,62 +1515,3 @@ def list_saved_lectures() -> list[dict[str, Any]]:
             except Exception:
                 continue
     return out
-
-
-def import_demo_alpha_blockers_lecture() -> str:
-    """Import the verified 4.4/5 Alpha Blockers holdout explanation as an instant zero-API-key audio demo."""
-    lecture_id = "demo_alpha_blockers_fouda_4_4"
-    ldir = LECTURES_DIR / lecture_id
-    if (ldir / "plan.json").exists() and len(list((ldir / "segments").glob("seg_*.json"))) >= 6:
-        return lecture_id
-
-    topics = {}
-    if HOLDOUT_INPUTS_PATH.exists():
-        for item in json.loads(HOLDOUT_INPUTS_PATH.read_text(encoding="utf-8")).get("inputs", []):
-            topics[item["input_id"]] = item["topic"]
-
-    gem_files = sorted(DEMO_GEM_DIR.glob("gem_holdout_alpha_*_slides.md"))
-    if not gem_files:
-        raise FileNotFoundError(f"Demo Gem files not found under {DEMO_GEM_DIR}")
-
-    plan_segments = []
-    for idx, gf in enumerate(gem_files, 1):
-        seg_id = f"seg_{idx:02d}"
-        iid = gf.stem.replace("gem_", "").replace("_slides", "")
-        topic = topics.get(iid, f"Alpha Blockers Part {idx}")
-        raw_txt = gf.read_text(encoding="utf-8")
-        thinking, lecture = extract_spoken_lecture(raw_txt)
-        plan_segments.append(
-            {
-                "segment_id": seg_id,
-                "title": topic,
-                "prerequisite_note": "محاضرة تجريبية جاهزة (تقييم 4.4/5 ضد محاضرة د. فودة الحقيقية)",
-                "page_start": idx,
-                "page_end": idx,
-                "source_excerpt": "",
-                "target_words": len(lecture.split()),
-            }
-        )
-        save_segment_result(
-            lecture_id,
-            {
-                "segment_id": seg_id,
-                "title": topic,
-                "thinking": thinking,
-                "lecture": lecture,
-                "word_count": len(lecture.split()),
-                "raw_output": raw_txt,
-            },
-        )
-
-    plan = {
-        "lecture_title": "Alpha Adrenergic Blockers (محاضرة تجريبية جاهزة — تقييم 4.4/5)",
-        "overview": "محاضرة كاملة مولّدة بأسلوب أ.د. عبد المتعال فودة على شابتر Alpha Blockers بدون الحاجة لمفتاح API لتجربة الصوت والمشغل فوراً.",
-        "depth_key": "standard",
-        "depth_label": DEPTH_PRESETS["standard"]["label"],
-        "source_pdf_title": "Chapter 02 — Alpha Adrenergic Blockers",
-        "created_at": dt.datetime.now().isoformat(timespec="seconds"),
-        "segments": plan_segments,
-    }
-    save_lecture_plan(lecture_id, plan)
-    return lecture_id
