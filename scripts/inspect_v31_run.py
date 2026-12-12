@@ -32,8 +32,14 @@ def _format_audit(audit: dict[str, Any] | None) -> str:
         return "-"
     status = str(audit.get("status") or "-")
     changed = audit.get("changed")
+    patches = audit.get("patches_applied")
     if status == "ok":
-        return f"ok ({'changed' if changed else 'unchanged'})"
+        base = f"ok ({'changed' if changed else 'unchanged'})"
+        if patches is not None:
+            return f"{base} [patches={int(patches)}]"
+        return base
+    if patches is not None:
+        return f"{status} [patches={int(patches)}]"
     return status
 
 
@@ -65,8 +71,8 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
         f"- **Directory:** `{lecture_dir.name}`",
         f"- **Segments:** `{done_count} / {planned_count}`",
         "",
-        "| Segment | Epistemic Mode | Cognitive Role | Target / Actual Words | Grounding Audit | TTS Meta | Remaining Abbrevs |",
-        "| :--- | :--- | :--- | :---: | :--- | :--- | :--- |",
+        "| Segment | Pipeline | Epistemic Mode | Cognitive Role | Blueprint Sections | Orator Sys Chars | Target / Actual Words | Grounding Audit | TTS Meta | Remaining Abbrevs |",
+        "| :--- | :---: | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- |",
     ]
 
     flagged: list[str] = []
@@ -75,8 +81,16 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
         sid = str(seg_data.get("segment_id") or sp.stem)
         pseg = plan_segs.get(sid, {})
 
+        pipeline_ver = str(seg_data.get("pipeline_version") or "-")
         epistemic_mode = str(seg_data.get("epistemic_mode") or pseg.get("epistemic_mode") or "-")
         cognitive_role = str(pseg.get("cognitive_role") or seg_data.get("cognitive_role") or "-")
+        blueprint = seg_data.get("architect_blueprint")
+        if isinstance(blueprint, dict) and isinstance(blueprint.get("ordered_sections"), list):
+            bp_sections = str(len(blueprint["ordered_sections"]))
+        else:
+            bp_sections = "-"
+        orator_sys = seg_data.get("orator_system_chars")
+        orator_sys_str = str(orator_sys) if orator_sys is not None else "-"
         target_words = pseg.get("target_words", "-")
         actual_words = seg_data.get("word_count")
         if actual_words is None:
@@ -97,7 +111,7 @@ def inspect_lecture_dir(lecture_dir: Path) -> str:
             flagged.append(f"{sid}: {', '.join(abbrevs)}")
 
         lines.append(
-            f"| `{sid}` | `{epistemic_mode}` | `{cognitive_role}` | `{target_words}` / `{actual_words}` | "
+            f"| `{sid}` | `{pipeline_ver}` | `{epistemic_mode}` | `{cognitive_role}` | `{bp_sections}` | `{orator_sys_str}` | `{target_words}` / `{actual_words}` | "
             f"{audit_str} | {tts_str} | {abbrev_str} |"
         )
 

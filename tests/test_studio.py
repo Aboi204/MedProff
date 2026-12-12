@@ -316,7 +316,7 @@ def test_v31_audit_grounding_and_abbreviations_failsafe(monkeypatch):
 
     # (a) Surgical JSON patches keep surrounding Egyptian prose 100% verbatim
     def fake_call_ok(**kwargs):
-        assert kwargs.get("temperature") == 0.1
+        assert kwargs.get("temperature") == 0.05
         assert kwargs.get("json_mode") is True
         return (
             json.dumps(
@@ -744,24 +744,57 @@ def test_v32_english_medical_terminology_enforcement(monkeypatch):
     assert "Zero Orphan Terms" in const
     assert "Structural Rationale, Not Slide-Reading" in const
 
-    captured: list[str] = []
+    captured: list[dict] = []
 
     def fake_call(**kwargs):
-        captured.append(kwargs["prompt"])
-        if kwargs.get("temperature") == 0.1:
+        captured.append(kwargs)
+        if kwargs.get("temperature") == 0.05:
             return ('{"patches": []}', "gemini-3-flash-preview")
+        if kwargs.get("json_mode"):
+            return (
+                json.dumps(
+                    {
+                        "opening_hook_idea": "توازن حركات العين",
+                        "misconception_to_clear": "",
+                        "classification_rationales": [
+                            {"heading": "Classification", "why_classified_this_way": "حسب اتجاه الانحراف"}
+                        ],
+                        "ordered_sections": [
+                            {
+                                "heading": "Classification",
+                                "core_explanation_points": ["Esotropia vs Exotropia"],
+                                "unpacked_shorthand": [],
+                                "orphan_term_hints": [],
+                                "analogy_or_mental_image": "توازن شد حبلين",
+                                "clinical_safety_gate": "",
+                            },
+                            {
+                                "heading": "Orthoptic Treatment",
+                                "core_explanation_points": ["Visual training and binocular alignment"],
+                                "unpacked_shorthand": [],
+                                "orphan_term_hints": [],
+                                "analogy_or_mental_image": "",
+                                "clinical_safety_gate": "",
+                            },
+                        ],
+                        "english_terms_to_keep": ["Comitant Squint", "Esotropia", "Exotropia", "Prognosis"],
+                        "key_concepts_covered": ["Comitant Squint", "Orthoptic Treatment"],
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
         return (
-            "<pedagogical_thinking>1. خطة سببية</pedagogical_thinking>\n"
             "<fouda_lecture>\n"
             + (
                 "نبدأ في فهم Esotropia وComitant Squint وعلاقة Medial rectus مقابل Lateral rectus "
                 "مع وضوح الـ Prognosis وخطة Orthoptic Treatment بشكل عملي متصل ومباشر." * 3
             )
-            + "\n</fouda_lecture>\n"
-            '<segment_ledger>{"covered_concepts": ["Esotropia"], "used_analogies": []}</segment_ledger>',
+            + "\n</fouda_lecture>",
             "gemini-3-flash-preview",
         )
 
+    import json
     monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_call)
     plan = {
         "lecture_title": "Comitant Squint",
@@ -780,13 +813,10 @@ def test_v32_english_medical_terminology_enforcement(monkeypatch):
         ],
     }
     res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", enable_grounding_audit=True)
-    assert len(captured) == 2
-    assert "Strict English Medical & Anatomical Terminology" in captured[0]
-    assert "Zero Orphan Terms" in captured[0]
-    assert "Structural Rationale, Not Slide-Reading" in captured[0]
-    assert "أهلاً بكم في بداية دراستنا" in captured[0]
-    assert "No Cliffhangers" in captured[0]
-    assert '"patches"' in captured[1]
+    assert len(captured) == 3
+    assert "Strict English Medical & Anatomical Terminology" in captured[1]["prompt"]
+    assert "No Cliffhangers" in captured[1]["prompt"]
+    assert '"patches"' in captured[2]["prompt"]
     assert res["grounding_audit"]["status"] == "ok"
     assert res["grounding_audit"]["patches_applied"] == 0
 
@@ -870,3 +900,167 @@ def test_v32_unified_merge_loudnorm_and_single_file(tmp_path: Path, monkeypatch)
     assert any("loudnorm=I=-16:TP=-1.5:LRA=11" in tok for tok in recorded_cmds[1])
     assert any("concat=n=3:v=0:a=1" in tok for tok in recorded_cmds[1])
     assert "copy" not in recorded_cmds[0] and "copy" not in recorded_cmds[1]
+
+
+def test_v40_golden_voice_snippets_clean_and_valid():
+    import json
+    from src.studio.lecture_engine import V4_PEDAGOGY_DIR
+
+    path = V4_PEDAGOGY_DIR / "golden_voice_snippets.json"
+    assert path.exists()
+    raw_text = path.read_text(encoding="utf-8")
+    assert "H8rE8wl2Ybw" not in raw_text
+
+    data = json.loads(raw_text)
+    assert isinstance(data, list) and len(data) == 12
+
+    asr_artifacts = ("فيها فيها", "يعني يعني", "مخد دواطية", "بني يبقى", "بستشفيات", "يقول لو", "تتتكعبل")
+    forbidden_persona = ("يا دكاترة", "يا بطل", "يا حبيبي", "شفوي", "بيلطش", "ممتحن")
+    for item in data:
+        txt = item["snippet_text"]
+        assert item["word_count"] == len(txt.split())
+        assert 90 <= item["word_count"] <= 190
+        for bad in asr_artifacts:
+            assert bad not in txt, f"ASR artifact {bad!r} still present in {item['id']}"
+        for forb in forbidden_persona:
+            assert forb not in txt, f"Forbidden phrase {forb!r} present in {item['id']}"
+
+
+def test_v40_orator_system_instruction_lean_and_decoupled():
+    import src.studio.lecture_engine as le
+
+    for mode in le.EPISTEMIC_MODES:
+        for role in ("bottleneck_foundation", "core_deduction"):
+            sys_inst = le._build_orator_system_instruction(mode, cognitive_role=role)
+            assert 2000 < len(sys_inst) < 5500, f"Unexpected orator system size {len(sys_inst)} for {mode}/{role}"
+            assert "الدستور المنهجي العام" not in sys_inst
+            assert "عينات صوتية حقيقية للإيقاع والدفء المصري" in sys_inst
+
+
+def test_v40_decoupled_pipeline_and_blueprint_failsafe(tmp_path: Path, monkeypatch):
+    import json
+    import src.studio.lecture_engine as le
+    from scripts.inspect_v31_run import inspect_lecture_dir
+
+    # (a) Full 3-stage decoupled pipeline: Architect -> Orator -> Surgical Patcher
+    calls: list[dict] = []
+
+    def fake_decoupled(**kwargs):
+        calls.append(kwargs)
+        if kwargs.get("temperature") == le.STAGE_MODEL_CONFIG["architect"]["temperature"]:
+            assert kwargs.get("json_mode") is True
+            assert "Medical Architect" in kwargs.get("system_instruction", "")
+            return (
+                json.dumps(
+                    {
+                        "opening_hook_idea": "تخيل حركة العينين زي فريق تجديف لازم يتحرك بنفس الإيقاع",
+                        "misconception_to_clear": "الحول مش مجرد مشكلة شكلية ده تهديد مباشر للـ Binocular Vision",
+                        "classification_rationales": [
+                            {"heading": "Other Classification", "why_classified_this_way": "تقسيم حسب العين المصابة"}
+                        ],
+                        "ordered_sections": [
+                            {
+                                "heading": "Other Classification",
+                                "core_explanation_points": ["Unilateral vs Alternating squint"],
+                                "unpacked_shorthand": [],
+                                "orphan_term_hints": [
+                                    {"term": "Unilateral", "quick_hint": "نفس العين دايماً هي اللي بتنحرف"}
+                                ],
+                                "analogy_or_mental_image": "فريق تجديف",
+                                "clinical_safety_gate": "",
+                            },
+                            {
+                                "heading": "Orthoptic Treatment",
+                                "core_explanation_points": ["Occlusion therapy one week per year of age"],
+                                "unpacked_shorthand": [
+                                    {
+                                        "raw_item": "one week / year",
+                                        "plain_explanation": "نغطي العين السليمة أسبوع لكل سنة من عمر الطفل عشان ننشط العين الكسولة بدون ما نضر السليمة.",
+                                    }
+                                ],
+                                "orphan_term_hints": [],
+                                "analogy_or_mental_image": "",
+                                "clinical_safety_gate": "تجنب التغطية الطويلة المستمرة لعدم حدوث Occlusion Amblyopia",
+                            },
+                        ],
+                        "english_terms_to_keep": ["Squint", "Unilateral", "Alternating", "Orthoptic Treatment", "Amblyopia"],
+                        "key_concepts_covered": ["Other Classification", "Orthoptic Treatment", "Occlusion Amblyopia"],
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
+        if kwargs.get("temperature") == le.STAGE_MODEL_CONFIG["orator"]["temperature"]:
+            assert kwargs.get("json_mode") is False
+            assert len(kwargs.get("system_instruction", "")) < 5500
+            assert "الدستور المنهجي العام" not in kwargs.get("system_instruction", "")
+            return (
+                "<fouda_lecture>"
+                "خلينا نفهم بهدوء فكرة Other Classification في حالات Squint، لأن الفرق بين Unilateral وAlternating مهم جداً، "
+                "وبعدها في خطة Orthoptic Treatment بنمشي بقاعدة one week per year of age عشان نمنع Amblyopia "
+                "ونحمي الـ الإنذار البصري للطفل."
+                "</fouda_lecture>",
+                "gemini-3-flash-preview",
+            )
+        assert kwargs.get("temperature") == le.STAGE_MODEL_CONFIG["auditor"]["temperature"]
+        return (
+            json.dumps(
+                {"patches": [{"find": "الـ الإنذار البصري", "replace": "Visual Prognosis", "reason": "calque"}]},
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", fake_decoupled)
+    plan = {
+        "lecture_title": "Comitant Squint",
+        "medical_subject": "Ophthalmology",
+        "segments": [
+            {
+                "segment_id": "seg_01",
+                "title": "Classification & Orthoptic Treatment",
+                "archetypes": ["clinical_reasoning_case"],
+                "epistemic_mode": "clinical_algorithmic",
+                "cognitive_role": "bottleneck_foundation",
+                "assigned_headings": ["Other Classification", "Orthoptic Treatment"],
+                "prerequisite_note": "Start from ocular alignment",
+                "source_excerpt": "Other Classification: Unilateral vs Alternating. Orthoptic Treatment: one week / year. Visual Prognosis.",
+                "target_words": 700,
+            }
+        ],
+    }
+    ledger = le.init_concept_ledger()
+    res = le.generate_segment(plan, 0, previous_tail="", api_key="k1", ledger=ledger, enable_grounding_audit=True)
+    assert len(calls) == 3
+    assert res["pipeline_version"] == "v4.0"
+    assert res["architect_model_used"] == "gemini-3-flash-preview"
+    assert res["orator_model_used"] == "gemini-3-flash-preview"
+    assert 2000 < res["orator_system_chars"] < 5500
+    assert len(res["architect_blueprint"]["ordered_sections"]) == 2
+    assert res["grounding_audit"]["patches_applied"] == 1
+    assert "Visual Prognosis" in res["lecture"]
+
+    ledger = le.update_concept_ledger(ledger, res)
+    assert "Occlusion Amblyopia" in ledger["covered_concepts"]
+
+    # Verify v4 telemetry inspector displays pipeline_version, blueprint sections, orator_system_chars, patches_applied
+    ldir = tmp_path / "v4_lecture"
+    (ldir / "segments").mkdir(parents=True)
+    (ldir / "plan.json").write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+    (ldir / "segments" / "seg_01.json").write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
+    report = inspect_lecture_dir(ldir)
+    assert "`v4.0`" in report
+    assert f"`{res['orator_system_chars']}`" in report
+    assert "[patches=1]" in report
+
+    # (b) Fail-safe fallback when Architect returns corrupt JSON twice
+    monkeypatch.setattr(le, "_call_gemini_with_model_info", lambda **kwargs: ("NOT JSON {{", "gemini-3-flash-preview"))
+    fb_bp, fb_model = le.build_medical_blueprint(
+        seg=plan["segments"][0],
+        plan=plan,
+        epistemic_mode="clinical_algorithmic",
+        ledger=None,
+        api_key="k1",
+    )
+    assert fb_model == "gemini-3-flash-preview"
+    assert [s["heading"] for s in fb_bp["ordered_sections"]] == ["Other Classification", "Orthoptic Treatment"]
