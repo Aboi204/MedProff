@@ -1736,3 +1736,136 @@ def test_v502_eval_lab_fixes(monkeypatch):
     assert "Intravenous" in audited and "Prognosis" in audited
     assert meta["patches_applied"] == 2
 
+
+def test_v60_course_factory_fact_checker_and_packager(tmp_path: Path, monkeypatch):
+    import json
+    import src.studio.course_packager as cp
+    import src.studio.lecture_engine as le
+
+    # 1. Model-tier resolution: experimental_free vs production_frontier (Gemini Pro & OpenAI-compat)
+    monkeypatch.delenv("MEDPROFF_LLM_BASE_URL", raising=False)
+    monkeypatch.delenv("MEDPROFF_LLM_API_KEY", raising=False)
+    monkeypatch.delenv("MEDPROFF_LLM_MODEL", raising=False)
+    monkeypatch.delenv("MEDPROFF_PRO_MODEL", raising=False)
+    assert le.resolve_quality_tier(None) == "experimental_free"
+    assert le.resolve_production_model("educator_deep", "gemini-3-flash-preview", "experimental_free") == "gemini-3-flash-preview"
+    assert le.resolve_production_model("educator_deep", "gemini-3-flash-preview", "production_frontier") == le.PRO_MODELS[0]
+
+    monkeypatch.setenv("MEDPROFF_LLM_BASE_URL", "https://openrouter.ai/api/v1")
+    monkeypatch.setenv("MEDPROFF_LLM_API_KEY", "sk-test")
+    monkeypatch.setenv("MEDPROFF_LLM_MODEL", "anthropic/claude-sonnet-4-5")
+    assert (
+        le.resolve_production_model("educator_deep", "gemini-3-flash-preview", "production_frontier")
+        == "openai:anthropic/claude-sonnet-4-5"
+    )
+    monkeypatch.delenv("MEDPROFF_LLM_BASE_URL", raising=False)
+    monkeypatch.delenv("MEDPROFF_LLM_API_KEY", raising=False)
+    monkeypatch.delenv("MEDPROFF_LLM_MODEL", raising=False)
+
+    # 2. Independent Medical Fact-Checker catches Layer-2 biochemical mislocalization
+    draft = (
+        "السبب في طول مدة الـ Intermediate-acting هو إن الـ Enzymes اللي في الكبد المسؤولة عن تكسير الستيرويد، "
+        "وتحديداً الـ 11β-HSD2، بتاخد وقت أطول عشان تتعامل مع الدواء."
+    )
+    monkeypatch.setattr(
+        le,
+        "_call_gemini_with_model_info",
+        lambda **kwargs: (
+            json.dumps(
+                {
+                    "patches": [
+                        {
+                            "find": "وتحديداً الـ 11β-HSD2",
+                            "replace": "زي الـ A-ring reductases والـ CYP3A4",
+                            "severity": "critical",
+                            "rationale": "11β-HSD2 is renal, not hepatic catabolism.",
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        ),
+    )
+    fixed, fc_meta = le.verify_medical_accuracy(draft, "Triamcinolone 12-36h", "k1")
+    assert "A-ring reductases" in fixed and "11β-HSD2" not in fixed
+    assert fc_meta["status"] == "ok" and fc_meta["patches_applied"] == 1
+    assert fc_meta["issues_found"][0]["severity"] == "critical"
+
+    # 3. Commercial Course Production Package Exporter (Voiceover + Storyboard + Exam Pack)
+    def fake_packager_llm(**kwargs):
+        if "slides" in kwargs.get("prompt", ""):
+            return (
+                json.dumps(
+                    {
+                        "slides": [
+                            {
+                                "slide_num": 1,
+                                "beat_id": "seg_01_b01",
+                                "spoken_cue_start": "نبدأ بشرح طبقات الـ Adrenal cortex",
+                                "slide_title": "Adrenal Cortex Zones (GFR)",
+                                "on_screen_bullets": [
+                                    "Zona Glomerulosa -> Aldosterone",
+                                    "Zona Fasciculata -> Cortisol",
+                                    "Zona Reticularis -> Androgens",
+                                ],
+                                "visual_type": "anatomy_layers",
+                                "mermaid_diagram": "flowchart TD\n  G[Zona Glomerulosa] --> F[Zona Fasciculata] --> R[Zona Reticularis]",
+                                "animator_cue": "Highlight outer-to-inner concentric rings sequentially.",
+                            }
+                        ]
+                    },
+                    ensure_ascii=False,
+                ),
+                "gemini-3-flash-preview",
+            )
+        return (
+            json.dumps(
+                {
+                    "mcqs": [
+                        {
+                            "q_num": 1,
+                            "stem": "A patient with septic shock requires rapid steroid support with maximal salt retention. Which agent is most appropriate?",
+                            "options": {"A": "Hydrocortisone", "B": "Dexamethasone", "C": "Betamethasone", "D": "Triamcinolone"},
+                            "correct_option": "A",
+                            "explanation": "Hydrocortisone has 1:1 Na+ retention potency and rapid action.",
+                        }
+                    ],
+                    "short_written_cases": [
+                        {"q_num": 1, "question": "Differentiate plasma t1/2 from biological duration of glucocorticoids.", "model_answer": "Genomic transcription persists hours after plasma clearance."}
+                    ],
+                    "one_page_cheat_sheet": ["GFR = Glomerulosa / Fasciculata / Reticularis", "20 mg Hydrocortisone = 5 mg Prednisolone"],
+                },
+                ensure_ascii=False,
+            ),
+            "gemini-3-flash-preview",
+        )
+
+    monkeypatch.setattr(cp, "_call_gemini_with_model_info", fake_packager_llm)
+    plan = {
+        "lecture_title": "Adrenocortical Steroids: Glucocorticoids",
+        "medical_subject": "Pharmacology",
+        "segments": [{"segment_id": "seg_01", "title": "Zones & Potency", "source_excerpt": "Hydrocortisone 20mg = Prednisolone 5mg."}],
+    }
+    segs = [
+        {
+            "segment_id": "seg_01",
+            "title": "Zones & Potency",
+            "lecture": "نبدأ بشرح طبقات الـ Adrenal cortex وازاي بنعطي الدواء PO أو IV في الطوارئ.\n\nالفقرة التانية بتوضح إن الـ IM والـ SC لهم امتصاص سريع.",
+        }
+    ]
+    out_dir = tmp_path / "course_pkg"
+    manifest = cp.export_course_production_package(
+        plan, segs, out_dir, api_key="k1", university_name="Mansoura Faculty of Medicine"
+    )
+    vo_txt = (out_dir / "voiceover_script.txt").read_text(encoding="utf-8")
+    assert "Oral" in vo_txt and "Intravenous" in vo_txt and "Intramuscular" in vo_txt and "Subcutaneous" in vo_txt
+    assert "[PAUSE 0.6s]" in vo_txt
+    assert (out_dir / "visual_storyboard.md").exists()
+    assert (out_dir / "university_exam_pack.md").exists()
+    assert manifest["ip_audit"]["original_content"] is True
+    assert manifest["ip_audit"]["third_party_snippets_injected"] is False
+    assert manifest["deliverables"]["storyboard_slides"] == 1
+    assert manifest["deliverables"]["exam_mcqs"] == 1
+
+

@@ -4,8 +4,10 @@ import datetime as dt
 import json
 import logging
 import math
+import os
 import re
 import time
+import urllib.request
 from pathlib import Path
 from typing import Any
 
@@ -32,6 +34,19 @@ HOLDOUT_INPUTS_PATH = REPO_ROOT / "data" / "pilot_ch02" / "dataset" / "holdout_i
 PRO_MODELS = ("gemini-2.5-pro",)
 FULL_FLASH_MODELS = ("gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash")
 LITE_MODEL = "gemini-flash-lite-latest"
+
+QUALITY_TIERS: dict[str, dict[str, Any]] = {
+    "experimental_free": {
+        "label": "تجريبي مجاني ($0 Gemini Free Tier)",
+        "use_external_provider": False,
+        "enable_medical_fact_check_default": False,
+    },
+    "production_frontier": {
+        "label": "إنتاج تجاري فائق الجودة (Frontier Pro / Multi-Provider + Medical Fact-Checker)",
+        "use_external_provider": True,
+        "enable_medical_fact_check_default": True,
+    },
+}
 
 STAGE_MODEL_CONFIG: dict[str, dict[str, Any]] = {
     "planner": {
@@ -75,6 +90,18 @@ STAGE_MODEL_CONFIG: dict[str, dict[str, Any]] = {
         "timeout_seconds": 35,
         "http_retry_attempts": 1,
         "thinking_level": "MINIMAL",
+    },
+    "fact_checker": {
+        "temperature": 0.05,
+        "timeout_seconds": 60,
+        "http_retry_attempts": 1,
+        "thinking_level": "MEDIUM",
+    },
+    "packager": {
+        "temperature": 0.25,
+        "timeout_seconds": 95,
+        "http_retry_attempts": 2,
+        "thinking_level": "LOW",
     },
 }
 
@@ -503,6 +530,74 @@ def update_concept_ledger(ledger: dict[str, list[str]] | None, seg_result: dict[
     return base
 
 
+def resolve_quality_tier(quality_tier: str | None = None) -> str:
+    raw = (quality_tier or os.environ.get("MEDPROFF_QUALITY_TIER") or "experimental_free").strip().lower()
+    return raw if raw in QUALITY_TIERS else "experimental_free"
+
+
+def resolve_production_model(
+    stage: str,
+    fallback_model: str,
+    quality_tier: str | None = None,
+) -> str:
+    """Resolve model name cleanly for experimental_free ($0) vs production_frontier (paid Pro/Claude/GPT)."""
+    tier = resolve_quality_tier(quality_tier)
+    if tier == "production_frontier":
+        ext_base = os.environ.get("MEDPROFF_LLM_BASE_URL", "").strip()
+        ext_key = os.environ.get("MEDPROFF_LLM_API_KEY", "").strip()
+        ext_model = os.environ.get("MEDPROFF_LLM_MODEL", "").strip()
+        if ext_base and ext_key and ext_model and stage in ("planner", "educator_deep", "educator_standard", "fact_checker", "packager"):
+            return f"openai:{ext_model}"
+        pro_override = os.environ.get("MEDPROFF_PRO_MODEL", "").strip()
+        if pro_override and stage in ("planner", "educator_deep", "fact_checker", "packager"):
+            return pro_override
+        if stage in ("educator_deep", "fact_checker"):
+            return PRO_MODELS[0]
+    return fallback_model
+
+
+def _call_openai_compat(
+    model_name: str,
+    prompt: str,
+    system_instruction: str | None = None,
+    json_mode: bool = False,
+    temperature: float = 0.5,
+    timeout_seconds: int = 95,
+) -> tuple[str, str]:
+    """Call any OpenAI-compatible Frontier LLM (Claude via OpenRouter/LiteLLM, GPT-4o/o3, etc.) with stdlib only."""
+    base_url = os.environ.get("MEDPROFF_LLM_BASE_URL", "").strip().rstrip("/")
+    api_key = os.environ.get("MEDPROFF_LLM_API_KEY", "").strip()
+    if not base_url or not api_key:
+        raise RuntimeError("MEDPROFF_LLM_BASE_URL and MEDPROFF_LLM_API_KEY must be set for external provider calls.")
+    clean_model = model_name.split(":", 1)[1] if ":" in model_name else model_name
+    messages: list[dict[str, str]] = []
+    if system_instruction:
+        messages.append({"role": "system", "content": system_instruction})
+    messages.append({"role": "user", "content": prompt})
+    payload: dict[str, Any] = {
+        "model": clean_model,
+        "messages": messages,
+        "temperature": temperature,
+    }
+    if json_mode:
+        payload["response_format"] = {"type": "json_object"}
+    req = urllib.request.Request(
+        f"{base_url}/chat/completions",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=max(10, int(timeout_seconds))) as resp:
+        body = json.loads(resp.read().decode("utf-8"))
+    content = (body.get("choices") or [{}])[0].get("message", {}).get("content", "")
+    if not content:
+        raise RuntimeError(f"Empty response from OpenAI-compatible model {clean_model}")
+    return str(content), f"openai:{clean_model}"
+
+
 def _build_model_priority(model_name: str) -> list[str]:
     """Order full-strength Flash models first and keep Lite strictly as a last resort."""
     req = (model_name or FULL_FLASH_MODELS[0]).strip()
@@ -533,6 +628,16 @@ def _call_gemini_with_model_info(
 ) -> tuple[str, str]:
     from google import genai
     from google.genai import types
+
+    if (model_name or "").strip().startswith(("openai:", "openrouter:")):
+        return _call_openai_compat(
+            model_name=model_name.strip(),
+            prompt=prompt,
+            system_instruction=system_instruction,
+            json_mode=json_mode,
+            temperature=temperature,
+            timeout_seconds=timeout_seconds,
+        )
 
     keys = parse_api_keys(api_key)
     if not keys:
@@ -1020,6 +1125,137 @@ def audit_grounding_and_abbreviations(
         "changed": candidate.strip() != original,
         "model": used_model,
         "patches_applied": patches_applied,
+    }
+
+
+def verify_medical_accuracy(
+    lecture_text: str,
+    source_excerpt: str,
+    api_keys: str | list[str] | None,
+    preferred_model: str | None = None,
+    quality_tier: str | None = None,
+) -> tuple[str, dict[str, Any]]:
+    """Independent medical fact-checker targeting Layer-2 reference/biochemical/emergency errors."""
+    original = (lecture_text or "").strip()
+    source = (source_excerpt or "").strip()
+
+    if isinstance(api_keys, (list, tuple)):
+        api_key_str = ",".join(str(k).strip() for k in api_keys if str(k).strip())
+    else:
+        api_key_str = str(api_keys or "").strip()
+
+    tier = resolve_quality_tier(quality_tier)
+    default_m = (preferred_model or FULL_FLASH_MODELS[0]).strip() or FULL_FLASH_MODELS[0]
+    target_model = resolve_production_model("fact_checker", default_m, quality_tier=tier)
+
+    if not original or (not target_model.startswith(("openai:", "openrouter:")) and not parse_api_keys(api_key_str)):
+        return lecture_text, {
+            "ran": False,
+            "status": "skipped",
+            "changed": False,
+            "model": "",
+            "patches_applied": 0,
+            "issues_found": [],
+        }
+
+    fc_prompt = (
+        "أنت مراجع طبي وأكاديمي مستقل (`Independent Medical Fact-Checker`) برتبة أستاذ فارماكولوجي وباطنة "
+        "(بمعايير Guyton / Katzung / Goodman & Gilman / Harrison / Robbins).\n"
+        "مهمتك الوحيدة هي فحص **الدقة العلمية والطبية الصارمة** لنص المحاضرة التالي، خصوصاً التأسيس المرجعي الإضافي (الطبقة 2) "
+        "الذي لم يُذكر حرفياً في ملزمة الطالب، واصطياد أي خطأ طبي حقيقي من الأنواع الأربعة التالية فقط:\n"
+        "1. **خطأ توطين عضو أو إنزيم أو مستقبل:** مثل نسب إنزيم `11β-HSD2` للكبد بدلاً من الكلية (`Distal tubules`)، أو خلط `Gs/Gi/Gq`.\n"
+        "2. **خطأ أولوية طوارئ (`Emergency Overclaim`):** مثل وصف الستيرويدات بأنها الدواء المنقذ الفوري للحياة في `Anaphylactic shock` دون توضيح أن `IM Epinephrine` هو المنقذ الفوري والستيرويدات مساعدة متأخرة.\n"
+        "3. **انقلاب آلية باثوفسيولوجية أو عرض جانبي:** أي خطأ صريح في اتجاه سهم فسيولوجي، أو آلية دواء، أو جرعة، أو تصنيف.\n"
+        "4. **سؤال افتتاحي معلّق بلا إجابة:** إذا طرح النص سؤالاً درامياً واضحاً ثم أخطأ في جوابه أو ناقضه.\n\n"
+        "**قواعد التدخل الصارمة:**\n"
+        "- ممنوع تماماً المساس بالأسلوب المصري أو العامية أو اختصار النص أو استبدال المصطلحات الطبية الإنجليزية بمرادفات عامية.\n"
+        "- أرجع **JSON فقط** بالهيكل التالي:\n"
+        '{"patches": [{"find": "الجملة أو العبارة الحرفية الخاطئة في النص", "replace": "التصحيح العلمي الدقيق بنفس الأسلوب المصري", "severity": "critical|moderate", "rationale": "سبب التصحيح في سطر"}]}\n'
+        '- وإذا كان النص سليماً طبياً 100% أرجع فقط: {"patches": []}\n\n'
+        f"=== مرجعية ملف الجامعة (للتحقق من عدم التناقض) ===\n{source[:6000]}\n\n"
+        f"=== نص المحاضرة للفحص الطبي ===\n{original}"
+    )
+
+    fc_cfg = STAGE_MODEL_CONFIG["fact_checker"]
+    try:
+        raw_fc, used_model = _call_gemini_with_model_info(
+            api_key=api_key_str,
+            model_name=target_model,
+            prompt=fc_prompt,
+            system_instruction='أرجع JSON فقط بصيغة {"patches": [...]} بدون أي نص إضافي.',
+            json_mode=True,
+            max_retries=1,
+            temperature=float(fc_cfg["temperature"]),
+            timeout_seconds=int(fc_cfg["timeout_seconds"]),
+            http_retry_attempts=int(fc_cfg["http_retry_attempts"]),
+            thinking_level=fc_cfg.get("thinking_level"),
+        )
+    except Exception as exc:
+        logger.warning("Medical fact-check failed (%s); keeping audited text.", exc)
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_on_error",
+            "changed": False,
+            "model": target_model,
+            "patches_applied": 0,
+            "issues_found": [],
+        }
+
+    cleaned_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_fc or "").strip(), flags=re.IGNORECASE).strip()
+    try:
+        parsed = json.loads(cleaned_json)
+        if not isinstance(parsed, dict) or not isinstance(parsed.get("patches"), list):
+            raise ValueError("Invalid fact-check JSON structure")
+    except Exception as exc:
+        logger.warning("Medical fact-check returned invalid JSON (%s).", exc)
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_on_error",
+            "changed": False,
+            "model": used_model,
+            "patches_applied": 0,
+            "issues_found": [],
+        }
+
+    candidate = original
+    patches_applied = 0
+    issues_found: list[dict[str, str]] = []
+    for patch in parsed["patches"][:10]:
+        if not isinstance(patch, dict):
+            continue
+        find_txt = str(patch.get("find") or "")
+        repl_txt = str(patch.get("replace") or "")
+        if not find_txt or find_txt == repl_txt:
+            continue
+        pos = candidate.find(find_txt)
+        if pos != -1:
+            candidate = candidate[:pos] + repl_txt + candidate[pos + len(find_txt) :]
+            patches_applied += 1
+            issues_found.append(
+                {
+                    "severity": str(patch.get("severity") or "moderate"),
+                    "rationale": str(patch.get("rationale") or "")[:200],
+                }
+            )
+
+    ratio = len(candidate) / max(1, len(original))
+    if not candidate or ratio < 0.85 or ratio > 1.20:
+        return lecture_text, {
+            "ran": True,
+            "status": "fallback_truncated",
+            "changed": False,
+            "model": used_model,
+            "patches_applied": 0,
+            "issues_found": [],
+        }
+
+    return candidate, {
+        "ran": True,
+        "status": "ok",
+        "changed": candidate.strip() != original,
+        "model": used_model,
+        "patches_applied": patches_applied,
+        "issues_found": issues_found,
     }
 
 
@@ -1537,8 +1773,10 @@ def _generate_segment_v5_unified(
     model_name: str = FULL_FLASH_MODELS[0],
     ledger: dict[str, list[str]] | None = None,
     enable_grounding_audit: bool = True,
+    quality_tier: str | None = None,
+    enable_medical_fact_check: bool | None = None,
 ) -> dict[str, Any]:
-    """Generate a segment via the v5.0 Unified Clinical Educator (Depth-Aware Two-Layer Grounding + High Thinking)."""
+    """Generate a segment via the v5/v6 Unified Clinical Educator (Depth-Aware Two-Layer Grounding + High Thinking)."""
     seg = plan["segments"][seg_index]
     epistemic_mode = normalize_epistemic_mode(seg.get("epistemic_mode"))
     assigned_headings = [str(h).strip() for h in (seg.get("assigned_headings") or []) if str(h).strip()]
@@ -1551,11 +1789,16 @@ def _generate_segment_v5_unified(
     grounding_mode = str(plan.get("grounding_mode") or preset["grounding_mode"])
     stage_cfg = STAGE_MODEL_CONFIG.get(f"educator_{depth_key}", STAGE_MODEL_CONFIG["educator_standard"])
     thinking_level = str(stage_cfg.get("thinking_level") or preset.get("thinking_level") or "MEDIUM")
+    tier = resolve_quality_tier(quality_tier)
 
-    # In deep mode, try Gemini Pro first when user is on default Flash chain, seamlessly falling back to Flash HIGH
+    # In deep mode, preserve default PRO_MODELS routing; in production_frontier, allow Frontier provider override
     educator_target_model = model_name
     if depth_key == "deep" and preset.get("prefer_pro") and model_name in FULL_FLASH_MODELS:
         educator_target_model = PRO_MODELS[0]
+    if tier == "production_frontier":
+        educator_target_model = resolve_production_model(
+            f"educator_{depth_key}", educator_target_model, quality_tier=tier
+        )
 
     system_instruction = _build_v5_educator_system_instruction(depth_key, epistemic_mode)
     educator_system_chars = len(system_instruction)
@@ -1661,6 +1904,30 @@ def _generate_segment_v5_unified(
             "patches_applied": 0,
         }
 
+    run_fact_check = (
+        enable_medical_fact_check
+        if enable_medical_fact_check is not None
+        else bool(QUALITY_TIERS[tier]["enable_medical_fact_check_default"])
+    )
+    if run_fact_check:
+        fc_pref = used_model if used_model in FULL_FLASH_MODELS else FULL_FLASH_MODELS[0]
+        lecture, medical_fact_check = verify_medical_accuracy(
+            lecture,
+            seg.get("source_excerpt", ""),
+            api_key,
+            preferred_model=fc_pref,
+            quality_tier=tier,
+        )
+    else:
+        medical_fact_check = {
+            "ran": False,
+            "status": "skipped",
+            "changed": False,
+            "model": "",
+            "patches_applied": 0,
+            "issues_found": [],
+        }
+
     orator_val = validate_orator_stage(lecture, {}, target_words)
     if orator_val["status"] in ("warn", "fail"):
         logger.warning(
@@ -1679,8 +1946,11 @@ def _generate_segment_v5_unified(
         "epistemic_mode": epistemic_mode,
         "depth_key": depth_key,
         "grounding_mode": grounding_mode,
+        "quality_tier": tier,
+        "ip_clean": True,
         "thinking_level": thinking_level,
         "grounding_audit": grounding_audit,
+        "medical_fact_check": medical_fact_check,
         "thinking": thinking,
         "lecture": lecture,
         "word_count": len(lecture.split()),
@@ -1704,8 +1974,10 @@ def generate_segment(
     ledger: dict[str, list[str]] | None = None,
     enable_grounding_audit: bool = True,
     pipeline_mode: str = "v5_unified",
+    quality_tier: str | None = None,
+    enable_medical_fact_check: bool | None = None,
 ) -> dict[str, Any]:
-    """Generate a lecture segment (default: v5.0 Unified Clinical Educator; optional: v4_decoupled for A/B testing)."""
+    """Generate a lecture segment (default: v5/v6 Unified Clinical Educator; optional: v4_decoupled)."""
     if pipeline_mode != "v4_decoupled":
         return _generate_segment_v5_unified(
             plan=plan,
@@ -1715,6 +1987,8 @@ def generate_segment(
             model_name=model_name,
             ledger=ledger,
             enable_grounding_audit=enable_grounding_audit,
+            quality_tier=quality_tier,
+            enable_medical_fact_check=enable_medical_fact_check,
         )
 
     seg = plan["segments"][seg_index]
