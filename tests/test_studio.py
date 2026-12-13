@@ -9,9 +9,12 @@ from pathlib import Path
 import pymupdf
 import pytest
 
+from src.studio import audio_prep as ap
+from src.studio import fact_checker_v2 as fc2
 from src.studio import lecture_engine as le
 from src.studio import pdf_parser as pp
 from src.studio import stage_validators as sv
+from src.studio import step0_blueprint as s0
 from src.studio import tts_engine as te
 
 
@@ -216,3 +219,134 @@ def test_clean_core_educator_auditor_and_medical_fact_checker(monkeypatch):
     fixed, fc_meta = le.verify_medical_accuracy(draft, "Triamcinolone", "k1")
     assert "A-ring reductases" in fixed and "11β-HSD2" not in fixed
     assert fc_meta["patches_applied"] == 1
+
+
+def test_v6_lean_brain_budget_and_5gram_ip_gate():
+    grams = s0._extract_corpus_5grams(s0.DATA_DIR)
+    for lens in sorted(s0.VALID_LENSES):
+        brain, breakdown = s0.load_v6_lean_brain(lens)
+        assert breakdown["total_bytes"] <= 8500
+        res = s0.check_5gram_ip_leakage(brain, corpus_5grams=grams)
+        assert res["passed"] is True and res["match_count"] == 0
+
+    # Synthetic overlap from a non-holdout transcript must fail the 5-gram IP gate
+    sample_file = next((s0.DATA_DIR / "phase4_all_arabic" / "raw_transcripts").glob("*.json"))
+    segs = json.loads(sample_file.read_text(encoding="utf-8")).get("segments") or []
+    leaked_excerpt = next((s["text"] for s in segs if len(str(s.get("text", "")).split()) >= 7), "")
+    assert leaked_excerpt
+    leak_res = s0.check_5gram_ip_leakage(leaked_excerpt, corpus_5grams=grams)
+    assert leak_res["passed"] is False and leak_res["match_count"] >= 1
+
+
+def test_step0_validator_and_scoped_projector():
+    blueprint = {
+        "meta": {
+            "epistemic_lens": "mechanistic_deductive",
+            "master_spine": "Nephron Na+ handling predicts efficacy and electrolyte losses.",
+            "opening_anchors": [{"concept": "Filtration vs Reabsorption", "why_first": "Baseline first", "time_budget_sec": 60}],
+        },
+        "visual_canvas_map": [
+            {"seg_id": "seg_01", "page": 6, "type": "pathway", "printed_labels_verified": ["NKCC2"], "verbal_frame": "Follow thick ascending limb.", "confidence": "high"},
+            {"seg_id": "seg_02", "page": 11, "type": "table", "printed_labels_verified": ["NCC"], "verbal_frame": "Blur on arrow.", "confidence": "low_blur"},
+        ],
+        "compression_directives": [
+            {"seg_id": "seg_01", "heading": "Loop Diuretics", "grouping_axes": "Site + potency", "must_name_exam_exceptions": ["Ethacrynic acid"]}
+        ],
+        "hook_ledger": [
+            {"hook_id": "H1", "open_in_seg": "seg_01", "payoff_in_seg": "seg_02", "paradox": "Why hypokalemia occurs despite K+ not being the main target?"}
+        ],
+        "segments": [
+            {"seg_id": "seg_01", "pages": [6, 7], "owned_headings": ["Loop Diuretics"], "stop_before_heading": "Thiazides"},
+            {"seg_id": "seg_02", "pages": [8, 11], "owned_headings": ["Thiazides", "K-Sparing"], "stop_before_heading": ""},
+        ],
+    }
+    val = s0.validate_step0_blueprint(blueprint)
+    assert val["valid"] is True
+
+    b1 = s0.project_brief(blueprint, "seg_01", prior_segments_texts=[])
+    assert "opening_anchors" in b1
+    assert "Thiazides" in b1["forbidden_future_headings"]
+    assert b1["hook_directives"][0]["instruction"].startswith("PLANT HOOK NOW")
+
+    prior = ["بص بقى الفكرة كلها هنا واضحة. بص بقى لما نقفل القناة دي."]
+    b2 = s0.project_brief(blueprint, "seg_02", prior_segments_texts=prior)
+    assert "opening_anchors" not in b2
+    assert b2["hook_directives"][0]["instruction"].startswith("CLOSE HOOK NOW")
+    assert "بص بقى" in b2["used_openers_banlist"]
+    assert "blur_guard" in b2["visual_canvas"][0]
+
+
+def test_fact_checker_v2_verify_or_prune_and_dual_framing():
+    ok_down, why = fc2.anti_downgrade_guard("يسبب Striae واضحة", "يسبب Stretch marks واضحة")
+    assert ok_down is False and why.startswith("lay_downgrade")
+
+    ok_acr, why_acr = fc2.anti_downgrade_guard("يحفز PEPCK في الكبد", "يحفز Phosphoenolpyruvate Carboxykinase في الكبد")
+    assert ok_acr is False and why_acr.startswith("acronym_overexpanded")
+
+    tier_a = fc2.format_dual_framing("A", pdf_intervention="Steroids", emergency="Anaphylactic shock", modern_first_line="IM Epinephrine")
+    tier_b = fc2.format_dual_framing("B", pdf_term="Chlorothiazide", pdf_role="First-line", modern_term="Chlorthalidone", causal_reason="longer half-life")
+    assert "المنقذ الأول والوحيد" in tier_a and "IM Epinephrine" in tier_a
+    assert "سؤال الـ MCQ" in tier_b and "guidelines" in tier_b
+
+    script = "الكورتيزون يسبب Striae ويُعطى Hydrocortisone في الصدمة. ومعلومة زائدة غير مؤكدة تقول إنه يرفع B12."
+    fixed, rpt = fc2.apply_fact_check_verdicts(
+        script,
+        [
+            {"status": "VERIFIED_CONTRADICTION", "evidence_quote": "Katzung p.4", "find": "Striae", "replace": "Stretch marks"},
+            {"status": "DUAL_FRAME_TIER_A", "anchor_span": "في الصدمة.", "template_args": {"pdf_intervention": "Hydrocortisone", "emergency": "Anaphylactic shock", "modern_first_line": "IM Epinephrine"}},
+            {"status": "UNVERIFIED_L2_ADDED", "action": "prune", "find": "ومعلومة زائدة غير مؤكدة تقول إنه يرفع B12."},
+        ],
+    )
+    assert "Striae" in fixed  # blocked by anti_downgrade_guard
+    assert "IM Epinephrine" in fixed
+    assert "يرفع B12" not in fixed
+    assert rpt["pruned_count"] == 1 and rpt["dual_framed_count"] == 1 and rpt["halt_tts"] is False
+
+
+def test_stage25_audio_prep_and_room_tone_stitching(tmp_path: Path, monkeypatch):
+    raw = (
+        "<pedagogical_thinking>خطط فقط</pedagogical_thinking>\n"
+        "<fouda_lecture>إنزيم 11β-HSD2 بيحمي الـCortisol في Type II، وضغط 140/90 mmHg بيقلل معدل الضرر. "
+        "I think I see [P_MICRO] ده مهم جداً. [P_SECTION] بعدها بندي Furosemide IV أو PO.</fouda_lecture>"
+    )
+    clean_txt, tts_txt, meta = ap.build_clean_and_tts_scripts(raw)
+    assert "[P_" not in clean_txt and "11β-HSD2" in clean_txt
+    assert "eleven beta H S D two" in tts_txt
+    assert "Type two" in tts_txt and "I think I see" in tts_txt  # standalone I untouched!
+    assert "140 على 90" in tts_txt
+    assert "ال Cortisol" in tts_txt and "الـCortisol" not in tts_txt
+    assert "بِيْقِلّ" not in tts_txt and "مُعَدَّل" in tts_txt  # homograph diacritized without final اعراب
+    assert "intravenous" in tts_txt and "oral" in tts_txt
+
+    chunks = ap.parse_pause_budgeted_chunks(tts_txt, min_words=5, max_words=25)
+    assert len(chunks) >= 2
+    assert all("[P_" not in c["text"] for c in chunks)
+
+    # Verify stitch_chunks_with_room_tone uses anoisesrc pink room tone + LRA=8
+    import math
+    n = 12000
+    pcm_data = struct.pack("<" + "h" * n, *(int(12000 * math.sin(2 * math.pi * 440 * i / 24000)) for i in range(n)))
+    mp3_1 = tmp_path / "c1.mp3"
+    mp3_2 = tmp_path / "c2.mp3"
+    wav_1 = tmp_path / "c1.wav"
+    with wave.open(str(wav_1), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(24000)
+        wf.writeframes(pcm_data)
+    te._encode_wav_to_mp3(wav_1, mp3_1)
+    mp3_2.write_bytes(mp3_1.read_bytes())
+
+    recorded_cmds: list[list[str]] = []
+    real_run = subprocess.run
+
+    def spy_run(cmd, *args, **kwargs):
+        recorded_cmds.append([str(x) for x in cmd])
+        return real_run(cmd, *args, **kwargs)
+
+    monkeypatch.setattr(te.subprocess, "run", spy_run)
+    stitched = tmp_path / "stitched.mp3"
+    te.stitch_chunks_with_room_tone([(mp3_1, 600), (mp3_2, 950)], stitched, lra=8)
+    assert stitched.exists() and stitched.stat().st_size > 1000
+    joined_cmds = " ".join(" ".join(c) for c in recorded_cmds)
+    assert "anoisesrc" in joined_cmds and "loudnorm=I=-16:TP=-1.5:LRA=8" in joined_cmds

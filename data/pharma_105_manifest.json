@@ -1,0 +1,1306 @@
+{
+  "version": "pharma_105_v1",
+  "total_lectures": 105,
+  "excluded_count": 20,
+  "split_counts": {
+    "holdout": 16,
+    "train": 85,
+    "dev": 4
+  },
+  "chapter_counts": {
+    "ch01_general": 8,
+    "ch02_ans": 15,
+    "ch03_diuretics": 5,
+    "ch04_autacoids": 8,
+    "ch05_cardio": 14,
+    "ch06_blood": 4,
+    "ch07_respiratory": 3,
+    "ch08_git": 7,
+    "ch09_endocrine": 10,
+    "ch10_cns": 14,
+    "ch11_antimicrobial": 17
+  },
+  "holdout_ids": [
+    "-xJMgm81A-A",
+    "3JtQfThOjU8",
+    "6Ut_DMOIQ_0",
+    "6vZsakEUdpA",
+    "9AQJa709ABo",
+    "9SRM9RKla8M",
+    "EwWyc28FtSQ",
+    "G-XYAkm7U7E",
+    "H8rE8wl2Ybw",
+    "M6QQMmk4BRE",
+    "N0tPfozwFzc",
+    "ZrP707wUwoI",
+    "jCVw_OwZHwE",
+    "zR8ifcdivlY",
+    "z_io5g8OYxg",
+    "zrqaJ7yJOOc"
+  ],
+  "dev_ids": [
+    "31sPXCuMfu8",
+    "DuhRAY3Wuq0",
+    "WPOX5nsAqf8",
+    "mdUqhak8I3E"
+  ],
+  "lectures": [
+    {
+      "video_id": "6Ut_DMOIQ_0",
+      "title": "General Principles of Pharmacology (Ar) - 09 - Adverse drug reactions",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 2754.0,
+      "word_count": 6626,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/6Ut_DMOIQ_0.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "nRagbNAoPs4",
+      "title": "General Principles of Pharmacology (Ar) - 02 - Drug receptors and binding",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2317.0,
+      "word_count": 4741,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/nRagbNAoPs4.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "TCTqm0BJoUI",
+      "title": "General Principles of Pharmacology (Ar) - 03 - variation in drug response - Part-1",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2608.0,
+      "word_count": 5857,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/TCTqm0BJoUI.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "FMKbgoKwbSc",
+      "title": "General Principles of Pharmacology (Ar) - 04 - variation in drug response - Part-2",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2227.0,
+      "word_count": 5087,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/FMKbgoKwbSc.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "zZYHZKfreCA",
+      "title": "General Principles of Pharmacology (Ar) - 05 - Drug absorption and the pKa",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 2841.0,
+      "word_count": 6519,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/zZYHZKfreCA.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "ChO26oWdR_w",
+      "title": "General Principles of Pharmacology (Ar) - 06 - Drug distribution",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1926.0,
+      "word_count": 4443,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/ChO26oWdR_w.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "P76lBKe7S0w",
+      "title": "General Principles of Pharmacology (Ar) - 07 - Drug metabolism",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3044.0,
+      "word_count": 6621,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/P76lBKe7S0w.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "NV5uiC7tt6o",
+      "title": "General Principles of Pharmacology (Ar) - 08 - Drug elimination",
+      "true_chapter": "ch01_general",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 3529.0,
+      "word_count": 8314,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/NV5uiC7tt6o.json",
+      "book_pdf": "data/phase2_multichapter/book/01_Chapter_01_General_Principles.pdf"
+    },
+    {
+      "video_id": "H8rE8wl2Ybw",
+      "title": "Autonomic Pharmacology (Ar) - Lec 06 - Alpha adrenergic blockers",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "holdout",
+      "split": "holdout",
+      "duration_sec": 2720.0,
+      "word_count": 6089,
+      "raw_transcript_path": "data/holdout/raw_transcripts/H8rE8wl2Ybw.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "zR8ifcdivlY",
+      "title": "Autonomic Pharmacology (Ar) - Lec 13 - Muscarinic blockers",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 3447.0,
+      "word_count": 7565,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/zR8ifcdivlY.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "2rsFkNBmkfw",
+      "title": "ANS Pharmacology [01] Review of Physiology | Enhanced Quality",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "pilot_ch02",
+      "split": "train",
+      "duration_sec": 1761.0,
+      "word_count": 3518,
+      "raw_transcript_path": "data/pilot_ch02/raw_transcripts/2rsFkNBmkfw.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "i9pZcPXgtFo",
+      "title": "ANS Pharmacology [02] Review of Physiology | Enhanced Quality",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "pilot_ch02",
+      "split": "train",
+      "duration_sec": 1778.0,
+      "word_count": 3548,
+      "raw_transcript_path": "data/pilot_ch02/raw_transcripts/i9pZcPXgtFo.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "VluAFc8S1fM",
+      "title": "ANS Pharmacology [03] Adrenergic Receptors | Enhanced Quality",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "pilot_ch02",
+      "split": "train",
+      "duration_sec": 2173.0,
+      "word_count": 4982,
+      "raw_transcript_path": "data/pilot_ch02/raw_transcripts/VluAFc8S1fM.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "vvwf7eJ09yU",
+      "title": "ANS Pharmacology [04] Epinephrine | Enhanced Quality",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "pilot_ch02",
+      "split": "train",
+      "duration_sec": 4097.0,
+      "word_count": 9076,
+      "raw_transcript_path": "data/pilot_ch02/raw_transcripts/vvwf7eJ09yU.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "kcFQQv0nqDA",
+      "title": "Autonomic Pharmacology (Ar) - Lec 04 - Other direct-acting sympathomimetics",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "pilot_ch02",
+      "split": "train",
+      "duration_sec": 4198.0,
+      "word_count": 9395,
+      "raw_transcript_path": "data/pilot_ch02/raw_transcripts/kcFQQv0nqDA.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "qS_wgYel4qE",
+      "title": "Autonomic Pharmacology (Ar) - Lec 05 - Amphetamine and Ephedrine",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1817.0,
+      "word_count": 4062,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/qS_wgYel4qE.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "P4uAzjcRnnE",
+      "title": "Autonomic Pharmacology (Ar) - Lec 07 - Ergot alkaloids",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2706.0,
+      "word_count": 5851,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/P4uAzjcRnnE.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "wv3uVn4n23Q",
+      "title": "Autonomic Pharmacology (Ar) - Lec 08 - Beta adrenergic blockers - Part-1",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2805.0,
+      "word_count": 6461,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/wv3uVn4n23Q.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "o2zjQWbmb94",
+      "title": "Autonomic Pharmacology (Ar) - Lec 09 - Beta adrenergic blockers - part-2",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2818.0,
+      "word_count": 6528,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/o2zjQWbmb94.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "RqYHuOBIezA",
+      "title": "Autonomic Pharmacology (Ar) - Lec 10 - Adrenergic Neuron blockers",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1494.0,
+      "word_count": 3340,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/RqYHuOBIezA.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "RA-tnlp8ysw",
+      "title": "Autonomic Pharmacology (Ar) - Lec 11 - Direct parasympathomimetics",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2369.0,
+      "word_count": 5138,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/RA-tnlp8ysw.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "u4PjId38MyY",
+      "title": "Autonomic Pharmacology (Ar) - Lec 12 - Indirect parasympathomimetics",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3124.0,
+      "word_count": 6909,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/u4PjId38MyY.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "_hpj133InUA",
+      "title": "Autonomic Pharmacology (Ar) - Lec 14 - Neuromuscular blockers (NMBs)",
+      "true_chapter": "ch02_ans",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2621.0,
+      "word_count": 6201,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/_hpj133InUA.json",
+      "book_pdf": "data/pilot_ch02/book/02_Chapter_02_Autonomic_Pharmacology.pdf"
+    },
+    {
+      "video_id": "mdUqhak8I3E",
+      "title": "Renal Pharmacology (Ar) - 02 - Loop diuretics and thiazides",
+      "true_chapter": "ch03_diuretics",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "dev",
+      "duration_sec": 3980.0,
+      "word_count": 8447,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/mdUqhak8I3E.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/03_Chapter_03_Diuretic_Agents_and_Volume_Balance.pdf"
+    },
+    {
+      "video_id": "z_io5g8OYxg",
+      "title": "Renal Pharmacology (Ar) - 05 - Fluid & electrolyte replacement",
+      "true_chapter": "ch03_diuretics",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 2905.0,
+      "word_count": 6567,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/z_io5g8OYxg.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/03_Chapter_03_Diuretic_Agents_and_Volume_Balance.pdf"
+    },
+    {
+      "video_id": "8m_CEaRnwVI",
+      "title": "Renal Pharmacology (Ar) - 01 - Review of physiology and pathophysiology",
+      "true_chapter": "ch03_diuretics",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "train",
+      "duration_sec": 2492.0,
+      "word_count": 5082,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/8m_CEaRnwVI.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/03_Chapter_03_Diuretic_Agents_and_Volume_Balance.pdf"
+    },
+    {
+      "video_id": "lXp-smNY9C0",
+      "title": "Renal Pharmacology (Ar) - 03 - K sparing and less commonly used diuretics",
+      "true_chapter": "ch03_diuretics",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "train",
+      "duration_sec": 2731.0,
+      "word_count": 6164,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/lXp-smNY9C0.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/03_Chapter_03_Diuretic_Agents_and_Volume_Balance.pdf"
+    },
+    {
+      "video_id": "mT2tVJVZjmg",
+      "title": "Renal Pharmacology (Ar) - 04 - The use of diuretics in different edematous conditions",
+      "true_chapter": "ch03_diuretics",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1631.0,
+      "word_count": 3641,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/mT2tVJVZjmg.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/03_Chapter_03_Diuretic_Agents_and_Volume_Balance.pdf"
+    },
+    {
+      "video_id": "EwWyc28FtSQ",
+      "title": "Lecture 08 (Ar) - Drug therapy of gout",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 3844.0,
+      "word_count": 8950,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/EwWyc28FtSQ.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "Ya0VYy9lSqc",
+      "title": "Autacoids (Ar) - 01- Histamine and H1 blockers",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3958.0,
+      "word_count": 8980,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/Ya0VYy9lSqc.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "dhkekr09iV8",
+      "title": "Autacoids (Ar) - 02- Serotonin - kinines - endothelins - purines",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3103.0,
+      "word_count": 6920,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/dhkekr09iV8.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "N3ViU5z9J1o",
+      "title": "Autacoids (Ar) - 03 - Prostaglandins, TXA2, leukotrienes",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 3486.0,
+      "word_count": 8245,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/N3ViU5z9J1o.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "lB1TVA-8pA0",
+      "title": "Autacoids (Ar) - 04 - Aspirin and NSAIDs (Part 1)",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3889.0,
+      "word_count": 8356,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/lB1TVA-8pA0.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "47-AUdJ327s",
+      "title": "Autacoids (Ar) - 05 - Aspirin and NSAIDs (Part 2)",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2843.0,
+      "word_count": 6297,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/47-AUdJ327s.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "S8DzfS-BhIU",
+      "title": "Lecture 06 (Ar) - Acute rheumatic fever",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2789.0,
+      "word_count": 6545,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/S8DzfS-BhIU.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "YHs73MnL8ro",
+      "title": "Lecture 07 (Ar) - Drugs used for rheumatoid arthritis",
+      "true_chapter": "ch04_autacoids",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2378.0,
+      "word_count": 5403,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/YHs73MnL8ro.json",
+      "book_pdf": "data/phase2_multichapter/book/04_Chapter_04_Autacoids_and_Antiinflammatory_Drugs.pdf"
+    },
+    {
+      "video_id": "DuhRAY3Wuq0",
+      "title": "Cardiovascular Pharmacology (Ar) - 13 - Anti-arrhythmic drugs (Part-1)",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "dev",
+      "duration_sec": 3515.0,
+      "word_count": 7930,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/DuhRAY3Wuq0.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "6vZsakEUdpA",
+      "title": "Cardiovascular Pharmacology (Ar) - 07 - Ischemic heart dis - Organic nitrates",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 2797.0,
+      "word_count": 6636,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/6vZsakEUdpA.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "9AQJa709ABo",
+      "title": "Cardiovascular Pharmacology (Ar) - 12 - Management of shock and PVD",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 2582.0,
+      "word_count": 5903,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/9AQJa709ABo.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "3IPriWe0pIM",
+      "title": "Cardiovascular Pharmacology (Ar) - 01 - Therapy of hypertension",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3357.0,
+      "word_count": 7665,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/3IPriWe0pIM.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "Gc13IlkS5L8",
+      "title": "Cardiovascular Pharmacology (Ar) - 02 - Calcium channel blockers",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4308.0,
+      "word_count": 9899,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/Gc13IlkS5L8.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "JNrI_bFzOZ8",
+      "title": "Cardiovascular Pharmacology (Ar) - 03 - ACEIs (Part-1)",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2723.0,
+      "word_count": 5851,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/JNrI_bFzOZ8.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "DYhWpcBGKX4",
+      "title": "Cardiovascular Pharmacology (Ar) - 04 - ACEIs (Part-2)",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2541.0,
+      "word_count": 5736,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/DYhWpcBGKX4.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "nIPb0NGZu1A",
+      "title": "Cardiovascular Pharmacology (Ar) - 05 - 2nd line antihypertensive drugs",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3714.0,
+      "word_count": 8208,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/nIPb0NGZu1A.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "c39hWgCDiU4",
+      "title": "Cardiovascular Pharmacology (Ar) - 06 - Ischemic heart disease pathophysiology",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 2318.0,
+      "word_count": 5576,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/c39hWgCDiU4.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "40v9J3QBPZs",
+      "title": "Cardiovascular Pharmacology (Ar) - 08 - Other antianginal drugs and AMI",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3861.0,
+      "word_count": 9066,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/40v9J3QBPZs.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "OqwlF3BlGo4",
+      "title": "Cardiovascular Pharmacology (Ar) - 10 - Congestive heart failure - Cardiac glycosides",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 5682.0,
+      "word_count": 12961,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/OqwlF3BlGo4.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "ZN-yeBaG50s",
+      "title": "Cardiovascular Pharmacology (Ar) - 11 - Congestive heart failure - Other drugs",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3226.0,
+      "word_count": 7388,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/ZN-yeBaG50s.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "-rlt0t-OhOI",
+      "title": "Cardiovascular Pharmacology (Ar) - 14 - Anti-arrhythmic drugs (Part-2)",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4752.0,
+      "word_count": 10630,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/-rlt0t-OhOI.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "xV-sM9XSLlE",
+      "title": "Cardiovascular Pharmacology (Ar)- 09 - Congestive heart failure - Pathophysiology",
+      "true_chapter": "ch05_cardio",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 2482.0,
+      "word_count": 5940,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/xV-sM9XSLlE.json",
+      "book_pdf": "data/phase2_multichapter/book/05_Chapter_05_Cardiovascular_Pharmacology.pdf"
+    },
+    {
+      "video_id": "N0tPfozwFzc",
+      "title": "Pharmacology of Blood (Ar): Fibrinolytics (Thrombolytics)",
+      "true_chapter": "ch06_blood",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "holdout",
+      "duration_sec": 1530.0,
+      "word_count": 3753,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/N0tPfozwFzc.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/06_Chapter_06_Pharmacology_of_the_Blood.pdf"
+    },
+    {
+      "video_id": "IfvK9rG1HuU",
+      "title": "Pharmacology of Blood (Ar) - Anticoagulants",
+      "true_chapter": "ch06_blood",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "train",
+      "duration_sec": 3674.0,
+      "word_count": 9182,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/IfvK9rG1HuU.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/06_Chapter_06_Pharmacology_of_the_Blood.pdf"
+    },
+    {
+      "video_id": "815ebVbCWrE",
+      "title": "Pharmacology of the Blood (Ar) - Lec 02: Therapy of hyperlipidemia (Part 2: Lipid-lowering agents)",
+      "true_chapter": "ch06_blood",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2526.0,
+      "word_count": 5343,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/815ebVbCWrE.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/06_Chapter_06_Pharmacology_of_the_Blood.pdf"
+    },
+    {
+      "video_id": "6Ah1jyT-Ug0",
+      "title": "Pharmacology of the Blood - Lec 01: Therapy of hyperlipidemia (Part 1: Physiology and biochemistry)",
+      "true_chapter": "ch06_blood",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "train",
+      "duration_sec": 3232.0,
+      "word_count": 6942,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/6Ah1jyT-Ug0.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/06_Chapter_06_Pharmacology_of_the_Blood.pdf"
+    },
+    {
+      "video_id": "9SRM9RKla8M",
+      "title": "Respiratory Pharmacology (Ar) - 01 - Therapy of bronchial asthma",
+      "true_chapter": "ch07_respiratory",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 7044.0,
+      "word_count": 15397,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/9SRM9RKla8M.json",
+      "book_pdf": "data/phase2_multichapter/book/07_Chapter_07_Respiratory_Pharmacology.pdf"
+    },
+    {
+      "video_id": "zrqaJ7yJOOc",
+      "title": "Respiratory Pharmacology (Ar) - 03 - ABG and Oxygen Therapy",
+      "true_chapter": "ch07_respiratory",
+      "source_bucket": "phase2_multichapter",
+      "split": "holdout",
+      "duration_sec": 1990.0,
+      "word_count": 4073,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/zrqaJ7yJOOc.json",
+      "book_pdf": "data/phase2_multichapter/book/07_Chapter_07_Respiratory_Pharmacology.pdf"
+    },
+    {
+      "video_id": "M6QQMmk4BRE",
+      "title": "Respiratory Pharmacology (Ar) -02- Therapy of cough",
+      "true_chapter": "ch07_respiratory",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 3186.0,
+      "word_count": 7021,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/M6QQMmk4BRE.json",
+      "book_pdf": "data/phase2_multichapter/book/07_Chapter_07_Respiratory_Pharmacology.pdf"
+    },
+    {
+      "video_id": "jCVw_OwZHwE",
+      "title": "GIT Pharmacology - Lec 07 - Antiemetic Drugs",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 3191.0,
+      "word_count": 7092,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/jCVw_OwZHwE.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "_fsCTzWQDw8",
+      "title": "GIT Pharmacology (Ar) - 01 - Therapy of peptic ulcer disease",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "train",
+      "duration_sec": 6986.0,
+      "word_count": 15746,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/_fsCTzWQDw8.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "2fqmDv_UlnA",
+      "title": "GIT Pharmacology (Ar) - 03 - Hepatic encephalopathy and variceal bleeding",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase3_fouda_remaining",
+      "split": "train",
+      "duration_sec": 2285.0,
+      "word_count": 4968,
+      "raw_transcript_path": "data/phase3_fouda_remaining/raw_transcripts/2fqmDv_UlnA.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "CX-kJ8GNNf4",
+      "title": "GIT Pharmacology (Ar) - 04 - Therapy of constipation",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2664.0,
+      "word_count": 5818,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/CX-kJ8GNNf4.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "VHNA9xPOPnc",
+      "title": "GIT Pharmacology (Ar) - 05 - Therapy of Diarrhea",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3802.0,
+      "word_count": 7959,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/VHNA9xPOPnc.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "fFRQ5DwKCdw",
+      "title": "GIT Pharmacology (Ar) - Lec 06: GIT motility (PPT lecture)",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4172.0,
+      "word_count": 9787,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/fFRQ5DwKCdw.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "Nd9v-hb3ZD8",
+      "title": "GIT Pharmacology (Ar) -02 - Therapy of gastroesophageal reflux disease (GERD)",
+      "true_chapter": "ch08_git",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3470.0,
+      "word_count": 7287,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/Nd9v-hb3ZD8.json",
+      "book_pdf": "data/phase3_fouda_remaining/book/08_Chapter_08_Gastrointestinal_Pharmacology.pdf"
+    },
+    {
+      "video_id": "31sPXCuMfu8",
+      "title": "Endocrine Pharmacology (Ar) - Lec 05: Glucocorticoids (Part 1)",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase2_multichapter",
+      "split": "dev",
+      "duration_sec": 3206.0,
+      "word_count": 6660,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/31sPXCuMfu8.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "G-XYAkm7U7E",
+      "title": "Endocrine Pharmacology (Ar) - 04 - Thyroid gland",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 6505.0,
+      "word_count": 14179,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/G-XYAkm7U7E.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "ZA32WmpEYHw",
+      "title": "Endocrine Pharmacology (Ar) - 01 - Diabetes mellitus - Part 1- Insulin",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 7350.0,
+      "word_count": 16478,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/ZA32WmpEYHw.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "a1ePHxf0Wak",
+      "title": "Endocrine Pharmacology (Ar) - 02 - Diabetes mellitus - Part 2- Oral antidiabetic drugs",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4525.0,
+      "word_count": 9774,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/a1ePHxf0Wak.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "1W4cvafmAQA",
+      "title": "Endocrine Pharmacology (Ar) - Lec 06: Glucocorticoids (Part 2)",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2986.0,
+      "word_count": 6566,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/1W4cvafmAQA.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "-GHo8frYZzU",
+      "title": "Endocrine Pharmacology (Ar) -03- Diabetes mellitus - Part 3: Diabetic complications",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2482.0,
+      "word_count": 5261,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/-GHo8frYZzU.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "DbXL_C0VfvY",
+      "title": "Pharmacology of Sex Hormones - Lec 07 (Part 1): Physiology of Menstrual Cycle",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 1873.0,
+      "word_count": 4323,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/DbXL_C0VfvY.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "5i2ZwhHg5Tk",
+      "title": "Pharmacology of Sex Hormones - Lec 08 (Part 2): Estrogen, Progestins, and Hormonal Contraceptives",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3844.0,
+      "word_count": 8956,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/5i2ZwhHg5Tk.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "GspoxGmrWAc",
+      "title": "Pharmacology of Sex Hormones - Lec 09 (Part 3): Anti-estrogens and Anti-progesterone",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1539.0,
+      "word_count": 3652,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/GspoxGmrWAc.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "F5nSBb6uRXw",
+      "title": "Pharmacology of Sex Hormones - Lec 10 (Part 4): Androgen - Anabolic Steroids - Anti-androgens",
+      "true_chapter": "ch09_endocrine",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1304.0,
+      "word_count": 2953,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/F5nSBb6uRXw.json",
+      "book_pdf": "data/phase2_multichapter/book/09_Chapter_09_Endocrine_Pharmacology.pdf"
+    },
+    {
+      "video_id": "3JtQfThOjU8",
+      "title": "CNS Pharmacology (Ar) - Lec 14: Local anesthetics",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 2979.0,
+      "word_count": 6913,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/3JtQfThOjU8.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "ZrP707wUwoI",
+      "title": "CNS Pharmacology (Ar) -05- Antiparkinsonian drugs",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 2959.0,
+      "word_count": 6812,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/ZrP707wUwoI.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "xLxlI8lEha0",
+      "title": "CNS Pharmacology (Ar) - 02 - Opioid analgesics (Part 2)",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3726.0,
+      "word_count": 8342,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/xLxlI8lEha0.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "oF-QOk8BJSg",
+      "title": "CNS Pharmacology (Ar) - 03 - Analgesic-antipyretic drugs",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1533.0,
+      "word_count": 3392,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/oF-QOk8BJSg.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "nS33iE4lnno",
+      "title": "CNS Pharmacology (Ar) - 04 - Antipsychotic drugs",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2327.0,
+      "word_count": 5187,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/nS33iE4lnno.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "Ce1qwd6aWkE",
+      "title": "CNS Pharmacology (Ar) - Lec 06 - Sedative-hypnotics (Part 1)",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4554.0,
+      "word_count": 10582,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/Ce1qwd6aWkE.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "vHHg9Cqg9hk",
+      "title": "CNS Pharmacology (Ar) - Lec 07 - Sedative-hypnotics (Part 2)",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1872.0,
+      "word_count": 4396,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/vHHg9Cqg9hk.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "10D-NZH-_Tw",
+      "title": "CNS Pharmacology (Ar) - Lec 08: Therapy of epilepsy (Part 1): Pathophysiology and clinical aspects",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 4012.0,
+      "word_count": 9109,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/10D-NZH-_Tw.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "KMC4t2Du1Zo",
+      "title": "CNS Pharmacology (Ar) - Lec 09: Therapy of epilepsy (Part 2): First gen antiepileptic drugs",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3581.0,
+      "word_count": 7928,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/KMC4t2Du1Zo.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "jpcfsE87NXk",
+      "title": "CNS Pharmacology (Ar) - Lec 10: Therapy of epilepsy (Part 3): Second gen antiepileptic drugs",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2231.0,
+      "word_count": 4985,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/jpcfsE87NXk.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "oxS_uk8iWEA",
+      "title": "CNS Pharmacology (Ar) - Lec 11: Antidepressant Drugs",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4389.0,
+      "word_count": 9712,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/oxS_uk8iWEA.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "6G-PnZEuY8c",
+      "title": "CNS Pharmacology (Ar) - Lec 13 - General Anesthetics",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4756.0,
+      "word_count": 10254,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/6G-PnZEuY8c.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "t4dBdtzHXaE",
+      "title": "CNS Pharmacology (Ar) -01 - Opioid analgesics (Part 1)",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 5956.0,
+      "word_count": 13016,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/t4dBdtzHXaE.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "0gYlb5V8jDk",
+      "title": "CNS Pharmacology - Lec 12: Pharmacotherapy of Alzheimer's disease (Ar)",
+      "true_chapter": "ch10_cns",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3153.0,
+      "word_count": 7370,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/0gYlb5V8jDk.json",
+      "book_pdf": "data/phase2_multichapter/book/10_Chapter_10_CNS_Pharmacology.pdf"
+    },
+    {
+      "video_id": "WPOX5nsAqf8",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 03: Cephalosporins, Monobactams, and Carbapenems",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase2_multichapter",
+      "split": "dev",
+      "duration_sec": 2711.0,
+      "word_count": 5765,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/WPOX5nsAqf8.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "-xJMgm81A-A",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 10: Fluoroquinolones",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "holdout",
+      "duration_sec": 3683.0,
+      "word_count": 8178,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/-xJMgm81A-A.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "rmYCTq58gSc",
+      "title": "Antimicrobial Chemotherapy (Ar) - Lecture 08: Tetracyclines",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3815.0,
+      "word_count": 8086,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/rmYCTq58gSc.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "Q38xdzKLVvw",
+      "title": "Antimicrobial Chemotherapy (Ar) : Lecture 13: Management of Urinary Tract Infection",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase2_multichapter",
+      "split": "train",
+      "duration_sec": 3447.0,
+      "word_count": 7780,
+      "raw_transcript_path": "data/phase2_multichapter/raw_transcripts/Q38xdzKLVvw.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "073RBrUJ23Q",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 04: Glycopeptide Antibiotics",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2197.0,
+      "word_count": 4578,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/073RBrUJ23Q.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "qA-7VP3f2zQ",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 05: Aminoglycosides",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3547.0,
+      "word_count": 7267,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/qA-7VP3f2zQ.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "0cN5H7IcgQY",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 06: Macrolides",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3287.0,
+      "word_count": 6508,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/0cN5H7IcgQY.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "R5hGT8G189o",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 07: Lincosamides (Clindamycin)",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2446.0,
+      "word_count": 5313,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/R5hGT8G189o.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "W5yAow0u_3w",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 09: Chloramphenicol",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2207.0,
+      "word_count": 4632,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/W5yAow0u_3w.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "uguZOzhXQhs",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 11: Sulfonamides",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3249.0,
+      "word_count": 6432,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/uguZOzhXQhs.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "zdtxFID8vsI",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 12: Metronidazole",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2338.0,
+      "word_count": 5028,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/zdtxFID8vsI.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "TeZny8Zkyvk",
+      "title": "Antimicrobial chemotherapy (Ar) - 01- An introduction",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 4690.0,
+      "word_count": 10407,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/TeZny8Zkyvk.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "UeBZ9DQJCoI",
+      "title": "Antimicrobial chemotherapy (Ar) - 02 - Penicillin",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 5210.0,
+      "word_count": 11333,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/UeBZ9DQJCoI.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "d9dqBFLkKsE",
+      "title": "Antiviral Chemotherapy - Part 1: virus structure and life cycle",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 3343.0,
+      "word_count": 7630,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/d9dqBFLkKsE.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "Hev9G9Cpkv4",
+      "title": "Antiviral Chemotherapy - Part 2: Treatment of HIV",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1425.0,
+      "word_count": 3159,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/Hev9G9Cpkv4.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "xXhfuN3ORJM",
+      "title": "Antiviral Chemotherapy - Part 3: Treatment of HCV and HBV",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 2035.0,
+      "word_count": 4287,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/xXhfuN3ORJM.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    },
+    {
+      "video_id": "oQtBZe1ukrQ",
+      "title": "Antiviral Chemotherapy - Part 4: treatment of herpes and influenza viruses",
+      "true_chapter": "ch11_antimicrobial",
+      "source_bucket": "phase4_all_arabic",
+      "split": "train",
+      "duration_sec": 1034.0,
+      "word_count": 2209,
+      "raw_transcript_path": "data/phase4_all_arabic/raw_transcripts/oQtBZe1ukrQ.json",
+      "book_pdf": "data/phase2_multichapter/book/11_Chapter_11_Antimicrobial_Drugs.pdf"
+    }
+  ],
+  "excluded": [
+    {
+      "video_id": "1-Ulyp73XaA",
+      "reason": "cancer_short_topic_no_book_section",
+      "title": "Short topics: Tyrosine kinase inhibitors"
+    },
+    {
+      "video_id": "1UYFdZ6-LHc",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Cancer chemotherapy (Ar): Lec 02 - Anticancer agents  (Part 1)"
+    },
+    {
+      "video_id": "4gwOm-PuR0U",
+      "reason": "immunomodulatory_no_book_section_in_ch06",
+      "title": "Pharmacology of Blood (Ar) - Immunomodulatory Agents"
+    },
+    {
+      "video_id": "6dX6M-zb1-w",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Growth Factors and Cancer"
+    },
+    {
+      "video_id": "7kueifZEW-I",
+      "reason": "older_duplicate_of_VluAFc8S1fM",
+      "title": "Autonomic Pharmacology (Ar) - Lec 02 - Adrenergic Receptors"
+    },
+    {
+      "video_id": "b-ekiHiQhIk",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Oncogenes"
+    },
+    {
+      "video_id": "byvnvC3bX4Q",
+      "reason": "older_duplicate_of_i9pZcPXgtFo",
+      "title": "Autonomic Pharmacology (Ar) - Lec 01 Part 2 -Review of physiology"
+    },
+    {
+      "video_id": "FMOH__LUUI8",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Cancer chemotherapy (Ar): Lec 01 - Pathophysiology and Key Concepts"
+    },
+    {
+      "video_id": "FrALjV7A-sE",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics - The cell cycle"
+    },
+    {
+      "video_id": "H7wpTBTCw68",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Hormonal antagonists in cancer therapy"
+    },
+    {
+      "video_id": "HnXx4bZvDtA",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Monoclonal antibodies in cancer therapy"
+    },
+    {
+      "video_id": "iGvj_RnaID8",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Cancer chemotherapy (Ar): Lec 04 - PD-1/PD-L1 (immune checkpoint) inhibitors: Dostarlimab"
+    },
+    {
+      "video_id": "INPjl5ekWJU",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Anticancer Cytotoxic antibiotics"
+    },
+    {
+      "video_id": "kw5TuOHGzPY",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Anticancer alkylating agents"
+    },
+    {
+      "video_id": "NIseGv1jZCw",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics - The hallmarks of cancer"
+    },
+    {
+      "video_id": "pnuaO-6S4KM",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Short topics: Telomeres and Cancer"
+    },
+    {
+      "video_id": "vwXHnJznAjE",
+      "reason": "older_duplicate_of_vvwf7eJ09yU",
+      "title": "Autonomic Pharmacology (Ar) - Lec 03 - Epinephrine"
+    },
+    {
+      "video_id": "w0Gl6beGJ0w",
+      "reason": "ch12_cancer_no_book_pdf",
+      "title": "Cancer chemotherapy (Ar): Lec 03 - Anticancer agents  (Part 2)"
+    },
+    {
+      "video_id": "wFwJolhI6Z0",
+      "reason": "cancer_short_topic_no_book_section",
+      "title": "Short topics: Antimetabolites"
+    },
+    {
+      "video_id": "WrHuN0hSNEA",
+      "reason": "older_duplicate_of_2rsFkNBmkfw",
+      "title": "Autonomic Pharmacology (Ar) - Lec 01 Part 1 - Review of physiology"
+    }
+  ]
+}

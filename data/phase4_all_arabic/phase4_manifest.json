@@ -1,0 +1,1018 @@
+{
+  "phase": "phase4_all_arabic",
+  "excluded_already_transcribed_count": 25,
+  "total_videos": 101,
+  "total_hours": 81.36,
+  "videos": [
+    {
+      "video_id": "BNUO9HQ3LOw",
+      "duration": 4446,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 01 - Drug receptors and binding",
+      "order": 1,
+      "split": "train",
+      "audio_drive_name": "BNUO9HQ3LOw.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "nRagbNAoPs4",
+      "duration": 2317,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 02 - Drug receptors and binding",
+      "order": 2,
+      "split": "train",
+      "audio_drive_name": "nRagbNAoPs4.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "TCTqm0BJoUI",
+      "duration": 2608,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 03 - variation in drug response - Part-1",
+      "order": 3,
+      "split": "train",
+      "audio_drive_name": "TCTqm0BJoUI.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "FMKbgoKwbSc",
+      "duration": 2227,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 04 - variation in drug response - Part-2",
+      "order": 4,
+      "split": "train",
+      "audio_drive_name": "FMKbgoKwbSc.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "ChO26oWdR_w",
+      "duration": 1926,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 06 - Drug distribution",
+      "order": 5,
+      "split": "train",
+      "audio_drive_name": "ChO26oWdR_w.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "P76lBKe7S0w",
+      "duration": 3044,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 07 - Drug metabolism",
+      "order": 6,
+      "split": "train",
+      "audio_drive_name": "P76lBKe7S0w.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "6Ut_DMOIQ_0",
+      "duration": 2754,
+      "chapter_key": "ch01_general",
+      "title": "General Principles of Pharmacology (Ar) - 09 - Adverse drug reactions",
+      "order": 7,
+      "split": "train",
+      "audio_drive_name": "6Ut_DMOIQ_0.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "S8DzfS-BhIU",
+      "duration": 2789,
+      "chapter_key": "ch01_general",
+      "title": "Lecture 06 (Ar) - Acute rheumatic fever",
+      "order": 8,
+      "split": "train",
+      "audio_drive_name": "S8DzfS-BhIU.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "YHs73MnL8ro",
+      "duration": 2378,
+      "chapter_key": "ch01_general",
+      "title": "Lecture 07 (Ar) - Drugs used for rheumatoid arthritis",
+      "order": 9,
+      "split": "train",
+      "audio_drive_name": "YHs73MnL8ro.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "wFwJolhI6Z0",
+      "duration": 972,
+      "chapter_key": "ch01_general",
+      "title": "Short topics: Antimetabolites",
+      "order": 10,
+      "split": "train",
+      "audio_drive_name": "wFwJolhI6Z0.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "1-Ulyp73XaA",
+      "duration": 499,
+      "chapter_key": "ch01_general",
+      "title": "Short topics: Tyrosine kinase inhibitors",
+      "order": 11,
+      "split": "train",
+      "audio_drive_name": "1-Ulyp73XaA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول General Principles: Pharmacokinetics, Absorption, pKa, Bioavailability, Volume of distribution, Metabolism, CYP450, Half-life, Agonist, Antagonist, Potency, Efficacy."
+    },
+    {
+      "video_id": "WrHuN0hSNEA",
+      "duration": 1789,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 01 Part 1 - Review of physiology",
+      "order": 12,
+      "split": "train",
+      "audio_drive_name": "WrHuN0hSNEA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "byvnvC3bX4Q",
+      "duration": 1783,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 01 Part 2 -Review of physiology",
+      "order": 13,
+      "split": "train",
+      "audio_drive_name": "byvnvC3bX4Q.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "7kueifZEW-I",
+      "duration": 2179,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 02 - Adrenergic Receptors",
+      "order": 14,
+      "split": "train",
+      "audio_drive_name": "7kueifZEW-I.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "vwXHnJznAjE",
+      "duration": 4112,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 03 - Epinephrine",
+      "order": 15,
+      "split": "train",
+      "audio_drive_name": "vwXHnJznAjE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "qS_wgYel4qE",
+      "duration": 1817,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 05 - Amphetamine and Ephedrine",
+      "order": 16,
+      "split": "train",
+      "audio_drive_name": "qS_wgYel4qE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "P4uAzjcRnnE",
+      "duration": 2706,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 07 - Ergot alkaloids",
+      "order": 17,
+      "split": "train",
+      "audio_drive_name": "P4uAzjcRnnE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "wv3uVn4n23Q",
+      "duration": 2805,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 08 - Beta adrenergic blockers - Part-1",
+      "order": 18,
+      "split": "train",
+      "audio_drive_name": "wv3uVn4n23Q.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "o2zjQWbmb94",
+      "duration": 2818,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 09 - Beta adrenergic blockers - part-2",
+      "order": 19,
+      "split": "train",
+      "audio_drive_name": "o2zjQWbmb94.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "RqYHuOBIezA",
+      "duration": 1494,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 10 - Adrenergic Neuron blockers",
+      "order": 20,
+      "split": "train",
+      "audio_drive_name": "RqYHuOBIezA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "RA-tnlp8ysw",
+      "duration": 2369,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 11 - Direct parasympathomimetics",
+      "order": 21,
+      "split": "train",
+      "audio_drive_name": "RA-tnlp8ysw.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "u4PjId38MyY",
+      "duration": 3124,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 12 - Indirect parasympathomimetics",
+      "order": 22,
+      "split": "train",
+      "audio_drive_name": "u4PjId38MyY.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "zR8ifcdivlY",
+      "duration": 3447,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 13 - Muscarinic blockers",
+      "order": 23,
+      "split": "train",
+      "audio_drive_name": "zR8ifcdivlY.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "_hpj133InUA",
+      "duration": 2621,
+      "chapter_key": "ch02_ans",
+      "title": "Autonomic Pharmacology (Ar) - Lec 14 - Neuromuscular blockers (NMBs)",
+      "order": 24,
+      "split": "train",
+      "audio_drive_name": "_hpj133InUA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autonomic Nervous System: Cholinergic, Muscarinic, Nicotinic, Atropine, Adrenergic, Alpha, Beta, Norepinephrine, Epinephrine, Prazosin, Propranolol."
+    },
+    {
+      "video_id": "mT2tVJVZjmg",
+      "duration": 1631,
+      "chapter_key": "ch03_diuretics",
+      "title": "Renal Pharmacology (Ar) - 04 - The use of diuretics in different edematous conditions",
+      "order": 25,
+      "split": "train",
+      "audio_drive_name": "mT2tVJVZjmg.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Diuretics & Renal Pharmacology: Carbonic anhydrase, Loop diuretics, Furosemide, Thiazides, Hydrochlorothiazide, Potassium-sparing, Spironolactone, Mannitol, Nephron."
+    },
+    {
+      "video_id": "z_io5g8OYxg",
+      "duration": 2905,
+      "chapter_key": "ch03_diuretics",
+      "title": "Renal Pharmacology (Ar) - 05 - Fluid & electrolyte replacement",
+      "order": 26,
+      "split": "train",
+      "audio_drive_name": "z_io5g8OYxg.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Diuretics & Renal Pharmacology: Carbonic anhydrase, Loop diuretics, Furosemide, Thiazides, Hydrochlorothiazide, Potassium-sparing, Spironolactone, Mannitol, Nephron."
+    },
+    {
+      "video_id": "Ya0VYy9lSqc",
+      "duration": 3958,
+      "chapter_key": "ch04_autacoids",
+      "title": "Autacoids (Ar) - 01- Histamine and H1 blockers",
+      "order": 27,
+      "split": "train",
+      "audio_drive_name": "Ya0VYy9lSqc.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autacoids & Anti-inflammatory: Histamine, Antihistamines, Serotonin, Prostaglandins, Leukotrienes, NSAIDs, Aspirin, COX-1, COX-2, Gout, Colchicine, Allopurinol."
+    },
+    {
+      "video_id": "dhkekr09iV8",
+      "duration": 3103,
+      "chapter_key": "ch04_autacoids",
+      "title": "Autacoids (Ar) - 02- Serotonin - kinines - endothelins - purines",
+      "order": 28,
+      "split": "train",
+      "audio_drive_name": "dhkekr09iV8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autacoids & Anti-inflammatory: Histamine, Antihistamines, Serotonin, Prostaglandins, Leukotrienes, NSAIDs, Aspirin, COX-1, COX-2, Gout, Colchicine, Allopurinol."
+    },
+    {
+      "video_id": "lB1TVA-8pA0",
+      "duration": 3889,
+      "chapter_key": "ch04_autacoids",
+      "title": "Autacoids (Ar) - 04 - Aspirin and NSAIDs (Part 1)",
+      "order": 29,
+      "split": "train",
+      "audio_drive_name": "lB1TVA-8pA0.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autacoids & Anti-inflammatory: Histamine, Antihistamines, Serotonin, Prostaglandins, Leukotrienes, NSAIDs, Aspirin, COX-1, COX-2, Gout, Colchicine, Allopurinol."
+    },
+    {
+      "video_id": "47-AUdJ327s",
+      "duration": 2843,
+      "chapter_key": "ch04_autacoids",
+      "title": "Autacoids (Ar) - 05 - Aspirin and NSAIDs (Part 2)",
+      "order": 30,
+      "split": "train",
+      "audio_drive_name": "47-AUdJ327s.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autacoids & Anti-inflammatory: Histamine, Antihistamines, Serotonin, Prostaglandins, Leukotrienes, NSAIDs, Aspirin, COX-1, COX-2, Gout, Colchicine, Allopurinol."
+    },
+    {
+      "video_id": "EwWyc28FtSQ",
+      "duration": 3844,
+      "chapter_key": "ch04_autacoids",
+      "title": "Lecture 08 (Ar) - Drug therapy of gout",
+      "order": 31,
+      "split": "train",
+      "audio_drive_name": "EwWyc28FtSQ.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Autacoids & Anti-inflammatory: Histamine, Antihistamines, Serotonin, Prostaglandins, Leukotrienes, NSAIDs, Aspirin, COX-1, COX-2, Gout, Colchicine, Allopurinol."
+    },
+    {
+      "video_id": "3IPriWe0pIM",
+      "duration": 3357,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 01 - Therapy of hypertension",
+      "order": 32,
+      "split": "train",
+      "audio_drive_name": "3IPriWe0pIM.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "JNrI_bFzOZ8",
+      "duration": 2723,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 03 - ACEIs (Part-1)",
+      "order": 33,
+      "split": "train",
+      "audio_drive_name": "JNrI_bFzOZ8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "DYhWpcBGKX4",
+      "duration": 2541,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 04 - ACEIs (Part-2)",
+      "order": 34,
+      "split": "train",
+      "audio_drive_name": "DYhWpcBGKX4.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "nIPb0NGZu1A",
+      "duration": 3714,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 05 - 2nd line antihypertensive drugs",
+      "order": 35,
+      "split": "train",
+      "audio_drive_name": "nIPb0NGZu1A.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "6vZsakEUdpA",
+      "duration": 2797,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 07 - Ischemic heart dis - Organic nitrates",
+      "order": 36,
+      "split": "train",
+      "audio_drive_name": "6vZsakEUdpA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "40v9J3QBPZs",
+      "duration": 3861,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 08 - Other antianginal drugs and AMI",
+      "order": 37,
+      "split": "train",
+      "audio_drive_name": "40v9J3QBPZs.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "OqwlF3BlGo4",
+      "duration": 5682,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 10 - Congestive heart failure - Cardiac glycosides",
+      "order": 38,
+      "split": "train",
+      "audio_drive_name": "OqwlF3BlGo4.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "ZN-yeBaG50s",
+      "duration": 3226,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 11 - Congestive heart failure - Other drugs",
+      "order": 39,
+      "split": "train",
+      "audio_drive_name": "ZN-yeBaG50s.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "9AQJa709ABo",
+      "duration": 2582,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 12 - Management of shock and PVD",
+      "order": 40,
+      "split": "train",
+      "audio_drive_name": "9AQJa709ABo.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "DuhRAY3Wuq0",
+      "duration": 3515,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 13 - Anti-arrhythmic drugs (Part-1)",
+      "order": 41,
+      "split": "train",
+      "audio_drive_name": "DuhRAY3Wuq0.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "-rlt0t-OhOI",
+      "duration": 4752,
+      "chapter_key": "ch05_cardio",
+      "title": "Cardiovascular Pharmacology (Ar) - 14 - Anti-arrhythmic drugs (Part-2)",
+      "order": 42,
+      "split": "train",
+      "audio_drive_name": "-rlt0t-OhOI.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cardiovascular Pharmacology: Hypertension, ACE inhibitors, ARBs, Calcium channel blockers, Heart failure, Digoxin, Antiarrhythmics, Angina, Nitrates."
+    },
+    {
+      "video_id": "4gwOm-PuR0U",
+      "duration": 3536,
+      "chapter_key": "ch06_blood",
+      "title": "Pharmacology of Blood (Ar) - Immunomodulatory Agents",
+      "order": 43,
+      "split": "train",
+      "audio_drive_name": "4gwOm-PuR0U.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Blood & Hematology Pharmacology: Anticoagulants, Heparin, Warfarin, Antiplatelets, Aspirin, Clopidogrel, Fibrinolytics, Anemia, Hyperlipidemia, Statins."
+    },
+    {
+      "video_id": "815ebVbCWrE",
+      "duration": 2526,
+      "chapter_key": "ch06_blood",
+      "title": "Pharmacology of the Blood (Ar) - Lec 02: Therapy of hyperlipidemia (Part 2: Lipid-lowering agents)",
+      "order": 44,
+      "split": "train",
+      "audio_drive_name": "815ebVbCWrE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Blood & Hematology Pharmacology: Anticoagulants, Heparin, Warfarin, Antiplatelets, Aspirin, Clopidogrel, Fibrinolytics, Anemia, Hyperlipidemia, Statins."
+    },
+    {
+      "video_id": "9SRM9RKla8M",
+      "duration": 7044,
+      "chapter_key": "ch07_respiratory",
+      "title": "Respiratory Pharmacology (Ar) - 01 - Therapy of bronchial asthma",
+      "order": 45,
+      "split": "train",
+      "audio_drive_name": "9SRM9RKla8M.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Respiratory Pharmacology: Bronchial asthma, Beta-2 agonists, Salbutamol, Inhaled corticosteroids, Theophylline, Leukotriene modifiers, Cough."
+    },
+    {
+      "video_id": "M6QQMmk4BRE",
+      "duration": 3186,
+      "chapter_key": "ch07_respiratory",
+      "title": "Respiratory Pharmacology (Ar) -02- Therapy of cough",
+      "order": 46,
+      "split": "train",
+      "audio_drive_name": "M6QQMmk4BRE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Respiratory Pharmacology: Bronchial asthma, Beta-2 agonists, Salbutamol, Inhaled corticosteroids, Theophylline, Leukotriene modifiers, Cough."
+    },
+    {
+      "video_id": "CX-kJ8GNNf4",
+      "duration": 2664,
+      "chapter_key": "ch08_git",
+      "title": "GIT Pharmacology (Ar) - 04 - Therapy of constipation",
+      "order": 47,
+      "split": "train",
+      "audio_drive_name": "CX-kJ8GNNf4.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول GIT Pharmacology: Peptic ulcer, Proton pump inhibitors, Omeprazole, H2 blockers, Antacids, Antiemetics, Ondansetron, Motility, Laxatives, Antidiarrheals."
+    },
+    {
+      "video_id": "VHNA9xPOPnc",
+      "duration": 3802,
+      "chapter_key": "ch08_git",
+      "title": "GIT Pharmacology (Ar) - 05 - Therapy of Diarrhea",
+      "order": 48,
+      "split": "train",
+      "audio_drive_name": "VHNA9xPOPnc.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول GIT Pharmacology: Peptic ulcer, Proton pump inhibitors, Omeprazole, H2 blockers, Antacids, Antiemetics, Ondansetron, Motility, Laxatives, Antidiarrheals."
+    },
+    {
+      "video_id": "fFRQ5DwKCdw",
+      "duration": 4172,
+      "chapter_key": "ch08_git",
+      "title": "GIT Pharmacology (Ar) - Lec 06: GIT motility (PPT lecture)",
+      "order": 49,
+      "split": "train",
+      "audio_drive_name": "fFRQ5DwKCdw.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول GIT Pharmacology: Peptic ulcer, Proton pump inhibitors, Omeprazole, H2 blockers, Antacids, Antiemetics, Ondansetron, Motility, Laxatives, Antidiarrheals."
+    },
+    {
+      "video_id": "Nd9v-hb3ZD8",
+      "duration": 3470,
+      "chapter_key": "ch08_git",
+      "title": "GIT Pharmacology (Ar) -02 - Therapy of gastroesophageal reflux disease (GERD)",
+      "order": 50,
+      "split": "train",
+      "audio_drive_name": "Nd9v-hb3ZD8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول GIT Pharmacology: Peptic ulcer, Proton pump inhibitors, Omeprazole, H2 blockers, Antacids, Antiemetics, Ondansetron, Motility, Laxatives, Antidiarrheals."
+    },
+    {
+      "video_id": "jCVw_OwZHwE",
+      "duration": 3191,
+      "chapter_key": "ch08_git",
+      "title": "GIT Pharmacology - Lec 07 - Antiemetic Drugs",
+      "order": 51,
+      "split": "train",
+      "audio_drive_name": "jCVw_OwZHwE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول GIT Pharmacology: Peptic ulcer, Proton pump inhibitors, Omeprazole, H2 blockers, Antacids, Antiemetics, Ondansetron, Motility, Laxatives, Antidiarrheals."
+    },
+    {
+      "video_id": "Gc13IlkS5L8",
+      "duration": 4308,
+      "chapter_key": "ch09_endocrine",
+      "title": "Cardiovascular Pharmacology (Ar) - 02 - Calcium channel blockers",
+      "order": 52,
+      "split": "train",
+      "audio_drive_name": "Gc13IlkS5L8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "ZA32WmpEYHw",
+      "duration": 7350,
+      "chapter_key": "ch09_endocrine",
+      "title": "Endocrine Pharmacology (Ar) - 01 - Diabetes mellitus - Part 1- Insulin",
+      "order": 53,
+      "split": "train",
+      "audio_drive_name": "ZA32WmpEYHw.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "a1ePHxf0Wak",
+      "duration": 4525,
+      "chapter_key": "ch09_endocrine",
+      "title": "Endocrine Pharmacology (Ar) - 02 - Diabetes mellitus - Part 2- Oral antidiabetic drugs",
+      "order": 54,
+      "split": "train",
+      "audio_drive_name": "a1ePHxf0Wak.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "G-XYAkm7U7E",
+      "duration": 6505,
+      "chapter_key": "ch09_endocrine",
+      "title": "Endocrine Pharmacology (Ar) - 04 - Thyroid gland",
+      "order": 55,
+      "split": "train",
+      "audio_drive_name": "G-XYAkm7U7E.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "1W4cvafmAQA",
+      "duration": 2986,
+      "chapter_key": "ch09_endocrine",
+      "title": "Endocrine Pharmacology (Ar) - Lec 06: Glucocorticoids (Part 2)",
+      "order": 56,
+      "split": "train",
+      "audio_drive_name": "1W4cvafmAQA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "-GHo8frYZzU",
+      "duration": 2482,
+      "chapter_key": "ch09_endocrine",
+      "title": "Endocrine Pharmacology (Ar) -03- Diabetes mellitus - Part 3: Diabetic complications",
+      "order": 57,
+      "split": "train",
+      "audio_drive_name": "-GHo8frYZzU.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "5i2ZwhHg5Tk",
+      "duration": 3844,
+      "chapter_key": "ch09_endocrine",
+      "title": "Pharmacology of Sex Hormones - Lec 08 (Part 2): Estrogen, Progestins, and Hormonal Contraceptives",
+      "order": 58,
+      "split": "train",
+      "audio_drive_name": "5i2ZwhHg5Tk.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "GspoxGmrWAc",
+      "duration": 1539,
+      "chapter_key": "ch09_endocrine",
+      "title": "Pharmacology of Sex Hormones - Lec 09 (Part 3): Anti-estrogens and Anti-progesterone",
+      "order": 59,
+      "split": "train",
+      "audio_drive_name": "GspoxGmrWAc.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "F5nSBb6uRXw",
+      "duration": 1304,
+      "chapter_key": "ch09_endocrine",
+      "title": "Pharmacology of Sex Hormones - Lec 10 (Part 4): Androgen - Anabolic Steroids - Anti-androgens",
+      "order": 60,
+      "split": "train",
+      "audio_drive_name": "F5nSBb6uRXw.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Endocrine Pharmacology: Diabetes, Insulin, Metformin, Sulfonylureas, Thyroid, Glucocorticoids, Cortisol, Estrogen, Progestins, Androgens, Osteoporosis."
+    },
+    {
+      "video_id": "xLxlI8lEha0",
+      "duration": 3726,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - 02 - Opioid analgesics (Part 2)",
+      "order": 61,
+      "split": "train",
+      "audio_drive_name": "xLxlI8lEha0.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "oF-QOk8BJSg",
+      "duration": 1533,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - 03 - Analgesic-antipyretic drugs",
+      "order": 62,
+      "split": "train",
+      "audio_drive_name": "oF-QOk8BJSg.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "nS33iE4lnno",
+      "duration": 2327,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - 04 - Antipsychotic drugs",
+      "order": 63,
+      "split": "train",
+      "audio_drive_name": "nS33iE4lnno.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "Ce1qwd6aWkE",
+      "duration": 4554,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 06 - Sedative-hypnotics (Part 1)",
+      "order": 64,
+      "split": "train",
+      "audio_drive_name": "Ce1qwd6aWkE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "vHHg9Cqg9hk",
+      "duration": 1872,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 07 - Sedative-hypnotics (Part 2)",
+      "order": 65,
+      "split": "train",
+      "audio_drive_name": "vHHg9Cqg9hk.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "KMC4t2Du1Zo",
+      "duration": 3581,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 09: Therapy of epilepsy (Part 2): First gen antiepileptic drugs",
+      "order": 66,
+      "split": "train",
+      "audio_drive_name": "KMC4t2Du1Zo.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "jpcfsE87NXk",
+      "duration": 2231,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 10: Therapy of epilepsy (Part 3): Second gen antiepileptic drugs",
+      "order": 67,
+      "split": "train",
+      "audio_drive_name": "jpcfsE87NXk.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "oxS_uk8iWEA",
+      "duration": 4389,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 11: Antidepressant Drugs",
+      "order": 68,
+      "split": "train",
+      "audio_drive_name": "oxS_uk8iWEA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "6G-PnZEuY8c",
+      "duration": 4756,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 13 - General Anesthetics",
+      "order": 69,
+      "split": "train",
+      "audio_drive_name": "6G-PnZEuY8c.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "3JtQfThOjU8",
+      "duration": 2979,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) - Lec 14: Local anesthetics",
+      "order": 70,
+      "split": "train",
+      "audio_drive_name": "3JtQfThOjU8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "t4dBdtzHXaE",
+      "duration": 5956,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) -01 - Opioid analgesics (Part 1)",
+      "order": 71,
+      "split": "train",
+      "audio_drive_name": "t4dBdtzHXaE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "ZrP707wUwoI",
+      "duration": 2959,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology (Ar) -05- Antiparkinsonian drugs",
+      "order": 72,
+      "split": "train",
+      "audio_drive_name": "ZrP707wUwoI.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "0gYlb5V8jDk",
+      "duration": 3153,
+      "chapter_key": "ch10_cns",
+      "title": "CNS Pharmacology - Lec 12: Pharmacotherapy of Alzheimer's disease (Ar)",
+      "order": 73,
+      "split": "train",
+      "audio_drive_name": "0gYlb5V8jDk.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول CNS Pharmacology: Sedative-hypnotics, Benzodiazepines, Antiepileptics, Antidepressants, SSRIs, Antipsychotics, Parkinson, Opioids, General anesthetics, Local anesthetics, Alzheimer."
+    },
+    {
+      "video_id": "rmYCTq58gSc",
+      "duration": 3815,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar) - Lecture 08: Tetracyclines",
+      "order": 74,
+      "split": "train",
+      "audio_drive_name": "rmYCTq58gSc.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "073RBrUJ23Q",
+      "duration": 2197,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 04: Glycopeptide Antibiotics",
+      "order": 75,
+      "split": "train",
+      "audio_drive_name": "073RBrUJ23Q.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "qA-7VP3f2zQ",
+      "duration": 3547,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 05: Aminoglycosides",
+      "order": 76,
+      "split": "train",
+      "audio_drive_name": "qA-7VP3f2zQ.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "0cN5H7IcgQY",
+      "duration": 3287,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 06: Macrolides",
+      "order": 77,
+      "split": "train",
+      "audio_drive_name": "0cN5H7IcgQY.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "R5hGT8G189o",
+      "duration": 2446,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 07: Lincosamides (Clindamycin)",
+      "order": 78,
+      "split": "train",
+      "audio_drive_name": "R5hGT8G189o.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "W5yAow0u_3w",
+      "duration": 2207,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 09: Chloramphenicol",
+      "order": 79,
+      "split": "train",
+      "audio_drive_name": "W5yAow0u_3w.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "-xJMgm81A-A",
+      "duration": 3683,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 10: Fluoroquinolones",
+      "order": 80,
+      "split": "train",
+      "audio_drive_name": "-xJMgm81A-A.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "uguZOzhXQhs",
+      "duration": 3249,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 11: Sulfonamides",
+      "order": 81,
+      "split": "train",
+      "audio_drive_name": "uguZOzhXQhs.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "zdtxFID8vsI",
+      "duration": 2338,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial Chemotherapy (Ar): Lecture 12: Metronidazole",
+      "order": 82,
+      "split": "train",
+      "audio_drive_name": "zdtxFID8vsI.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "TeZny8Zkyvk",
+      "duration": 4690,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial chemotherapy (Ar) - 01- An introduction",
+      "order": 83,
+      "split": "train",
+      "audio_drive_name": "TeZny8Zkyvk.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "UeBZ9DQJCoI",
+      "duration": 5210,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antimicrobial chemotherapy (Ar) - 02 - Penicillin",
+      "order": 84,
+      "split": "train",
+      "audio_drive_name": "UeBZ9DQJCoI.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "d9dqBFLkKsE",
+      "duration": 3343,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antiviral Chemotherapy - Part 1: virus structure and life cycle",
+      "order": 85,
+      "split": "train",
+      "audio_drive_name": "d9dqBFLkKsE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "Hev9G9Cpkv4",
+      "duration": 1425,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antiviral Chemotherapy - Part 2: Treatment of HIV",
+      "order": 86,
+      "split": "train",
+      "audio_drive_name": "Hev9G9Cpkv4.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "xXhfuN3ORJM",
+      "duration": 2035,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antiviral Chemotherapy - Part 3: Treatment of HCV and HBV",
+      "order": 87,
+      "split": "train",
+      "audio_drive_name": "xXhfuN3ORJM.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "oQtBZe1ukrQ",
+      "duration": 1034,
+      "chapter_key": "ch11_antimicrobial",
+      "title": "Antiviral Chemotherapy - Part 4: treatment of herpes and influenza viruses",
+      "order": 88,
+      "split": "train",
+      "audio_drive_name": "oQtBZe1ukrQ.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Antimicrobial & Antiviral Chemotherapy: Penicillins, Cephalosporins, Beta-lactamase, Macrolides, Aminoglycosides, Fluoroquinolones, Tetracyclines, Antituberculosis, Antivirals, HIV, HCV, Antifungals."
+    },
+    {
+      "video_id": "FMOH__LUUI8",
+      "duration": 3794,
+      "chapter_key": "ch12_cancer",
+      "title": "Cancer chemotherapy (Ar): Lec 01 - Pathophysiology and Key Concepts",
+      "order": 89,
+      "split": "train",
+      "audio_drive_name": "FMOH__LUUI8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "1UYFdZ6-LHc",
+      "duration": 2630,
+      "chapter_key": "ch12_cancer",
+      "title": "Cancer chemotherapy (Ar): Lec 02 - Anticancer agents  (Part 1)",
+      "order": 90,
+      "split": "train",
+      "audio_drive_name": "1UYFdZ6-LHc.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "w0Gl6beGJ0w",
+      "duration": 2443,
+      "chapter_key": "ch12_cancer",
+      "title": "Cancer chemotherapy (Ar): Lec 03 - Anticancer agents  (Part 2)",
+      "order": 91,
+      "split": "train",
+      "audio_drive_name": "w0Gl6beGJ0w.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "iGvj_RnaID8",
+      "duration": 1948,
+      "chapter_key": "ch12_cancer",
+      "title": "Cancer chemotherapy (Ar): Lec 04 - PD-1/PD-L1 (immune checkpoint) inhibitors: Dostarlimab",
+      "order": 92,
+      "split": "train",
+      "audio_drive_name": "iGvj_RnaID8.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "FrALjV7A-sE",
+      "duration": 1135,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics - The cell cycle",
+      "order": 93,
+      "split": "train",
+      "audio_drive_name": "FrALjV7A-sE.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "NIseGv1jZCw",
+      "duration": 458,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics - The hallmarks of cancer",
+      "order": 94,
+      "split": "train",
+      "audio_drive_name": "NIseGv1jZCw.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "INPjl5ekWJU",
+      "duration": 183,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Anticancer Cytotoxic antibiotics",
+      "order": 95,
+      "split": "train",
+      "audio_drive_name": "INPjl5ekWJU.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "kw5TuOHGzPY",
+      "duration": 1120,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Anticancer alkylating agents",
+      "order": 96,
+      "split": "train",
+      "audio_drive_name": "kw5TuOHGzPY.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "6dX6M-zb1-w",
+      "duration": 329,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Growth Factors and Cancer",
+      "order": 97,
+      "split": "train",
+      "audio_drive_name": "6dX6M-zb1-w.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "H7wpTBTCw68",
+      "duration": 638,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Hormonal antagonists in cancer therapy",
+      "order": 98,
+      "split": "train",
+      "audio_drive_name": "H7wpTBTCw68.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "HnXx4bZvDtA",
+      "duration": 438,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Monoclonal antibodies in cancer therapy",
+      "order": 99,
+      "split": "train",
+      "audio_drive_name": "HnXx4bZvDtA.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "b-ekiHiQhIk",
+      "duration": 276,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Oncogenes",
+      "order": 100,
+      "split": "train",
+      "audio_drive_name": "b-ekiHiQhIk.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    },
+    {
+      "video_id": "pnuaO-6S4KM",
+      "duration": 610,
+      "chapter_key": "ch12_cancer",
+      "title": "Short topics: Telomeres and Cancer",
+      "order": 101,
+      "split": "train",
+      "audio_drive_name": "pnuaO-6S4KM.opus",
+      "whisper_prompt": "محاضرة فارماكولوجي بالعربية والإنجليزية حول Cancer Chemotherapy: Cell cycle, Alkylating agents, Antimetabolites, Cytotoxic antibiotics, Monoclonal antibodies, Tyrosine kinase inhibitors, Checkpoint inhibitors, Hormonal antagonists."
+    }
+  ]
+}

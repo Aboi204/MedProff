@@ -1,42 +1,44 @@
 ---
 name: medproff-4tier-eval-lab
 description: >-
-  Use this skill when running the official 4-Tier Academic Comparison Pyramid
-  (Tier 1 deterministic gates, Tier 2 independent Frontier pedagogical & medical
-  accuracy audit, Tier 3 3-way closed-book student exam, Tier 4 stage attribution
-  and 5-minute film review) to benchmark MedProff against full expert lectures or
-  validate non-pharmacology generalization.
+  Use this skill when running the `v2026-Lean` Academic & Audio Eval Lab
+  (Gate 1/2 Student Testing, Tier 1 deterministic gates, De-Biased Double-Swapped
+  Pairwise Ranking with stripped `<pedagogical_thinking>`, StatPearls/OpenFDA
+  medical audit, and Post-MP3 Whisper/Acoustic QC).
 ---
 
-# MedProff 4-Tier Academic Eval Lab (Stages 3–6)
+# MedProff `v2026-Lean` Academic & Audio Eval Lab
 
-Objective, zero-sycophancy diagnostic protocol for measuring true pedagogical & medical mastery. Never use the generator model to grade itself; run Tiers 2–4 with independent Frontier reasoning.
+Objective, zero-sycophancy diagnostic protocol for measuring pedagogical mastery, non-pharmacology generalization, IP cleanliness, and real-world Egyptian audio intelligibility.
 
-## The 4 Tiers
+## Mandatory Pre-Eval Hygiene
+- **Strip `<pedagogical_thinking>` completely** before any LLM grading or human/pairwise ranking (`A/B` outputs must be indistinguishable pure spoken scripts).
+- **Double-Swapped Blind Pairwise Ranking:** Grade `(A vs B)` AND `(B vs A)` on the 4-lecture Multi-Specialty Dev Suite (`2 Pharma + 1 Anatomy + 1 Med/Surg`) to cancel position bias, plus reserve `5%` Claude quota as blind pairwise referee on contested pairs.
+- **Anti-Sycopancy Rule:** Never grade an output with the same prompt/persona that authored it without external ground truth (`PDF + StatPearls/OpenFDA` + student closed-book test).
 
-### Tier 1 — Hard Deterministic Gates (Pure Python)
-Run automated checks on the generated lecture:
-- **Page-Sync Heading Order:** Strictly monotonic heading progression matching the uploaded PDF (`100%`).
-- **Anti-Loop Isolation:** Zero cross-segment topic/table repetition (`0%`).
-- **Book Fact/Number Lock:** Verify every drug, threshold, number, and endpoint from the aligned book slice appears accurately.
-- **Oral Ergonomics:** Measure mean sentence length (`target 12–18w`) and `% sentences > 30 words` (`target < 15%`).
-- **Validator Hygiene:** Run `src.studio.stage_validators.validate_orator_stage` (zero Markdown, zero Arabic calques, zero unexpanded `IV/IM/PO/SC`).
+## Evaluation Tiers & Quantitative Gates
 
-### Tier 2 — Independent Frontier Pedagogical Audit
-- **2A. Pure Signal vs. Illusion of Explanation:** Label every paragraph (`TRUE_DERIVATION`, `VALID_COVERAGE`, `ILLUSION_OF_EXPLANATION`, `FLUFF`). Verify EVERY opening hook is explicitly closed.
-- **2B. Blind Atomic Move Matrix (`0/1/2`):** Extract atomic moves (`PREREQ`, `DERIVE`, `UNPACK`, `SILENT_STUDENT_Q`) from `Book + Full Cleaned Expert Transcript` and grade MedProff with verbatim dual quotes.
-- **2C. Model-Only Medical Accuracy Audit:** Classify every addition beyond the expert transcript as `✅ Beneficial Reference Enrichment`, `⚠️ Unnecessary Digression`, or `❌ Medical Error` (hunt specifically for organ/enzyme mislocalization and emergency-triage overclaims).
+### Tier 1 — Deterministic Script, Projector & IP Gates (Pure Python)
+- **Step 0 & Scoped Fence:** Monotonic `owned_headings`, zero previewed `forbidden_future_headings`, `0%` cross-segment loops, and active `used_openers_banlist`.
+- **Book & Exception Lock:** All numbers, thresholds, and `must_name_exam_exceptions` present accurately.
+- **Oral Ergonomics & Hygiene:** `validate_orator_stage` pass, mean sentence length `12–18w`, `< 15%` sentences `> 30w`, zero stiff MSA transitions.
+- **IP Cleanliness Gate:** `check_5gram_ip_leakage` returns `0` matches across non-holdout Fouda transcripts (never touching `data/holdout/`).
 
-### Tier 3 — Behavioral Learning Proof (3-Way Closed-Book Exam)
-Design 10 hard university exam questions (`Why / What-If / Compare / Apply`) and answer them strictly closed-book (`PASS=1.0`, `PARTIAL=0.5`, `CANNOT_DEDUCE=0.0`) across:
-1. **Book-Only Baseline**
-2. **Full Cleaned Expert Transcript**
-3. **MedProff Candidate**
+### Tier 2 — Independent Medical & Pedagogical Audit
+- **2A. Pure Signal & Hook Closure:** Every `hook_ledger` paradox opened in `seg_i` resolves cleanly in its locked `payoff_in_seg`.
+- **2B. Confused-Student Critic:** Attack the script looking for jumps, undefined jargon, or visual disorientation (`PDF-Open Companion Mode`).
+- **2C. `Agent 2` Non-Pharma Ground Truth:** `100%` of `L2_ADDED` claims across the 7 high-risk categories either `VERIFIED_OK` via `OpenFDA / NCBI StatPearls[Book]` or cleanly pruned (`0` unverified clinical/anatomical claims, exact Tier A/B `Dual-Framing` where needed).
 
-### Tier 4 — Stage Root-Cause Attribution & Generalization Gate
-- Trace every failure to its exact stage (`Ingestion`, `Planner`, `Thinking`, `Execution`, `Auditor/Fact-Checker`).
-- Present the **Top 5 Side-by-Side Film Review Excerpts** for 5-minute human calibration.
-- **Anti-Overfitting Gate (Stage 5):** Re-run Tiers 1, 2A/2C, and 3 on 3–4 non-pharmacology sheets (Anatomy, Ophthalmology, Internal Medicine, Surgery) confirming zero pharmacology bias.
+### Tier 3 — Stage 2.5 Acoustic & Post-MP3 QC
+Run `audit_rendered_mp3_qc`:
+- **Medical Term Preservation Rate (`MTPR`):** `>= 95%` across 3 stratified `60s` MP3 slices (Opening, Densest Block, Closing).
+- **Acoustic Pacing & Pause Ratio:** `125–155 WPM` effective rate and `12–20%` silence/breath ratio.
+- **Stitch Integrity:** Max boundary RMS loudness jump `<= 6.0 dB`.
 
-## Extraction Rule (Domain-Agnostic Only)
-When updating the Brain from Eval Lab findings, extract ONLY abstract domain-agnostic teaching laws (never specialty-specific hardcoded hacks and never verbatim third-party quotes). Re-run the exact same frozen benchmark to prove a real quantitative delta before moving to the next chapter.
+### Tier 4 — Behavioral Proof ("First 2 MP3s" & Holdout Gates)
+- **Founder `1.0x` Eyes-Closed Audit:** Full `1.0x` playback (`0–10 min` with PDF + highlighter; `10–15 min` eyes closed).
+- **10-Min Blind Student Test (`2–3` real Egyptian med students):**
+  - Closed-book *"Why / What-If"* transfer (`>= 2/3` pass on BOTH Pharma & Anatomy).
+  - PDF-companion disorientation (`<= 1` lost-on-page event per 10 min).
+  - Real pull signal (`>= 2/3` genuinely ask for the rest of the lecture).
+- **Balanced Discovery & Sealed Holdout:** Contrastive Discovery (`10–12` balanced lectures) promotes ONLY operators passing the **2-Specialty Transfer Test** (`<= 2.5 KB` total); final Holdout evaluation (`50%` non-Pharma + untouched `H8rE8wl2Ybw`) runs once at Stage 6.

@@ -50,7 +50,7 @@ def _gdrive_retry(args: list[str], expect_json: bool = False, retries: int = 5) 
 
 
 def _list_folder(folder_id: str) -> dict[str, dict[str, Any]]:
-    items = _gdrive_retry(["readonly", "search", "--parent-id", folder_id], expect_json=True)
+    items = _gdrive_retry(["readonly", "search", "--parent-id", folder_id, "--max", "500"], expect_json=True)
     if isinstance(items, dict):
         items = items.get("files", [items]) if "id" not in items else [items]
     return {str(it["name"]): it for it in items if isinstance(it, dict) and it.get("name")}

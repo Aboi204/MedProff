@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 import re
 import shutil
@@ -29,7 +30,7 @@ def parse_api_keys(api_key_str: str) -> list[str]:
     seen: set[str] = set()
     keys: list[str] = []
     for k in raw_parts:
-        clean = k.strip()
+        clean = k.strip().strip("\"' ")
         if clean and clean not in seen:
             seen.add(clean)
             keys.append(clean)
@@ -419,6 +420,247 @@ def synthesize_gemini_tts(
         extras.append("model switched")
     extra_txt = f" ({', '.join(extras)})" if extras else ""
     return out_mp3, f"{used_model_final} / {voice_name} — {len(chunk_mp3s)} chunk(s){extra_txt}"
+
+
+def _measure_mean_volume_db(audio_path: Path) -> float | None:
+    try:
+        res = subprocess.run(
+            ["ffmpeg", "-i", str(audio_path), "-af", "volumedetect", "-f", "null", "-"],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        m = re.search(r"mean_volume:\s*(-?[0-9]+(?:\.[0-9]+)?)\s*dB", res.stderr or "")
+        if m:
+            return float(m.group(1))
+    except Exception:
+        pass
+    return None
+
+
+def stitch_chunks_with_room_tone(
+    chunk_specs: list[tuple[Path, int]],
+    out_mp3: Path,
+    lra: int = 8,
+) -> Path:
+    """Concatenate chunks separated by -65 dBFS faded pink room tone and single-pass loudnorm."""
+    valid = [(p, max(0, int(ms))) for p, ms in chunk_specs if p.exists() and p.stat().st_size > 1000]
+    if not valid:
+        raise ValueError("No valid MP3 chunk files to stitch.")
+    out_mp3.parent.mkdir(parents=True, exist_ok=True)
+    tail_args = ["-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "128k", str(out_mp3)]
+    loudnorm_filter = f"loudnorm=I=-16:TP=-1.5:LRA={int(lra)}"
+
+    if len(valid) == 1:
+        res = subprocess.run(
+            ["ffmpeg", "-y", "-i", str(valid[0][0]), "-af", loudnorm_filter, *tail_args],
+            capture_output=True,
+        )
+        if res.returncode != 0:
+            subprocess.run(["ffmpeg", "-y", "-i", str(valid[0][0]), *tail_args], check=True, capture_output=True)
+        return out_mp3
+
+    def _stitch_batch_to_wav(batch: list[tuple[Path, int]], dst_wav: Path, include_trailing_pause: bool) -> None:
+        cmd_inputs: list[str] = ["ffmpeg", "-y"]
+        for vp, _ in batch:
+            cmd_inputs.extend(["-i", str(vp)])
+        filter_parts: list[str] = []
+        concat_labels: list[str] = []
+        for idx, (_, pause_ms) in enumerate(batch):
+            concat_labels.append(f"[{idx}:a]")
+            need_pause = pause_ms > 0 and (idx < len(batch) - 1 or include_trailing_pause)
+            if need_pause:
+                p_sec = max(0.05, float(pause_ms) / 1000.0)
+                fade_d = min(0.015, p_sec * 0.35)
+                fade_out_st = max(0.0, p_sec - fade_d)
+                lbl = f"rt{idx}"
+                filter_parts.append(
+                    f"anoisesrc=r=24000:c=pink:a=0.00056:d={p_sec:.3f},"
+                    f"afade=t=in:st=0:d={fade_d:.3f},afade=t=out:st={fade_out_st:.3f}:d={fade_d:.3f}[{lbl}]"
+                )
+                concat_labels.append(f"[{lbl}]")
+        fc = ";".join(filter_parts) + (";" if filter_parts else "") + f"{''.join(concat_labels)}concat=n={len(concat_labels)}:v=0:a=1[out]"
+        subprocess.run(
+            [*cmd_inputs, "-filter_complex", fc, "-map", "[out]", "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(dst_wav)],
+            check=True,
+            capture_output=True,
+        )
+
+    with tempfile.TemporaryDirectory() as tmp_d:
+        tmp_dir = Path(tmp_d)
+        batch_size = 10
+        batch_wavs: list[Path] = []
+        for b_idx in range(0, len(valid), batch_size):
+            batch = valid[b_idx : b_idx + batch_size]
+            is_last_batch = b_idx + batch_size >= len(valid)
+            bw = tmp_dir / f"batch_{b_idx // batch_size:02d}.wav"
+            _stitch_batch_to_wav(batch, bw, include_trailing_pause=not is_last_batch)
+            batch_wavs.append(bw)
+
+        if len(batch_wavs) == 1:
+            combined_wav = batch_wavs[0]
+        else:
+            combined_wav = tmp_dir / "combined_full.wav"
+            cmd_cat = ["ffmpeg", "-y"]
+            for bw in batch_wavs:
+                cmd_cat.extend(["-i", str(bw)])
+            labels = "".join(f"[{i}:a]" for i in range(len(batch_wavs)))
+            subprocess.run(
+                [*cmd_cat, "-filter_complex", f"{labels}concat=n={len(batch_wavs)}:v=0:a=1[out]", "-map", "[out]", "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(combined_wav)],
+                check=True,
+                capture_output=True,
+            )
+
+        res = subprocess.run(
+            ["ffmpeg", "-y", "-i", str(combined_wav), "-af", loudnorm_filter, *tail_args],
+            capture_output=True,
+        )
+        if res.returncode != 0:
+            subprocess.run(["ffmpeg", "-y", "-i", str(combined_wav), *tail_args], check=True, capture_output=True)
+    return out_mp3
+
+
+def synthesize_stage25_tts(
+    tts_render_script: str,
+    out_mp3: Path,
+    api_key: str,
+    voice_name: str = "Charon",
+    preferred_model: str | None = None,
+    meta_out: dict[str, Any] | None = None,
+) -> tuple[Path, str]:
+    """Synthesize Stage 2.5 pause-budgeted script with room-tone pauses and LRA=8 mastering."""
+    from src.studio.audio_prep import parse_pause_budgeted_chunks
+
+    keys = parse_api_keys(api_key)
+    if not keys:
+        raise ValueError("أدخل مفتاح GEMINI_API_KEY المجاني أولاً لتشغيل محرك الصوت العصبي الحديث (Gemini Native TTS).")
+
+    chunk_objs = parse_pause_budgeted_chunks(tts_render_script)
+    if not chunk_objs:
+        raise ValueError("النص فارغ بعد التحضير الصوتي ولا يمكن تحويله لصوت.")
+
+    out_mp3.parent.mkdir(parents=True, exist_ok=True)
+    text_hash = hashlib.sha256(
+        f"s25|{voice_name}|{json.dumps(chunk_objs, ensure_ascii=False)}".encode("utf-8")
+    ).hexdigest()[:10]
+    ckpt_dir = out_mp3.parent / f".tts_ckpt_{out_mp3.stem}_{text_hash}"
+    ckpt_dir.mkdir(parents=True, exist_ok=True)
+
+    active_model: str | None = str(preferred_model).strip() if preferred_model and str(preferred_model).strip() else None
+    used_model_final = active_model or TTS_MODELS[0]
+    models_used: list[str] = []
+    resumed_chunks = 0
+    exhausted_pairs: set[tuple[str, str]] = set()
+
+    def _request_audio_bytes(text_chunk: str) -> tuple[bytes | None, str | None, Exception | None]:
+        nonlocal active_model
+        last_exc: Exception | None = None
+        for tts_model in _build_tts_model_order(preferred_model, active_model):
+            for key_idx, key in enumerate(keys):
+                if (tts_model, key) in exhausted_pairs:
+                    continue
+                for attempt in range(2):
+                    try:
+                        found_bytes = _request_tts_chunk_raw(
+                            api_key=key,
+                            tts_model=tts_model,
+                            text_chunk=text_chunk,
+                            voice_name=voice_name,
+                        )
+                        if found_bytes:
+                            active_model = tts_model
+                            if tts_model not in models_used:
+                                models_used.append(tts_model)
+                            return found_bytes, f"{tts_model} (key #{key_idx + 1})", None
+                        last_exc = RuntimeError("Empty audio candidate from Gemini Native TTS.")
+                        break
+                    except Exception as exc:
+                        last_exc = exc
+                        msg = str(exc).lower()
+                        if any(k in msg for k in ("perday", "429", "resource_exhausted", "quota", "404", "not_found")):
+                            exhausted_pairs.add((tts_model, key))
+                            break
+                        if any(k in msg for k in ("503", "unavailable", "rate", "deadline", "timed out")):
+                            time.sleep(3 * (attempt + 1))
+                            continue
+                        raise
+        return None, None, last_exc
+
+    def _synthesize_piece(piece: str, target_mp3: Path, stem_prefix: str, depth: int = 0) -> None:
+        nonlocal used_model_final, resumed_chunks
+        if target_mp3.exists() and target_mp3.stat().st_size > 0:
+            resumed_chunks += 1
+            return
+        audio_bytes, used_label, last_exc = _request_audio_bytes(piece)
+        if audio_bytes:
+            if used_label:
+                used_model_final = used_label
+            wav_path = ckpt_dir / f"{stem_prefix}.wav"
+            with wave.open(str(wav_path), "wb") as wf:
+                wf.setnchannels(1)
+                wf.setsampwidth(2)
+                wf.setframerate(24000)
+                wf.writeframes(audio_bytes)
+            _atomic_encode_wav_to_mp3(wav_path, target_mp3)
+            return
+        if depth == 0 and len(piece) > 950:
+            sub_pieces = chunk_text_for_tts(piece, max_chars=950)
+            if len(sub_pieces) > 1:
+                sub_specs: list[tuple[Path, int]] = []
+                for sub_idx, sp in enumerate(sub_pieces):
+                    sub_mp3 = ckpt_dir / f"{stem_prefix}_part_{sub_idx:02d}.mp3"
+                    _synthesize_piece(sp, sub_mp3, f"{stem_prefix}_part_{sub_idx:02d}", depth=1)
+                    sub_specs.append((sub_mp3, 250))
+                tmp_m = target_mp3.with_name(f"{target_mp3.stem}.tmp.mp3")
+                try:
+                    stitch_chunks_with_room_tone(sub_specs, tmp_m, lra=8)
+                    os.replace(tmp_m, target_mp3)
+                finally:
+                    if tmp_m.exists():
+                        tmp_m.unlink(missing_ok=True)
+                return
+        raise RuntimeError(f"فشل توليد الصوت للجزء {stem_prefix}: {last_exc}")
+
+    chunk_specs: list[tuple[Path, int]] = []
+    chunk_vols: list[float | None] = []
+    for cobj in chunk_objs:
+        idx = int(cobj["index"])
+        c_mp3 = ckpt_dir / f"chunk_{idx:03d}.mp3"
+        _synthesize_piece(str(cobj["text"]), c_mp3, f"chunk_{idx:03d}", depth=0)
+        chunk_specs.append((c_mp3, int(cobj.get("pause_after_ms") or 350)))
+        chunk_vols.append(_measure_mean_volume_db(c_mp3))
+
+    boundary_rms_diffs_db: list[float] = []
+    for i in range(len(chunk_vols) - 1):
+        if chunk_vols[i] is not None and chunk_vols[i + 1] is not None:
+            boundary_rms_diffs_db.append(round(abs(chunk_vols[i + 1] - chunk_vols[i]), 2))  # type: ignore[operator]
+
+    tmp_final = out_mp3.with_name(f"{out_mp3.stem}.tmp.mp3")
+    try:
+        stitch_chunks_with_room_tone(chunk_specs, tmp_final, lra=8)
+        if not tmp_final.exists() or tmp_final.stat().st_size <= 0:
+            raise RuntimeError(f"Empty final MP3 output for {out_mp3.name}")
+        os.replace(tmp_final, out_mp3)
+    finally:
+        if tmp_final.exists():
+            tmp_final.unlink(missing_ok=True)
+
+    shutil.rmtree(ckpt_dir, ignore_errors=True)
+    model_switched = len(models_used) > 1
+    if meta_out is not None:
+        meta_out.update(
+            {
+                "models_used": list(models_used),
+                "active_model": active_model or "",
+                "resumed_chunks": resumed_chunks,
+                "total_chunks": len(chunk_specs),
+                "model_switched": model_switched,
+                "boundary_rms_diffs_db": boundary_rms_diffs_db,
+                "pause_schedule_ms": [p for _, p in chunk_specs],
+            }
+        )
+    return out_mp3, f"{used_model_final} / {voice_name} — {len(chunk_specs)} chunk(s)"
 
 
 def merge_audio_segments(mp3_paths: list[Path], out_mp3: Path, pause_ms: int = 350) -> Path:

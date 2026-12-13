@@ -12,6 +12,9 @@ data/**/book/*.pdf
 data/cache_books/
 data/lectures/
 
+# Offline clean-room discovery diffs (never ship in runtime/git)
+discovery_private/
+
 # Temporary smoke test artifacts
 data/pilot_ch02/smoke/
 data/pilot_ch02/smoke_out/
